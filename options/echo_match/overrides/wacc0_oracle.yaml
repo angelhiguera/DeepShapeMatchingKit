@@ -1,0 +1,6 @@
+path:
+  resume: false
+  resume_state: experiments/echo_match/echo_match_psmal_dino_wacc0/models/60000.pth
+
+val:
+  oracle_overlap: true
