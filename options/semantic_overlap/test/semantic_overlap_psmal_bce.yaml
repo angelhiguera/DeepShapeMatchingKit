@@ -1,0 +1,27 @@
+backend: dp
+type: SemanticOverlapModel
+num_gpu: 1
+manual_seed: 1234
+path:
+  resume: false
+  resume_state: experiments/semantic_overlap/semantic_overlap_psmal_bce/models/final.pth
+datasets:
+  test_dataset:
+    name: PartialSMALTest
+    type: SemanticPartialSMALDataset
+    data_root: ../data/PARTIALSMAL/test
+    return_evecs: true
+    return_faces: true
+    num_evecs: 50
+    return_corr: true
+    return_dist: false
+    return_dino: true
+  batch_size: 1
+  num_worker: 1
+networks:
+  semantic_overlap_net:
+    type: SemanticOverlapNet
+    feature_dim: 128
+    num_heads: 4
+val:
+  metrics: {}
