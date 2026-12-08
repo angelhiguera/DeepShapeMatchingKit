@@ -1,0 +1,63 @@
+backend: dp
+type: SemanticOverlapModel
+num_gpu: 1
+manual_seed: 1234
+path:
+  resume: false
+
+datasets:
+  train_dataset:
+    name: PartialSMALTrain
+    type: SemanticPartialSMALDataset
+    data_root: ../data/PARTIALSMAL/train
+    return_evecs: true
+    return_faces: true
+    num_evecs: 50
+    return_corr: true
+    return_dist: false
+    return_dino: true
+  val_dataset:
+    # Training-set diagnostic only; not a held-out validation split.
+    name: PartialSMALTrainMonitor
+    type: SemanticPartialSMALDataset
+    data_root: ../data/PARTIALSMAL/train
+    return_evecs: true
+    return_faces: true
+    num_evecs: 50
+    return_corr: true
+    return_dist: false
+    return_dino: true
+  batch_size: 1
+  num_worker: 1
+
+networks:
+  semantic_overlap_net:
+    type: SemanticOverlapNet
+    feature_dim: 128
+    num_heads: 4
+
+train:
+  total_epochs: 50
+  rnc_weight: 0.0
+  rnc_options:
+    temperature: 0.1
+    chunk_size: 256
+    symmetric: true
+    tie_eps: 0.000001
+  optims:
+    semantic_overlap_net:
+      type: AdamW
+      lr: 0.001
+      weight_decay: 0.01
+      betas: [0.9, 0.99]
+  schedulers:
+    semantic_overlap_net:
+      type: StepLR
+      step_size: 25
+      gamma: 0.5
+val:
+  # > 15,200 iterations: only the final train-set diagnostic runs.
+  val_freq: 100000
+logger:
+  print_freq: 20
+  save_checkpoint_freq: 3040
