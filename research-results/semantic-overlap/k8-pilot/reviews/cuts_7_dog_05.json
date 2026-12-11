@@ -1,0 +1,84 @@
+{
+  "regions": [
+    {
+      "partfield_id": 100,
+      "status": "named",
+      "label": "chest",
+      "views": [
+        14,
+        10,
+        15
+      ]
+    },
+    {
+      "partfield_id": 921,
+      "status": "named",
+      "label": "ear",
+      "views": [
+        14,
+        10
+      ]
+    },
+    {
+      "partfield_id": 4325,
+      "status": "named",
+      "label": "torso",
+      "views": [
+        14,
+        10,
+        15
+      ]
+    },
+    {
+      "partfield_id": 4427,
+      "status": "named",
+      "label": "hind leg",
+      "views": [
+        14,
+        10,
+        15
+      ]
+    },
+    {
+      "partfield_id": 5729,
+      "status": "named",
+      "label": "head",
+      "views": [
+        14,
+        15
+      ]
+    },
+    {
+      "partfield_id": 6123,
+      "status": "named",
+      "label": "head",
+      "views": [
+        14
+      ]
+    },
+    {
+      "partfield_id": 6291,
+      "status": "named",
+      "label": "ear",
+      "views": [
+        14,
+        10,
+        15
+      ]
+    },
+    {
+      "partfield_id": 6531,
+      "status": "named",
+      "label": "tail",
+      "views": [
+        14,
+        10
+      ]
+    }
+  ],
+  "metadata_sha256": "59203886297df15470a01c50d25db3807103db6561ea240a8d985a7fbfab33bb",
+  "packet_sha256": "2ddbe149b01a97932b968ba64abb9abff5196fb2a8719257529071c24dff7a61",
+  "annotator": "Codex visual review, approved by user 2026-12-11",
+  "segmentation_version": "PartField 373025dbd283bb44cc4a6dc78c99994dbc91de32 option 0 K=8, checkpoint 463efc8a3afd3913142aa025e0125c00f16ef452b8de6a132ebe32bbe7877ee4",
+  "prompt_version": "partialsmal-v1/48cbe501be4764efd735aa9b5620933d96b78acc2a219dd9dab28d61a00d5fe4"
+}

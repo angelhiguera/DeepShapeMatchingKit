@@ -1,0 +1,875 @@
+{
+  "cuts_0_cow_02": {
+    "review": {
+      "regions": [
+        {
+          "partfield_id": 369,
+          "status": "named",
+          "label": "torso",
+          "views": [
+            15,
+            22
+          ]
+        },
+        {
+          "partfield_id": 1562,
+          "status": "named",
+          "label": "tail",
+          "views": [
+            15,
+            14
+          ]
+        },
+        {
+          "partfield_id": 2567,
+          "status": "named",
+          "label": "head",
+          "views": [
+            15
+          ]
+        },
+        {
+          "partfield_id": 3555,
+          "status": "named",
+          "label": "hindquarters",
+          "views": [
+            15,
+            14
+          ]
+        },
+        {
+          "partfield_id": 3586,
+          "status": "named",
+          "label": "ear",
+          "views": [
+            15,
+            22,
+            14
+          ]
+        },
+        {
+          "partfield_id": 4002,
+          "status": "named",
+          "label": "hind leg",
+          "views": [
+            15,
+            14
+          ]
+        },
+        {
+          "partfield_id": 4335,
+          "status": "named",
+          "label": "foreleg",
+          "views": [
+            15,
+            14
+          ]
+        },
+        {
+          "partfield_id": 5074,
+          "status": "named",
+          "label": "hind leg",
+          "views": [
+            15,
+            14
+          ]
+        }
+      ],
+      "metadata_sha256": "eefcb0e7b530173d2d871d2644fb970f97078671bddf71054213bbe97a40e41d",
+      "packet_sha256": "2ce0976f5d9ffc6c0c53d87dac6de5206f22f135c93bac4935dd61fd2255e7ef",
+      "annotator": "Codex visual inspection of the three selected views per region, labels reviewed and accepted by the user in chat",
+      "segmentation_version": "Supplied Marvin PartField partialsmal_demo k=8 face clustering; upstream commit unrecorded; exact array identified by labels_sha256",
+      "prompt_version": "partialsmal-v1/f9bc0d86fa976d7c87d2478dc3f3703f68af6935c73bef37d5a37f8ffbb4ad8d"
+    },
+    "annotation_sha256": "b9bfe2bed3201003001a2a4515c63dfde30e86d26073fc679ecd5fb7b7026cf0"
+  },
+  "cuts_10_wolf_01": {
+    "review": {
+      "regions": [
+        {
+          "partfield_id": 63,
+          "status": "ambiguous",
+          "label": null,
+          "views": [
+            14,
+            11
+          ]
+        },
+        {
+          "partfield_id": 266,
+          "status": "named",
+          "label": "leg",
+          "views": [
+            14,
+            15,
+            11
+          ]
+        },
+        {
+          "partfield_id": 776,
+          "status": "named",
+          "label": "tail",
+          "views": [
+            14,
+            15,
+            11
+          ]
+        },
+        {
+          "partfield_id": 860,
+          "status": "named",
+          "label": "leg",
+          "views": [
+            14,
+            15,
+            11
+          ]
+        },
+        {
+          "partfield_id": 1372,
+          "status": "named",
+          "label": "hindquarters",
+          "views": [
+            14,
+            11
+          ]
+        },
+        {
+          "partfield_id": 1438,
+          "status": "named",
+          "label": "hind leg",
+          "views": [
+            14,
+            15
+          ]
+        },
+        {
+          "partfield_id": 1630,
+          "status": "named",
+          "label": "hindquarters",
+          "views": [
+            14,
+            15
+          ]
+        },
+        {
+          "partfield_id": 1646,
+          "status": "named",
+          "label": "hindquarters",
+          "views": [
+            14,
+            15
+          ]
+        }
+      ],
+      "metadata_sha256": "7e39fc288da83b440fafb2350adc217b6b63f3344b6f461be638af4a7afe9aeb",
+      "packet_sha256": "46105ba1eb0eb7a1b11d9e858cbaf76f28f86f509f7d2267e77c581c1d9365f3",
+      "annotator": "Codex visual review, approved by user 2026-12-11",
+      "segmentation_version": "PartField 373025dbd283bb44cc4a6dc78c99994dbc91de32 option 0 K=8, checkpoint 463efc8a3afd3913142aa025e0125c00f16ef452b8de6a132ebe32bbe7877ee4",
+      "prompt_version": "partialsmal-v1/6f2c52fdf12e2960bca7fb96dccc5a5843b3b75528b651e7532184356d5288a2"
+    },
+    "annotation_sha256": "82c02fc53338d2576ce82a83f1d349458be77fd75dbf2131c21457a4ee57fb0a"
+  },
+  "cuts_11_lion_04": {
+    "review": {
+      "regions": [
+        {
+          "partfield_id": 109,
+          "status": "named",
+          "label": "head",
+          "views": [
+            14,
+            12
+          ]
+        },
+        {
+          "partfield_id": 2070,
+          "status": "named",
+          "label": "chest",
+          "views": [
+            14,
+            12
+          ]
+        },
+        {
+          "partfield_id": 2090,
+          "status": "named",
+          "label": "torso",
+          "views": [
+            14,
+            12,
+            0
+          ]
+        },
+        {
+          "partfield_id": 2725,
+          "status": "named",
+          "label": "head",
+          "views": [
+            14,
+            0
+          ]
+        },
+        {
+          "partfield_id": 2900,
+          "status": "named",
+          "label": "foreleg",
+          "views": [
+            14,
+            12,
+            0
+          ]
+        },
+        {
+          "partfield_id": 3778,
+          "status": "named",
+          "label": "lower jaw",
+          "views": [
+            14,
+            12,
+            0
+          ]
+        },
+        {
+          "partfield_id": 4080,
+          "status": "named",
+          "label": "muzzle",
+          "views": [
+            14,
+            12
+          ]
+        },
+        {
+          "partfield_id": 4874,
+          "status": "named",
+          "label": "foreleg",
+          "views": [
+            14,
+            12,
+            0
+          ]
+        }
+      ],
+      "metadata_sha256": "e7632d77c0481a587218af8f0a0a9c5b1679bd4671fbe080ccdc3ebd6a87f31d",
+      "packet_sha256": "1a3f148eb8e8c493635da6b85204142e869824fc53828fb4eaba498c0c1cc60c",
+      "annotator": "Codex visual review, approved by user 2026-12-11",
+      "segmentation_version": "PartField 373025dbd283bb44cc4a6dc78c99994dbc91de32 option 0 K=8, checkpoint 463efc8a3afd3913142aa025e0125c00f16ef452b8de6a132ebe32bbe7877ee4",
+      "prompt_version": "partialsmal-v1/60d0fd130a03a89b568d53cc20f61028ea65c010e2c45705e8cceffe04ed8242"
+    },
+    "annotation_sha256": "a6f911cbbf668b7a64d9649d745bace284041afa779463f52e36b554bee835a0"
+  },
+  "cuts_12_cow_04": {
+    "review": {
+      "regions": [
+        {
+          "partfield_id": 217,
+          "status": "named",
+          "label": "hind leg",
+          "views": [
+            4,
+            14,
+            13
+          ]
+        },
+        {
+          "partfield_id": 614,
+          "status": "insufficient_visibility",
+          "label": null,
+          "views": [
+            4,
+            14,
+            13
+          ]
+        },
+        {
+          "partfield_id": 781,
+          "status": "named",
+          "label": "foreleg",
+          "views": [
+            4,
+            14,
+            13
+          ]
+        },
+        {
+          "partfield_id": 854,
+          "status": "ambiguous",
+          "label": null,
+          "views": [
+            4,
+            14,
+            13
+          ]
+        },
+        {
+          "partfield_id": 1044,
+          "status": "named",
+          "label": "chest",
+          "views": [
+            4,
+            13
+          ]
+        },
+        {
+          "partfield_id": 1134,
+          "status": "named",
+          "label": "chest",
+          "views": [
+            4,
+            13
+          ]
+        },
+        {
+          "partfield_id": 1627,
+          "status": "named",
+          "label": "foreleg",
+          "views": [
+            4,
+            14,
+            13
+          ]
+        },
+        {
+          "partfield_id": 2511,
+          "status": "named",
+          "label": "torso",
+          "views": [
+            4,
+            14
+          ]
+        }
+      ],
+      "metadata_sha256": "941fd1acd07d8fe2ef08064ed0c90040985f3d669823c94a90cbff726ac94663",
+      "packet_sha256": "4db5d5b825d9f5cf5742f62a15f061cf45971bccae7867ff6bde68b63a74de73",
+      "annotator": "Codex visual review, approved by user 2026-12-11",
+      "segmentation_version": "PartField 373025dbd283bb44cc4a6dc78c99994dbc91de32 option 0 K=8, checkpoint 463efc8a3afd3913142aa025e0125c00f16ef452b8de6a132ebe32bbe7877ee4",
+      "prompt_version": "partialsmal-v1/9dfa86dc537665a74f7848144adfe3250f65de251d1ac66bdd9f3d0da1faf0f6"
+    },
+    "annotation_sha256": "892c75db70afc91c04250ed0c92f53e5826ca36700fde69566f144d4301aea63"
+  },
+  "cuts_13_cow_07": {
+    "review": {
+      "regions": [
+        {
+          "partfield_id": 72,
+          "status": "named",
+          "label": "torso",
+          "views": [
+            19,
+            9,
+            13
+          ]
+        },
+        {
+          "partfield_id": 351,
+          "status": "named",
+          "label": "head",
+          "views": [
+            19,
+            9
+          ]
+        },
+        {
+          "partfield_id": 844,
+          "status": "named",
+          "label": "head",
+          "views": [
+            19,
+            9,
+            13
+          ]
+        },
+        {
+          "partfield_id": 1738,
+          "status": "insufficient_visibility",
+          "label": null,
+          "views": [
+            19,
+            9,
+            13
+          ]
+        },
+        {
+          "partfield_id": 1819,
+          "status": "named",
+          "label": "chest",
+          "views": [
+            19,
+            9,
+            13
+          ]
+        },
+        {
+          "partfield_id": 3810,
+          "status": "named",
+          "label": "foreleg",
+          "views": [
+            19,
+            9,
+            13
+          ]
+        },
+        {
+          "partfield_id": 3968,
+          "status": "named",
+          "label": "ear",
+          "views": [
+            19
+          ]
+        },
+        {
+          "partfield_id": 4144,
+          "status": "named",
+          "label": "foreleg",
+          "views": [
+            19,
+            9,
+            13
+          ]
+        }
+      ],
+      "metadata_sha256": "f7b05f3e54b56bf78b78720f66cdf292cb67538ba70849737e0fc3666745686d",
+      "packet_sha256": "ef24ff8decb36739549885ef19fd50f8586d9a7982feec42a73fb6bc21aff17f",
+      "annotator": "Codex visual review, approved by user 2026-12-11",
+      "segmentation_version": "PartField 373025dbd283bb44cc4a6dc78c99994dbc91de32 option 0 K=8, checkpoint 463efc8a3afd3913142aa025e0125c00f16ef452b8de6a132ebe32bbe7877ee4",
+      "prompt_version": "partialsmal-v1/821cc04239a4fb727af76d227102b263608edaebd0bfa6e43695d8d3d21c70b8"
+    },
+    "annotation_sha256": "01687e8e869310cce1e00449ff62b3cc0616a049ffdb92532b0e3cc28bb8f7ca"
+  },
+  "cuts_18_fox_04": {
+    "review": {
+      "regions": [
+        {
+          "partfield_id": 193,
+          "status": "ambiguous",
+          "label": null,
+          "views": [
+            12,
+            18
+          ]
+        },
+        {
+          "partfield_id": 324,
+          "status": "named",
+          "label": "hind leg",
+          "views": [
+            12,
+            18,
+            7
+          ]
+        },
+        {
+          "partfield_id": 417,
+          "status": "ambiguous",
+          "label": null,
+          "views": [
+            12,
+            18,
+            7
+          ]
+        },
+        {
+          "partfield_id": 750,
+          "status": "named",
+          "label": "foreleg",
+          "views": [
+            12,
+            7
+          ]
+        },
+        {
+          "partfield_id": 756,
+          "status": "named",
+          "label": "foreleg",
+          "views": [
+            12,
+            18,
+            7
+          ]
+        },
+        {
+          "partfield_id": 1063,
+          "status": "ambiguous",
+          "label": null,
+          "views": [
+            12,
+            18
+          ]
+        },
+        {
+          "partfield_id": 1847,
+          "status": "named",
+          "label": "belly",
+          "views": [
+            12
+          ]
+        },
+        {
+          "partfield_id": 3302,
+          "status": "named",
+          "label": "chest",
+          "views": [
+            12
+          ]
+        }
+      ],
+      "metadata_sha256": "31fd30068e39511a21d8884e69a64f576187d6dacccad21bfc6e168251018c2f",
+      "packet_sha256": "876f35a350a5cba7d64e0685df8a3037e5a13649f164a2ffe120a7fea483ae42",
+      "annotator": "Codex visual review, approved by user 2026-12-11",
+      "segmentation_version": "PartField 373025dbd283bb44cc4a6dc78c99994dbc91de32 option 0 K=8, checkpoint 463efc8a3afd3913142aa025e0125c00f16ef452b8de6a132ebe32bbe7877ee4",
+      "prompt_version": "partialsmal-v1/964c9e02773482f2fbecbf1b9cf71facf1b3e5dcf2bac2038ffff3c03785ab5e"
+    },
+    "annotation_sha256": "50086285d47de7791380c4bd0632b11d7bfb4fa0e77cbd5b6cca52afdc90b059"
+  },
+  "cuts_21_dog_09": {
+    "review": {
+      "regions": [
+        {
+          "partfield_id": 737,
+          "status": "named",
+          "label": "leg",
+          "views": [
+            18,
+            24,
+            10
+          ]
+        },
+        {
+          "partfield_id": 791,
+          "status": "ambiguous",
+          "label": null,
+          "views": [
+            18,
+            24,
+            10
+          ]
+        },
+        {
+          "partfield_id": 826,
+          "status": "named",
+          "label": "paw",
+          "views": [
+            18,
+            24
+          ]
+        },
+        {
+          "partfield_id": 1018,
+          "status": "ambiguous",
+          "label": null,
+          "views": [
+            24
+          ]
+        },
+        {
+          "partfield_id": 1096,
+          "status": "named",
+          "label": "leg",
+          "views": [
+            18,
+            24,
+            10
+          ]
+        },
+        {
+          "partfield_id": 2450,
+          "status": "named",
+          "label": "leg",
+          "views": [
+            18,
+            10
+          ]
+        },
+        {
+          "partfield_id": 2914,
+          "status": "ambiguous",
+          "label": null,
+          "views": [
+            18,
+            10
+          ]
+        },
+        {
+          "partfield_id": 3113,
+          "status": "named",
+          "label": "torso",
+          "views": [
+            18,
+            24,
+            10
+          ]
+        }
+      ],
+      "metadata_sha256": "f51e0bd1d452e76b0990c87784646098ac4b11ebbc42e6d13b85e25d6b94d8b1",
+      "packet_sha256": "96d3361c6ca4a6862094a88a51cb1d0e1aff76705cff85562ef1acf0e435d9b5",
+      "annotator": "Codex visual review, approved by user 2026-12-11",
+      "segmentation_version": "PartField 373025dbd283bb44cc4a6dc78c99994dbc91de32 option 0 K=8, checkpoint 463efc8a3afd3913142aa025e0125c00f16ef452b8de6a132ebe32bbe7877ee4",
+      "prompt_version": "partialsmal-v1/5934b002274df0919fb9b167d93e665d4953d3350ffc1ff6fed2a3b169a99f20"
+    },
+    "annotation_sha256": "1f9f7f949412a72dba72e8db195923ad40264049a8b0a5c772419774d5c2b277"
+  },
+  "cuts_22_dog_05": {
+    "review": {
+      "regions": [
+        {
+          "partfield_id": 294,
+          "status": "named",
+          "label": "leg",
+          "views": [
+            11,
+            15,
+            19
+          ]
+        },
+        {
+          "partfield_id": 1155,
+          "status": "named",
+          "label": "tail",
+          "views": [
+            11,
+            19
+          ]
+        },
+        {
+          "partfield_id": 2274,
+          "status": "named",
+          "label": "leg",
+          "views": [
+            11,
+            15
+          ]
+        },
+        {
+          "partfield_id": 2831,
+          "status": "named",
+          "label": "hindquarters",
+          "views": [
+            11,
+            15,
+            19
+          ]
+        },
+        {
+          "partfield_id": 2974,
+          "status": "named",
+          "label": "hind leg",
+          "views": [
+            11,
+            15,
+            19
+          ]
+        },
+        {
+          "partfield_id": 3424,
+          "status": "named",
+          "label": "hindquarters",
+          "views": [
+            11,
+            15,
+            19
+          ]
+        },
+        {
+          "partfield_id": 3869,
+          "status": "named",
+          "label": "torso",
+          "views": [
+            11,
+            15,
+            19
+          ]
+        },
+        {
+          "partfield_id": 4530,
+          "status": "named",
+          "label": "leg",
+          "views": [
+            11,
+            15
+          ]
+        }
+      ],
+      "metadata_sha256": "c5c39c791a2eb7e301dfa42c845058982d914215fef53d1b2edb058e02bbf34c",
+      "packet_sha256": "89cf5518dbb8286be56f208ed5594f1090925a182ee098960d12ec9621458746",
+      "annotator": "Codex visual review, approved by user 2026-12-11",
+      "segmentation_version": "PartField 373025dbd283bb44cc4a6dc78c99994dbc91de32 option 0 K=8, checkpoint 463efc8a3afd3913142aa025e0125c00f16ef452b8de6a132ebe32bbe7877ee4",
+      "prompt_version": "partialsmal-v1/c9fe3ae00dee9c4c2591c79e147b37632d3c22f53cb24d89b6a61d45eabf4c46"
+    },
+    "annotation_sha256": "0e5a2d2591d449ae2a86af352d5a9d20bf0622141128ef30ef74f73f77170bbe"
+  },
+  "cuts_7_dog_05": {
+    "review": {
+      "regions": [
+        {
+          "partfield_id": 100,
+          "status": "named",
+          "label": "chest",
+          "views": [
+            14,
+            10,
+            15
+          ]
+        },
+        {
+          "partfield_id": 921,
+          "status": "named",
+          "label": "ear",
+          "views": [
+            14,
+            10
+          ]
+        },
+        {
+          "partfield_id": 4325,
+          "status": "named",
+          "label": "torso",
+          "views": [
+            14,
+            10,
+            15
+          ]
+        },
+        {
+          "partfield_id": 4427,
+          "status": "named",
+          "label": "hind leg",
+          "views": [
+            14,
+            10,
+            15
+          ]
+        },
+        {
+          "partfield_id": 5729,
+          "status": "named",
+          "label": "head",
+          "views": [
+            14,
+            15
+          ]
+        },
+        {
+          "partfield_id": 6123,
+          "status": "named",
+          "label": "head",
+          "views": [
+            14
+          ]
+        },
+        {
+          "partfield_id": 6291,
+          "status": "named",
+          "label": "ear",
+          "views": [
+            14,
+            10,
+            15
+          ]
+        },
+        {
+          "partfield_id": 6531,
+          "status": "named",
+          "label": "tail",
+          "views": [
+            14,
+            10
+          ]
+        }
+      ],
+      "metadata_sha256": "59203886297df15470a01c50d25db3807103db6561ea240a8d985a7fbfab33bb",
+      "packet_sha256": "2ddbe149b01a97932b968ba64abb9abff5196fb2a8719257529071c24dff7a61",
+      "annotator": "Codex visual review, approved by user 2026-12-11",
+      "segmentation_version": "PartField 373025dbd283bb44cc4a6dc78c99994dbc91de32 option 0 K=8, checkpoint 463efc8a3afd3913142aa025e0125c00f16ef452b8de6a132ebe32bbe7877ee4",
+      "prompt_version": "partialsmal-v1/48cbe501be4764efd735aa9b5620933d96b78acc2a219dd9dab28d61a00d5fe4"
+    },
+    "annotation_sha256": "88012e71d09756d87d4dc43641280f9725718a4c9801582f4dde38caadef4e68"
+  },
+  "cuts_8_fox_02": {
+    "review": {
+      "regions": [
+        {
+          "partfield_id": 41,
+          "status": "named",
+          "label": "leg",
+          "views": [
+            11,
+            14,
+            6
+          ]
+        },
+        {
+          "partfield_id": 343,
+          "status": "named",
+          "label": "hind leg",
+          "views": [
+            11,
+            14,
+            6
+          ]
+        },
+        {
+          "partfield_id": 538,
+          "status": "ambiguous",
+          "label": null,
+          "views": [
+            11
+          ]
+        },
+        {
+          "partfield_id": 1494,
+          "status": "named",
+          "label": "torso",
+          "views": [
+            11,
+            14,
+            6
+          ]
+        },
+        {
+          "partfield_id": 1937,
+          "status": "named",
+          "label": "paw",
+          "views": [
+            11,
+            14,
+            6
+          ]
+        },
+        {
+          "partfield_id": 2388,
+          "status": "named",
+          "label": "tail",
+          "views": [
+            11,
+            14,
+            6
+          ]
+        },
+        {
+          "partfield_id": 3747,
+          "status": "ambiguous",
+          "label": null,
+          "views": [
+            11,
+            6
+          ]
+        },
+        {
+          "partfield_id": 4019,
+          "status": "named",
+          "label": "paw",
+          "views": [
+            11,
+            6
+          ]
+        }
+      ],
+      "metadata_sha256": "2ea3e2dd452d2e702efa37d3fe2d0408bded17754cda75a8dd282399217f70b6",
+      "packet_sha256": "adb2ba0bc92b70d33558eb26fbd1374d9ef936d96ada2f42abd3e5cce6b4702e",
+      "annotator": "Codex visual review, approved by user 2026-12-11",
+      "segmentation_version": "PartField 373025dbd283bb44cc4a6dc78c99994dbc91de32 option 0 K=8, checkpoint 463efc8a3afd3913142aa025e0125c00f16ef452b8de6a132ebe32bbe7877ee4",
+      "prompt_version": "partialsmal-v1/75ec3520b679dec3ee3a77e5149a9739f0ca2183d12d14dca67e6e67a03dc206"
+    },
+    "annotation_sha256": "9d274787f7f759b3522fdbce04bd502009d23d1e3423e1ed7a4a8517f48aff34"
+  }
+}

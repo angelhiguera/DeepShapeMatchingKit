@@ -1,0 +1,86 @@
+{
+  "regions": [
+    {
+      "partfield_id": 217,
+      "status": "named",
+      "label": "hind leg",
+      "views": [
+        4,
+        14,
+        13
+      ]
+    },
+    {
+      "partfield_id": 614,
+      "status": "insufficient_visibility",
+      "label": null,
+      "views": [
+        4,
+        14,
+        13
+      ]
+    },
+    {
+      "partfield_id": 781,
+      "status": "named",
+      "label": "foreleg",
+      "views": [
+        4,
+        14,
+        13
+      ]
+    },
+    {
+      "partfield_id": 854,
+      "status": "ambiguous",
+      "label": null,
+      "views": [
+        4,
+        14,
+        13
+      ]
+    },
+    {
+      "partfield_id": 1044,
+      "status": "named",
+      "label": "chest",
+      "views": [
+        4,
+        13
+      ]
+    },
+    {
+      "partfield_id": 1134,
+      "status": "named",
+      "label": "chest",
+      "views": [
+        4,
+        13
+      ]
+    },
+    {
+      "partfield_id": 1627,
+      "status": "named",
+      "label": "foreleg",
+      "views": [
+        4,
+        14,
+        13
+      ]
+    },
+    {
+      "partfield_id": 2511,
+      "status": "named",
+      "label": "torso",
+      "views": [
+        4,
+        14
+      ]
+    }
+  ],
+  "metadata_sha256": "941fd1acd07d8fe2ef08064ed0c90040985f3d669823c94a90cbff726ac94663",
+  "packet_sha256": "4db5d5b825d9f5cf5742f62a15f061cf45971bccae7867ff6bde68b63a74de73",
+  "annotator": "Codex visual review, approved by user 2026-12-11",
+  "segmentation_version": "PartField 373025dbd283bb44cc4a6dc78c99994dbc91de32 option 0 K=8, checkpoint 463efc8a3afd3913142aa025e0125c00f16ef452b8de6a132ebe32bbe7877ee4",
+  "prompt_version": "partialsmal-v1/9dfa86dc537665a74f7848144adfe3250f65de251d1ac66bdd9f3d0da1faf0f6"
+}

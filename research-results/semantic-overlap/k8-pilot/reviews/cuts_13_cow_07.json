@@ -1,0 +1,86 @@
+{
+  "regions": [
+    {
+      "partfield_id": 72,
+      "status": "named",
+      "label": "torso",
+      "views": [
+        19,
+        9,
+        13
+      ]
+    },
+    {
+      "partfield_id": 351,
+      "status": "named",
+      "label": "head",
+      "views": [
+        19,
+        9
+      ]
+    },
+    {
+      "partfield_id": 844,
+      "status": "named",
+      "label": "head",
+      "views": [
+        19,
+        9,
+        13
+      ]
+    },
+    {
+      "partfield_id": 1738,
+      "status": "insufficient_visibility",
+      "label": null,
+      "views": [
+        19,
+        9,
+        13
+      ]
+    },
+    {
+      "partfield_id": 1819,
+      "status": "named",
+      "label": "chest",
+      "views": [
+        19,
+        9,
+        13
+      ]
+    },
+    {
+      "partfield_id": 3810,
+      "status": "named",
+      "label": "foreleg",
+      "views": [
+        19,
+        9,
+        13
+      ]
+    },
+    {
+      "partfield_id": 3968,
+      "status": "named",
+      "label": "ear",
+      "views": [
+        19
+      ]
+    },
+    {
+      "partfield_id": 4144,
+      "status": "named",
+      "label": "foreleg",
+      "views": [
+        19,
+        9,
+        13
+      ]
+    }
+  ],
+  "metadata_sha256": "f7b05f3e54b56bf78b78720f66cdf292cb67538ba70849737e0fc3666745686d",
+  "packet_sha256": "ef24ff8decb36739549885ef19fd50f8586d9a7982feec42a73fb6bc21aff17f",
+  "annotator": "Codex visual review, approved by user 2026-12-11",
+  "segmentation_version": "PartField 373025dbd283bb44cc4a6dc78c99994dbc91de32 option 0 K=8, checkpoint 463efc8a3afd3913142aa025e0125c00f16ef452b8de6a132ebe32bbe7877ee4",
+  "prompt_version": "partialsmal-v1/821cc04239a4fb727af76d227102b263608edaebd0bfa6e43695d8d3d21c70b8"
+}

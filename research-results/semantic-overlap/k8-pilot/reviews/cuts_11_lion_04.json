@@ -1,0 +1,85 @@
+{
+  "regions": [
+    {
+      "partfield_id": 109,
+      "status": "named",
+      "label": "head",
+      "views": [
+        14,
+        12
+      ]
+    },
+    {
+      "partfield_id": 2070,
+      "status": "named",
+      "label": "chest",
+      "views": [
+        14,
+        12
+      ]
+    },
+    {
+      "partfield_id": 2090,
+      "status": "named",
+      "label": "torso",
+      "views": [
+        14,
+        12,
+        0
+      ]
+    },
+    {
+      "partfield_id": 2725,
+      "status": "named",
+      "label": "head",
+      "views": [
+        14,
+        0
+      ]
+    },
+    {
+      "partfield_id": 2900,
+      "status": "named",
+      "label": "foreleg",
+      "views": [
+        14,
+        12,
+        0
+      ]
+    },
+    {
+      "partfield_id": 3778,
+      "status": "named",
+      "label": "lower jaw",
+      "views": [
+        14,
+        12,
+        0
+      ]
+    },
+    {
+      "partfield_id": 4080,
+      "status": "named",
+      "label": "muzzle",
+      "views": [
+        14,
+        12
+      ]
+    },
+    {
+      "partfield_id": 4874,
+      "status": "named",
+      "label": "foreleg",
+      "views": [
+        14,
+        12,
+        0
+      ]
+    }
+  ],
+  "metadata_sha256": "e7632d77c0481a587218af8f0a0a9c5b1679bd4671fbe080ccdc3ebd6a87f31d",
+  "packet_sha256": "1a3f148eb8e8c493635da6b85204142e869824fc53828fb4eaba498c0c1cc60c",
+  "annotator": "Codex visual review, approved by user 2026-12-11",
+  "segmentation_version": "PartField 373025dbd283bb44cc4a6dc78c99994dbc91de32 option 0 K=8, checkpoint 463efc8a3afd3913142aa025e0125c00f16ef452b8de6a132ebe32bbe7877ee4",
+  "prompt_version": "partialsmal-v1/60d0fd130a03a89b568d53cc20f61028ea65c010e2c45705e8cceffe04ed8242"
+}

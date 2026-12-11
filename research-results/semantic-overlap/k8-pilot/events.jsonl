@@ -1,0 +1,20 @@
+{"stage": "reuse_local_cow", "seconds": 0.004666157998144627, "name": "cuts_0_cow_02"}
+{"stage": "convert", "seconds": 0.036753302440047264, "name": "cuts_10_wolf_01"}
+{"stage": "convert", "seconds": 0.038853880017995834, "name": "cuts_11_lion_04"}
+{"stage": "convert", "seconds": 0.026451561599969864, "name": "cuts_12_cow_04"}
+{"stage": "convert", "seconds": 0.037533434107899666, "name": "cuts_13_cow_07"}
+{"stage": "convert", "seconds": 0.07848933152854443, "name": "cuts_18_fox_04"}
+{"stage": "convert", "seconds": 0.03110373020172119, "name": "cuts_21_dog_09"}
+{"stage": "convert", "seconds": 0.03556057717651129, "name": "cuts_22_dog_05"}
+{"stage": "convert", "seconds": 0.0446719815954566, "name": "cuts_7_dog_05"}
+{"stage": "convert", "seconds": 0.029255732893943787, "name": "cuts_8_fox_02"}
+{"stage": "inference", "seconds": 15.98694995418191, "args": ["/home/s23ahigu_hpc/.venvs/partfield/bin/python", "-u", "partfield_inference.py", "-c", "/home/s23ahigu_hpc/PartField/configs/final/demo.yaml", "--opts", "continue_ckpt", "/home/s23ahigu_hpc/PartField/model/model_objaverse.ckpt", "result_name", "../../../../lustre/scratch/data/s23ahigu_hpc-echomatch/semantic-pilot-v1/partfield/features", "dataset.data_path", "/lustre/scratch/data/s23ahigu_hpc-echomatch/semantic-pilot-v1/partfield/attempt-hwyqm24n/obj", "preprocess_mesh", "False"], "returncode": 0}
+{"stage": "cluster_and_publish", "seconds": 3.0427161008119583, "name": "cuts_10_wolf_01"}
+{"stage": "cluster_and_publish", "seconds": 3.0668874736875296, "name": "cuts_11_lion_04"}
+{"stage": "cluster_and_publish", "seconds": 2.8463086364790797, "name": "cuts_12_cow_04"}
+{"stage": "cluster_and_publish", "seconds": 3.0726386765018106, "name": "cuts_13_cow_07"}
+{"stage": "cluster_and_publish", "seconds": 2.915501612238586, "name": "cuts_18_fox_04"}
+{"stage": "cluster_and_publish", "seconds": 2.970645623281598, "name": "cuts_21_dog_09"}
+{"stage": "cluster_and_publish", "seconds": 2.95970107242465, "name": "cuts_22_dog_05"}
+{"stage": "cluster_and_publish", "seconds": 3.2089265612885356, "name": "cuts_7_dog_05"}
+{"stage": "cluster_and_publish", "seconds": 2.9853517012670636, "name": "cuts_8_fox_02"}

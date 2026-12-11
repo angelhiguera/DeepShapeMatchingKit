@@ -1,0 +1,62 @@
+[
+  {
+    "name": "cuts_0_cow_02",
+    "feature_sha256": "c4bf9022d42fc1a3b8d9445202a9534b2fcc601e88aa6fee05ebc6eaf4931118",
+    "feature_bytes": 9590912,
+    "processed_ply_sha256": "86f49858de6ec2f3ff1813c33510598d19e9eaa06a8a87648438bbcc309bec6c"
+  },
+  {
+    "name": "cuts_10_wolf_01",
+    "feature_sha256": "f2e64349c411623d458fb99804a868220cef0c7af14f818fe7a46fbd458c97cd",
+    "feature_bytes": 8610688,
+    "processed_ply_sha256": "93fd7cdc2f1e2b195d14b162c5eb5c02c0aa1b0359ed4ba54f4266f925f2fc8e"
+  },
+  {
+    "name": "cuts_11_lion_04",
+    "feature_sha256": "8dac4af5ec8f2d6538c2e082c6c8a16c579b8ce25a0ba992ceb54705ff641bcd",
+    "feature_bytes": 10198400,
+    "processed_ply_sha256": "bef6b0bfd3f30c5844683c628cee19f5d054c73d8c4bf8e2f89449cf395042c8"
+  },
+  {
+    "name": "cuts_12_cow_04",
+    "feature_sha256": "55ab47cbac571a9ea38233aa623c164a2c0d1212fdad998af37defe150767911",
+    "feature_bytes": 6881408,
+    "processed_ply_sha256": "807707c0f53f2ea3710f692bbc249e47053733e53eb2e43b66d3cfecb4852b56"
+  },
+  {
+    "name": "cuts_13_cow_07",
+    "feature_sha256": "faccd69bae46b37808ce4b8f3055cfba21b6c9a32d976ffeffbe8dc27ef5f537",
+    "feature_bytes": 10155392,
+    "processed_ply_sha256": "bb4af7c8b042cba80c30d23dbc801c8e72250d6709869060f7c6ed606e4caba5"
+  },
+  {
+    "name": "cuts_18_fox_04",
+    "feature_sha256": "026a3a6bcf1a9ac99854e733cdf36181d96ee2af1942b49341ae8c5202d70160",
+    "feature_bytes": 8451200,
+    "processed_ply_sha256": "d5b45d872e8a79a6997bb120ba3434e55de3dc5ba9748c1f0073d6ad24ede589"
+  },
+  {
+    "name": "cuts_21_dog_09",
+    "feature_sha256": "ef3dacaa12044240ea405f179f96da01a12bc1a1df82349112c7deeb263e9b34",
+    "feature_bytes": 8107136,
+    "processed_ply_sha256": "bc3534d5a29bf17179032afa7e231ff3b212802479119217bd15e5e8be519f3f"
+  },
+  {
+    "name": "cuts_22_dog_05",
+    "feature_sha256": "067be60902d60575c327bf22448c356ea3603fa464bf8a4fdaa2f3da1b118595",
+    "feature_bytes": 9486976,
+    "processed_ply_sha256": "4101f8a5326df5a1c65670a3b6ea6e0e50c2aa50a46e13c752e4ce490fd061ce"
+  },
+  {
+    "name": "cuts_7_dog_05",
+    "feature_sha256": "ac9003e8deb1008f9e493ac77bc6b58f7bf769a5a5a642012a001994e8cf6274",
+    "feature_bytes": 11988608,
+    "processed_ply_sha256": "77ab2e4d09595c879d4ed53ca27a2280d5abf868000daf9e8e2bf54233b3374e"
+  },
+  {
+    "name": "cuts_8_fox_02",
+    "feature_sha256": "64b152324ca245197afb1bb76dd48e4bbeaeaec549534404e2e6a98963c82b7d",
+    "feature_bytes": 7651968,
+    "processed_ply_sha256": "d3196de115c0aca78b8a61a79bde49023e42ee6e02b20fd80a6e7f6b40578dde"
+  }
+]

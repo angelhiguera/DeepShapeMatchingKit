@@ -1,0 +1,11 @@
+shape,vertices,labelled,percent_labelled,excluded_original_ids
+cuts_0_cow_02,2807,2807,100.0,
+cuts_10_wolf_01,2426,2112,87.06,63 ambiguous
+cuts_11_lion_04,2888,2888,100.0,
+cuts_12_cow_04,1989,1627,81.8,614 insufficient_visibility | 854 ambiguous
+cuts_13_cow_07,2883,2431,84.32,1738 insufficient_visibility
+cuts_18_fox_04,2432,1673,68.79,193 ambiguous | 417 ambiguous | 1063 ambiguous
+cuts_21_dog_09,2348,1309,55.75,791 ambiguous | 1018 ambiguous | 2914 ambiguous
+cuts_22_dog_05,2676,2676,100.0,
+cuts_7_dog_05,3395,3395,100.0,
+cuts_8_fox_02,2176,1602,73.62,538 ambiguous | 3747 ambiguous

@@ -1,0 +1,21 @@
+{
+  "map": "cuts_13_cow_07_cuts_21_dog_09.vts",
+  "shapes": [
+    "cuts_21_dog_09",
+    "cuts_13_cow_07"
+  ],
+  "vertices": [
+    2348,
+    2883
+  ],
+  "bce": 0.6606424450874329,
+  "rnc": 1.424191951751709,
+  "combined": 0.8030616641044617,
+  "rnc_extractor_grad_norm": 7.89399528503418,
+  "gpu": "NVIDIA A40",
+  "torch": "2.3.0+cu121",
+  "peak_allocated_mib": 261.02392578125,
+  "measured_step_seconds": 0.49747971072793007,
+  "total_seconds": 1.2787188896909356,
+  "inference_without_annotations": true
+}

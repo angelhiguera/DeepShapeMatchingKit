@@ -1,0 +1,42 @@
+[
+  {
+    "source": "cuts_22_dog_05",
+    "target": "cuts_7_dog_05",
+    "n": 256,
+    "overlap": 1063,
+    "corresponding_cosine": 0.7747300863265991,
+    "random_negative_cosine": -0.01799333095550537,
+    "hard_same_region_max": 0.8673568211961538,
+    "exact_nn": 0.01171875,
+    "mean_edge_geodesic_over_sqrt_area": 0.15763333308678934,
+    "disconnected_nn": 0,
+    "target_named": 256,
+    "same_target_name": 0.6640625,
+    "explicit_limb_swaps": 0,
+    "explicit_limb_gt": 58,
+    "gram_pearson": 0.5676529104082549,
+    "gram_spearman": 0.6246715164705455,
+    "gram_within": 0.8691877923015251,
+    "gram_between": 0.2678510227634611
+  },
+  {
+    "source": "cuts_7_dog_05",
+    "target": "cuts_22_dog_05",
+    "n": 256,
+    "overlap": 1063,
+    "corresponding_cosine": 0.7747300863265991,
+    "random_negative_cosine": 0.186723992228508,
+    "hard_same_region_max": 0.9142634978052229,
+    "exact_nn": 0.0078125,
+    "mean_edge_geodesic_over_sqrt_area": 0.1453574648782818,
+    "disconnected_nn": 0,
+    "target_named": 256,
+    "same_target_name": 0.70703125,
+    "explicit_limb_swaps": 0,
+    "explicit_limb_gt": 0,
+    "gram_pearson": 0.567652910408255,
+    "gram_spearman": 0.6246715164705455,
+    "gram_within": 0.8691877923015251,
+    "gram_between": 0.2678510227634611
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "regions": [
+    {
+      "partfield_id": 193,
+      "status": "ambiguous",
+      "label": null,
+      "views": [
+        12,
+        18
+      ]
+    },
+    {
+      "partfield_id": 324,
+      "status": "named",
+      "label": "hind leg",
+      "views": [
+        12,
+        18,
+        7
+      ]
+    },
+    {
+      "partfield_id": 417,
+      "status": "ambiguous",
+      "label": null,
+      "views": [
+        12,
+        18,
+        7
+      ]
+    },
+    {
+      "partfield_id": 750,
+      "status": "named",
+      "label": "foreleg",
+      "views": [
+        12,
+        7
+      ]
+    },
+    {
+      "partfield_id": 756,
+      "status": "named",
+      "label": "foreleg",
+      "views": [
+        12,
+        18,
+        7
+      ]
+    },
+    {
+      "partfield_id": 1063,
+      "status": "ambiguous",
+      "label": null,
+      "views": [
+        12,
+        18
+      ]
+    },
+    {
+      "partfield_id": 1847,
+      "status": "named",
+      "label": "belly",
+      "views": [
+        12
+      ]
+    },
+    {
+      "partfield_id": 3302,
+      "status": "named",
+      "label": "chest",
+      "views": [
+        12
+      ]
+    }
+  ],
+  "metadata_sha256": "31fd30068e39511a21d8884e69a64f576187d6dacccad21bfc6e168251018c2f",
+  "packet_sha256": "876f35a350a5cba7d64e0685df8a3037e5a13649f164a2ffe120a7fea483ae42",
+  "annotator": "Codex visual review, approved by user 2026-12-11",
+  "segmentation_version": "PartField 373025dbd283bb44cc4a6dc78c99994dbc91de32 option 0 K=8, checkpoint 463efc8a3afd3913142aa025e0125c00f16ef452b8de6a132ebe32bbe7877ee4",
+  "prompt_version": "partialsmal-v1/964c9e02773482f2fbecbf1b9cf71facf1b3e5dcf2bac2038ffff3c03785ab5e"
+}

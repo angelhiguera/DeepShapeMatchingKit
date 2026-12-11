@@ -1,0 +1,14 @@
+{
+  "model": "qihoo360/fg-clip-base",
+  "revision": "454d76372c2cf5eb48fa0d871fd0534481484d97",
+  "tokenizer_revision": "454d76372c2cf5eb48fa0d871fd0534481484d97",
+  "input": "reviewed label stripped of surrounding whitespace",
+  "max_length": 77,
+  "padding": "max_length",
+  "truncation": true,
+  "walk_short_pos": true,
+  "normalization": "L2",
+  "dtype": "float32",
+  "dimensions": 512,
+  "unnamed_region_embedding": "zero vector"
+}

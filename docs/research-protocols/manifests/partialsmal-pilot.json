@@ -1,0 +1,4204 @@
+{
+  "training_shapes_available": 754,
+  "meshes": {
+    "cuts_0_cow_02": {
+      "species": "cow",
+      "cut": 0,
+      "vertices": 2807,
+      "faces": 5352,
+      "off_sha256": "5e220d548ec2c75b0731bcb4a69c6c2a184e72ccabff04473c80efc10941942b",
+      "size_bin": 2
+    },
+    "cuts_0_cow_03": {
+      "species": "cow",
+      "cut": 0,
+      "vertices": 2902,
+      "faces": 5593,
+      "off_sha256": "9632d51339f179aaac185e24e1ce1904652d448d05f91ffe0af079731838bd59",
+      "size_bin": 2
+    },
+    "cuts_0_cow_04": {
+      "species": "cow",
+      "cut": 0,
+      "vertices": 2676,
+      "faces": 5246,
+      "off_sha256": "08152713741ebbdb7669c46d2f1beb90a29516da86fdffb2c026ca646da58397",
+      "size_bin": 1
+    },
+    "cuts_0_cow_07": {
+      "species": "cow",
+      "cut": 0,
+      "vertices": 2954,
+      "faces": 5749,
+      "off_sha256": "9e8e540bfab77f3180c67d307c87add4f1a8222a9961364038213056b3f8e36f",
+      "size_bin": 2
+    },
+    "cuts_0_dog_01": {
+      "species": "dog",
+      "cut": 0,
+      "vertices": 2551,
+      "faces": 5055,
+      "off_sha256": "0e34a9394aa2a4470bb846dc6a645d318d551b4f8509879012a1bce16333a424",
+      "size_bin": 1
+    },
+    "cuts_0_dog_03": {
+      "species": "dog",
+      "cut": 0,
+      "vertices": 2646,
+      "faces": 5119,
+      "off_sha256": "c4d6329f1fb289afb2c89d3c7fd72c01a9316073fba037a6286ea21bd26448e3",
+      "size_bin": 1
+    },
+    "cuts_0_dog_06": {
+      "species": "dog",
+      "cut": 0,
+      "vertices": 2518,
+      "faces": 4797,
+      "off_sha256": "a3d307cf39e539ea75412ed77327cf7bc94968942477aef0b82b80e73602cd12",
+      "size_bin": 1
+    },
+    "cuts_0_dog_09": {
+      "species": "dog",
+      "cut": 0,
+      "vertices": 2560,
+      "faces": 5068,
+      "off_sha256": "45edd4b20a1eae666e2efd8a7d0d815ab460d64ccf8845080ce127f6bffa3be8",
+      "size_bin": 1
+    },
+    "cuts_0_fox_01": {
+      "species": "fox",
+      "cut": 0,
+      "vertices": 2610,
+      "faces": 5182,
+      "off_sha256": "011f5470fd070a658972cb98dccd4e78875480b46d102572799adce93c56743c",
+      "size_bin": 1
+    },
+    "cuts_0_fox_03": {
+      "species": "fox",
+      "cut": 0,
+      "vertices": 2364,
+      "faces": 4632,
+      "off_sha256": "80a5a3e3e3430eef6666357a64e2c56a6b5ce3fc76b36e2e7b22225baf79f6aa",
+      "size_bin": 1
+    },
+    "cuts_10_cow_08": {
+      "species": "cow",
+      "cut": 10,
+      "vertices": 2749,
+      "faces": 5389,
+      "off_sha256": "65a99f52fc6a5275cd800ed8e0c302551fa1db6872d37e90378e18855bade84b",
+      "size_bin": 2
+    },
+    "cuts_10_dog_07": {
+      "species": "dog",
+      "cut": 10,
+      "vertices": 2162,
+      "faces": 4281,
+      "off_sha256": "51af69343bc7a9af2bc9ee61b7593df86e29be16f038d0ea2a4cb2f7eb59ec73",
+      "size_bin": 0
+    },
+    "cuts_10_fox_02": {
+      "species": "fox",
+      "cut": 10,
+      "vertices": 2536,
+      "faces": 4845,
+      "off_sha256": "d24366b3ae220dae1682a28af24c670067bb0e0244fdfb3e45c46d07863c4d7a",
+      "size_bin": 1
+    },
+    "cuts_10_fox_03": {
+      "species": "fox",
+      "cut": 10,
+      "vertices": 3060,
+      "faces": 6069,
+      "off_sha256": "db89a276d730de5211bd4629eeab4ea1d412aa24ba67de5ee6e4057b3fd52b3d",
+      "size_bin": 2
+    },
+    "cuts_10_lion_01": {
+      "species": "lion",
+      "cut": 10,
+      "vertices": 2917,
+      "faces": 5669,
+      "off_sha256": "fbc51c419a2004152ddebb5bb7cd0a17fc99b8357cbbf2a4720cfd45e5554df0",
+      "size_bin": 2
+    },
+    "cuts_10_lion_04": {
+      "species": "lion",
+      "cut": 10,
+      "vertices": 3049,
+      "faces": 6059,
+      "off_sha256": "ccb76b65c2781803e8a2a9bae9d82fa7061c64aeb33c626eb6c0960decaf2128",
+      "size_bin": 2
+    },
+    "cuts_10_wolf_01": {
+      "species": "wolf",
+      "cut": 10,
+      "vertices": 2426,
+      "faces": 4805,
+      "off_sha256": "ef026d3805c314bff148b8f102a92cee182a41e4cea28e04c643c219a89a1617",
+      "size_bin": 1
+    },
+    "cuts_10_wolf_03": {
+      "species": "wolf",
+      "cut": 10,
+      "vertices": 2067,
+      "faces": 4063,
+      "off_sha256": "0bd1b6927699f2986214b7be52221d7fa543ee8fdb7bc5df4a8881783b315bb2",
+      "size_bin": 0
+    },
+    "cuts_11_cow_04": {
+      "species": "cow",
+      "cut": 11,
+      "vertices": 3007,
+      "faces": 5934,
+      "off_sha256": "7505b986971c970a7c186ef66e4bc6349232eb517d66685dc8ad278f1bd0a7e9",
+      "size_bin": 2
+    },
+    "cuts_11_cow_05": {
+      "species": "cow",
+      "cut": 11,
+      "vertices": 3051,
+      "faces": 6027,
+      "off_sha256": "e715362dc033f204b9a1847127aea6622c3a3b9f7d38908fa80d569ac3e44fb5",
+      "size_bin": 2
+    },
+    "cuts_11_dog_01": {
+      "species": "dog",
+      "cut": 11,
+      "vertices": 2729,
+      "faces": 5378,
+      "off_sha256": "413b848d9e55152edd265df208998a253eea9a7670fd275aeb50ed3fee3ed0a8",
+      "size_bin": 1
+    },
+    "cuts_11_dog_02": {
+      "species": "dog",
+      "cut": 11,
+      "vertices": 2876,
+      "faces": 5668,
+      "off_sha256": "f11709d4adcf3589dee2564eb157a98e431ee54f7840eefcf8baaaeab84cc1b7",
+      "size_bin": 2
+    },
+    "cuts_11_dog_04": {
+      "species": "dog",
+      "cut": 11,
+      "vertices": 3096,
+      "faces": 6136,
+      "off_sha256": "bc04ab63928b938119f1f6fd07d4e49b656d8a0e10ef692585155cdf323841d9",
+      "size_bin": 2
+    },
+    "cuts_11_dog_09": {
+      "species": "dog",
+      "cut": 11,
+      "vertices": 2435,
+      "faces": 4819,
+      "off_sha256": "95073ae5ffdefffbeb03b5bf223df0227d1c8322821a789ee470a38f1960657a",
+      "size_bin": 1
+    },
+    "cuts_11_lion_01": {
+      "species": "lion",
+      "cut": 11,
+      "vertices": 2596,
+      "faces": 5096,
+      "off_sha256": "0e26659d301ef299e53ffbdd796678957718d112b79e7d9da841f4ac21ab94d4",
+      "size_bin": 1
+    },
+    "cuts_11_lion_03": {
+      "species": "lion",
+      "cut": 11,
+      "vertices": 2691,
+      "faces": 5253,
+      "off_sha256": "cbb520cf8a91f54fb6a3a6a619b165c5ca64e6703b4b14fc4ed11dcce32218ff",
+      "size_bin": 1
+    },
+    "cuts_11_lion_04": {
+      "species": "lion",
+      "cut": 11,
+      "vertices": 2888,
+      "faces": 5691,
+      "off_sha256": "f6a420dd594b1756ba66fe45844d6eab3710439ec666a0007911a4a51a779156",
+      "size_bin": 2
+    },
+    "cuts_11_lion_05": {
+      "species": "lion",
+      "cut": 11,
+      "vertices": 2717,
+      "faces": 5357,
+      "off_sha256": "9bf6a46fa4083c0b035ac583434a669d6c8f223598d2a5203fd45baba36a2441",
+      "size_bin": 1
+    },
+    "cuts_11_wolf_02": {
+      "species": "wolf",
+      "cut": 11,
+      "vertices": 1847,
+      "faces": 3653,
+      "off_sha256": "8e9fffc67dac22e68149e7f4633fb07fb95e394f3411f5c89954060ae923d2e2",
+      "size_bin": 0
+    },
+    "cuts_12_cow_04": {
+      "species": "cow",
+      "cut": 12,
+      "vertices": 1989,
+      "faces": 3840,
+      "off_sha256": "2efb59eb17eff218092b30a78f889de218f73d1482a9ba80e9a2d472d1e19985",
+      "size_bin": 0
+    },
+    "cuts_12_cow_07": {
+      "species": "cow",
+      "cut": 12,
+      "vertices": 3087,
+      "faces": 6109,
+      "off_sha256": "ed537ba7e01cc51f75fb5e91ad77a9f5283c5d8aee1af462b8c665abadb47c3c",
+      "size_bin": 2
+    },
+    "cuts_12_cow_08": {
+      "species": "cow",
+      "cut": 12,
+      "vertices": 3281,
+      "faces": 6502,
+      "off_sha256": "ad6d241384c65889ecaa96cbcae823bccc9fa9d404dc90213ac1d121b54c9cd0",
+      "size_bin": 2
+    },
+    "cuts_12_dog_02": {
+      "species": "dog",
+      "cut": 12,
+      "vertices": 3007,
+      "faces": 5940,
+      "off_sha256": "b7f6e2b296f36b266765127d2ba63176b92cca2dcb28394469d81e0da1ac8ddb",
+      "size_bin": 2
+    },
+    "cuts_12_fox_02": {
+      "species": "fox",
+      "cut": 12,
+      "vertices": 2826,
+      "faces": 5570,
+      "off_sha256": "d6a7b75676bfcd2204939f0e2542427493c5f0d08ba7bf44d5f520ed480a8b9d",
+      "size_bin": 2
+    },
+    "cuts_12_fox_03": {
+      "species": "fox",
+      "cut": 12,
+      "vertices": 2178,
+      "faces": 4172,
+      "off_sha256": "2ae5cc90855cbbd124518fc260430ad4c679991ce01aec6c4c151f723fd59d49",
+      "size_bin": 0
+    },
+    "cuts_12_fox_04": {
+      "species": "fox",
+      "cut": 12,
+      "vertices": 2921,
+      "faces": 5784,
+      "off_sha256": "5f0d348a12e0fc914a7a6899234c9ccc426c1be88b18f6c53936dda8d9aa4b7b",
+      "size_bin": 2
+    },
+    "cuts_12_lion_01": {
+      "species": "lion",
+      "cut": 12,
+      "vertices": 3083,
+      "faces": 6121,
+      "off_sha256": "5bcbef2b840d36d7bd5a84b613ea035d0f4539f687d7903807ebb80805f3cd81",
+      "size_bin": 2
+    },
+    "cuts_12_lion_04": {
+      "species": "lion",
+      "cut": 12,
+      "vertices": 2508,
+      "faces": 4908,
+      "off_sha256": "38da25d71a0e777f3385fe34b36fec094cfe0ca3a47948a51cc7b30840125dc3",
+      "size_bin": 1
+    },
+    "cuts_12_wolf_03": {
+      "species": "wolf",
+      "cut": 12,
+      "vertices": 2731,
+      "faces": 5401,
+      "off_sha256": "22d7b594a4ad68167648772e0e952ca4f1d7ad6a6934f73f76d66290e967ecde",
+      "size_bin": 1
+    },
+    "cuts_13_cow_02": {
+      "species": "cow",
+      "cut": 13,
+      "vertices": 2774,
+      "faces": 5490,
+      "off_sha256": "94f710334da8868f2fd42e2f43ca35621355f3479476d2574b8ac5b990c16f8a",
+      "size_bin": 2
+    },
+    "cuts_13_cow_07": {
+      "species": "cow",
+      "cut": 13,
+      "vertices": 2883,
+      "faces": 5667,
+      "off_sha256": "b3460c55aea0e32f16f486b73cebdf79a37ef18ab5ff4d14ad78917abe1ccd01",
+      "size_bin": 2
+    },
+    "cuts_13_dog_06": {
+      "species": "dog",
+      "cut": 13,
+      "vertices": 2633,
+      "faces": 5181,
+      "off_sha256": "bd42a79482c2cdfe6675d344d10b38fd7084ee77bf63e6a75e1fc5eedc644551",
+      "size_bin": 1
+    },
+    "cuts_13_dog_07": {
+      "species": "dog",
+      "cut": 13,
+      "vertices": 2746,
+      "faces": 5391,
+      "off_sha256": "d6d23e692f10c36c3c76e2ab05ee143a29d21c87efeb599ab8729447ae88ebdf",
+      "size_bin": 2
+    },
+    "cuts_13_dog_09": {
+      "species": "dog",
+      "cut": 13,
+      "vertices": 2395,
+      "faces": 4732,
+      "off_sha256": "8757bc4eefe75a2141fffbd311c8125f39d98d15b07468da1ed72e9c7d9813fb",
+      "size_bin": 1
+    },
+    "cuts_13_fox_01": {
+      "species": "fox",
+      "cut": 13,
+      "vertices": 2470,
+      "faces": 4789,
+      "off_sha256": "36242466c96567da8bff9b6b124b2b2cd6726300b505374b0403029cac6c26b3",
+      "size_bin": 1
+    },
+    "cuts_13_fox_03": {
+      "species": "fox",
+      "cut": 13,
+      "vertices": 2812,
+      "faces": 5528,
+      "off_sha256": "52601c1fcef582efb02fc4bbf0354ff5a11eb49c646cff521081e9b0b18b7e63",
+      "size_bin": 2
+    },
+    "cuts_13_lion_05": {
+      "species": "lion",
+      "cut": 13,
+      "vertices": 3050,
+      "faces": 6050,
+      "off_sha256": "7ed8cc3067c49b9909b1303543b86f6fa2700d05e7b81898f0c3aa9f15ac9349",
+      "size_bin": 2
+    },
+    "cuts_13_wolf_03": {
+      "species": "wolf",
+      "cut": 13,
+      "vertices": 2673,
+      "faces": 5297,
+      "off_sha256": "04f075070a00cfaf433fcf29052e1e8c73ab6f5d86a806d27404baddbbb58f62",
+      "size_bin": 1
+    },
+    "cuts_14_cow_04": {
+      "species": "cow",
+      "cut": 14,
+      "vertices": 2766,
+      "faces": 5466,
+      "off_sha256": "9d7d0e06d281a60c4d29d09a7e41a6765716d52a72ec4520cf3dbc37a3f34518",
+      "size_bin": 2
+    },
+    "cuts_14_cow_06": {
+      "species": "cow",
+      "cut": 14,
+      "vertices": 2851,
+      "faces": 5623,
+      "off_sha256": "7cd8ea506c3b8ebd5155c0cb936e0f9fc12a7fabbdad7e816885f29b31a9acc5",
+      "size_bin": 2
+    },
+    "cuts_14_dog_01": {
+      "species": "dog",
+      "cut": 14,
+      "vertices": 2931,
+      "faces": 5678,
+      "off_sha256": "3a857b5bc348a3cd226b240e87c82944e7d13b9047af180c0794d49f668beb4f",
+      "size_bin": 2
+    },
+    "cuts_14_dog_03": {
+      "species": "dog",
+      "cut": 14,
+      "vertices": 2475,
+      "faces": 4890,
+      "off_sha256": "ded89a65e1cfdc38bbc0ba5017c5218090cd6508a63c3fc3ba366c7d053e09ec",
+      "size_bin": 1
+    },
+    "cuts_14_dog_06": {
+      "species": "dog",
+      "cut": 14,
+      "vertices": 2385,
+      "faces": 4726,
+      "off_sha256": "cb51d298a292ac8f47691285d354ce9c934067441a0815d32a46021fecea0e0f",
+      "size_bin": 1
+    },
+    "cuts_14_dog_07": {
+      "species": "dog",
+      "cut": 14,
+      "vertices": 2283,
+      "faces": 4461,
+      "off_sha256": "1fed55186f8025f8f650341bcb3520c13275446e398c85953a44f4b8674c501b",
+      "size_bin": 0
+    },
+    "cuts_14_dog_08": {
+      "species": "dog",
+      "cut": 14,
+      "vertices": 2184,
+      "faces": 4301,
+      "off_sha256": "6c30db6aa1a6b4e7da71354c357b74166165b10da5a19aad1f1203f5551687bc",
+      "size_bin": 0
+    },
+    "cuts_14_fox_01": {
+      "species": "fox",
+      "cut": 14,
+      "vertices": 2525,
+      "faces": 4933,
+      "off_sha256": "2435ecd9d385e931ee1196368aac0d6e6e2e19c46e50d33331deeb9643a7fe40",
+      "size_bin": 1
+    },
+    "cuts_14_fox_02": {
+      "species": "fox",
+      "cut": 14,
+      "vertices": 2644,
+      "faces": 5126,
+      "off_sha256": "1f7057d549de964468bebb157caa56ca54eaa2488372f9c77ae63efc392da8a3",
+      "size_bin": 1
+    },
+    "cuts_14_lion_02": {
+      "species": "lion",
+      "cut": 14,
+      "vertices": 2443,
+      "faces": 4807,
+      "off_sha256": "5e94b6412077522d74930e9c5c58f7baac2f6970f94a91c58b9ffdf37480cbee",
+      "size_bin": 1
+    },
+    "cuts_14_lion_04": {
+      "species": "lion",
+      "cut": 14,
+      "vertices": 2685,
+      "faces": 5319,
+      "off_sha256": "81b6956d5c24e09b9f906df579229e0b525bb885a042eea326f8d40b8c336375",
+      "size_bin": 1
+    },
+    "cuts_14_lion_05": {
+      "species": "lion",
+      "cut": 14,
+      "vertices": 2363,
+      "faces": 4659,
+      "off_sha256": "d52f9fdab5162f163eec8f2866c540543096d45dcbdd57bdedbb3a2cc71e66d3",
+      "size_bin": 0
+    },
+    "cuts_15_cow_01": {
+      "species": "cow",
+      "cut": 15,
+      "vertices": 1851,
+      "faces": 3638,
+      "off_sha256": "fdc8afdcbe944b24b48d90d7fb8ed888851d1a20c5110a390bf88eb696df0580",
+      "size_bin": 0
+    },
+    "cuts_15_cow_05": {
+      "species": "cow",
+      "cut": 15,
+      "vertices": 2554,
+      "faces": 5048,
+      "off_sha256": "3cb1873a35f19f5c5b0cf195a591c02f289743cd5998644d67603573892a59bb",
+      "size_bin": 1
+    },
+    "cuts_15_cow_07": {
+      "species": "cow",
+      "cut": 15,
+      "vertices": 2514,
+      "faces": 4970,
+      "off_sha256": "b578608e8600a475f0948f21d19a9a7023826393e0a92cd80d442905c6263dee",
+      "size_bin": 1
+    },
+    "cuts_15_dog_03": {
+      "species": "dog",
+      "cut": 15,
+      "vertices": 2777,
+      "faces": 5478,
+      "off_sha256": "4b06bb9aab8ecb6845ae7983e1ce23d497f8720f4a03f91dc386776b46450f7d",
+      "size_bin": 2
+    },
+    "cuts_15_fox_03": {
+      "species": "fox",
+      "cut": 15,
+      "vertices": 2778,
+      "faces": 5489,
+      "off_sha256": "6a1cb35feb52cfa2b109ef19e891bfdb81ad0f3a671c59e3c36ca4c61122f7c3",
+      "size_bin": 2
+    },
+    "cuts_15_lion_01": {
+      "species": "lion",
+      "cut": 15,
+      "vertices": 2600,
+      "faces": 5094,
+      "off_sha256": "2d277941399e493cced61345f417c294bfcd62a53941504ebfd59b3c04fbb764",
+      "size_bin": 1
+    },
+    "cuts_15_lion_03": {
+      "species": "lion",
+      "cut": 15,
+      "vertices": 3104,
+      "faces": 6095,
+      "off_sha256": "5f7a52d30c88f2354d26556992358547b5cde5f3b8de6159460e3712cb3c25e2",
+      "size_bin": 2
+    },
+    "cuts_15_wolf_01": {
+      "species": "wolf",
+      "cut": 15,
+      "vertices": 2206,
+      "faces": 4342,
+      "off_sha256": "317ecea75a0f64404908e386efb1c98fd19502fc19d6f17e9ece640bbaf0c98f",
+      "size_bin": 0
+    },
+    "cuts_15_wolf_02": {
+      "species": "wolf",
+      "cut": 15,
+      "vertices": 2207,
+      "faces": 4350,
+      "off_sha256": "67d44d520e0ea1eae5860da67d3169ac3d3933241df6746d79d916944ffde358",
+      "size_bin": 0
+    },
+    "cuts_15_wolf_03": {
+      "species": "wolf",
+      "cut": 15,
+      "vertices": 3034,
+      "faces": 5851,
+      "off_sha256": "4ac95f67df4087d0a5aa615be2e26fdd3fd4fd0ebe9486a8e39890feba9c8d00",
+      "size_bin": 2
+    },
+    "cuts_16_dog_01": {
+      "species": "dog",
+      "cut": 16,
+      "vertices": 2460,
+      "faces": 4824,
+      "off_sha256": "211fb8cf39df81a04a499c7fd108a5b917e3bb819713c127b6188dd534e696f2",
+      "size_bin": 1
+    },
+    "cuts_16_dog_02": {
+      "species": "dog",
+      "cut": 16,
+      "vertices": 2915,
+      "faces": 5741,
+      "off_sha256": "094ece21726bb6c4701f199f6cbfbc0c7d2fb44ef9edba2affb72b3000ec8c58",
+      "size_bin": 2
+    },
+    "cuts_16_dog_07": {
+      "species": "dog",
+      "cut": 16,
+      "vertices": 2157,
+      "faces": 4270,
+      "off_sha256": "18894aa34a694ab863c85ef6d0b4042848e46f49e8725d3504690d9db1670a3c",
+      "size_bin": 0
+    },
+    "cuts_16_fox_04": {
+      "species": "fox",
+      "cut": 16,
+      "vertices": 3045,
+      "faces": 5985,
+      "off_sha256": "b8f03f9c578fe457c7a1ebe3c87e3e316fcb0c2a30716e77378d43044052c345",
+      "size_bin": 2
+    },
+    "cuts_16_lion_01": {
+      "species": "lion",
+      "cut": 16,
+      "vertices": 3055,
+      "faces": 5934,
+      "off_sha256": "743217b514db4c2b0f9c3c69540bb645ef2f52d69cddd513e1f50cd28ecdf985",
+      "size_bin": 2
+    },
+    "cuts_16_lion_03": {
+      "species": "lion",
+      "cut": 16,
+      "vertices": 2885,
+      "faces": 5719,
+      "off_sha256": "8f1106e4c16d1bf8d1b68459390d7f81fa24d501309fd59fed6797b9997ec174",
+      "size_bin": 2
+    },
+    "cuts_16_lion_04": {
+      "species": "lion",
+      "cut": 16,
+      "vertices": 2970,
+      "faces": 5863,
+      "off_sha256": "c7a2923904728b4df6a1e689cbfdf258583dfdc0750aa201299eae278efce6bf",
+      "size_bin": 2
+    },
+    "cuts_16_wolf_03": {
+      "species": "wolf",
+      "cut": 16,
+      "vertices": 2282,
+      "faces": 4448,
+      "off_sha256": "0cbf4f2afae8302c497c54f5727213155f60c0764c9644bce50899dfea947de1",
+      "size_bin": 0
+    },
+    "cuts_17_cow_03": {
+      "species": "cow",
+      "cut": 17,
+      "vertices": 2351,
+      "faces": 4658,
+      "off_sha256": "3058de8ed424e06827f9e932cfe6bca2271b1eb8c9f9969e75962fbed00451ff",
+      "size_bin": 0
+    },
+    "cuts_17_dog_02": {
+      "species": "dog",
+      "cut": 17,
+      "vertices": 2233,
+      "faces": 4374,
+      "off_sha256": "ee621c7f07815b8702dcf6e9c3a9dff55ac5eaddcb559006e64e2ae57e0464e6",
+      "size_bin": 0
+    },
+    "cuts_17_dog_09": {
+      "species": "dog",
+      "cut": 17,
+      "vertices": 3115,
+      "faces": 6188,
+      "off_sha256": "c5067f6877f25de12d9474f29c5d6b6dc950ba5c66ee901f93b50c42133eb2ab",
+      "size_bin": 2
+    },
+    "cuts_17_fox_02": {
+      "species": "fox",
+      "cut": 17,
+      "vertices": 3043,
+      "faces": 6006,
+      "off_sha256": "3f46900761584b99bc695a70310656d315c67987cd088d39e95bb59fbdb6a6a6",
+      "size_bin": 2
+    },
+    "cuts_17_lion_01": {
+      "species": "lion",
+      "cut": 17,
+      "vertices": 2278,
+      "faces": 4481,
+      "off_sha256": "ce50c62b1e80c81acb12f8ad9eda189445071423e53b6807cec74c353f471383",
+      "size_bin": 0
+    },
+    "cuts_18_cow_01": {
+      "species": "cow",
+      "cut": 18,
+      "vertices": 2653,
+      "faces": 5206,
+      "off_sha256": "4b916beec592cc6a555a2bd4ee0d95f878fa4f70a9fbf0765f26216561324325",
+      "size_bin": 1
+    },
+    "cuts_18_cow_03": {
+      "species": "cow",
+      "cut": 18,
+      "vertices": 2250,
+      "faces": 4445,
+      "off_sha256": "536e10b9eef77cf7a065be3f936d3106ceb168260b50f15cbb9e6e8b05e5cd76",
+      "size_bin": 0
+    },
+    "cuts_18_cow_04": {
+      "species": "cow",
+      "cut": 18,
+      "vertices": 2087,
+      "faces": 4079,
+      "off_sha256": "5645b34a287cbf6f428813e65fef3a3797e29b59f10f26b7409600777e887c58",
+      "size_bin": 0
+    },
+    "cuts_18_cow_05": {
+      "species": "cow",
+      "cut": 18,
+      "vertices": 2312,
+      "faces": 4569,
+      "off_sha256": "319d909494947f2f9ad20d05496ea9cd1374ebf5edc417d98ff4c0298ebcdd0d",
+      "size_bin": 0
+    },
+    "cuts_18_cow_06": {
+      "species": "cow",
+      "cut": 18,
+      "vertices": 2317,
+      "faces": 4554,
+      "off_sha256": "287d03de64aacd9a645b859ab2a52367747cc6ddf896526421f8af7449444c27",
+      "size_bin": 0
+    },
+    "cuts_18_cow_07": {
+      "species": "cow",
+      "cut": 18,
+      "vertices": 2310,
+      "faces": 4567,
+      "off_sha256": "0bea29de479d64826ca3128e3e3f95abab03674f32f244c8bfef535393cb2430",
+      "size_bin": 0
+    },
+    "cuts_18_dog_05": {
+      "species": "dog",
+      "cut": 18,
+      "vertices": 2807,
+      "faces": 5561,
+      "off_sha256": "16833c805f8a08a053ab079ad7452b220daeb36e121d98efc12ca775cdf8eacd",
+      "size_bin": 2
+    },
+    "cuts_18_dog_08": {
+      "species": "dog",
+      "cut": 18,
+      "vertices": 3049,
+      "faces": 6050,
+      "off_sha256": "7d91e3dc2eec4a9341f64a576d77700dafa28de84c873bc733e048c8bbe60b52",
+      "size_bin": 2
+    },
+    "cuts_18_fox_02": {
+      "species": "fox",
+      "cut": 18,
+      "vertices": 2393,
+      "faces": 4512,
+      "off_sha256": "fef5046b42beed17ec6a24fb86f4791f736a0fe19203b0957696a13abdfd6e6e",
+      "size_bin": 1
+    },
+    "cuts_18_fox_03": {
+      "species": "fox",
+      "cut": 18,
+      "vertices": 2157,
+      "faces": 4272,
+      "off_sha256": "0273db06ee064874d1f87e758951eba7494f3475e19461f9d02b516d322e9cd6",
+      "size_bin": 0
+    },
+    "cuts_18_fox_04": {
+      "species": "fox",
+      "cut": 18,
+      "vertices": 2432,
+      "faces": 4716,
+      "off_sha256": "482ff048cf457d888f4590a3adc964de0caefb3007c9fe368b6212819bdd5e76",
+      "size_bin": 1
+    },
+    "cuts_18_lion_04": {
+      "species": "lion",
+      "cut": 18,
+      "vertices": 2165,
+      "faces": 4297,
+      "off_sha256": "c005284b5c86554a0ed2c1c3042dae55f1eba5df97540d0a7293fc2d68ff9d3b",
+      "size_bin": 0
+    },
+    "cuts_18_wolf_03": {
+      "species": "wolf",
+      "cut": 18,
+      "vertices": 3150,
+      "faces": 6226,
+      "off_sha256": "1537c8af13360f0e23ebc4849c1467ca849e8c65bc3302b77ead01aa944452cc",
+      "size_bin": 2
+    },
+    "cuts_19_cow_01": {
+      "species": "cow",
+      "cut": 19,
+      "vertices": 3311,
+      "faces": 6553,
+      "off_sha256": "efd3fb3436af4d1039c0348a7b649fa8d25d1767049969c6873ded8cc6ff7732",
+      "size_bin": 2
+    },
+    "cuts_19_cow_04": {
+      "species": "cow",
+      "cut": 19,
+      "vertices": 1505,
+      "faces": 2855,
+      "off_sha256": "6cbe26746c570031f890497982e59c85b62e4c2286bf4130a7add8aff4f8dfc9",
+      "size_bin": 0
+    },
+    "cuts_19_dog_02": {
+      "species": "dog",
+      "cut": 19,
+      "vertices": 2346,
+      "faces": 4571,
+      "off_sha256": "c30c66d23b3e2561027cdd5797e233ecfc337eda865cb9babc23711be3d7c883",
+      "size_bin": 0
+    },
+    "cuts_19_dog_03": {
+      "species": "dog",
+      "cut": 19,
+      "vertices": 1886,
+      "faces": 3723,
+      "off_sha256": "f70b4d8e9ccd001416a4b8feb853aac93c4222fdcebe5a3747c8f79c62a1e315",
+      "size_bin": 0
+    },
+    "cuts_19_dog_07": {
+      "species": "dog",
+      "cut": 19,
+      "vertices": 2514,
+      "faces": 4959,
+      "off_sha256": "72974f9fa32939e0465279032b9fffcaebad28ee237386f77893f73f78947f71",
+      "size_bin": 1
+    },
+    "cuts_19_fox_01": {
+      "species": "fox",
+      "cut": 19,
+      "vertices": 2720,
+      "faces": 5373,
+      "off_sha256": "53c854f54bb2dd95aa04493689d26aa21fce4cc72249e4a22ccaa745b0e6e13e",
+      "size_bin": 1
+    },
+    "cuts_19_fox_02": {
+      "species": "fox",
+      "cut": 19,
+      "vertices": 3043,
+      "faces": 6021,
+      "off_sha256": "889f31690270beba99e2b68718345fd891d531e53e75036c8a4719e9d55b0b27",
+      "size_bin": 2
+    },
+    "cuts_19_lion_04": {
+      "species": "lion",
+      "cut": 19,
+      "vertices": 2296,
+      "faces": 4462,
+      "off_sha256": "f01ba4fb9b4af82ed1c1725ff2228a868fb6ad8ecb349fe9314abf22ccbcd7d7",
+      "size_bin": 0
+    },
+    "cuts_1_cow_03": {
+      "species": "cow",
+      "cut": 1,
+      "vertices": 2243,
+      "faces": 4297,
+      "off_sha256": "e567ffe39f5d8c5e89bc479d1a6e212f1de95da739a28bc593adac23b5fd7660",
+      "size_bin": 0
+    },
+    "cuts_1_cow_05": {
+      "species": "cow",
+      "cut": 1,
+      "vertices": 2415,
+      "faces": 4688,
+      "off_sha256": "369864a62b3db02206cb17d15f80a705e4c3d4a08e6077bcce0d6643908f5217",
+      "size_bin": 1
+    },
+    "cuts_1_cow_07": {
+      "species": "cow",
+      "cut": 1,
+      "vertices": 2151,
+      "faces": 4128,
+      "off_sha256": "3f6f076d2eb374dfce382278db4236162ddd548ca81d20e5ecdbda8f1490e005",
+      "size_bin": 0
+    },
+    "cuts_1_cow_08": {
+      "species": "cow",
+      "cut": 1,
+      "vertices": 2211,
+      "faces": 4359,
+      "off_sha256": "64d74e8e9de9382ec9bfa442ac45354cdbd9bb9dd6b3a2bbb3fc83cdb7766851",
+      "size_bin": 0
+    },
+    "cuts_1_dog_01": {
+      "species": "dog",
+      "cut": 1,
+      "vertices": 2660,
+      "faces": 5274,
+      "off_sha256": "242ff34baa2cea0e43508f31a96121238001df8e83e3af380cb55116fe03bef1",
+      "size_bin": 1
+    },
+    "cuts_1_dog_02": {
+      "species": "dog",
+      "cut": 1,
+      "vertices": 2433,
+      "faces": 4721,
+      "off_sha256": "60819c3f1b5041ef65d37a8476ff2f8f0c70e02bdb0a1e5ce64b776b9d96d05a",
+      "size_bin": 1
+    },
+    "cuts_1_dog_04": {
+      "species": "dog",
+      "cut": 1,
+      "vertices": 2228,
+      "faces": 4168,
+      "off_sha256": "c869265a40f640c705ffb86c9959ffe3009ae66cd51e52408a3f4529faa783ae",
+      "size_bin": 0
+    },
+    "cuts_1_dog_06": {
+      "species": "dog",
+      "cut": 1,
+      "vertices": 2684,
+      "faces": 5131,
+      "off_sha256": "aaeaa624195fb1a897ceee98d1a4cba194e79a410b321733a69fb5228d6a3af4",
+      "size_bin": 1
+    },
+    "cuts_1_fox_03": {
+      "species": "fox",
+      "cut": 1,
+      "vertices": 2466,
+      "faces": 4869,
+      "off_sha256": "1c27f9453d03ae7b8910c071b14596642754a69a2df391ed010258d5c0c53b8f",
+      "size_bin": 1
+    },
+    "cuts_1_lion_03": {
+      "species": "lion",
+      "cut": 1,
+      "vertices": 2718,
+      "faces": 5375,
+      "off_sha256": "1703225fa7ad3d8854e85ac9e2dfbb7da6e8b29a7ad5629c675d8fc5d8605d87",
+      "size_bin": 1
+    },
+    "cuts_1_lion_04": {
+      "species": "lion",
+      "cut": 1,
+      "vertices": 2920,
+      "faces": 5764,
+      "off_sha256": "ff34bfa8c79687c87d17c3f31b71fcdc39a44008588efb2ebbe6fdce3f849eec",
+      "size_bin": 2
+    },
+    "cuts_1_lion_05": {
+      "species": "lion",
+      "cut": 1,
+      "vertices": 2996,
+      "faces": 5917,
+      "off_sha256": "f6d02c11db5612d7899fd754aee39de4fc90b90bae61f113743149f62f017f5e",
+      "size_bin": 2
+    },
+    "cuts_1_wolf_01": {
+      "species": "wolf",
+      "cut": 1,
+      "vertices": 2931,
+      "faces": 5762,
+      "off_sha256": "990772f4e1c049d2c092e79b35877f785af044ed2bbe612d90797a710e6063d4",
+      "size_bin": 2
+    },
+    "cuts_20_cow_03": {
+      "species": "cow",
+      "cut": 20,
+      "vertices": 2690,
+      "faces": 5289,
+      "off_sha256": "d19edb4cfb8a74470908ef0708365295334ee17b5e79819d16befd06be7d7d3b",
+      "size_bin": 1
+    },
+    "cuts_20_cow_04": {
+      "species": "cow",
+      "cut": 20,
+      "vertices": 2105,
+      "faces": 4151,
+      "off_sha256": "4c5ce883aacdf3d40eabb6cea0c81b3e400821088d1cbde0ec43e2a7bd637c47",
+      "size_bin": 0
+    },
+    "cuts_20_cow_06": {
+      "species": "cow",
+      "cut": 20,
+      "vertices": 2303,
+      "faces": 4558,
+      "off_sha256": "d449aadb84013ea797fa07f8cbdf03fbd64b37f4177b18edf4e6af891f150d4d",
+      "size_bin": 0
+    },
+    "cuts_20_cow_08": {
+      "species": "cow",
+      "cut": 20,
+      "vertices": 2736,
+      "faces": 5420,
+      "off_sha256": "ed938a85bc7e9fb9a7e92ff794105ddb87cd051b546dc05fb5e966fbbf80439f",
+      "size_bin": 1
+    },
+    "cuts_20_dog_04": {
+      "species": "dog",
+      "cut": 20,
+      "vertices": 2357,
+      "faces": 4659,
+      "off_sha256": "221a3d5356a8340e124f4241c7c5b38c9983edd610ace6af5ef142340da2399b",
+      "size_bin": 0
+    },
+    "cuts_20_dog_06": {
+      "species": "dog",
+      "cut": 20,
+      "vertices": 2817,
+      "faces": 5582,
+      "off_sha256": "54fcd18a1de6a2ffee299276c3c0e9d8712f5195dd7f032ca16e4fc1a3462689",
+      "size_bin": 2
+    },
+    "cuts_20_dog_08": {
+      "species": "dog",
+      "cut": 20,
+      "vertices": 2922,
+      "faces": 5772,
+      "off_sha256": "22b6dc5e62349e59b66e10cf59dd625e61e54dba3b1fec1901cd8c76b94e339f",
+      "size_bin": 2
+    },
+    "cuts_20_dog_09": {
+      "species": "dog",
+      "cut": 20,
+      "vertices": 2594,
+      "faces": 5101,
+      "off_sha256": "9b7ffbc8d291125dc6ab80b6b0ca6a9e06367ac2fda7f49f644b7744a36eb143",
+      "size_bin": 1
+    },
+    "cuts_20_fox_01": {
+      "species": "fox",
+      "cut": 20,
+      "vertices": 2435,
+      "faces": 4792,
+      "off_sha256": "61ca0977dddd4b8519141e9d84d4ee367c03a58f17625654dc2750efa4662f03",
+      "size_bin": 1
+    },
+    "cuts_20_fox_02": {
+      "species": "fox",
+      "cut": 20,
+      "vertices": 2210,
+      "faces": 4308,
+      "off_sha256": "2c2af5536db8dbe0ff4f3389f72db372123012498e0e8d9887bb212a4242c659",
+      "size_bin": 0
+    },
+    "cuts_20_fox_03": {
+      "species": "fox",
+      "cut": 20,
+      "vertices": 2555,
+      "faces": 5052,
+      "off_sha256": "d4e3857637e02867661a9c62ae26036a2b5ca247cd61de3383b89cd99e65dd9e",
+      "size_bin": 1
+    },
+    "cuts_20_fox_04": {
+      "species": "fox",
+      "cut": 20,
+      "vertices": 2225,
+      "faces": 4321,
+      "off_sha256": "6909cec6da6cdfffa3d576180c74c731333fcf8490091a7d59394bdc199ae95d",
+      "size_bin": 0
+    },
+    "cuts_20_wolf_02": {
+      "species": "wolf",
+      "cut": 20,
+      "vertices": 3050,
+      "faces": 6026,
+      "off_sha256": "471baef22d5944e24b03807a967bd6c8dfcd0f76f36611caa37fca7301175589",
+      "size_bin": 2
+    },
+    "cuts_20_wolf_03": {
+      "species": "wolf",
+      "cut": 20,
+      "vertices": 2212,
+      "faces": 4316,
+      "off_sha256": "483804732b5f08e8c7531f4e7b0fb27e0f55571e62ee7989b5e90c1c2eab55c1",
+      "size_bin": 0
+    },
+    "cuts_21_cow_01": {
+      "species": "cow",
+      "cut": 21,
+      "vertices": 2850,
+      "faces": 5605,
+      "off_sha256": "631cd9d3710b5666adce169108d2edcfbce56b47d07a82c6bccbdf02fa84a17b",
+      "size_bin": 2
+    },
+    "cuts_21_cow_03": {
+      "species": "cow",
+      "cut": 21,
+      "vertices": 2293,
+      "faces": 4533,
+      "off_sha256": "215e6b9a49ebf77550e801365035b6e2abcafdd7b3a65886c266ec28d15a3860",
+      "size_bin": 0
+    },
+    "cuts_21_cow_04": {
+      "species": "cow",
+      "cut": 21,
+      "vertices": 2598,
+      "faces": 5127,
+      "off_sha256": "52b2b491a6657ff6b289074bbf0904a794654c204966aae8575c9f5f4f0b99b7",
+      "size_bin": 1
+    },
+    "cuts_21_dog_01": {
+      "species": "dog",
+      "cut": 21,
+      "vertices": 2751,
+      "faces": 5408,
+      "off_sha256": "ac13a712991f225e41fafa4d44f7d91e1db5a2f51637c40dcb933ebc30033f6d",
+      "size_bin": 2
+    },
+    "cuts_21_dog_02": {
+      "species": "dog",
+      "cut": 21,
+      "vertices": 2255,
+      "faces": 4440,
+      "off_sha256": "e0792c3ed48c70a4357d81af9d478ee5b09a96255320175571f5e21d57e611e5",
+      "size_bin": 0
+    },
+    "cuts_21_dog_05": {
+      "species": "dog",
+      "cut": 21,
+      "vertices": 2751,
+      "faces": 5439,
+      "off_sha256": "3729e6ed4566e755677c38f9030dae0af1aeb1c65d73f73b393f6ee1bcba73cd",
+      "size_bin": 2
+    },
+    "cuts_21_dog_09": {
+      "species": "dog",
+      "cut": 21,
+      "vertices": 2348,
+      "faces": 4524,
+      "off_sha256": "cbabcd9abf2b5b741e4e88d0ccdb7c823881371880c33850c818e1dad219700d",
+      "size_bin": 0
+    },
+    "cuts_21_fox_01": {
+      "species": "fox",
+      "cut": 21,
+      "vertices": 2135,
+      "faces": 4173,
+      "off_sha256": "fedf9bd7bbaa0642c336e6aa72e7e6d5de6dbdae7206282811647bd9499cf600",
+      "size_bin": 0
+    },
+    "cuts_21_lion_01": {
+      "species": "lion",
+      "cut": 21,
+      "vertices": 1815,
+      "faces": 3512,
+      "off_sha256": "186b4c23248047908bc5f3eb22c53933a2fc03b711999b4c36f39aaba1b18280",
+      "size_bin": 0
+    },
+    "cuts_21_lion_05": {
+      "species": "lion",
+      "cut": 21,
+      "vertices": 2841,
+      "faces": 5610,
+      "off_sha256": "e7796032872bf7f3e9ad9252080fd0608e1ab0b1ed4afc3041bb2693bd0ad249",
+      "size_bin": 2
+    },
+    "cuts_22_cow_03": {
+      "species": "cow",
+      "cut": 22,
+      "vertices": 2850,
+      "faces": 5638,
+      "off_sha256": "d3af48f9111e718def9548b6dd054d6fc862c15d5850c8b1a84e4cc8667d8f5b",
+      "size_bin": 2
+    },
+    "cuts_22_cow_07": {
+      "species": "cow",
+      "cut": 22,
+      "vertices": 2699,
+      "faces": 5336,
+      "off_sha256": "359469d53205a9f007daf5817636921654178e18d839c0b5c8b530aa928a7827",
+      "size_bin": 1
+    },
+    "cuts_22_dog_05": {
+      "species": "dog",
+      "cut": 22,
+      "vertices": 2676,
+      "faces": 5294,
+      "off_sha256": "43b23f024143fd92943ba4fcfc4f51960de1176f1ffb8f8f18d8efe977169c71",
+      "size_bin": 1
+    },
+    "cuts_22_dog_06": {
+      "species": "dog",
+      "cut": 22,
+      "vertices": 2548,
+      "faces": 5013,
+      "off_sha256": "103ed4d1ff9850e8415c49ee493a388f934711ee10bd3989523f9151860ebf12",
+      "size_bin": 1
+    },
+    "cuts_22_dog_07": {
+      "species": "dog",
+      "cut": 22,
+      "vertices": 1964,
+      "faces": 3823,
+      "off_sha256": "1ac7cd8c152ea18d21fee1c3ded2727e6dfb80f3b37b25e98c997676d3eecf27",
+      "size_bin": 0
+    },
+    "cuts_22_dog_08": {
+      "species": "dog",
+      "cut": 22,
+      "vertices": 2804,
+      "faces": 5533,
+      "off_sha256": "3175bff8e2cd54f4d57dd3aceaf42de2be37160e98a44488f5cd2d0795c312e2",
+      "size_bin": 2
+    },
+    "cuts_22_fox_03": {
+      "species": "fox",
+      "cut": 22,
+      "vertices": 2440,
+      "faces": 4811,
+      "off_sha256": "4b717115ccab1d6ae525df2d7eb96acafc980d0c61e3e2624c17704b81f25a64",
+      "size_bin": 1
+    },
+    "cuts_22_fox_04": {
+      "species": "fox",
+      "cut": 22,
+      "vertices": 2905,
+      "faces": 5730,
+      "off_sha256": "23ee7025a0ec2357397df80f215aef50d3eb35ada85fdccf4bab0569150c4b82",
+      "size_bin": 2
+    },
+    "cuts_22_lion_02": {
+      "species": "lion",
+      "cut": 22,
+      "vertices": 2481,
+      "faces": 4867,
+      "off_sha256": "54ab57605b98e45ee9d1c2775687280830bcf1eb0ae363bab660eaaf35bb76df",
+      "size_bin": 1
+    },
+    "cuts_22_lion_05": {
+      "species": "lion",
+      "cut": 22,
+      "vertices": 1771,
+      "faces": 3426,
+      "off_sha256": "59c91df798ca00122e055c8da630ab05561b0d9ac8c9c91930515fedd797098e",
+      "size_bin": 0
+    },
+    "cuts_22_wolf_03": {
+      "species": "wolf",
+      "cut": 22,
+      "vertices": 1721,
+      "faces": 3271,
+      "off_sha256": "b3519c2831f343686dc35785b104dc9a3657587f7ea8b2df3ab12a01312c7994",
+      "size_bin": 0
+    },
+    "cuts_23_cow_03": {
+      "species": "cow",
+      "cut": 23,
+      "vertices": 2037,
+      "faces": 3999,
+      "off_sha256": "f46fbec65305b1ce72dfe5ec85a2b343fa93b7329ce40958cb6ec26da3f1006e",
+      "size_bin": 0
+    },
+    "cuts_23_cow_05": {
+      "species": "cow",
+      "cut": 23,
+      "vertices": 2020,
+      "faces": 3966,
+      "off_sha256": "de9171014ce8a4584c78630941fba74e0bc58afa13fef50614fd9a99d87c6c5a",
+      "size_bin": 0
+    },
+    "cuts_23_cow_08": {
+      "species": "cow",
+      "cut": 23,
+      "vertices": 2139,
+      "faces": 4174,
+      "off_sha256": "8593f9ccc5314ebcb048e739a877ef86e6f55d8df14677b6e14166d30f2e8dbc",
+      "size_bin": 0
+    },
+    "cuts_23_fox_01": {
+      "species": "fox",
+      "cut": 23,
+      "vertices": 2511,
+      "faces": 4932,
+      "off_sha256": "fbdfed3ec4811cc5234f2668b562f2fc38ac121efea6d2baf47174c1382960b2",
+      "size_bin": 1
+    },
+    "cuts_23_fox_03": {
+      "species": "fox",
+      "cut": 23,
+      "vertices": 2329,
+      "faces": 4531,
+      "off_sha256": "739c020fc1c09bf07b552ea777666223ed24004a4bfccb558745aabdd76b2d85",
+      "size_bin": 0
+    },
+    "cuts_23_lion_02": {
+      "species": "lion",
+      "cut": 23,
+      "vertices": 2580,
+      "faces": 5076,
+      "off_sha256": "555f1e50fcc0d4052c3fead31ea673a2858f829d9bb184c4bfb3320c688cc1c6",
+      "size_bin": 1
+    },
+    "cuts_24_cow_03": {
+      "species": "cow",
+      "cut": 24,
+      "vertices": 1836,
+      "faces": 3600,
+      "off_sha256": "2786e6893606357a1a60f98ff373da9869b644d61bd5eb26bf84f3b6f08baca8",
+      "size_bin": 0
+    },
+    "cuts_24_cow_04": {
+      "species": "cow",
+      "cut": 24,
+      "vertices": 1916,
+      "faces": 3775,
+      "off_sha256": "dfd6fa8bfa5b4e4c5ea18613179ba77503ca8caaa403955e6b0b457abe1461e9",
+      "size_bin": 0
+    },
+    "cuts_24_cow_05": {
+      "species": "cow",
+      "cut": 24,
+      "vertices": 2176,
+      "faces": 4234,
+      "off_sha256": "0cdb9554a092e6911a6725e12f662c4f2688946db0c03957c8a642659293e1a1",
+      "size_bin": 0
+    },
+    "cuts_24_cow_08": {
+      "species": "cow",
+      "cut": 24,
+      "vertices": 2741,
+      "faces": 5227,
+      "off_sha256": "36c3b537dcb6ab1527bcdc05cc80b59baa8ea97a265d11f06515459371ab2491",
+      "size_bin": 1
+    },
+    "cuts_24_dog_01": {
+      "species": "dog",
+      "cut": 24,
+      "vertices": 2483,
+      "faces": 4809,
+      "off_sha256": "8ef9f1ccd27d00e1ce9d15a27bffc194c1dfaa940a5743470ffd1d31560942ee",
+      "size_bin": 1
+    },
+    "cuts_24_dog_04": {
+      "species": "dog",
+      "cut": 24,
+      "vertices": 2265,
+      "faces": 4451,
+      "off_sha256": "6261fa90b5acda6a7283a7baaf2d64d59b777a58b09322d8346f37cf3e5d54e4",
+      "size_bin": 0
+    },
+    "cuts_24_dog_06": {
+      "species": "dog",
+      "cut": 24,
+      "vertices": 2386,
+      "faces": 4671,
+      "off_sha256": "0ce78dca3ed70ebdcaaaf1ae2c232953f48ce7d3781a579dfc5c36d4b7e92f11",
+      "size_bin": 1
+    },
+    "cuts_24_fox_01": {
+      "species": "fox",
+      "cut": 24,
+      "vertices": 2290,
+      "faces": 4377,
+      "off_sha256": "c8fd3826762bf42c3082bfa12d94505d9dbcad72176734ee3bdf09f0c85f31f4",
+      "size_bin": 0
+    },
+    "cuts_24_fox_03": {
+      "species": "fox",
+      "cut": 24,
+      "vertices": 2208,
+      "faces": 4311,
+      "off_sha256": "33a23c156b22bbde8d544620d7f98491dd5f641ae68d6ce127282253fef7fe8c",
+      "size_bin": 0
+    },
+    "cuts_24_lion_02": {
+      "species": "lion",
+      "cut": 24,
+      "vertices": 2288,
+      "faces": 4527,
+      "off_sha256": "c197ea1940b63e2914645b84fbc735f152197fe35ae668727bf09ef06e0cdfe0",
+      "size_bin": 0
+    },
+    "cuts_24_wolf_02": {
+      "species": "wolf",
+      "cut": 24,
+      "vertices": 3115,
+      "faces": 6142,
+      "off_sha256": "47b6eb415612b2eeccdd437f5a3d62afd5f4d9ef4494c2a0ea0901520f991b00",
+      "size_bin": 2
+    },
+    "cuts_24_wolf_03": {
+      "species": "wolf",
+      "cut": 24,
+      "vertices": 2544,
+      "faces": 5042,
+      "off_sha256": "ae0e8785ea365c2c95cb4bc0a589246f8331d5b48e8d2efaf56080dc743419e0",
+      "size_bin": 1
+    },
+    "cuts_25_cow_04": {
+      "species": "cow",
+      "cut": 25,
+      "vertices": 3082,
+      "faces": 5968,
+      "off_sha256": "8662bc18b0e3107591c38a4776b5345a1796b280abfd6aa4990ad14eeec1a2ab",
+      "size_bin": 2
+    },
+    "cuts_25_cow_06": {
+      "species": "cow",
+      "cut": 25,
+      "vertices": 2136,
+      "faces": 4173,
+      "off_sha256": "05c187208eae5dcc682bde2023051159d783a7e08e2c0e9c735d8c44fc86965c",
+      "size_bin": 0
+    },
+    "cuts_25_dog_07": {
+      "species": "dog",
+      "cut": 25,
+      "vertices": 2351,
+      "faces": 4620,
+      "off_sha256": "300d8afd52ae0f642cd6d1ff59aa4d29137649f73b5e96f3f8b8e8a1647e1771",
+      "size_bin": 0
+    },
+    "cuts_25_lion_02": {
+      "species": "lion",
+      "cut": 25,
+      "vertices": 2998,
+      "faces": 5836,
+      "off_sha256": "04e6ec23ef1c274f60a3fc0c2ca7e50871efa4c9a8b47a69ca91e6147fe0ced5",
+      "size_bin": 2
+    },
+    "cuts_25_lion_04": {
+      "species": "lion",
+      "cut": 25,
+      "vertices": 2341,
+      "faces": 4550,
+      "off_sha256": "734d3b6c1acd2256a53384f0ea3bdf260684c43a0fa023616eff6d3cead6b2ee",
+      "size_bin": 0
+    },
+    "cuts_25_wolf_03": {
+      "species": "wolf",
+      "cut": 25,
+      "vertices": 2486,
+      "faces": 4912,
+      "off_sha256": "049a1e9415b4116dfbf1d3f5dc8db0cd4beed3b0e2f65565d62e753fb63d57dd",
+      "size_bin": 1
+    },
+    "cuts_2_cow_05": {
+      "species": "cow",
+      "cut": 2,
+      "vertices": 2045,
+      "faces": 3989,
+      "off_sha256": "72f120077eee3202a880014aaeddc1f64c4e1584c91bceee13c7b667eb1a3b17",
+      "size_bin": 0
+    },
+    "cuts_2_dog_01": {
+      "species": "dog",
+      "cut": 2,
+      "vertices": 2076,
+      "faces": 4058,
+      "off_sha256": "8d84a7350013b26a7191597cc40358440d594a1c8785b7fef6ef8af2d5e8adfa",
+      "size_bin": 0
+    },
+    "cuts_2_dog_03": {
+      "species": "dog",
+      "cut": 2,
+      "vertices": 2073,
+      "faces": 4051,
+      "off_sha256": "07546b175b5eb739030239b725e71f99f25346992fc7a827d4cb4eb625a1e724",
+      "size_bin": 0
+    },
+    "cuts_2_fox_02": {
+      "species": "fox",
+      "cut": 2,
+      "vertices": 1540,
+      "faces": 2988,
+      "off_sha256": "406bed8130f7df9e355c939f94bbc6a62aed9b37ac2e4a85291317c78d68be4f",
+      "size_bin": 0
+    },
+    "cuts_2_fox_04": {
+      "species": "fox",
+      "cut": 2,
+      "vertices": 2071,
+      "faces": 4047,
+      "off_sha256": "423ba9fae696482e1591932316245350be8cb85b5569caf3f2e14b1a2c14983d",
+      "size_bin": 0
+    },
+    "cuts_2_lion_02": {
+      "species": "lion",
+      "cut": 2,
+      "vertices": 2323,
+      "faces": 4534,
+      "off_sha256": "64acbddc142a634c2440c52e607b9bd9dfe92bc11a2410149cb9be68fcacdbf9",
+      "size_bin": 0
+    },
+    "cuts_2_lion_03": {
+      "species": "lion",
+      "cut": 2,
+      "vertices": 3197,
+      "faces": 6214,
+      "off_sha256": "a6a3dfde83db1a4cd4067c76ebe72ce234cbd89be1c70265bccdd06c1559dd48",
+      "size_bin": 2
+    },
+    "cuts_3_cow_02": {
+      "species": "cow",
+      "cut": 3,
+      "vertices": 2108,
+      "faces": 4124,
+      "off_sha256": "193cb32983607f28f0732035acca101b1eca2b5ee2024bd245be1937afe02e02",
+      "size_bin": 0
+    },
+    "cuts_3_cow_03": {
+      "species": "cow",
+      "cut": 3,
+      "vertices": 1557,
+      "faces": 3001,
+      "off_sha256": "f4f73ff60bf400013663b4f1d59a7739b93064ba89a08b0286f0b0ab829d7a3c",
+      "size_bin": 0
+    },
+    "cuts_3_dog_02": {
+      "species": "dog",
+      "cut": 3,
+      "vertices": 2523,
+      "faces": 4879,
+      "off_sha256": "8e8bc528e4aa13ff43e358f63fb7705ffd7959c8c7e5d46ed5060fa257d9f517",
+      "size_bin": 1
+    },
+    "cuts_3_dog_05": {
+      "species": "dog",
+      "cut": 3,
+      "vertices": 1633,
+      "faces": 3178,
+      "off_sha256": "855665d94d4f8553cb77e3b6881cdea203ecb5999cdac91b40c2472310dbf66e",
+      "size_bin": 0
+    },
+    "cuts_3_dog_09": {
+      "species": "dog",
+      "cut": 3,
+      "vertices": 2844,
+      "faces": 5621,
+      "off_sha256": "d97157ed8c4e412d4b2588bea256d8ab6d9a6f7011e49febdfab37cdf73d9464",
+      "size_bin": 2
+    },
+    "cuts_3_fox_02": {
+      "species": "fox",
+      "cut": 3,
+      "vertices": 2938,
+      "faces": 5818,
+      "off_sha256": "fecb00c710c2dcb4939a680ef9df8d417bdc188b35b2ed3ccd3238cd9de58c7c",
+      "size_bin": 2
+    },
+    "cuts_3_wolf_02": {
+      "species": "wolf",
+      "cut": 3,
+      "vertices": 2110,
+      "faces": 4123,
+      "off_sha256": "17bed9cbc997359944c4e83fcc066711df7e6ac3de476ca228a03f3cca0f7d12",
+      "size_bin": 0
+    },
+    "cuts_3_wolf_03": {
+      "species": "wolf",
+      "cut": 3,
+      "vertices": 1725,
+      "faces": 3333,
+      "off_sha256": "0599e1e19589b6d35cf0e40717fca34e0d7e7ca24e8c98906ab5031f769e8450",
+      "size_bin": 0
+    },
+    "cuts_4_cow_01": {
+      "species": "cow",
+      "cut": 4,
+      "vertices": 2176,
+      "faces": 4252,
+      "off_sha256": "0c4170d9c02a8595b4e90e3910b130e059c17d0c7b6b4b9c36c8c8acfeb90232",
+      "size_bin": 0
+    },
+    "cuts_4_cow_06": {
+      "species": "cow",
+      "cut": 4,
+      "vertices": 2360,
+      "faces": 4601,
+      "off_sha256": "3359a0218816358fa0339b2c056a37d309fae92cd0d498a916fe850bddffce4c",
+      "size_bin": 0
+    },
+    "cuts_4_cow_07": {
+      "species": "cow",
+      "cut": 4,
+      "vertices": 2140,
+      "faces": 4178,
+      "off_sha256": "5ccf1e18bd0be0fdaa7122809a620ec4d7e4599e0dc38e27af961c50d86f07a9",
+      "size_bin": 0
+    },
+    "cuts_4_dog_02": {
+      "species": "dog",
+      "cut": 4,
+      "vertices": 2537,
+      "faces": 4988,
+      "off_sha256": "e032ef8d8314cd1b7667a3e709e1eda43465d3bebab394c8bfa9aa36fa0d860e",
+      "size_bin": 1
+    },
+    "cuts_4_dog_05": {
+      "species": "dog",
+      "cut": 4,
+      "vertices": 2470,
+      "faces": 4844,
+      "off_sha256": "35e18dc9940bc3521899e30ee2d1b4d953d111fb5e2fbf4245bb60a5f43d5796",
+      "size_bin": 1
+    },
+    "cuts_4_dog_06": {
+      "species": "dog",
+      "cut": 4,
+      "vertices": 2483,
+      "faces": 4842,
+      "off_sha256": "9f6e18f4bd76df62962632ecaa38633bdae83c2a62e3a25e80fbe53d95c26f46",
+      "size_bin": 1
+    },
+    "cuts_4_dog_09": {
+      "species": "dog",
+      "cut": 4,
+      "vertices": 2322,
+      "faces": 4476,
+      "off_sha256": "b1e996cefa6d869d51c91c3af9937b160224abc39457fadebe6dc46f657d38a5",
+      "size_bin": 0
+    },
+    "cuts_4_fox_02": {
+      "species": "fox",
+      "cut": 4,
+      "vertices": 2469,
+      "faces": 4831,
+      "off_sha256": "f0d598763c883d10122cb78cedb98e24896463dcb4c4221e2d3e5ddc5c7ebcb2",
+      "size_bin": 1
+    },
+    "cuts_4_lion_01": {
+      "species": "lion",
+      "cut": 4,
+      "vertices": 2422,
+      "faces": 4787,
+      "off_sha256": "0eb0e32c6eb2a37cc97759f4acd9203e76813797ce92edaf31bc5a0d3756fcb3",
+      "size_bin": 1
+    },
+    "cuts_4_lion_02": {
+      "species": "lion",
+      "cut": 4,
+      "vertices": 2354,
+      "faces": 4611,
+      "off_sha256": "3a46d57e5d39551f46fa8976833787f1f987487659a97b8528f1875d7ad6d948",
+      "size_bin": 0
+    },
+    "cuts_4_wolf_01": {
+      "species": "wolf",
+      "cut": 4,
+      "vertices": 2798,
+      "faces": 5495,
+      "off_sha256": "d42f7cf7f071b9e4cb0a809c76210a3379967ed4071e4cea602e71f4b1c18e27",
+      "size_bin": 2
+    },
+    "cuts_4_wolf_03": {
+      "species": "wolf",
+      "cut": 4,
+      "vertices": 2650,
+      "faces": 5240,
+      "off_sha256": "e11119e35beeff5d7796326baaf4542801746b14fa2a2160121919014f4932e5",
+      "size_bin": 1
+    },
+    "cuts_5_cow_02": {
+      "species": "cow",
+      "cut": 5,
+      "vertices": 2899,
+      "faces": 5716,
+      "off_sha256": "8a559cd9d2923b2a6864606e3fbb43e554ffd2cd2358662d481df193cb0bd7aa",
+      "size_bin": 2
+    },
+    "cuts_5_cow_03": {
+      "species": "cow",
+      "cut": 5,
+      "vertices": 2934,
+      "faces": 5775,
+      "off_sha256": "d07a00a40847a70654edfa63fb1b625d0db1ba12fd79e8b78c6acc6d3250b1f6",
+      "size_bin": 2
+    },
+    "cuts_5_cow_06": {
+      "species": "cow",
+      "cut": 5,
+      "vertices": 3030,
+      "faces": 5967,
+      "off_sha256": "51d3e6987cf47e6618488b72c57441d7f0cabff30f35f6391626e3b5ad18b283",
+      "size_bin": 2
+    },
+    "cuts_5_cow_08": {
+      "species": "cow",
+      "cut": 5,
+      "vertices": 2760,
+      "faces": 5442,
+      "off_sha256": "95554e049d15670772da5b01bd4f18dbde9ec88ab3e0a9bb43ba0482cd25a373",
+      "size_bin": 2
+    },
+    "cuts_5_dog_01": {
+      "species": "dog",
+      "cut": 5,
+      "vertices": 2941,
+      "faces": 5728,
+      "off_sha256": "e5308e08e4a522a2096f4b2cd274671ee21061988991a6f05aaf0e3b7baf3fad",
+      "size_bin": 2
+    },
+    "cuts_5_dog_08": {
+      "species": "dog",
+      "cut": 5,
+      "vertices": 2593,
+      "faces": 5082,
+      "off_sha256": "5b757d119f7279e7181bbc557f3d5db39a17a1f2141bf8d84b3b4caa42c5d008",
+      "size_bin": 1
+    },
+    "cuts_5_dog_09": {
+      "species": "dog",
+      "cut": 5,
+      "vertices": 2583,
+      "faces": 5075,
+      "off_sha256": "e8216dabcafd91753bdf63a015c5da45851b0596946e296bfd2debe5d5b84aa8",
+      "size_bin": 1
+    },
+    "cuts_5_fox_01": {
+      "species": "fox",
+      "cut": 5,
+      "vertices": 3072,
+      "faces": 6015,
+      "off_sha256": "4933a37965acce348cc7b85a7e19573559d4b7f9c642f5205396846f3f3e9365",
+      "size_bin": 2
+    },
+    "cuts_5_wolf_01": {
+      "species": "wolf",
+      "cut": 5,
+      "vertices": 2423,
+      "faces": 4715,
+      "off_sha256": "9a8cceb779a77126edd1416eb37b255d92168e2acdae52d9268e9d7ecd35a1eb",
+      "size_bin": 1
+    },
+    "cuts_5_wolf_02": {
+      "species": "wolf",
+      "cut": 5,
+      "vertices": 2816,
+      "faces": 5430,
+      "off_sha256": "fe103b19bf0549eaeca6373376adc758c9dd20ca380171f8fa35d4e366b0cecd",
+      "size_bin": 2
+    },
+    "cuts_6_cow_01": {
+      "species": "cow",
+      "cut": 6,
+      "vertices": 2903,
+      "faces": 5700,
+      "off_sha256": "46234afc057889072c2c0b1de3a4b0b5049c38ad88ca65b2eb68063ab43c088a",
+      "size_bin": 2
+    },
+    "cuts_6_cow_02": {
+      "species": "cow",
+      "cut": 6,
+      "vertices": 3017,
+      "faces": 5903,
+      "off_sha256": "aced44b4900a87b4c29e41a127b1b8e9258f61b7ceeb762f8743dc5af81dfe05",
+      "size_bin": 2
+    },
+    "cuts_6_cow_03": {
+      "species": "cow",
+      "cut": 6,
+      "vertices": 3038,
+      "faces": 5955,
+      "off_sha256": "f6de411d6d28bafdb17f76379943b5cfc4f922c91ccc13e6912ac82d5d620795",
+      "size_bin": 2
+    },
+    "cuts_6_cow_04": {
+      "species": "cow",
+      "cut": 6,
+      "vertices": 2346,
+      "faces": 4562,
+      "off_sha256": "3ff7d7d4ef54b75d73ece3c785d300571484da174db04ea32184001862b1e1aa",
+      "size_bin": 0
+    },
+    "cuts_6_cow_07": {
+      "species": "cow",
+      "cut": 6,
+      "vertices": 2915,
+      "faces": 5726,
+      "off_sha256": "a9b0c55017eac53bfbb4d3bccea2c433a19fb9c1213a7478ca28f3d34161173b",
+      "size_bin": 2
+    },
+    "cuts_6_dog_02": {
+      "species": "dog",
+      "cut": 6,
+      "vertices": 2673,
+      "faces": 5259,
+      "off_sha256": "8ee8aaf98acdc61db7deec6b7ab2e450326bb9fda3b129ed5be8b33d17727df7",
+      "size_bin": 1
+    },
+    "cuts_6_dog_08": {
+      "species": "dog",
+      "cut": 6,
+      "vertices": 3013,
+      "faces": 5852,
+      "off_sha256": "4c407f17c347e83ebeccf7b7e92278943c2160fa2138a3455c5e4f679be6d6f7",
+      "size_bin": 2
+    },
+    "cuts_6_fox_03": {
+      "species": "fox",
+      "cut": 6,
+      "vertices": 2622,
+      "faces": 5039,
+      "off_sha256": "1afe940f20adf08266973aa7d1f0e00e713ddf277956e0948f09d7255dd6dbcf",
+      "size_bin": 1
+    },
+    "cuts_6_lion_05": {
+      "species": "lion",
+      "cut": 6,
+      "vertices": 2408,
+      "faces": 4708,
+      "off_sha256": "79f538093541dd609f7dda00305700653441fb327b6cd385076f668801d5563b",
+      "size_bin": 1
+    },
+    "cuts_6_wolf_02": {
+      "species": "wolf",
+      "cut": 6,
+      "vertices": 2466,
+      "faces": 4809,
+      "off_sha256": "d61513e9a2a4ff3c5b53db47af8bbbc320d270025f18cd22ebebad759f694190",
+      "size_bin": 1
+    },
+    "cuts_7_cow_02": {
+      "species": "cow",
+      "cut": 7,
+      "vertices": 2914,
+      "faces": 5735,
+      "off_sha256": "07cf2f6f8328e8ed2331b75189d9b805574481aa01e01e7b5843e6bba0a484b8",
+      "size_bin": 2
+    },
+    "cuts_7_cow_03": {
+      "species": "cow",
+      "cut": 7,
+      "vertices": 2667,
+      "faces": 5119,
+      "off_sha256": "21bca2238866ec6fdbd21dab66204522dad2f31889063ba2b5dec1539a42a111",
+      "size_bin": 1
+    },
+    "cuts_7_cow_04": {
+      "species": "cow",
+      "cut": 7,
+      "vertices": 2567,
+      "faces": 5072,
+      "off_sha256": "0635a7c50364d7d264d1373b9962e33dd703f65160673deb0b9c0094fb47b022",
+      "size_bin": 1
+    },
+    "cuts_7_dog_01": {
+      "species": "dog",
+      "cut": 7,
+      "vertices": 2279,
+      "faces": 4505,
+      "off_sha256": "ea1a7cb71033033b1b93a7287bc84a428249bd06a1b6059b1e74dc54b9a149ab",
+      "size_bin": 0
+    },
+    "cuts_7_dog_04": {
+      "species": "dog",
+      "cut": 7,
+      "vertices": 2967,
+      "faces": 5739,
+      "off_sha256": "322c2dc4a3b2424fca542bf6607b96b711fa9eb8557f395834cb1293549e72cd",
+      "size_bin": 2
+    },
+    "cuts_7_dog_05": {
+      "species": "dog",
+      "cut": 7,
+      "vertices": 3395,
+      "faces": 6690,
+      "off_sha256": "7adddfca11ae88e141ddc668e2e5a9b6c5b362c33d532cd63721cfa7a0dc06ab",
+      "size_bin": 2
+    },
+    "cuts_7_dog_06": {
+      "species": "dog",
+      "cut": 7,
+      "vertices": 2646,
+      "faces": 5192,
+      "off_sha256": "318cd47d94b4583ea49a2af5fb9b687dd6fba8bb914e2183849fbf72b9de22df",
+      "size_bin": 1
+    },
+    "cuts_7_dog_07": {
+      "species": "dog",
+      "cut": 7,
+      "vertices": 2388,
+      "faces": 4614,
+      "off_sha256": "39baacea9a251f48906cedb0d0d8e5431ebdec588f7134f3b4dcb4f5f4ac1c5e",
+      "size_bin": 1
+    },
+    "cuts_7_fox_01": {
+      "species": "fox",
+      "cut": 7,
+      "vertices": 2295,
+      "faces": 4534,
+      "off_sha256": "df5bda21506a0e18ddec5731abe699ff13f9f27f2cecef7fffffbca4bab8d86f",
+      "size_bin": 0
+    },
+    "cuts_7_lion_04": {
+      "species": "lion",
+      "cut": 7,
+      "vertices": 2256,
+      "faces": 4417,
+      "off_sha256": "bdb21e945ccf5d1df24fb42d6944fa7c7e88bec44d0072b6b02efb5912f34d3b",
+      "size_bin": 0
+    },
+    "cuts_8_cow_03": {
+      "species": "cow",
+      "cut": 8,
+      "vertices": 2855,
+      "faces": 5661,
+      "off_sha256": "df579481b3a37e937ff2328e5b310ca2a462296a459345949f05a17d6687aaa6",
+      "size_bin": 2
+    },
+    "cuts_8_cow_05": {
+      "species": "cow",
+      "cut": 8,
+      "vertices": 2836,
+      "faces": 5597,
+      "off_sha256": "411d203b5840c30ccb881108019dc32f12be053ce0da4f55a81a0f357431d9bd",
+      "size_bin": 2
+    },
+    "cuts_8_cow_08": {
+      "species": "cow",
+      "cut": 8,
+      "vertices": 3154,
+      "faces": 6209,
+      "off_sha256": "c865e116af94c2cb3e31735e94bd88abe1938d592c73cbf6241fcdafe8b23674",
+      "size_bin": 2
+    },
+    "cuts_8_dog_07": {
+      "species": "dog",
+      "cut": 8,
+      "vertices": 2621,
+      "faces": 5198,
+      "off_sha256": "0ec87629da7ca9da14f8d7fdb4b3d31cf6d52107db6b3f9dea7cc784963cfcb8",
+      "size_bin": 1
+    },
+    "cuts_8_fox_02": {
+      "species": "fox",
+      "cut": 8,
+      "vertices": 2176,
+      "faces": 4270,
+      "off_sha256": "c243be59098de315926f3c7c021ca514a8f7441447e8fc0b24d5fb6e96ee9908",
+      "size_bin": 0
+    },
+    "cuts_8_lion_02": {
+      "species": "lion",
+      "cut": 8,
+      "vertices": 3030,
+      "faces": 6028,
+      "off_sha256": "7bea45b8ff6e5e80255e157277b94ac4b65168e465ca419c50e9ca97ae01e1df",
+      "size_bin": 2
+    },
+    "cuts_8_wolf_01": {
+      "species": "wolf",
+      "cut": 8,
+      "vertices": 2448,
+      "faces": 4860,
+      "off_sha256": "df5b85180f94c66270655133456e23dd7da1fcb8823e27224641a0f226b8e32f",
+      "size_bin": 1
+    },
+    "cuts_8_wolf_02": {
+      "species": "wolf",
+      "cut": 8,
+      "vertices": 1962,
+      "faces": 3888,
+      "off_sha256": "c0b4b2e9674e0ec399dc027da15f86e901a2a70c1be496fc54c0606049097829",
+      "size_bin": 0
+    },
+    "cuts_8_wolf_03": {
+      "species": "wolf",
+      "cut": 8,
+      "vertices": 2065,
+      "faces": 4058,
+      "off_sha256": "9bd0a7d0bb0b9ddc0c056e59c8e5a68abf4795d1fe7f7f7eed447f2f009c99cb",
+      "size_bin": 0
+    },
+    "cuts_9_cow_02": {
+      "species": "cow",
+      "cut": 9,
+      "vertices": 2132,
+      "faces": 4181,
+      "off_sha256": "044160e08d9dfd2a67589cc54ff3ad9f9acfbdb7a0ba4c7292f536350dda197d",
+      "size_bin": 0
+    },
+    "cuts_9_cow_03": {
+      "species": "cow",
+      "cut": 9,
+      "vertices": 2655,
+      "faces": 5232,
+      "off_sha256": "c7cf022988d747c7ac8775b499e379a31f5f99b9585563f9349e3d388696840d",
+      "size_bin": 1
+    },
+    "cuts_9_cow_05": {
+      "species": "cow",
+      "cut": 9,
+      "vertices": 2728,
+      "faces": 5348,
+      "off_sha256": "261b6b873c7f9c2debf1a18139ad01e0edb2a4932d193215b950fd553e0d5365",
+      "size_bin": 1
+    },
+    "cuts_9_cow_07": {
+      "species": "cow",
+      "cut": 9,
+      "vertices": 2828,
+      "faces": 5585,
+      "off_sha256": "a5bc708ce40519f251dfe213c5fb75f4734375c53bdb1b53c500b9821f6c573e",
+      "size_bin": 2
+    },
+    "cuts_9_dog_01": {
+      "species": "dog",
+      "cut": 9,
+      "vertices": 2113,
+      "faces": 4191,
+      "off_sha256": "d940c275397f625afc70f5aebe49c9853cfdb2c2d499f4ca765c4b51f5603807",
+      "size_bin": 0
+    },
+    "cuts_9_dog_06": {
+      "species": "dog",
+      "cut": 9,
+      "vertices": 3006,
+      "faces": 5947,
+      "off_sha256": "269189c8b50ebfcfc5d6023856e9447f3fc513fcfa4e24422e337f84ecc080a1",
+      "size_bin": 2
+    },
+    "cuts_9_dog_07": {
+      "species": "dog",
+      "cut": 9,
+      "vertices": 2660,
+      "faces": 5218,
+      "off_sha256": "ae5d106e518ebdf47bee401bf60ca29b752c1b6e322a0a1ebdb2c4b0b8448c3a",
+      "size_bin": 1
+    },
+    "cuts_9_dog_08": {
+      "species": "dog",
+      "cut": 9,
+      "vertices": 2646,
+      "faces": 5247,
+      "off_sha256": "b28e788f84ee5ee9700e03aa2767c1d592a3507a2459eef800537f74e30fd85f",
+      "size_bin": 1
+    },
+    "cuts_9_lion_01": {
+      "species": "lion",
+      "cut": 9,
+      "vertices": 3133,
+      "faces": 6211,
+      "off_sha256": "24a793fedfeb9444b758ad74cc58e34c125951a419121b9bcd4c0d4048731fef",
+      "size_bin": 2
+    },
+    "cuts_9_lion_04": {
+      "species": "lion",
+      "cut": 9,
+      "vertices": 2917,
+      "faces": 5705,
+      "off_sha256": "12f514a36aba5335160b148cb48a03eccdd6c5896133af43c811cb17537ee39c",
+      "size_bin": 2
+    },
+    "cuts_9_lion_05": {
+      "species": "lion",
+      "cut": 9,
+      "vertices": 2569,
+      "faces": 4944,
+      "off_sha256": "d4aa2033a5000ec70c0b18cec270bf337ed61f65ae4a830a3bb679ca31c39cfd",
+      "size_bin": 1
+    },
+    "cuts_9_wolf_01": {
+      "species": "wolf",
+      "cut": 9,
+      "vertices": 2343,
+      "faces": 4607,
+      "off_sha256": "09e75a6f6ee87967b7fd453057fe781e1b903b97488060247a6737d7111053bf",
+      "size_bin": 0
+    },
+    "cuts_9_wolf_02": {
+      "species": "wolf",
+      "cut": 9,
+      "vertices": 2424,
+      "faces": 4807,
+      "off_sha256": "4541b8198399c3990b52e1e89009e38fbb688dbd0615941e46b5360804a6a26d",
+      "size_bin": 1
+    }
+  },
+  "directions": [
+    {
+      "source": "cuts_0_cow_02",
+      "target": "cuts_22_dog_05",
+      "map": "cuts_0_cow_02_cuts_22_dog_05.vts",
+      "overlap": 0.6519415746348415,
+      "sha256": "9bf2f4d6b0d13fd2607010d912909003ab8fec5a0dc67c299fd89183c2dd25be"
+    },
+    {
+      "source": "cuts_0_cow_03",
+      "target": "cuts_21_dog_02",
+      "map": "cuts_0_cow_03_cuts_21_dog_02.vts",
+      "overlap": 0.45210199862164024,
+      "sha256": "4dd6d59ef2ad68ca9acb3cdf235a19ef6af73342f42c1e27261f50f98e513193"
+    },
+    {
+      "source": "cuts_0_cow_04",
+      "target": "cuts_14_lion_04",
+      "map": "cuts_0_cow_04_cuts_14_lion_04.vts",
+      "overlap": 0.2937219730941704,
+      "sha256": "2a0f698305b4c96879bc27fff1f3d22711db9a677fd2509c453807a2d1034bbb"
+    },
+    {
+      "source": "cuts_0_cow_07",
+      "target": "cuts_18_dog_08",
+      "map": "cuts_0_cow_07_cuts_18_dog_08.vts",
+      "overlap": 0.7995937711577522,
+      "sha256": "bd28aba6d284d058815100b0e339572c5d7ae442e94ac9fc3c0141e686ffb114"
+    },
+    {
+      "source": "cuts_0_cow_07",
+      "target": "cuts_6_lion_05",
+      "map": "cuts_0_cow_07_cuts_6_lion_05.vts",
+      "overlap": 0.31178063642518616,
+      "sha256": "6e13edac8e9d75d9ff971fe6eb659e3d8a2068c701dde212b08c67f2dcd2008a"
+    },
+    {
+      "source": "cuts_0_dog_01",
+      "target": "cuts_9_lion_01",
+      "map": "cuts_0_dog_01_cuts_9_lion_01.vts",
+      "overlap": 0.17914543316346532,
+      "sha256": "9ffe2ce4c2d5e981fcc9ff20e217597be1134bb3ada355ef6129fdf444580444"
+    },
+    {
+      "source": "cuts_0_dog_03",
+      "target": "cuts_18_fox_03",
+      "map": "cuts_0_dog_03_cuts_18_fox_03.vts",
+      "overlap": 0.164021164021164,
+      "sha256": "789b429487abaa7f862ff460b7848e7e5bb5d43cbb663a9fe396a0c8d5dfce26"
+    },
+    {
+      "source": "cuts_0_dog_06",
+      "target": "cuts_3_wolf_03",
+      "map": "cuts_0_dog_06_cuts_3_wolf_03.vts",
+      "overlap": 0.2057188244638602,
+      "sha256": "f8dc4630de626322d8259e792f8b32013c7cc00c3dbf7c489ff36cd70507f595"
+    },
+    {
+      "source": "cuts_0_dog_09",
+      "target": "cuts_10_lion_04",
+      "map": "cuts_0_dog_09_cuts_10_lion_04.vts",
+      "overlap": 0.209765625,
+      "sha256": "072ffa9941c001aebcbf3ee3021531c89a3490f59a38b7314aa376984ffdcf3e"
+    },
+    {
+      "source": "cuts_0_fox_01",
+      "target": "cuts_9_cow_07",
+      "map": "cuts_0_fox_01_cuts_9_cow_07.vts",
+      "overlap": 0.1478927203065134,
+      "sha256": "dbe467df77ff8b445dc8923fbfc62735127474d2a44e236c0bd891624a3bb65f"
+    },
+    {
+      "source": "cuts_0_fox_03",
+      "target": "cuts_4_dog_06",
+      "map": "cuts_0_fox_03_cuts_4_dog_06.vts",
+      "overlap": 0.7931472081218274,
+      "sha256": "ed17459ff14fb00ec89b53090370eac412f33d8a706758795b4c6c333c41f5de"
+    },
+    {
+      "source": "cuts_10_cow_08",
+      "target": "cuts_15_cow_05",
+      "map": "cuts_10_cow_08_cuts_15_cow_05.vts",
+      "overlap": 0.7762822844670789,
+      "sha256": "e5a819f1a1f04f750753c9a53528982f48a09a29846cceabb8837cccd59cbd4e"
+    },
+    {
+      "source": "cuts_10_dog_07",
+      "target": "cuts_5_dog_01",
+      "map": "cuts_10_dog_07_cuts_5_dog_01.vts",
+      "overlap": 0.36262719703977797,
+      "sha256": "45e3bf1278b32418eb8bb991a59f9225a25099d3169739f82429d7c4e716b9d7"
+    },
+    {
+      "source": "cuts_10_fox_02",
+      "target": "cuts_12_lion_01",
+      "map": "cuts_10_fox_02_cuts_12_lion_01.vts",
+      "overlap": 0.874211356466877,
+      "sha256": "5599d92396e3388f5c23dd687ec84539c62f2bb5a5191ef357e73b0aab101440"
+    },
+    {
+      "source": "cuts_10_fox_03",
+      "target": "cuts_14_dog_07",
+      "map": "cuts_10_fox_03_cuts_14_dog_07.vts",
+      "overlap": 0.05718954248366013,
+      "sha256": "448fc854aec0cfa2300dcdf79b1fdce13bca2abab795db5fcbb74ac5033a02ae"
+    },
+    {
+      "source": "cuts_10_fox_03",
+      "target": "cuts_6_cow_07",
+      "map": "cuts_10_fox_03_cuts_6_cow_07.vts",
+      "overlap": 0.6437908496732027,
+      "sha256": "e989516f360d89412791d8e7e2e1acca45882f4417f1f8308f44fe418232836c"
+    },
+    {
+      "source": "cuts_10_lion_01",
+      "target": "cuts_21_lion_01",
+      "map": "cuts_10_lion_01_cuts_21_lion_01.vts",
+      "overlap": 0.15255399382927665,
+      "sha256": "42e391ed9842b929379a1a22e0b77f4ff402a93da85dadc12d847ebc26f683bf"
+    },
+    {
+      "source": "cuts_10_lion_04",
+      "target": "cuts_0_dog_09",
+      "map": "cuts_10_lion_04_cuts_0_dog_09.vts",
+      "overlap": 0.19252213840603477,
+      "sha256": "dce75097ff9472c3d2ccd67b5c822c3fe8765763f67f5c4b7f2c5a75a14baff1"
+    },
+    {
+      "source": "cuts_10_wolf_01",
+      "target": "cuts_18_fox_04",
+      "map": "cuts_10_wolf_01_cuts_18_fox_04.vts",
+      "overlap": 0.5457543281121187,
+      "sha256": "565d5bd362bfb0c2743c6bd4a2e8c2237cbb74e531df85491f96f5d0f0ca1077"
+    },
+    {
+      "source": "cuts_10_wolf_01",
+      "target": "cuts_20_wolf_03",
+      "map": "cuts_10_wolf_01_cuts_20_wolf_03.vts",
+      "overlap": 0.27122835943940643,
+      "sha256": "530d2e412bdfedc7f119d4b90530612923d11e87f00864aaee778441c95f95b6"
+    },
+    {
+      "source": "cuts_10_wolf_03",
+      "target": "cuts_5_cow_06",
+      "map": "cuts_10_wolf_03_cuts_5_cow_06.vts",
+      "overlap": 0.4417029511369134,
+      "sha256": "412e4678bd68c5be730ea9f3f88b48fcfb8df04c2ab4f58d4061bc95f29e5ba6"
+    },
+    {
+      "source": "cuts_11_cow_04",
+      "target": "cuts_2_cow_05",
+      "map": "cuts_11_cow_04_cuts_2_cow_05.vts",
+      "overlap": 0.36082474226804123,
+      "sha256": "92c49fb5973c2c1e70e2270433d594407243b2cf9545f2938605ab1fc622d881"
+    },
+    {
+      "source": "cuts_11_cow_05",
+      "target": "cuts_9_wolf_01",
+      "map": "cuts_11_cow_05_cuts_9_wolf_01.vts",
+      "overlap": 0.1320878400524418,
+      "sha256": "930c7d18817f80f151e2356d5770e757fc4a6100ed224dc107ce4b2b248749d7"
+    },
+    {
+      "source": "cuts_11_dog_01",
+      "target": "cuts_13_fox_01",
+      "map": "cuts_11_dog_01_cuts_13_fox_01.vts",
+      "overlap": 0.38512275558812753,
+      "sha256": "d40354d4010029e99c175c492cff7ac0aed52cebc94cec0128f040d565920c24"
+    },
+    {
+      "source": "cuts_11_dog_01",
+      "target": "cuts_1_lion_04",
+      "map": "cuts_11_dog_01_cuts_1_lion_04.vts",
+      "overlap": 0.28362037376328325,
+      "sha256": "1e7d56ab84273d86ffb4183168f967f22c73826e3ba2222eb93036899809feef"
+    },
+    {
+      "source": "cuts_11_dog_01",
+      "target": "cuts_8_cow_05",
+      "map": "cuts_11_dog_01_cuts_8_cow_05.vts",
+      "overlap": 0.15903261267863686,
+      "sha256": "131a8cc1b807944eb718940fa1005ab233ce06bfd0d19e6038be7ba28ac32ea0"
+    },
+    {
+      "source": "cuts_11_dog_02",
+      "target": "cuts_1_cow_08",
+      "map": "cuts_11_dog_02_cuts_1_cow_08.vts",
+      "overlap": 0.12760778859527122,
+      "sha256": "c9b37c73f5f3ca6738572dc6992fc557f0c4481dc6cf013988ac4cca722df00c"
+    },
+    {
+      "source": "cuts_11_dog_04",
+      "target": "cuts_5_wolf_02",
+      "map": "cuts_11_dog_04_cuts_5_wolf_02.vts",
+      "overlap": 0.5591085271317829,
+      "sha256": "4ec53e13cc899785f42b1c38c8f88e97964403154beb5c9c78a6a42ff7c94605"
+    },
+    {
+      "source": "cuts_11_dog_09",
+      "target": "cuts_25_cow_06",
+      "map": "cuts_11_dog_09_cuts_25_cow_06.vts",
+      "overlap": 0.7367556468172485,
+      "sha256": "e4eb8a63d84a756c1a65aa9378d1009244f04cec7b1afe0bb73afba2151bb0fb"
+    },
+    {
+      "source": "cuts_11_lion_01",
+      "target": "cuts_20_cow_04",
+      "map": "cuts_11_lion_01_cuts_20_cow_04.vts",
+      "overlap": 0.20955315870570107,
+      "sha256": "462496e93c8b432876b322a11f59ad8d8b2db1ab9f813176306b13ab700be97a"
+    },
+    {
+      "source": "cuts_11_lion_03",
+      "target": "cuts_17_dog_02",
+      "map": "cuts_11_lion_03_cuts_17_dog_02.vts",
+      "overlap": 0.11742846525455221,
+      "sha256": "6e24543bd7a7d5717daeb05075fb334bceae76feb34c28adeca3f92da687f3a0"
+    },
+    {
+      "source": "cuts_11_lion_04",
+      "target": "cuts_18_cow_06",
+      "map": "cuts_11_lion_04_cuts_18_cow_06.vts",
+      "overlap": 0.15858725761772854,
+      "sha256": "87f03830a72b7f61d68c5af56b738eb9b90a87a1194a8add576c65fcdd8474d8"
+    },
+    {
+      "source": "cuts_11_lion_04",
+      "target": "cuts_8_fox_02",
+      "map": "cuts_11_lion_04_cuts_8_fox_02.vts",
+      "overlap": 0.08448753462603878,
+      "sha256": "032dcbc56a3c0a86034bb35dbe33f215c635619c08fcc86f69a0fe4526757ffc"
+    },
+    {
+      "source": "cuts_11_lion_05",
+      "target": "cuts_3_cow_02",
+      "map": "cuts_11_lion_05_cuts_3_cow_02.vts",
+      "overlap": 0.32903938167096064,
+      "sha256": "a66919c16853eba10c4b0ddaf4e6f9660adb0d84f081ee0251261a62795f179a"
+    },
+    {
+      "source": "cuts_11_wolf_02",
+      "target": "cuts_15_lion_03",
+      "map": "cuts_11_wolf_02_cuts_15_lion_03.vts",
+      "overlap": 0.3752030319436925,
+      "sha256": "c3493c4c7ee82287315b3d61f7ed949556bccc2cf61572548b7e38be929b423d"
+    },
+    {
+      "source": "cuts_11_wolf_02",
+      "target": "cuts_25_lion_02",
+      "map": "cuts_11_wolf_02_cuts_25_lion_02.vts",
+      "overlap": 0.5901461829994585,
+      "sha256": "e4e7b21296a2488674fb4df41eef25d9eb3156a4a21f98cebfb2dc49bcd8f4e5"
+    },
+    {
+      "source": "cuts_12_cow_04",
+      "target": "cuts_7_dog_05",
+      "map": "cuts_12_cow_04_cuts_7_dog_05.vts",
+      "overlap": 0.16289592760180996,
+      "sha256": "05113244c69f8b95c006cd49efe46881b560333115444bb91678248e4bdb210a"
+    },
+    {
+      "source": "cuts_12_cow_07",
+      "target": "cuts_22_lion_02",
+      "map": "cuts_12_cow_07_cuts_22_lion_02.vts",
+      "overlap": 0.14447683835438938,
+      "sha256": "6b2dac08be878d1adee51db52b3779dc83b8308adf7ec299806e3c7f68cb69f6"
+    },
+    {
+      "source": "cuts_12_cow_08",
+      "target": "cuts_24_dog_01",
+      "map": "cuts_12_cow_08_cuts_24_dog_01.vts",
+      "overlap": 0.26120085339835414,
+      "sha256": "0c35838efa03a993bb205d9a3f1918d936dd4c0e584ecabc68f46bae61c6e04d"
+    },
+    {
+      "source": "cuts_12_dog_02",
+      "target": "cuts_3_fox_02",
+      "map": "cuts_12_dog_02_cuts_3_fox_02.vts",
+      "overlap": 0.2507482540738277,
+      "sha256": "243db318981811ff7f29f9740ee1a3a895055648ab1fc55f5abca6cb34a0a5f1"
+    },
+    {
+      "source": "cuts_12_dog_02",
+      "target": "cuts_9_dog_08",
+      "map": "cuts_12_dog_02_cuts_9_dog_08.vts",
+      "overlap": 0.11140671765879614,
+      "sha256": "147e2edb053297a553a7bb83ca3737b474569dcb6d85b4d3038cefcecd1f030b"
+    },
+    {
+      "source": "cuts_12_fox_02",
+      "target": "cuts_7_dog_06",
+      "map": "cuts_12_fox_02_cuts_7_dog_06.vts",
+      "overlap": 0.08881811748053786,
+      "sha256": "2a0ddfdb41bd0423a75d6029cebba4999002296ce944d5a759af7a4f72e88cc4"
+    },
+    {
+      "source": "cuts_12_fox_03",
+      "target": "cuts_23_cow_03",
+      "map": "cuts_12_fox_03_cuts_23_cow_03.vts",
+      "overlap": 0.30808080808080807,
+      "sha256": "ce0b0289a33fefe2b16680319f3578ccf82c238eaa80e88da3e426952789464c"
+    },
+    {
+      "source": "cuts_12_fox_04",
+      "target": "cuts_25_lion_02",
+      "map": "cuts_12_fox_04_cuts_25_lion_02.vts",
+      "overlap": 0.390619650804519,
+      "sha256": "68f27b5ab3a991fa3a599f3d660f7f750c32ecbbbca0771f84bf042c181a37ad"
+    },
+    {
+      "source": "cuts_12_lion_01",
+      "target": "cuts_10_fox_02",
+      "map": "cuts_12_lion_01_cuts_10_fox_02.vts",
+      "overlap": 0.7009406422315926,
+      "sha256": "e046899580a5b15748a0e1a43fa6bc8f2f9a4ea2148172c20f36f25303f7a4a8"
+    },
+    {
+      "source": "cuts_12_lion_01",
+      "target": "cuts_8_dog_07",
+      "map": "cuts_12_lion_01_cuts_8_dog_07.vts",
+      "overlap": 0.18456049302627311,
+      "sha256": "f25b550d7f321706cdced9ab26525e81e2b4dde3f8c4dd5a533012b586453782"
+    },
+    {
+      "source": "cuts_12_lion_04",
+      "target": "cuts_7_dog_07",
+      "map": "cuts_12_lion_04_cuts_7_dog_07.vts",
+      "overlap": 0.24880382775119617,
+      "sha256": "b807c11a63b8954e66f206ca1cac770f7405af50f3d1741eee5d4b897b07e0e8"
+    },
+    {
+      "source": "cuts_12_wolf_03",
+      "target": "cuts_6_cow_03",
+      "map": "cuts_12_wolf_03_cuts_6_cow_03.vts",
+      "overlap": 0.38374221896741123,
+      "sha256": "fbb63ee394a8c9681d3bc971a6030dd67a3ad54be8831486f43860799008544d"
+    },
+    {
+      "source": "cuts_13_cow_02",
+      "target": "cuts_8_cow_03",
+      "map": "cuts_13_cow_02_cuts_8_cow_03.vts",
+      "overlap": 0.19754866618601297,
+      "sha256": "5980e830390f17acae311be25f63332adcc5b3405410b61c06226c3536cbcefa"
+    },
+    {
+      "source": "cuts_13_cow_07",
+      "target": "cuts_21_dog_09",
+      "map": "cuts_13_cow_07_cuts_21_dog_09.vts",
+      "overlap": 0.7676031911203607,
+      "sha256": "2865143f1bc10711bae033d870d4a07e2ef0827ed3871c1cda66d5f14dc33ffe"
+    },
+    {
+      "source": "cuts_13_dog_06",
+      "target": "cuts_3_dog_02",
+      "map": "cuts_13_dog_06_cuts_3_dog_02.vts",
+      "overlap": 0.7481959741739461,
+      "sha256": "54e5b885ae6d063fbb366c175d45d0b482aae74d479ffce32941e78fa67ff864"
+    },
+    {
+      "source": "cuts_13_dog_07",
+      "target": "cuts_9_lion_05",
+      "map": "cuts_13_dog_07_cuts_9_lion_05.vts",
+      "overlap": 0.4224326292789512,
+      "sha256": "99b4b30a17e2e737e7a952a5ea362d4d8e54c6cca359e08154713012fa5624e3"
+    },
+    {
+      "source": "cuts_13_dog_09",
+      "target": "cuts_22_fox_03",
+      "map": "cuts_13_dog_09_cuts_22_fox_03.vts",
+      "overlap": 0.7661795407098121,
+      "sha256": "93f25a06e08ba4a972ddb8e5d7ce2172df66e550a2d3bd088e2b48272f09e641"
+    },
+    {
+      "source": "cuts_13_fox_01",
+      "target": "cuts_11_dog_01",
+      "map": "cuts_13_fox_01_cuts_11_dog_01.vts",
+      "overlap": 0.3979757085020243,
+      "sha256": "f7cd6559015a02b44689f216993e9e3331eaa2c5053d0c8590e851fc0b4363a4"
+    },
+    {
+      "source": "cuts_13_fox_01",
+      "target": "cuts_21_lion_05",
+      "map": "cuts_13_fox_01_cuts_21_lion_05.vts",
+      "overlap": 0.3712550607287449,
+      "sha256": "14f8cfe81521a79d08f409b3121b537720177d10905f9d77b2b1f239b0b35a18"
+    },
+    {
+      "source": "cuts_13_fox_03",
+      "target": "cuts_24_cow_05",
+      "map": "cuts_13_fox_03_cuts_24_cow_05.vts",
+      "overlap": 0.17389758179231862,
+      "sha256": "72c2fe78d21c41a1410ec9079dbb2013b58b0bfe33cc8ee80915472630239f1e"
+    },
+    {
+      "source": "cuts_13_lion_05",
+      "target": "cuts_3_dog_05",
+      "map": "cuts_13_lion_05_cuts_3_dog_05.vts",
+      "overlap": 0.36918032786885246,
+      "sha256": "80b1994f75682e03716590baf1bb2995c5d793d6861f056d19bb7d6ddbed17a2"
+    },
+    {
+      "source": "cuts_13_wolf_03",
+      "target": "cuts_4_dog_09",
+      "map": "cuts_13_wolf_03_cuts_4_dog_09.vts",
+      "overlap": 0.44706322484100264,
+      "sha256": "e4c42c3682c1a3ddc83e6fcaea1c1dd899796953b3d7e2f9465fe9b71db828d6"
+    },
+    {
+      "source": "cuts_14_cow_04",
+      "target": "cuts_18_cow_07",
+      "map": "cuts_14_cow_04_cuts_18_cow_07.vts",
+      "overlap": 0.1005061460592914,
+      "sha256": "cfaa6c2f0716f1bddb3840b825ac61367cb749146917e6f1877a86df998dba17"
+    },
+    {
+      "source": "cuts_14_cow_06",
+      "target": "cuts_6_fox_03",
+      "map": "cuts_14_cow_06_cuts_6_fox_03.vts",
+      "overlap": 0.5797965626096107,
+      "sha256": "746b01262e0f211d153cef57a04a2bfb24a30457407a7133f62c7bb52414ef70"
+    },
+    {
+      "source": "cuts_14_dog_01",
+      "target": "cuts_20_dog_06",
+      "map": "cuts_14_dog_01_cuts_20_dog_06.vts",
+      "overlap": 0.5520300238826339,
+      "sha256": "8880bde93779ba49e07baa0119f36dbd9f1bc1f02f706ba4ff2308b3a4bb2792"
+    },
+    {
+      "source": "cuts_14_dog_03",
+      "target": "cuts_5_wolf_01",
+      "map": "cuts_14_dog_03_cuts_5_wolf_01.vts",
+      "overlap": 0.5325252525252525,
+      "sha256": "02ff0d44282bd195b6d202d3a96e8ee9fb2c1d2d02f893f3ba00fecaa3df70a1"
+    },
+    {
+      "source": "cuts_14_dog_06",
+      "target": "cuts_1_cow_07",
+      "map": "cuts_14_dog_06_cuts_1_cow_07.vts",
+      "overlap": 0.24276729559748428,
+      "sha256": "4d63a08ca16e77930f69260f94399d8941c64ff41a6b2a9232629b05d7908cf2"
+    },
+    {
+      "source": "cuts_14_dog_07",
+      "target": "cuts_10_fox_03",
+      "map": "cuts_14_dog_07_cuts_10_fox_03.vts",
+      "overlap": 0.07052124397722295,
+      "sha256": "39c4a5df608d01b0b22c1a1e86efac3f682e344b90077d77b812b9576aed8116"
+    },
+    {
+      "source": "cuts_14_dog_08",
+      "target": "cuts_24_cow_08",
+      "map": "cuts_14_dog_08_cuts_24_cow_08.vts",
+      "overlap": 0.663003663003663,
+      "sha256": "0374308a89d411033fb99f2808ffd0fc1d45cba8eab00eba78fca884f9314ee1"
+    },
+    {
+      "source": "cuts_14_fox_01",
+      "target": "cuts_3_dog_09",
+      "map": "cuts_14_fox_01_cuts_3_dog_09.vts",
+      "overlap": 0.6673267326732674,
+      "sha256": "72fa8aacffc12993cc9d0a3c7c44a7bb65ee16a58f46f00e5c222d72ee2b2b68"
+    },
+    {
+      "source": "cuts_14_fox_02",
+      "target": "cuts_25_wolf_03",
+      "map": "cuts_14_fox_02_cuts_25_wolf_03.vts",
+      "overlap": 0.3888048411497731,
+      "sha256": "708f28a71f1b4591364ca9fc2c6dc2639dbbe19f9e6e3a4a278d23e9e8880caa"
+    },
+    {
+      "source": "cuts_14_fox_02",
+      "target": "cuts_9_dog_06",
+      "map": "cuts_14_fox_02_cuts_9_dog_06.vts",
+      "overlap": 0.3600605143721634,
+      "sha256": "b0838dc9028ea17efd9220cc8d5264216aa805000e5c5a25821364e954e0a1f6"
+    },
+    {
+      "source": "cuts_14_lion_02",
+      "target": "cuts_21_cow_04",
+      "map": "cuts_14_lion_02_cuts_21_cow_04.vts",
+      "overlap": 0.11911584117887843,
+      "sha256": "943664fd579b8f53904c28f031cedb530719c35f389b883fe13aef2399fc4b2d"
+    },
+    {
+      "source": "cuts_14_lion_04",
+      "target": "cuts_0_cow_04",
+      "map": "cuts_14_lion_04_cuts_0_cow_04.vts",
+      "overlap": 0.2782122905027933,
+      "sha256": "971412737a9c473cc8f1331f7965371a33840565bd1111f11de5680f95119810"
+    },
+    {
+      "source": "cuts_14_lion_05",
+      "target": "cuts_22_dog_07",
+      "map": "cuts_14_lion_05_cuts_22_dog_07.vts",
+      "overlap": 0.6538298772746509,
+      "sha256": "4502e84575213124237929a8e957a05cc4d173c7cad35b21ebe8482eeb60ef2a"
+    },
+    {
+      "source": "cuts_15_cow_01",
+      "target": "cuts_16_dog_01",
+      "map": "cuts_15_cow_01_cuts_16_dog_01.vts",
+      "overlap": 0.17017828200972449,
+      "sha256": "10f5c021c33cb9ca403e964ed93db6242188de3758ce694029b9549e9cef8860"
+    },
+    {
+      "source": "cuts_15_cow_05",
+      "target": "cuts_10_cow_08",
+      "map": "cuts_15_cow_05_cuts_10_cow_08.vts",
+      "overlap": 0.8175411119812059,
+      "sha256": "9b746067acb979236e2cb7e692d492a90cc26e3aff05b2fe1c91334bed918feb"
+    },
+    {
+      "source": "cuts_15_cow_07",
+      "target": "cuts_22_wolf_03",
+      "map": "cuts_15_cow_07_cuts_22_wolf_03.vts",
+      "overlap": 0.271678599840891,
+      "sha256": "7b53677cf55f5a18dee103997eaba785e73b573aa778f7d22385013b6244f63e"
+    },
+    {
+      "source": "cuts_15_dog_03",
+      "target": "cuts_20_cow_08",
+      "map": "cuts_15_dog_03_cuts_20_cow_08.vts",
+      "overlap": 0.1321570039611091,
+      "sha256": "7f63c74d640af5129ab67eaa5a2a7b85e572620205123edef2204442889d8e4e"
+    },
+    {
+      "source": "cuts_15_fox_03",
+      "target": "cuts_24_fox_01",
+      "map": "cuts_15_fox_03_cuts_24_fox_01.vts",
+      "overlap": 0.30417566594672424,
+      "sha256": "ef187a528b76554d52564a4db3d4d9baaa6996d59656b7994bb58cb66860fcfe"
+    },
+    {
+      "source": "cuts_15_lion_01",
+      "target": "cuts_5_fox_01",
+      "map": "cuts_15_lion_01_cuts_5_fox_01.vts",
+      "overlap": 0.8603846153846154,
+      "sha256": "12c77406f97a6830ab0c49213fb6121189a79e395ca0f51b12c7625ef36eea41"
+    },
+    {
+      "source": "cuts_15_lion_03",
+      "target": "cuts_11_wolf_02",
+      "map": "cuts_15_lion_03_cuts_11_wolf_02.vts",
+      "overlap": 0.22197164948453607,
+      "sha256": "8ed8527e15cde4ffb67e255e2b7f9d879f0ae7ac33b69e36266591a84406a9de"
+    },
+    {
+      "source": "cuts_15_wolf_01",
+      "target": "cuts_16_fox_04",
+      "map": "cuts_15_wolf_01_cuts_16_fox_04.vts",
+      "overlap": 0.3812330009066183,
+      "sha256": "53f749ed9f80a47f34a8d6c6d23b734adfd49098d3c734849a0ae7feea538960"
+    },
+    {
+      "source": "cuts_15_wolf_01",
+      "target": "cuts_24_dog_01",
+      "map": "cuts_15_wolf_01_cuts_24_dog_01.vts",
+      "overlap": 0.5589301903898459,
+      "sha256": "168d7900b69fabec7c9c6db8f6d54801daa91b8ec94444b8fc642cb233551a40"
+    },
+    {
+      "source": "cuts_15_wolf_02",
+      "target": "cuts_7_cow_02",
+      "map": "cuts_15_wolf_02_cuts_7_cow_02.vts",
+      "overlap": 0.2723153602174898,
+      "sha256": "134b5750f2a9b978ce2ed5f35104455dc1b579f47d73c903624c1e79566183d5"
+    },
+    {
+      "source": "cuts_15_wolf_03",
+      "target": "cuts_20_cow_06",
+      "map": "cuts_15_wolf_03_cuts_20_cow_06.vts",
+      "overlap": 0.3160843770599868,
+      "sha256": "60840eb6fcb6fc8f2b856e70c43138a67ad616943027792c69ad82a0327df500"
+    },
+    {
+      "source": "cuts_15_wolf_03",
+      "target": "cuts_22_dog_06",
+      "map": "cuts_15_wolf_03_cuts_22_dog_06.vts",
+      "overlap": 0.3345418589321028,
+      "sha256": "245e9f321667bc1f80de12359e6d399af196bd8b3c0414d9ce7e4b50d9c2df7c"
+    },
+    {
+      "source": "cuts_16_dog_01",
+      "target": "cuts_15_cow_01",
+      "map": "cuts_16_dog_01_cuts_15_cow_01.vts",
+      "overlap": 0.14146341463414633,
+      "sha256": "e24451e59449a043a887b525e5ecd562cbba6c302b06e0a43b0c2b6c2e3cad8a"
+    },
+    {
+      "source": "cuts_16_dog_01",
+      "target": "cuts_8_wolf_02",
+      "map": "cuts_16_dog_01_cuts_8_wolf_02.vts",
+      "overlap": 0.12479674796747968,
+      "sha256": "112ae6adf518f729af17dab30cbcbad1524f7e2cf23db8138a8e32f42b3353d1"
+    },
+    {
+      "source": "cuts_16_dog_02",
+      "target": "cuts_3_cow_02",
+      "map": "cuts_16_dog_02_cuts_3_cow_02.vts",
+      "overlap": 0.16432246998284733,
+      "sha256": "68f47c57675b57fc4f03350dbe39d31a3b9f148b288e5d5190c198f6695545d7"
+    },
+    {
+      "source": "cuts_16_dog_07",
+      "target": "cuts_5_fox_01",
+      "map": "cuts_16_dog_07_cuts_5_fox_01.vts",
+      "overlap": 0.47890588780713955,
+      "sha256": "fddf38476dfd0d3e2b88c59b3a32b709212de964825a86a5b3d6514900d37806"
+    },
+    {
+      "source": "cuts_16_fox_04",
+      "target": "cuts_15_wolf_01",
+      "map": "cuts_16_fox_04_cuts_15_wolf_01.vts",
+      "overlap": 0.361576354679803,
+      "sha256": "8623352d799fc9f701cd6822ccfe62d66b5267f46869ffd4341801653908ea0d"
+    },
+    {
+      "source": "cuts_16_lion_01",
+      "target": "cuts_19_fox_02",
+      "map": "cuts_16_lion_01_cuts_19_fox_02.vts",
+      "overlap": 0.6805237315875614,
+      "sha256": "b13961afbda7dae1abffadf0608a0052f86bbd3eb0587ecf683a02859dc49b09"
+    },
+    {
+      "source": "cuts_16_lion_03",
+      "target": "cuts_21_dog_01",
+      "map": "cuts_16_lion_03_cuts_21_dog_01.vts",
+      "overlap": 0.3244367417677643,
+      "sha256": "32f988b2637fcb094006e68be95dfe948cdbe5e207ee3039b5311f41da6fd9a2"
+    },
+    {
+      "source": "cuts_16_lion_03",
+      "target": "cuts_22_cow_07",
+      "map": "cuts_16_lion_03_cuts_22_cow_07.vts",
+      "overlap": 0.28838821490467936,
+      "sha256": "5bb3bcb38834e8881a78ec19f0bec7c9cb54aec68e6cb81b03f97d562b49b84c"
+    },
+    {
+      "source": "cuts_16_lion_04",
+      "target": "cuts_18_cow_03",
+      "map": "cuts_16_lion_04_cuts_18_cow_03.vts",
+      "overlap": 0.14545454545454545,
+      "sha256": "ceb740ad917e6473f1a6756815f43eec5cee0b122e6bbfcc2e0f9b7127354a18"
+    },
+    {
+      "source": "cuts_16_wolf_03",
+      "target": "cuts_6_cow_01",
+      "map": "cuts_16_wolf_03_cuts_6_cow_01.vts",
+      "overlap": 0.5977212971078002,
+      "sha256": "e60b51db01aa5a5a3a896844772d5c6c7d67dd0aa7afcd220d3bae3a156c8db6"
+    },
+    {
+      "source": "cuts_17_cow_03",
+      "target": "cuts_20_cow_04",
+      "map": "cuts_17_cow_03_cuts_20_cow_04.vts",
+      "overlap": 0.7996597192683964,
+      "sha256": "c3ea19d12c492a3b9d41824f71979085db7e08210c5ba7f196ca1ad04b8bfc9a"
+    },
+    {
+      "source": "cuts_17_cow_03",
+      "target": "cuts_5_cow_02",
+      "map": "cuts_17_cow_03_cuts_5_cow_02.vts",
+      "overlap": 0.245427477669077,
+      "sha256": "59acfb8c1d7d5ce109bcd437faaf39630b780ba831625e1ce8776b6e87020df3"
+    },
+    {
+      "source": "cuts_17_dog_02",
+      "target": "cuts_11_lion_03",
+      "map": "cuts_17_dog_02_cuts_11_lion_03.vts",
+      "overlap": 0.14240931482310792,
+      "sha256": "49b793c3dcdaabc91aaa49208a2179e53db014dd5b400a6ed2c28fede4fb2633"
+    },
+    {
+      "source": "cuts_17_dog_09",
+      "target": "cuts_2_dog_03",
+      "map": "cuts_17_dog_09_cuts_2_dog_03.vts",
+      "overlap": 0.2898876404494382,
+      "sha256": "0d71c3420dbaa115889463225073dea5f4493952cb775eb9582746c0600a9482"
+    },
+    {
+      "source": "cuts_17_fox_02",
+      "target": "cuts_5_fox_01",
+      "map": "cuts_17_fox_02_cuts_5_fox_01.vts",
+      "overlap": 0.7242852448241867,
+      "sha256": "ce7e1bd8f04ec74c343232656ab155d92b76922ab003dd9d150cd81524d9246e"
+    },
+    {
+      "source": "cuts_17_lion_01",
+      "target": "cuts_18_fox_04",
+      "map": "cuts_17_lion_01_cuts_18_fox_04.vts",
+      "overlap": 0.4354697102721686,
+      "sha256": "8d1ded6e865450f370d3f96638901a1d761f69a4652387564c3c24733ea3a16d"
+    },
+    {
+      "source": "cuts_18_cow_01",
+      "target": "cuts_1_dog_04",
+      "map": "cuts_18_cow_01_cuts_1_dog_04.vts",
+      "overlap": 0.33773087071240104,
+      "sha256": "ee0fe36577f0c13141990548d2271aee3944cabe36927a76d461a2eba4b9fcdd"
+    },
+    {
+      "source": "cuts_18_cow_03",
+      "target": "cuts_16_lion_04",
+      "map": "cuts_18_cow_03_cuts_16_lion_04.vts",
+      "overlap": 0.192,
+      "sha256": "e5ed4a1c0b80e6767d4ef0b060b0c9a89d5fe93e4b0d91586627e9ecb3e43e8d"
+    },
+    {
+      "source": "cuts_18_cow_04",
+      "target": "cuts_23_fox_01",
+      "map": "cuts_18_cow_04_cuts_23_fox_01.vts",
+      "overlap": 0.15333013895543843,
+      "sha256": "c9c0a88b3a04aa499d07185b05f4e5970021f5a409f71e1df69d6f4c154ccfff"
+    },
+    {
+      "source": "cuts_18_cow_05",
+      "target": "cuts_8_lion_02",
+      "map": "cuts_18_cow_05_cuts_8_lion_02.vts",
+      "overlap": 0.26124567474048443,
+      "sha256": "effddef71755bc353dec557e1ef650ff779379c350822e00fdcc57e29ddfd96a"
+    },
+    {
+      "source": "cuts_18_cow_06",
+      "target": "cuts_11_lion_04",
+      "map": "cuts_18_cow_06_cuts_11_lion_04.vts",
+      "overlap": 0.1713422529132499,
+      "sha256": "62395f2f41f31a04c4d7769c5e4a391b5f21b31f0f4662cdc1effcdf46156ea7"
+    },
+    {
+      "source": "cuts_18_cow_07",
+      "target": "cuts_14_cow_04",
+      "map": "cuts_18_cow_07_cuts_14_cow_04.vts",
+      "overlap": 0.1393939393939394,
+      "sha256": "301f7d9f95e7853a7490a985c240ff68ed355905499e03717b48257809a37873"
+    },
+    {
+      "source": "cuts_18_cow_07",
+      "target": "cuts_19_dog_07",
+      "map": "cuts_18_cow_07_cuts_19_dog_07.vts",
+      "overlap": 0.21385281385281385,
+      "sha256": "f1b5a6cf9c0e2f90d4ac6195c514b1b303b6d40c4eaa394135d9531a8a9d8c2d"
+    },
+    {
+      "source": "cuts_18_dog_05",
+      "target": "cuts_24_dog_06",
+      "map": "cuts_18_dog_05_cuts_24_dog_06.vts",
+      "overlap": 0.6127538297114357,
+      "sha256": "6f50b5efc1bfed776658a980d3c93e59197c3786617d077cc11266c57191a5ae"
+    },
+    {
+      "source": "cuts_18_dog_08",
+      "target": "cuts_0_cow_07",
+      "map": "cuts_18_dog_08_cuts_0_cow_07.vts",
+      "overlap": 0.6821908822564775,
+      "sha256": "1b7c7e57f284e56096e841973127d3278515356ed8b8839b332c6b47817dea50"
+    },
+    {
+      "source": "cuts_18_fox_02",
+      "target": "cuts_1_dog_06",
+      "map": "cuts_18_fox_02_cuts_1_dog_06.vts",
+      "overlap": 0.6761387379857919,
+      "sha256": "a573a8d183b8fbf64e66984243b303fa2f3f95d77a828cccc27f0ce682e34cc3"
+    },
+    {
+      "source": "cuts_18_fox_03",
+      "target": "cuts_0_dog_03",
+      "map": "cuts_18_fox_03_cuts_0_dog_03.vts",
+      "overlap": 0.1942512749188688,
+      "sha256": "bc636718fbcfd0f7098421c361210e79b73c77165821287b87054fd5a96144bb"
+    },
+    {
+      "source": "cuts_18_fox_04",
+      "target": "cuts_10_wolf_01",
+      "map": "cuts_18_fox_04_cuts_10_wolf_01.vts",
+      "overlap": 0.48067434210526316,
+      "sha256": "c27f4bfab475a700cd0dcadb0914217ef0a47f399ea0df1544ef1dc3a42e85ef"
+    },
+    {
+      "source": "cuts_18_fox_04",
+      "target": "cuts_17_lion_01",
+      "map": "cuts_18_fox_04_cuts_17_lion_01.vts",
+      "overlap": 0.35567434210526316,
+      "sha256": "30ed89b10b8964adc6626321b76a40c6336914852268419d5f5689a75eda14de"
+    },
+    {
+      "source": "cuts_18_lion_04",
+      "target": "cuts_3_cow_03",
+      "map": "cuts_18_lion_04_cuts_3_cow_03.vts",
+      "overlap": 0.49930715935334874,
+      "sha256": "45ead8b6b57ead37ae9f9f7892afed628199b051a1b27751040f14472d723cbf"
+    },
+    {
+      "source": "cuts_18_wolf_03",
+      "target": "cuts_20_cow_03",
+      "map": "cuts_18_wolf_03_cuts_20_cow_03.vts",
+      "overlap": 0.1742857142857143,
+      "sha256": "6c039aefc4ad68f432b551ba153cb59efc32b8a56e069355f9d077cee0381115"
+    },
+    {
+      "source": "cuts_19_cow_01",
+      "target": "cuts_9_wolf_02",
+      "map": "cuts_19_cow_01_cuts_9_wolf_02.vts",
+      "overlap": 0.12896405919661733,
+      "sha256": "9e54d2e47fcc1303e7c59d79f6bb9cc886446cda9a17167c9ccb87453c0a4e53"
+    },
+    {
+      "source": "cuts_19_cow_04",
+      "target": "cuts_9_dog_01",
+      "map": "cuts_19_cow_04_cuts_9_dog_01.vts",
+      "overlap": 0.8750830564784053,
+      "sha256": "c4fd13524a9bcd2fc85f52f222a743dfb97e6a8f925a026beee39cb4c4139498"
+    },
+    {
+      "source": "cuts_19_dog_02",
+      "target": "cuts_20_dog_09",
+      "map": "cuts_19_dog_02_cuts_20_dog_09.vts",
+      "overlap": 0.20076726342711,
+      "sha256": "9f76de8bfdd07efa3006a3b442b7d5a5d3a44b19b9b735e7f1ae4b82fd592218"
+    },
+    {
+      "source": "cuts_19_dog_03",
+      "target": "cuts_7_dog_06",
+      "map": "cuts_19_dog_03_cuts_7_dog_06.vts",
+      "overlap": 0.18504772004241782,
+      "sha256": "25f2b5f4c58eafd12a8b865ade4afcfa62f9ee717622d1fb27f29f2a54dce95f"
+    },
+    {
+      "source": "cuts_19_dog_07",
+      "target": "cuts_18_cow_07",
+      "map": "cuts_19_dog_07_cuts_18_cow_07.vts",
+      "overlap": 0.19649960222752585,
+      "sha256": "1c447c148332344a498f32aaf646504caa58f3a44ce0612706843326477048d0"
+    },
+    {
+      "source": "cuts_19_fox_01",
+      "target": "cuts_2_lion_02",
+      "map": "cuts_19_fox_01_cuts_2_lion_02.vts",
+      "overlap": 0.20772058823529413,
+      "sha256": "4d64e9a5bfa2b18dc41827e548dd1ccf19828f9e8d40bb009d022c892e5a0c19"
+    },
+    {
+      "source": "cuts_19_fox_02",
+      "target": "cuts_16_lion_01",
+      "map": "cuts_19_fox_02_cuts_16_lion_01.vts",
+      "overlap": 0.6884653302661847,
+      "sha256": "f5f3ad1c782c937c23ccca11644e4d871c117dad3b410c2082db9eab7b36db6c"
+    },
+    {
+      "source": "cuts_19_fox_02",
+      "target": "cuts_2_dog_01",
+      "map": "cuts_19_fox_02_cuts_2_dog_01.vts",
+      "overlap": 0.29773250082155767,
+      "sha256": "b254b5dbd13c3c595d209c4aec59d03310c8d46043715ef42da525ff6d083f55"
+    },
+    {
+      "source": "cuts_19_lion_04",
+      "target": "cuts_1_lion_03",
+      "map": "cuts_19_lion_04_cuts_1_lion_03.vts",
+      "overlap": 0.10844947735191637,
+      "sha256": "4b3984afc702835d769040d5135893c97c5cd5e06d92c2be388edbe19cd1e395"
+    },
+    {
+      "source": "cuts_19_lion_04",
+      "target": "cuts_1_lion_05",
+      "map": "cuts_19_lion_04_cuts_1_lion_05.vts",
+      "overlap": 0.13632404181184668,
+      "sha256": "a8a1bbfb536a3a294f2fcc0bc19ca51f25d8a06e53ecc5d429b964b3d90fd4a8"
+    },
+    {
+      "source": "cuts_1_cow_03",
+      "target": "cuts_20_cow_06",
+      "map": "cuts_1_cow_03_cuts_20_cow_06.vts",
+      "overlap": 0.5934016941596076,
+      "sha256": "1353f91b79c2aedc4b18181de5bafd9e1bd7dd5bb45872241a483ce38e7bcf69"
+    },
+    {
+      "source": "cuts_1_cow_05",
+      "target": "cuts_22_cow_03",
+      "map": "cuts_1_cow_05_cuts_22_cow_03.vts",
+      "overlap": 0.853416149068323,
+      "sha256": "8fd20e3b80c86474d756d518fa641d3704a31aa21b623bceebcc1393d7208b08"
+    },
+    {
+      "source": "cuts_1_cow_07",
+      "target": "cuts_14_dog_06",
+      "map": "cuts_1_cow_07_cuts_14_dog_06.vts",
+      "overlap": 0.2533705253370525,
+      "sha256": "ca053ac2382d2c982b2bb5d1750344b9f043adcf8bb6253e44fb29a12d9c48cf"
+    },
+    {
+      "source": "cuts_1_cow_08",
+      "target": "cuts_11_dog_02",
+      "map": "cuts_1_cow_08_cuts_11_dog_02.vts",
+      "overlap": 0.16960651289009498,
+      "sha256": "4ec98cb229fd353af77549e39c54b2ef67c802a446af5ae0d4934b611f49ab52"
+    },
+    {
+      "source": "cuts_1_dog_01",
+      "target": "cuts_6_wolf_02",
+      "map": "cuts_1_dog_01_cuts_6_wolf_02.vts",
+      "overlap": 0.2,
+      "sha256": "87cb69c9709dd55268f1bde224284f235a7ab43ec80ea61a9052389ba25dd6cc"
+    },
+    {
+      "source": "cuts_1_dog_02",
+      "target": "cuts_9_wolf_01",
+      "map": "cuts_1_dog_02_cuts_9_wolf_01.vts",
+      "overlap": 0.739416358405261,
+      "sha256": "e40ba0d9baf2e8fcfe10e805023827ed64103e63bfa4f73b54abfb8aa9b99d89"
+    },
+    {
+      "source": "cuts_1_dog_04",
+      "target": "cuts_18_cow_01",
+      "map": "cuts_1_dog_04_cuts_18_cow_01.vts",
+      "overlap": 0.32944344703770195,
+      "sha256": "261728212209f28107f99779ba2eedce73548fbb97539393898152f3e74c3ead"
+    },
+    {
+      "source": "cuts_1_dog_06",
+      "target": "cuts_18_fox_02",
+      "map": "cuts_1_dog_06_cuts_18_fox_02.vts",
+      "overlap": 0.6039493293591655,
+      "sha256": "8d50c0f0a7f760e2e938769cd7ddb33cfca3ff8fafb4f4daf3b1dc2ca91fc3aa"
+    },
+    {
+      "source": "cuts_1_fox_03",
+      "target": "cuts_5_dog_01",
+      "map": "cuts_1_fox_03_cuts_5_dog_01.vts",
+      "overlap": 0.7477696674776967,
+      "sha256": "af9ee6efcced1262fdd25a10bef470af329c9655b00dbf524a469a108ea4c474"
+    },
+    {
+      "source": "cuts_1_lion_03",
+      "target": "cuts_19_lion_04",
+      "map": "cuts_1_lion_03_cuts_19_lion_04.vts",
+      "overlap": 0.09860191317144959,
+      "sha256": "0e17bccd8d2f6f8d2a72202794207d23681a402e0be24a233b55971375821915"
+    },
+    {
+      "source": "cuts_1_lion_04",
+      "target": "cuts_11_dog_01",
+      "map": "cuts_1_lion_04_cuts_11_dog_01.vts",
+      "overlap": 0.3013698630136986,
+      "sha256": "3c5abefba4cac1a76f94563cf34d118e93a4cb50eed20cc9960a6a44a30ca4b1"
+    },
+    {
+      "source": "cuts_1_lion_05",
+      "target": "cuts_19_lion_04",
+      "map": "cuts_1_lion_05_cuts_19_lion_04.vts",
+      "overlap": 0.09946595460614152,
+      "sha256": "be6109eb42964dd11b1b7619fe4cc4ed81061d97ecf4deb5ccb22b65f616203b"
+    },
+    {
+      "source": "cuts_1_wolf_01",
+      "target": "cuts_21_fox_01",
+      "map": "cuts_1_wolf_01_cuts_21_fox_01.vts",
+      "overlap": 0.20061412487205732,
+      "sha256": "3fd48a2f98deb9915620132e2144a9b302efa2aab828c8cb9644a7fc14e3647e"
+    },
+    {
+      "source": "cuts_20_cow_03",
+      "target": "cuts_18_wolf_03",
+      "map": "cuts_20_cow_03_cuts_18_wolf_03.vts",
+      "overlap": 0.26728624535315987,
+      "sha256": "073bec2482a4790892a09ae09be48b80c7809ad3f6f51d1eb027ccf4a71291c6"
+    },
+    {
+      "source": "cuts_20_cow_04",
+      "target": "cuts_11_lion_01",
+      "map": "cuts_20_cow_04_cuts_11_lion_01.vts",
+      "overlap": 0.233729216152019,
+      "sha256": "13208052667e1a33da0efce1bf2317516aa46e221cdbb0643200eeb5420e06e3"
+    },
+    {
+      "source": "cuts_20_cow_04",
+      "target": "cuts_17_cow_03",
+      "map": "cuts_20_cow_04_cuts_17_cow_03.vts",
+      "overlap": 0.8128266033254157,
+      "sha256": "810a23d531b89a07b7eea0a84b46f69db19165dbcf62790e4a9d9b9cbf8beeaf"
+    },
+    {
+      "source": "cuts_20_cow_06",
+      "target": "cuts_15_wolf_03",
+      "map": "cuts_20_cow_06_cuts_15_wolf_03.vts",
+      "overlap": 0.36300477637863654,
+      "sha256": "fe6b3105d9c93a1d05a20a812c6c4984bbc3e879d402323b8297cbfea33e45e6"
+    },
+    {
+      "source": "cuts_20_cow_06",
+      "target": "cuts_1_cow_03",
+      "map": "cuts_20_cow_06_cuts_1_cow_03.vts",
+      "overlap": 0.5714285714285714,
+      "sha256": "aa496c3a1f0703a9046e4544dc594623951ccaa2b5a1c740671a5d53b1460b5f"
+    },
+    {
+      "source": "cuts_20_cow_08",
+      "target": "cuts_15_dog_03",
+      "map": "cuts_20_cow_08_cuts_15_dog_03.vts",
+      "overlap": 0.11951754385964912,
+      "sha256": "80072bcf63d13593a533977b43f74cdce3a3caee3c51df8a927b8cc13008c1a4"
+    },
+    {
+      "source": "cuts_20_dog_04",
+      "target": "cuts_7_dog_05",
+      "map": "cuts_20_dog_04_cuts_7_dog_05.vts",
+      "overlap": 0.5239711497666525,
+      "sha256": "cc3df64b1ec4d8dccdbbefff36ef76ac549dcb399a9f79471ece06d6f3291426"
+    },
+    {
+      "source": "cuts_20_dog_06",
+      "target": "cuts_14_dog_01",
+      "map": "cuts_20_dog_06_cuts_14_dog_01.vts",
+      "overlap": 0.5512957046503373,
+      "sha256": "ef21125a06a4d9ddf64a4d4282f0435432deca804029ecd34d8126a741c1816f"
+    },
+    {
+      "source": "cuts_20_dog_06",
+      "target": "cuts_5_cow_02",
+      "map": "cuts_20_dog_06_cuts_5_cow_02.vts",
+      "overlap": 0.24245651402200924,
+      "sha256": "a233c0058314c0c32150e92efe96cde57f3420e6ab8a7e6824dcb0f87931323b"
+    },
+    {
+      "source": "cuts_20_dog_08",
+      "target": "cuts_22_fox_03",
+      "map": "cuts_20_dog_08_cuts_22_fox_03.vts",
+      "overlap": 0.15879534565366188,
+      "sha256": "84c8c99a3b0852ee043ed0d2bc60ee13e0e3306ac63557000bdfa36360cecca2"
+    },
+    {
+      "source": "cuts_20_dog_09",
+      "target": "cuts_19_dog_02",
+      "map": "cuts_20_dog_09_cuts_19_dog_02.vts",
+      "overlap": 0.21241326137239785,
+      "sha256": "ed85cc8e50b39fc8f5e0826c284da2222012f39b6bd0d4e12bc5655566833114"
+    },
+    {
+      "source": "cuts_20_fox_01",
+      "target": "cuts_24_wolf_03",
+      "map": "cuts_20_fox_01_cuts_24_wolf_03.vts",
+      "overlap": 0.6164271047227926,
+      "sha256": "e8419e61ff84bdfb9b554f0124c86eff4942ecc526c439c194689864d69c2581"
+    },
+    {
+      "source": "cuts_20_fox_02",
+      "target": "cuts_4_dog_05",
+      "map": "cuts_20_fox_02_cuts_4_dog_05.vts",
+      "overlap": 0.4506787330316742,
+      "sha256": "bf2c8a4cd80dc87c56d623fa0b7d3c3b83815494006f00ac6a7b65b9577f9e88"
+    },
+    {
+      "source": "cuts_20_fox_03",
+      "target": "cuts_5_dog_09",
+      "map": "cuts_20_fox_03_cuts_5_dog_09.vts",
+      "overlap": 0.11389432485322896,
+      "sha256": "51bc3bb16b5212095cd5ebc93927b6192c240b96ea5939eb5666f251df2035cf"
+    },
+    {
+      "source": "cuts_20_fox_04",
+      "target": "cuts_24_fox_01",
+      "map": "cuts_20_fox_04_cuts_24_fox_01.vts",
+      "overlap": 0.31685393258426964,
+      "sha256": "6f999887421d49eac7583191cc4d711144004c302b4655722abbab21120576a2"
+    },
+    {
+      "source": "cuts_20_wolf_02",
+      "target": "cuts_22_lion_05",
+      "map": "cuts_20_wolf_02_cuts_22_lion_05.vts",
+      "overlap": 0.30754098360655735,
+      "sha256": "88f4e9119142a824540f573428c2e58ba939e5b989b5b95d9d26c2a456ba3446"
+    },
+    {
+      "source": "cuts_20_wolf_03",
+      "target": "cuts_10_wolf_01",
+      "map": "cuts_20_wolf_03_cuts_10_wolf_01.vts",
+      "overlap": 0.2224231464737794,
+      "sha256": "abdbfba8cfc4791e280bec28248b1c0715d55f16a30b37c04efa286d399d1ce9"
+    },
+    {
+      "source": "cuts_21_cow_01",
+      "target": "cuts_7_dog_01",
+      "map": "cuts_21_cow_01_cuts_7_dog_01.vts",
+      "overlap": 0.6933333333333334,
+      "sha256": "3283bafd1089a7592ae7da81063689bbdf0444397bf47bcd7672c86058c659cd"
+    },
+    {
+      "source": "cuts_21_cow_03",
+      "target": "cuts_4_cow_06",
+      "map": "cuts_21_cow_03_cuts_4_cow_06.vts",
+      "overlap": 0.206279982555604,
+      "sha256": "58855f322e2aca3fbd5bbadb2f371b1e8df84903a39976b94bf148a5c4ef095c"
+    },
+    {
+      "source": "cuts_21_cow_04",
+      "target": "cuts_14_lion_02",
+      "map": "cuts_21_cow_04_cuts_14_lion_02.vts",
+      "overlap": 0.1031562740569669,
+      "sha256": "4cbac7626e4a6e883a678ad7d676de668ed0554a3097a96c05e2255e6203fcaa"
+    },
+    {
+      "source": "cuts_21_dog_01",
+      "target": "cuts_16_lion_03",
+      "map": "cuts_21_dog_01_cuts_16_lion_03.vts",
+      "overlap": 0.3344238458742276,
+      "sha256": "8420431f2da25fe3f19f307c834214037de743ea5a815832ef00e08ca5c70ca8"
+    },
+    {
+      "source": "cuts_21_dog_02",
+      "target": "cuts_0_cow_03",
+      "map": "cuts_21_dog_02_cuts_0_cow_03.vts",
+      "overlap": 0.6133037694013304,
+      "sha256": "3a805d7a9df9637e77b139363be89f63d443724e20cc0481128ca4dca33bd471"
+    },
+    {
+      "source": "cuts_21_dog_05",
+      "target": "cuts_24_dog_04",
+      "map": "cuts_21_dog_05_cuts_24_dog_04.vts",
+      "overlap": 0.6215921483097055,
+      "sha256": "98d7773b041bd5fd84d80220a4a5ccebef47a36e97d5996596df2ecf49a351c5"
+    },
+    {
+      "source": "cuts_21_dog_09",
+      "target": "cuts_13_cow_07",
+      "map": "cuts_21_dog_09_cuts_13_cow_07.vts",
+      "overlap": 0.7270017035775128,
+      "sha256": "0a4ca6191d10aff17b44c861ff40f0925e1aafcf8989739645d4eb4b215cca30"
+    },
+    {
+      "source": "cuts_21_fox_01",
+      "target": "cuts_1_wolf_01",
+      "map": "cuts_21_fox_01_cuts_1_wolf_01.vts",
+      "overlap": 0.2370023419203747,
+      "sha256": "00b690ad955304f728ea2abb2b1b45c95275b3851362c4b43fd5d0eaa56476b2"
+    },
+    {
+      "source": "cuts_21_lion_01",
+      "target": "cuts_10_lion_01",
+      "map": "cuts_21_lion_01_cuts_10_lion_01.vts",
+      "overlap": 0.24683195592286503,
+      "sha256": "79135d009a90d6d1f8303915bb907053cebf06abdf08cf5a75cbaa79fb9c6ec1"
+    },
+    {
+      "source": "cuts_21_lion_05",
+      "target": "cuts_13_fox_01",
+      "map": "cuts_21_lion_05_cuts_13_fox_01.vts",
+      "overlap": 0.368532206969377,
+      "sha256": "a78615ef61565800efa4aaf4d3fe96ba37fe961b928b280bf8be707cccc4f2d0"
+    },
+    {
+      "source": "cuts_22_cow_03",
+      "target": "cuts_1_cow_05",
+      "map": "cuts_22_cow_03_cuts_1_cow_05.vts",
+      "overlap": 0.796140350877193,
+      "sha256": "99d502784e4274a2f5f2bf8d251b5a91988ab6e938f283e8e30b5a0ccf14ab1c"
+    },
+    {
+      "source": "cuts_22_cow_07",
+      "target": "cuts_16_lion_03",
+      "map": "cuts_22_cow_07_cuts_16_lion_03.vts",
+      "overlap": 0.31567247128566134,
+      "sha256": "6cdead1777d046ce693da1eeb8fdabcfb5840fc12cb06f369798b292eed598c9"
+    },
+    {
+      "source": "cuts_22_dog_05",
+      "target": "cuts_0_cow_02",
+      "map": "cuts_22_dog_05_cuts_0_cow_02.vts",
+      "overlap": 0.6935724962630793,
+      "sha256": "67da5af40805249f0b6409af6994ae2c53386afa485feb572150d9b07335e7a5"
+    },
+    {
+      "source": "cuts_22_dog_06",
+      "target": "cuts_15_wolf_03",
+      "map": "cuts_22_dog_06_cuts_15_wolf_03.vts",
+      "overlap": 0.41169544740973313,
+      "sha256": "6283317326db2e47a8d200025f7ba35b5c64789dace68c560512cabef833decf"
+    },
+    {
+      "source": "cuts_22_dog_07",
+      "target": "cuts_14_lion_05",
+      "map": "cuts_22_dog_07_cuts_14_lion_05.vts",
+      "overlap": 0.7998981670061099,
+      "sha256": "a83497cfc0920d1518e0d19a0508c3c0d0cd5daff8c66d3a21e17d2c399b768b"
+    },
+    {
+      "source": "cuts_22_dog_07",
+      "target": "cuts_4_dog_02",
+      "map": "cuts_22_dog_07_cuts_4_dog_02.vts",
+      "overlap": 0.20672097759674135,
+      "sha256": "6a49ca778f1e265032993f45518b1ee8c3d597dfd68c318d144cf60746a7b9da"
+    },
+    {
+      "source": "cuts_22_dog_08",
+      "target": "cuts_7_cow_03",
+      "map": "cuts_22_dog_08_cuts_7_cow_03.vts",
+      "overlap": 0.6440798858773181,
+      "sha256": "191af7d61da88be235b04e8d1e9b99a96da2ad5dcee81154c0b47f72644d9cc5"
+    },
+    {
+      "source": "cuts_22_fox_03",
+      "target": "cuts_13_dog_09",
+      "map": "cuts_22_fox_03_cuts_13_dog_09.vts",
+      "overlap": 0.7200819672131148,
+      "sha256": "e5d46bd3a690dbfd8fcd8fc7544b210bdf300e14c7eddea5e78b10f6f5487aee"
+    },
+    {
+      "source": "cuts_22_fox_03",
+      "target": "cuts_20_dog_08",
+      "map": "cuts_22_fox_03_cuts_20_dog_08.vts",
+      "overlap": 0.24959016393442623,
+      "sha256": "040512b995824ea9d9e815de074049749379117e7dcdcd7ddae8945f327ccef6"
+    },
+    {
+      "source": "cuts_22_fox_04",
+      "target": "cuts_23_lion_02",
+      "map": "cuts_22_fox_04_cuts_23_lion_02.vts",
+      "overlap": 0.1108433734939759,
+      "sha256": "4a70c7ef7995d316c30b331fd78bcecaffc5bd52328959115125ace3b7529e4c"
+    },
+    {
+      "source": "cuts_22_fox_04",
+      "target": "cuts_5_cow_03",
+      "map": "cuts_22_fox_04_cuts_5_cow_03.vts",
+      "overlap": 0.6371772805507745,
+      "sha256": "e9cb060f53cec4102ba6621571d144e1b9d846e84c334689187cbfd97d9a8cf3"
+    },
+    {
+      "source": "cuts_22_lion_02",
+      "target": "cuts_12_cow_07",
+      "map": "cuts_22_lion_02_cuts_12_cow_07.vts",
+      "overlap": 0.18137847642079807,
+      "sha256": "39e27e837463dd71452e2c5be86d7fd571ab0e5a6805a5c388aa6fc09bf41c6a"
+    },
+    {
+      "source": "cuts_22_lion_05",
+      "target": "cuts_20_wolf_02",
+      "map": "cuts_22_lion_05_cuts_20_wolf_02.vts",
+      "overlap": 0.585544889892716,
+      "sha256": "88ef5e413c241cf747c8924ca5f21c062b274a4f4954dbe21065c0d13a3bfb9c"
+    },
+    {
+      "source": "cuts_22_wolf_03",
+      "target": "cuts_15_cow_07",
+      "map": "cuts_22_wolf_03_cuts_15_cow_07.vts",
+      "overlap": 0.2963393375944218,
+      "sha256": "abb8f8564e69ce57807cc0523a54e5531d99f3f3105062a1815937952ca5efb5"
+    },
+    {
+      "source": "cuts_23_cow_03",
+      "target": "cuts_12_fox_03",
+      "map": "cuts_23_cow_03_cuts_12_fox_03.vts",
+      "overlap": 0.3637702503681885,
+      "sha256": "6fbebf325e5cba87b35d67d6f4b231874c5ab5400c9c04c8b5cfc378c3eb94c9"
+    },
+    {
+      "source": "cuts_23_cow_05",
+      "target": "cuts_24_wolf_03",
+      "map": "cuts_23_cow_05_cuts_24_wolf_03.vts",
+      "overlap": 0.09801980198019802,
+      "sha256": "dc417738b26f6db6a99cedbf72ed98aafb147d6065eed05a525ed980191d5734"
+    },
+    {
+      "source": "cuts_23_cow_08",
+      "target": "cuts_3_wolf_02",
+      "map": "cuts_23_cow_08_cuts_3_wolf_02.vts",
+      "overlap": 0.5063113604488079,
+      "sha256": "d7b132fe7f1afe31b30b0e0e663ec96ecd70b4da333e6349aa6146e8bd0dbda8"
+    },
+    {
+      "source": "cuts_23_cow_08",
+      "target": "cuts_4_cow_07",
+      "map": "cuts_23_cow_08_cuts_4_cow_07.vts",
+      "overlap": 0.474520804114072,
+      "sha256": "37307b541b187704df6cc1372968227d456409fbe9ebad0efc4ec087bb98fb2e"
+    },
+    {
+      "source": "cuts_23_fox_01",
+      "target": "cuts_18_cow_04",
+      "map": "cuts_23_fox_01_cuts_18_cow_04.vts",
+      "overlap": 0.1258462763839108,
+      "sha256": "5f87be7a7ed3883ce65d31c21a90e410b25d1f32c48b36c80197b13253627acf"
+    },
+    {
+      "source": "cuts_23_fox_03",
+      "target": "cuts_24_cow_04",
+      "map": "cuts_23_fox_03_cuts_24_cow_04.vts",
+      "overlap": 0.7574066122799484,
+      "sha256": "a45a754d6918e4ea7c9a2bc19506fb526d20f4832181ff798defc2e51ab33d9d"
+    },
+    {
+      "source": "cuts_23_lion_02",
+      "target": "cuts_22_fox_04",
+      "map": "cuts_23_lion_02_cuts_22_fox_04.vts",
+      "overlap": 0.10736434108527132,
+      "sha256": "282a04cbdbdb3246249fd5255eb5dd5dc229a70c16b6d087f892bcd1470fc38f"
+    },
+    {
+      "source": "cuts_24_cow_03",
+      "target": "cuts_3_wolf_03",
+      "map": "cuts_24_cow_03_cuts_3_wolf_03.vts",
+      "overlap": 0.26851851851851855,
+      "sha256": "e0a85dd4b8e9b7d15333b870f965f3198153a6b0eadd6b4be6d21aa140147830"
+    },
+    {
+      "source": "cuts_24_cow_04",
+      "target": "cuts_23_fox_03",
+      "map": "cuts_24_cow_04_cuts_23_fox_03.vts",
+      "overlap": 0.7703549060542797,
+      "sha256": "fba37d6a1147a1b2097bd29b8a314b7e43699bcd562a29c9e1887a6a68164e43"
+    },
+    {
+      "source": "cuts_24_cow_05",
+      "target": "cuts_13_fox_03",
+      "map": "cuts_24_cow_05_cuts_13_fox_03.vts",
+      "overlap": 0.21461397058823528,
+      "sha256": "75b766420267b3b35b6ad14bb9daf481127f05ab67186473177965bcb6699aa1"
+    },
+    {
+      "source": "cuts_24_cow_08",
+      "target": "cuts_14_dog_08",
+      "map": "cuts_24_cow_08_cuts_14_dog_08.vts",
+      "overlap": 0.37650492520977746,
+      "sha256": "06d8c39045910e35bbe81951948500fc58a11f27958b130219df412e68b64b2e"
+    },
+    {
+      "source": "cuts_24_dog_01",
+      "target": "cuts_12_cow_08",
+      "map": "cuts_24_dog_01_cuts_12_cow_08.vts",
+      "overlap": 0.387434554973822,
+      "sha256": "9c556f75717ea6203a975943735dde20ea79ec9a9a99e7a67236f09ce35c3387"
+    },
+    {
+      "source": "cuts_24_dog_01",
+      "target": "cuts_15_wolf_01",
+      "map": "cuts_24_dog_01_cuts_15_wolf_01.vts",
+      "overlap": 0.616995569875151,
+      "sha256": "5d7483d8dc9cde168b78e6d63bb85c2364945e0398977c4aa7ad04cce08ad368"
+    },
+    {
+      "source": "cuts_24_dog_04",
+      "target": "cuts_21_dog_05",
+      "map": "cuts_24_dog_04_cuts_21_dog_05.vts",
+      "overlap": 0.8278145695364238,
+      "sha256": "09b471932edaba7d5072d60fd1a8404cd5cf0c1a3fcd8d2d6208ebc400d380d8"
+    },
+    {
+      "source": "cuts_24_dog_06",
+      "target": "cuts_18_dog_05",
+      "map": "cuts_24_dog_06_cuts_18_dog_05.vts",
+      "overlap": 0.8067896060352053,
+      "sha256": "fb7ae34250fc04a9d59115fb0bcaeed82749d0ad7b3fc5a679fdbd1477c940d2"
+    },
+    {
+      "source": "cuts_24_fox_01",
+      "target": "cuts_15_fox_03",
+      "map": "cuts_24_fox_01_cuts_15_fox_03.vts",
+      "overlap": 0.3611353711790393,
+      "sha256": "0306b8dcb41ac7bd800f604807300c2e6bbbd2ba8a5105588396fc1902e7da94"
+    },
+    {
+      "source": "cuts_24_fox_01",
+      "target": "cuts_20_fox_04",
+      "map": "cuts_24_fox_01_cuts_20_fox_04.vts",
+      "overlap": 0.29694323144104806,
+      "sha256": "af818feb1f576b2bf7b7bc4568b51895a91fca1d557f694a7743fe0693ed8560"
+    },
+    {
+      "source": "cuts_24_fox_03",
+      "target": "cuts_6_dog_02",
+      "map": "cuts_24_fox_03_cuts_6_dog_02.vts",
+      "overlap": 0.2463768115942029,
+      "sha256": "9272fa87a0b8d462babf37dfd56509bd65dfc176a1782450de66b44b9ef6fc83"
+    },
+    {
+      "source": "cuts_24_lion_02",
+      "target": "cuts_25_cow_04",
+      "map": "cuts_24_lion_02_cuts_25_cow_04.vts",
+      "overlap": 0.6162587412587412,
+      "sha256": "fe2000fac940385861e83655a423ccf04d4770048253903aee9170662923da6d"
+    },
+    {
+      "source": "cuts_24_wolf_02",
+      "target": "cuts_4_lion_01",
+      "map": "cuts_24_wolf_02_cuts_4_lion_01.vts",
+      "overlap": 0.20674157303370785,
+      "sha256": "2798ff0ada8de629c9c9aca65b0f442adb670ebd316373f9b31bc037ffd6ab17"
+    },
+    {
+      "source": "cuts_24_wolf_03",
+      "target": "cuts_20_fox_01",
+      "map": "cuts_24_wolf_03_cuts_20_fox_01.vts",
+      "overlap": 0.627751572327044,
+      "sha256": "b119d16e67538ec46e7b953d7a885a711183c0b1808a3718903cfba10f35ac9a"
+    },
+    {
+      "source": "cuts_24_wolf_03",
+      "target": "cuts_23_cow_05",
+      "map": "cuts_24_wolf_03_cuts_23_cow_05.vts",
+      "overlap": 0.08411949685534591,
+      "sha256": "6fc12024dd1770836adc069b71b694256da1ff8037f07d61a3918ff3b7e6810c"
+    },
+    {
+      "source": "cuts_25_cow_04",
+      "target": "cuts_24_lion_02",
+      "map": "cuts_25_cow_04_cuts_24_lion_02.vts",
+      "overlap": 0.3465282284231019,
+      "sha256": "0d91fc1138ea8b48a43db2cbddb8795748cc0bf27d0a2395a7847d65a41251c4"
+    },
+    {
+      "source": "cuts_25_cow_06",
+      "target": "cuts_11_dog_09",
+      "map": "cuts_25_cow_06_cuts_11_dog_09.vts",
+      "overlap": 0.7415730337078652,
+      "sha256": "99ffa3a6246b115448b97f686d34af3d0d8dd114512b4139d8964d239afbd984"
+    },
+    {
+      "source": "cuts_25_dog_07",
+      "target": "cuts_9_dog_07",
+      "map": "cuts_25_dog_07_cuts_9_dog_07.vts",
+      "overlap": 0.10123351765206295,
+      "sha256": "a09f310823ac9f8e316dba7122bc7a9dec800ae4c2fd995c390840ba74d8f08c"
+    },
+    {
+      "source": "cuts_25_lion_02",
+      "target": "cuts_11_wolf_02",
+      "map": "cuts_25_lion_02_cuts_11_wolf_02.vts",
+      "overlap": 0.3465643762508339,
+      "sha256": "968a55ffded70ae2dfb4661e59b1f7aabf582759448eded8ab4775c8a0629501"
+    },
+    {
+      "source": "cuts_25_lion_02",
+      "target": "cuts_12_fox_04",
+      "map": "cuts_25_lion_02_cuts_12_fox_04.vts",
+      "overlap": 0.37191460973982654,
+      "sha256": "c615e4040fca75289a0c18a78aa7170a5284d6ddbf1d3a78648c97837ba830c8"
+    },
+    {
+      "source": "cuts_25_lion_04",
+      "target": "cuts_2_fox_04",
+      "map": "cuts_25_lion_04_cuts_2_fox_04.vts",
+      "overlap": 0.39982913284920973,
+      "sha256": "2c7a6466fd90a0345335f4ce48adb305f193ea0088000060f6d4d3e97aed44ab"
+    },
+    {
+      "source": "cuts_25_wolf_03",
+      "target": "cuts_14_fox_02",
+      "map": "cuts_25_wolf_03_cuts_14_fox_02.vts",
+      "overlap": 0.5100563153660499,
+      "sha256": "15760a0b7df8d59266de3e250542aae59b4c9dfe07a52ce511daae5edb4b4063"
+    },
+    {
+      "source": "cuts_2_cow_05",
+      "target": "cuts_11_cow_04",
+      "map": "cuts_2_cow_05_cuts_11_cow_04.vts",
+      "overlap": 0.4953545232273839,
+      "sha256": "7b9f5fdb0b4a2c8beab1c6adf2ad036940b7dab5c852b288f3ac5603ec7817ae"
+    },
+    {
+      "source": "cuts_2_dog_01",
+      "target": "cuts_19_fox_02",
+      "map": "cuts_2_dog_01_cuts_19_fox_02.vts",
+      "overlap": 0.40414258188824664,
+      "sha256": "289b393d18523782793398cf3ceb7194297e6c911b0f7378ff6bf4269c31ac42"
+    },
+    {
+      "source": "cuts_2_dog_01",
+      "target": "cuts_4_lion_02",
+      "map": "cuts_2_dog_01_cuts_4_lion_02.vts",
+      "overlap": 0.4667630057803468,
+      "sha256": "f41db3790d1e31c66d240d887bbf33d9a3fe3026a2ee524a3165d6d0bc82f918"
+    },
+    {
+      "source": "cuts_2_dog_03",
+      "target": "cuts_17_dog_09",
+      "map": "cuts_2_dog_03_cuts_17_dog_09.vts",
+      "overlap": 0.47563917028461167,
+      "sha256": "67d16f21b5ec36f54bbfcf5004e4f9b657f24b448795ae5936400207153630ec"
+    },
+    {
+      "source": "cuts_2_fox_02",
+      "target": "cuts_8_wolf_01",
+      "map": "cuts_2_fox_02_cuts_8_wolf_01.vts",
+      "overlap": 0.698051948051948,
+      "sha256": "18fc505baa69f91a9a32604563e2b1d2b798c464d903b6c08dbc752fd5fa9916"
+    },
+    {
+      "source": "cuts_2_fox_04",
+      "target": "cuts_25_lion_04",
+      "map": "cuts_2_fox_04_cuts_25_lion_04.vts",
+      "overlap": 0.3090294543698696,
+      "sha256": "ab36a81953a2454522975a2344494ab0e85a4e970745ac380263bae3e564a383"
+    },
+    {
+      "source": "cuts_2_lion_02",
+      "target": "cuts_19_fox_01",
+      "map": "cuts_2_lion_02_cuts_19_fox_01.vts",
+      "overlap": 0.2686181661644425,
+      "sha256": "1e36b8e35e0c62f84a3036693ecce8c407ca2594e38fa4c62ad28a06ed2f0191"
+    },
+    {
+      "source": "cuts_2_lion_03",
+      "target": "cuts_9_cow_05",
+      "map": "cuts_2_lion_03_cuts_9_cow_05.vts",
+      "overlap": 0.46950265874257113,
+      "sha256": "c75cbec09078389d2e3aa87e83e3109b292a39f603290b24fb844c9f701a6596"
+    },
+    {
+      "source": "cuts_3_cow_02",
+      "target": "cuts_11_lion_05",
+      "map": "cuts_3_cow_02_cuts_11_lion_05.vts",
+      "overlap": 0.4098671726755218,
+      "sha256": "21581a5e2eec3bf81811b93ab3be07623d5d81e3b00f97290870dba0d858c106"
+    },
+    {
+      "source": "cuts_3_cow_02",
+      "target": "cuts_16_dog_02",
+      "map": "cuts_3_cow_02_cuts_16_dog_02.vts",
+      "overlap": 0.2495256166982922,
+      "sha256": "e3f0585b30eb568ba95e0e1804c142a8d65f4b5083727300e3b1bd2634071489"
+    },
+    {
+      "source": "cuts_3_cow_02",
+      "target": "cuts_6_cow_02",
+      "map": "cuts_3_cow_02_cuts_6_cow_02.vts",
+      "overlap": 0.14990512333965844,
+      "sha256": "340a3cb1208d04e0494c574dcc12a0ddea76172c2e2ae4c5fb355c8f9e37723a"
+    },
+    {
+      "source": "cuts_3_cow_03",
+      "target": "cuts_18_lion_04",
+      "map": "cuts_3_cow_03_cuts_18_lion_04.vts",
+      "overlap": 0.636480411046885,
+      "sha256": "5e669315f0a274c73894ea7959c5a84e96f7d398ff6d2de6b2ee7f5c2f2abdaf"
+    },
+    {
+      "source": "cuts_3_dog_02",
+      "target": "cuts_13_dog_06",
+      "map": "cuts_3_dog_02_cuts_13_dog_06.vts",
+      "overlap": 0.7752675386444708,
+      "sha256": "0f68f9c97c31bbf8f45b4df097b3528791f63f3c82cde354b45da37dac6509e3"
+    },
+    {
+      "source": "cuts_3_dog_05",
+      "target": "cuts_13_lion_05",
+      "map": "cuts_3_dog_05_cuts_13_lion_05.vts",
+      "overlap": 0.6595223515003061,
+      "sha256": "895c939fe73cbda6f3ca30a654db713c94061e891b971134ec365e1159a16538"
+    },
+    {
+      "source": "cuts_3_dog_09",
+      "target": "cuts_14_fox_01",
+      "map": "cuts_3_dog_09_cuts_14_fox_01.vts",
+      "overlap": 0.5847398030942335,
+      "sha256": "ac5185977d59c98cc123d2b753e46c0402b06e21121a0080e9ff262671c6695c"
+    },
+    {
+      "source": "cuts_3_fox_02",
+      "target": "cuts_12_dog_02",
+      "map": "cuts_3_fox_02_cuts_12_dog_02.vts",
+      "overlap": 0.2920353982300885,
+      "sha256": "f7fb66fa85b0cf62f1a4e67ff2436e80e5f97c7d886eb3e2869d66aa1f9d794e"
+    },
+    {
+      "source": "cuts_3_wolf_02",
+      "target": "cuts_23_cow_08",
+      "map": "cuts_3_wolf_02_cuts_23_cow_08.vts",
+      "overlap": 0.524170616113744,
+      "sha256": "8e64a7c08dc7a79f58338392f037f046f8efb07a01956cbb8683d25b47f64059"
+    },
+    {
+      "source": "cuts_3_wolf_03",
+      "target": "cuts_0_dog_06",
+      "map": "cuts_3_wolf_03_cuts_0_dog_06.vts",
+      "overlap": 0.28695652173913044,
+      "sha256": "fd2fc1b5d68a3168f79dd5e995ae72c25cc470aed61d382fdc351d3111f6ba82"
+    },
+    {
+      "source": "cuts_3_wolf_03",
+      "target": "cuts_24_cow_03",
+      "map": "cuts_3_wolf_03_cuts_24_cow_03.vts",
+      "overlap": 0.28,
+      "sha256": "9b3d427e1054c505756602047c05a5268a243aa408579a85fb821cfb84469020"
+    },
+    {
+      "source": "cuts_4_cow_01",
+      "target": "cuts_7_lion_04",
+      "map": "cuts_4_cow_01_cuts_7_lion_04.vts",
+      "overlap": 0.109375,
+      "sha256": "8a93701b54409056fd5ae8b23f9da2d428e75b816e505f5165bf38ab5b7c2ced"
+    },
+    {
+      "source": "cuts_4_cow_06",
+      "target": "cuts_21_cow_03",
+      "map": "cuts_4_cow_06_cuts_21_cow_03.vts",
+      "overlap": 0.17372881355932204,
+      "sha256": "ca264f13bb90d2832c76e1f55ba718fd607690d668e4d7aceb8e5dcc9beea1d7"
+    },
+    {
+      "source": "cuts_4_cow_07",
+      "target": "cuts_23_cow_08",
+      "map": "cuts_4_cow_07_cuts_23_cow_08.vts",
+      "overlap": 0.49626168224299066,
+      "sha256": "f1e1ff80b76cbde9112fc39896806e92fc86b912569c39f77e73f6d51cf08926"
+    },
+    {
+      "source": "cuts_4_dog_02",
+      "target": "cuts_22_dog_07",
+      "map": "cuts_4_dog_02_cuts_22_dog_07.vts",
+      "overlap": 0.15451320457232953,
+      "sha256": "a6bcdfc246098a530bf7f220a974270432c39d37363e0a1dae21ce48ade8ec2c"
+    },
+    {
+      "source": "cuts_4_dog_05",
+      "target": "cuts_20_fox_02",
+      "map": "cuts_4_dog_05_cuts_20_fox_02.vts",
+      "overlap": 0.3991902834008097,
+      "sha256": "640974c3fdb280c22f2109fd2dce91e50acb41e6656dfcc18ee960662f06d2e1"
+    },
+    {
+      "source": "cuts_4_dog_05",
+      "target": "cuts_8_cow_05",
+      "map": "cuts_4_dog_05_cuts_8_cow_05.vts",
+      "overlap": 0.22105263157894736,
+      "sha256": "096a9497eadf6a9e5b056680390ff1f7bb0fcbe77931a6a53f9292088a9d61f4"
+    },
+    {
+      "source": "cuts_4_dog_06",
+      "target": "cuts_0_fox_03",
+      "map": "cuts_4_dog_06_cuts_0_fox_03.vts",
+      "overlap": 0.7209021345147,
+      "sha256": "03c6a9a350223fd0e3b177b921f6692d2f10f510435bd6cf613bfe850b107364"
+    },
+    {
+      "source": "cuts_4_dog_09",
+      "target": "cuts_13_wolf_03",
+      "map": "cuts_4_dog_09_cuts_13_wolf_03.vts",
+      "overlap": 0.5805340223944875,
+      "sha256": "7177e4e8765902b82c4edb4d28044ab6375df436df5213472bbcda7e62d86bb3"
+    },
+    {
+      "source": "cuts_4_fox_02",
+      "target": "cuts_6_cow_04",
+      "map": "cuts_4_fox_02_cuts_6_cow_04.vts",
+      "overlap": 0.20575131632239774,
+      "sha256": "abeff4d9887b7eb14172488afe181b6c0575bf9717ef567360bf184ed3f1edf1"
+    },
+    {
+      "source": "cuts_4_lion_01",
+      "target": "cuts_24_wolf_02",
+      "map": "cuts_4_lion_01_cuts_24_wolf_02.vts",
+      "overlap": 0.2894302229562345,
+      "sha256": "99ed5f64c82639645a1f0f222b7881ed0d8210ee9f1141dfd2d757a75472a5fc"
+    },
+    {
+      "source": "cuts_4_lion_02",
+      "target": "cuts_2_dog_01",
+      "map": "cuts_4_lion_02_cuts_2_dog_01.vts",
+      "overlap": 0.44010195412064573,
+      "sha256": "aa37e3829903d992bb6ab4926cd7e77fb456bb501c1ec01c8eab222f5bc0329b"
+    },
+    {
+      "source": "cuts_4_wolf_01",
+      "target": "cuts_7_cow_04",
+      "map": "cuts_4_wolf_01_cuts_7_cow_04.vts",
+      "overlap": 0.6308077197998571,
+      "sha256": "2630228e7539ea406f9c5172a10c248b090165561fd5ef587fe21a461e6100b5"
+    },
+    {
+      "source": "cuts_4_wolf_03",
+      "target": "cuts_7_cow_03",
+      "map": "cuts_4_wolf_03_cuts_7_cow_03.vts",
+      "overlap": 0.43245283018867925,
+      "sha256": "7f47623cf44294cd47475c988fab6a3cc58cfc55fb69e0a115526a56b2d981c7"
+    },
+    {
+      "source": "cuts_5_cow_02",
+      "target": "cuts_17_cow_03",
+      "map": "cuts_5_cow_02_cuts_17_cow_03.vts",
+      "overlap": 0.208692652638841,
+      "sha256": "7c3063d1625804398636aeff2d4023451a8d6f47734830d58124c39a3f77b48f"
+    },
+    {
+      "source": "cuts_5_cow_02",
+      "target": "cuts_20_dog_06",
+      "map": "cuts_5_cow_02_cuts_20_dog_06.vts",
+      "overlap": 0.1993790962400828,
+      "sha256": "a4f0d82ccb40a5334b83acf41e4c99feee8b33eaa1d5f65ec5d651e7ba7eb762"
+    },
+    {
+      "source": "cuts_5_cow_03",
+      "target": "cuts_22_fox_04",
+      "map": "cuts_5_cow_03_cuts_22_fox_04.vts",
+      "overlap": 0.7010906612133606,
+      "sha256": "b74c388eed3dc71ebb58779497e95eae6b0c44ba952300d1d56543df85380e63"
+    },
+    {
+      "source": "cuts_5_cow_06",
+      "target": "cuts_10_wolf_03",
+      "map": "cuts_5_cow_06_cuts_10_wolf_03.vts",
+      "overlap": 0.2316831683168317,
+      "sha256": "0b9bb2b001d002fc042d0e976a877cad6bcac3275875ba55b2b391bae5b1c15f"
+    },
+    {
+      "source": "cuts_5_cow_08",
+      "target": "cuts_8_cow_08",
+      "map": "cuts_5_cow_08_cuts_8_cow_08.vts",
+      "overlap": 0.8387681159420289,
+      "sha256": "0cddf30be6cc2cde13ad6cbd1df239f4f090165461d4c73a798de4bb14f746d4"
+    },
+    {
+      "source": "cuts_5_dog_01",
+      "target": "cuts_10_dog_07",
+      "map": "cuts_5_dog_01_cuts_10_dog_07.vts",
+      "overlap": 0.2662359741584495,
+      "sha256": "ab241444b698eb9432e412f44ada3965aa13c52ce6f7bb814dd265f1048eba84"
+    },
+    {
+      "source": "cuts_5_dog_01",
+      "target": "cuts_1_fox_03",
+      "map": "cuts_5_dog_01_cuts_1_fox_03.vts",
+      "overlap": 0.6790207412444746,
+      "sha256": "94f3bf52bc3e6a9326f3ade6c69542030815ce6b82dfcf4a5e48414be28f9ea7"
+    },
+    {
+      "source": "cuts_5_dog_08",
+      "target": "cuts_9_cow_02",
+      "map": "cuts_5_dog_08_cuts_9_cow_02.vts",
+      "overlap": 0.2151947551099113,
+      "sha256": "3e0c4fdf942c43537f8b83f7efe33cb902daaf6f99b4c2d6f35db71886b5ae82"
+    },
+    {
+      "source": "cuts_5_dog_09",
+      "target": "cuts_20_fox_03",
+      "map": "cuts_5_dog_09_cuts_20_fox_03.vts",
+      "overlap": 0.11227255129694154,
+      "sha256": "d15700d87432345ed4db3400b4f45be30885076b96cd3bed0a432c851f12cd18"
+    },
+    {
+      "source": "cuts_5_fox_01",
+      "target": "cuts_15_lion_01",
+      "map": "cuts_5_fox_01_cuts_15_lion_01.vts",
+      "overlap": 0.7083333333333334,
+      "sha256": "d3d68eb137f21e49eab13ce885ca6a43d86eb77c16c1d38479f64e3b69419455"
+    },
+    {
+      "source": "cuts_5_fox_01",
+      "target": "cuts_16_dog_07",
+      "map": "cuts_5_fox_01_cuts_16_dog_07.vts",
+      "overlap": 0.3362630208333333,
+      "sha256": "9b65e6a517fc5bdb8ed3e1d5d0f3965bd6fac39f7af1e7a06ca34bd90ccf3cc6"
+    },
+    {
+      "source": "cuts_5_fox_01",
+      "target": "cuts_17_fox_02",
+      "map": "cuts_5_fox_01_cuts_17_fox_02.vts",
+      "overlap": 0.7180989583333334,
+      "sha256": "1012a7922e038df427cd934bb9e87f80be0da4abad1d6c2b6d928719e59a3916"
+    },
+    {
+      "source": "cuts_5_wolf_01",
+      "target": "cuts_14_dog_03",
+      "map": "cuts_5_wolf_01_cuts_14_dog_03.vts",
+      "overlap": 0.4733801073049938,
+      "sha256": "6112b6f81b2496ee30c5a7ff04c015504b0e97d0f55d9dff41f22719f813d94f"
+    },
+    {
+      "source": "cuts_5_wolf_01",
+      "target": "cuts_7_fox_01",
+      "map": "cuts_5_wolf_01_cuts_7_fox_01.vts",
+      "overlap": 0.503920759389187,
+      "sha256": "02ecc2663a3819b814be90b30c44023c2f13ceebe2807fb0e12d3626aa55a890"
+    },
+    {
+      "source": "cuts_5_wolf_02",
+      "target": "cuts_11_dog_04",
+      "map": "cuts_5_wolf_02_cuts_11_dog_04.vts",
+      "overlap": 0.5905539772727273,
+      "sha256": "56f8a1f65c1f85eb92fd8082f7d0c77ed9175e95adaff0500e8997efcde29b9b"
+    },
+    {
+      "source": "cuts_6_cow_01",
+      "target": "cuts_16_wolf_03",
+      "map": "cuts_6_cow_01_cuts_16_wolf_03.vts",
+      "overlap": 0.34860489149156043,
+      "sha256": "7eade44771a73a1dc5ecfb15e024b39653dec01cd23342646d6fba518bbd39e7"
+    },
+    {
+      "source": "cuts_6_cow_01",
+      "target": "cuts_8_wolf_03",
+      "map": "cuts_6_cow_01_cuts_8_wolf_03.vts",
+      "overlap": 0.23734068205304856,
+      "sha256": "6cda403458ac367eb702fa6676eb8358ab5ae598845772f5e0a945b706a3c08f"
+    },
+    {
+      "source": "cuts_6_cow_02",
+      "target": "cuts_3_cow_02",
+      "map": "cuts_6_cow_02_cuts_3_cow_02.vts",
+      "overlap": 0.10009943652635069,
+      "sha256": "1fa63f9ed96b52756bc49d8dd25f314e5f0548dd052522255051becfd4bfaf8a"
+    },
+    {
+      "source": "cuts_6_cow_03",
+      "target": "cuts_12_wolf_03",
+      "map": "cuts_6_cow_03_cuts_12_wolf_03.vts",
+      "overlap": 0.24489795918367346,
+      "sha256": "2e5870c0d2d04d5b986ee49a83405b4543b98774b2c0030cbac22ac0dae6ef0d"
+    },
+    {
+      "source": "cuts_6_cow_03",
+      "target": "cuts_7_dog_04",
+      "map": "cuts_6_cow_03_cuts_7_dog_04.vts",
+      "overlap": 0.815668202764977,
+      "sha256": "9f794f8affec48317b55777499ebd12aa7117f01753ead11ad692d4ff6cea0f5"
+    },
+    {
+      "source": "cuts_6_cow_04",
+      "target": "cuts_4_fox_02",
+      "map": "cuts_6_cow_04_cuts_4_fox_02.vts",
+      "overlap": 0.21270247229326514,
+      "sha256": "f9d53252ea68fa83bca30921a45c882ecebcd460b841d16b0a4be016a471d842"
+    },
+    {
+      "source": "cuts_6_cow_07",
+      "target": "cuts_10_fox_03",
+      "map": "cuts_6_cow_07_cuts_10_fox_03.vts",
+      "overlap": 0.8030874785591767,
+      "sha256": "bdafb0ead56ac225a0ca50af7c7b807fd06f35ff3f2c0bfa57d6a96299a11a2d"
+    },
+    {
+      "source": "cuts_6_dog_02",
+      "target": "cuts_24_fox_03",
+      "map": "cuts_6_dog_02_cuts_24_fox_03.vts",
+      "overlap": 0.27010849233071454,
+      "sha256": "c4371643e72b30d2f574ac6aed51ac4cf0144f6fb5d6fc8c55a43c1f66d1118e"
+    },
+    {
+      "source": "cuts_6_dog_08",
+      "target": "cuts_9_lion_04",
+      "map": "cuts_6_dog_08_cuts_9_lion_04.vts",
+      "overlap": 0.6697643544639894,
+      "sha256": "e9eb0de3c9af679b6e0b55cf0a197792ec438d51fc3269be42acd5982932da26"
+    },
+    {
+      "source": "cuts_6_fox_03",
+      "target": "cuts_14_cow_06",
+      "map": "cuts_6_fox_03_cuts_14_cow_06.vts",
+      "overlap": 0.5389016018306636,
+      "sha256": "0b486dc27755ac84989e150b38ef54c726c72dd1ad2c83207a5eba77ef21f1bc"
+    },
+    {
+      "source": "cuts_6_lion_05",
+      "target": "cuts_0_cow_07",
+      "map": "cuts_6_lion_05_cuts_0_cow_07.vts",
+      "overlap": 0.4057308970099668,
+      "sha256": "1aef2f04796c59850be1febf578ccfd706ae8eb082a231c320f0ee26955ed9a6"
+    },
+    {
+      "source": "cuts_6_wolf_02",
+      "target": "cuts_1_dog_01",
+      "map": "cuts_6_wolf_02_cuts_1_dog_01.vts",
+      "overlap": 0.19829683698296838,
+      "sha256": "7fb5fbe11f0f195c5a9451e62b5fedca9080730ee594e22159e4046bc507d833"
+    },
+    {
+      "source": "cuts_6_wolf_02",
+      "target": "cuts_9_cow_03",
+      "map": "cuts_6_wolf_02_cuts_9_cow_03.vts",
+      "overlap": 0.20072992700729927,
+      "sha256": "f35c1e1f714f75f84bfea5c9d694bf8fff31faf00698b9b2427d9992ce0626c5"
+    },
+    {
+      "source": "cuts_7_cow_02",
+      "target": "cuts_15_wolf_02",
+      "map": "cuts_7_cow_02_cuts_15_wolf_02.vts",
+      "overlap": 0.19492107069320522,
+      "sha256": "5af65da9ff82dd242651dff01b5f38ecdbc51582d182a6eb490a4ca7dac846d9"
+    },
+    {
+      "source": "cuts_7_cow_03",
+      "target": "cuts_22_dog_08",
+      "map": "cuts_7_cow_03_cuts_22_dog_08.vts",
+      "overlap": 0.6625421822272216,
+      "sha256": "338467c3e90e24a1018f0e1d7765b1b7d74ad4ca085983c5cbb94aef41aea60a"
+    },
+    {
+      "source": "cuts_7_cow_03",
+      "target": "cuts_4_wolf_03",
+      "map": "cuts_7_cow_03_cuts_4_wolf_03.vts",
+      "overlap": 0.28946381702287216,
+      "sha256": "1af581fcf196c20a531a7b756a348b11ce7f83f67e9b6ee112f52ad439820970"
+    },
+    {
+      "source": "cuts_7_cow_04",
+      "target": "cuts_4_wolf_01",
+      "map": "cuts_7_cow_04_cuts_4_wolf_01.vts",
+      "overlap": 0.740942734709778,
+      "sha256": "20ac8a793a98fb98371bfc064b3a28cc06a61fccf27cbafab8435445420c5ce9"
+    },
+    {
+      "source": "cuts_7_dog_01",
+      "target": "cuts_21_cow_01",
+      "map": "cuts_7_dog_01_cuts_21_cow_01.vts",
+      "overlap": 0.7985958753839403,
+      "sha256": "0a71316dfcdf436bf1b3c6fda58ff7502c302de3aeced7ec6358c774aae31d01"
+    },
+    {
+      "source": "cuts_7_dog_04",
+      "target": "cuts_6_cow_03",
+      "map": "cuts_7_dog_04_cuts_6_cow_03.vts",
+      "overlap": 0.7394674755645433,
+      "sha256": "f343307f6eb7112e5e298dd2cf078bf3e452493cdfc339a437c3b50cae9ee7d2"
+    },
+    {
+      "source": "cuts_7_dog_05",
+      "target": "cuts_12_cow_04",
+      "map": "cuts_7_dog_05_cuts_12_cow_04.vts",
+      "overlap": 0.15787923416789396,
+      "sha256": "8e7651cfee4164fa70c51cb3405d5eac1a598fd7739679a0578c7503b3658baa"
+    },
+    {
+      "source": "cuts_7_dog_05",
+      "target": "cuts_20_dog_04",
+      "map": "cuts_7_dog_05_cuts_20_dog_04.vts",
+      "overlap": 0.30751104565537557,
+      "sha256": "4aac0fc251728cc04654f4e2bfef3d776c10b7b8664d7c7e285bbb330620df12"
+    },
+    {
+      "source": "cuts_7_dog_06",
+      "target": "cuts_12_fox_02",
+      "map": "cuts_7_dog_06_cuts_12_fox_02.vts",
+      "overlap": 0.10657596371882086,
+      "sha256": "a8d7bd86c696b6600c4742b5ac104d1846d137022b87eb80b254af0814b48dda"
+    },
+    {
+      "source": "cuts_7_dog_06",
+      "target": "cuts_19_dog_03",
+      "map": "cuts_7_dog_06_cuts_19_dog_03.vts",
+      "overlap": 0.12055933484504913,
+      "sha256": "e4a63094b5a8267711adcd36f38c43b92a070696ac3b2a8af0780a94ac25ac7c"
+    },
+    {
+      "source": "cuts_7_dog_07",
+      "target": "cuts_12_lion_04",
+      "map": "cuts_7_dog_07_cuts_12_lion_04.vts",
+      "overlap": 0.26256281407035176,
+      "sha256": "9f46bbc5dbae676bf99fe72e3e3af126949c65a8a116857aebfa527dbd9a87ff"
+    },
+    {
+      "source": "cuts_7_fox_01",
+      "target": "cuts_5_wolf_01",
+      "map": "cuts_7_fox_01_cuts_5_wolf_01.vts",
+      "overlap": 0.4880174291938998,
+      "sha256": "eff20209822a815820421103fcfdaf9766a5e321ba9586a6bdef3257190ea5d5"
+    },
+    {
+      "source": "cuts_7_lion_04",
+      "target": "cuts_4_cow_01",
+      "map": "cuts_7_lion_04_cuts_4_cow_01.vts",
+      "overlap": 0.10505319148936171,
+      "sha256": "cb145aab6e52f2e6687ce136a86af3fa63441f2abee6dab7abe7c6ba7f11991f"
+    },
+    {
+      "source": "cuts_8_cow_03",
+      "target": "cuts_13_cow_02",
+      "map": "cuts_8_cow_03_cuts_13_cow_02.vts",
+      "overlap": 0.1915936952714536,
+      "sha256": "2cb12a2ac1cfc65036c5d549ad228ef4e652eaa9d4e41c398b1f82d03f5f3d23"
+    },
+    {
+      "source": "cuts_8_cow_05",
+      "target": "cuts_11_dog_01",
+      "map": "cuts_8_cow_05_cuts_11_dog_01.vts",
+      "overlap": 0.1459802538787024,
+      "sha256": "62502211a771bdee09bc98df31463f2daa65adc39535983cb09f996b5bae71c6"
+    },
+    {
+      "source": "cuts_8_cow_05",
+      "target": "cuts_4_dog_05",
+      "map": "cuts_8_cow_05_cuts_4_dog_05.vts",
+      "overlap": 0.16960507757404794,
+      "sha256": "6bb2963e1236fc8eb447adc1f4824efefd2f988631748e9230873aaf6943e823"
+    },
+    {
+      "source": "cuts_8_cow_08",
+      "target": "cuts_5_cow_08",
+      "map": "cuts_8_cow_08_cuts_5_cow_08.vts",
+      "overlap": 0.7349397590361446,
+      "sha256": "87c2224a4e1c1f7dc5ccd258431868654a8a5fef6a18f8583d287586c3838ca2"
+    },
+    {
+      "source": "cuts_8_dog_07",
+      "target": "cuts_12_lion_01",
+      "map": "cuts_8_dog_07_cuts_12_lion_01.vts",
+      "overlap": 0.1995421594811141,
+      "sha256": "332f715330c83028df7b11da432649cd22f3329c5fc73626a107eef24fabe4f6"
+    },
+    {
+      "source": "cuts_8_fox_02",
+      "target": "cuts_11_lion_04",
+      "map": "cuts_8_fox_02_cuts_11_lion_04.vts",
+      "overlap": 0.10294117647058823,
+      "sha256": "a9b02221e35d3f1547b0e6923e9b503f6657366e810d69160a0f94709717408d"
+    },
+    {
+      "source": "cuts_8_lion_02",
+      "target": "cuts_18_cow_05",
+      "map": "cuts_8_lion_02_cuts_18_cow_05.vts",
+      "overlap": 0.19900990099009902,
+      "sha256": "2eeb58f089ad6bb144fb5a8510cc2031a959b9e8a52e0658fc4c749441a95efc"
+    },
+    {
+      "source": "cuts_8_wolf_01",
+      "target": "cuts_2_fox_02",
+      "map": "cuts_8_wolf_01_cuts_2_fox_02.vts",
+      "overlap": 0.46405228758169936,
+      "sha256": "c085317af32f531111ba21ef1d35691ce3429f40ef892b400dceb16c9f06ee67"
+    },
+    {
+      "source": "cuts_8_wolf_02",
+      "target": "cuts_16_dog_01",
+      "map": "cuts_8_wolf_02_cuts_16_dog_01.vts",
+      "overlap": 0.13506625891946994,
+      "sha256": "3c9386ce6bf4d2b3f6833649c64aa08be5ef8d612740a665e70ec6de0319ad92"
+    },
+    {
+      "source": "cuts_8_wolf_03",
+      "target": "cuts_6_cow_01",
+      "map": "cuts_8_wolf_03_cuts_6_cow_01.vts",
+      "overlap": 0.49491525423728816,
+      "sha256": "66ad832834234c0da6a46da6b2dc551d01bd94b286830cf26c586a8e43fbbf36"
+    },
+    {
+      "source": "cuts_9_cow_02",
+      "target": "cuts_5_dog_08",
+      "map": "cuts_9_cow_02_cuts_5_dog_08.vts",
+      "overlap": 0.2523452157598499,
+      "sha256": "969af7548b2b9e3989bebd6a699deb4c87218a8b8731d0bab8487296ebfd8c3d"
+    },
+    {
+      "source": "cuts_9_cow_03",
+      "target": "cuts_6_wolf_02",
+      "map": "cuts_9_cow_03_cuts_6_wolf_02.vts",
+      "overlap": 0.18305084745762712,
+      "sha256": "9ba4ab99f82116a74dc2ab00581daffa2d5480fe6ac09f2c2851ba1825c8c667"
+    },
+    {
+      "source": "cuts_9_cow_05",
+      "target": "cuts_2_lion_03",
+      "map": "cuts_9_cow_05_cuts_2_lion_03.vts",
+      "overlap": 0.6884164222873901,
+      "sha256": "72dee741fc91300e32844cbbd4ce9185a3d8508e0e1e5cf26b594503fce6a32b"
+    },
+    {
+      "source": "cuts_9_cow_07",
+      "target": "cuts_0_fox_01",
+      "map": "cuts_9_cow_07_cuts_0_fox_01.vts",
+      "overlap": 0.13826025459688826,
+      "sha256": "46c2b28d0b07e70db89f49ff3d5b55de8d7eeaa26a11a04c64931567a2856a65"
+    },
+    {
+      "source": "cuts_9_dog_01",
+      "target": "cuts_19_cow_04",
+      "map": "cuts_9_dog_01_cuts_19_cow_04.vts",
+      "overlap": 0.7733080927591103,
+      "sha256": "d369bb86cd7741bffa8b20cb4a2b847a95f078ef2dc0970960863b6ff49e1ed1"
+    },
+    {
+      "source": "cuts_9_dog_06",
+      "target": "cuts_14_fox_02",
+      "map": "cuts_9_dog_06_cuts_14_fox_02.vts",
+      "overlap": 0.34830339321357284,
+      "sha256": "c0a2140af6a752412448c831029344f60c377f36dc661f0886ec696a9ea8152f"
+    },
+    {
+      "source": "cuts_9_dog_07",
+      "target": "cuts_25_dog_07",
+      "map": "cuts_9_dog_07_cuts_25_dog_07.vts",
+      "overlap": 0.09097744360902256,
+      "sha256": "1f53571135a0c51349d32b7d3461f8f90cd7b79261c22dcf04cfa3f4e3c39052"
+    },
+    {
+      "source": "cuts_9_dog_08",
+      "target": "cuts_12_dog_02",
+      "map": "cuts_9_dog_08_cuts_12_dog_02.vts",
+      "overlap": 0.13378684807256236,
+      "sha256": "13f20f918d38f71927a4b7a125bfb2cc11d7c0a029546c7ef6b46dba27134c4d"
+    },
+    {
+      "source": "cuts_9_lion_01",
+      "target": "cuts_0_dog_01",
+      "map": "cuts_9_lion_01_cuts_0_dog_01.vts",
+      "overlap": 0.15959144589849983,
+      "sha256": "88f46fa671dd1921cc87b39effc34966b6c28b2f2e175d2702c37d11f0b9e2e8"
+    },
+    {
+      "source": "cuts_9_lion_04",
+      "target": "cuts_6_dog_08",
+      "map": "cuts_9_lion_04_cuts_6_dog_08.vts",
+      "overlap": 0.6876928351045595,
+      "sha256": "e43315cc871ce41375d64775d1cfb42a88fdc8ece411c6d8b6ada8d913d9fe2e"
+    },
+    {
+      "source": "cuts_9_lion_05",
+      "target": "cuts_13_dog_07",
+      "map": "cuts_9_lion_05_cuts_13_dog_07.vts",
+      "overlap": 0.44219540677306346,
+      "sha256": "36b87d3c9d04fbb1501bf7319347b79f9bd23e8c7b5b13a9bdb37df93af40ffc"
+    },
+    {
+      "source": "cuts_9_wolf_01",
+      "target": "cuts_11_cow_05",
+      "map": "cuts_9_wolf_01_cuts_11_cow_05.vts",
+      "overlap": 0.13188220230473752,
+      "sha256": "aefa8cbf0c835218cc3ba3f05549794e77b3e04a4579bc1a4799d8377eb4ac8b"
+    },
+    {
+      "source": "cuts_9_wolf_01",
+      "target": "cuts_1_dog_02",
+      "map": "cuts_9_wolf_01_cuts_1_dog_02.vts",
+      "overlap": 0.7422108408023901,
+      "sha256": "627708afc10f4999d6740abea557783199ff7c76c768e2000dde216eee079aa4"
+    },
+    {
+      "source": "cuts_9_wolf_02",
+      "target": "cuts_19_cow_01",
+      "map": "cuts_9_wolf_02_cuts_19_cow_01.vts",
+      "overlap": 0.19265676567656767,
+      "sha256": "796664bb1faefdd8592f1790c4413d24f3da630930966fe164843758ab48478f"
+    }
+  ],
+  "size_terciles": [
+    2363.6666666666665,
+    2742.6666666666665
+  ],
+  "budget": 10,
+  "selected": [
+    "cuts_0_cow_02",
+    "cuts_10_wolf_01",
+    "cuts_11_lion_04",
+    "cuts_12_cow_04",
+    "cuts_13_cow_07",
+    "cuts_18_fox_04",
+    "cuts_21_dog_09",
+    "cuts_22_dog_05",
+    "cuts_7_dog_05",
+    "cuts_8_fox_02"
+  ],
+  "selected_maps": [
+    "cuts_0_cow_02_cuts_22_dog_05.vts",
+    "cuts_10_wolf_01_cuts_18_fox_04.vts",
+    "cuts_11_lion_04_cuts_8_fox_02.vts",
+    "cuts_12_cow_04_cuts_7_dog_05.vts",
+    "cuts_13_cow_07_cuts_21_dog_09.vts",
+    "cuts_18_fox_04_cuts_10_wolf_01.vts",
+    "cuts_21_dog_09_cuts_13_cow_07.vts",
+    "cuts_22_dog_05_cuts_0_cow_02.vts",
+    "cuts_7_dog_05_cuts_12_cow_04.vts",
+    "cuts_8_fox_02_cuts_11_lion_04.vts"
+  ]
+}

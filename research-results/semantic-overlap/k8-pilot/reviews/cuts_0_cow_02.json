@@ -1,0 +1,81 @@
+{
+  "regions": [
+    {
+      "partfield_id": 369,
+      "status": "named",
+      "label": "torso",
+      "views": [
+        15,
+        22
+      ]
+    },
+    {
+      "partfield_id": 1562,
+      "status": "named",
+      "label": "tail",
+      "views": [
+        15,
+        14
+      ]
+    },
+    {
+      "partfield_id": 2567,
+      "status": "named",
+      "label": "head",
+      "views": [
+        15
+      ]
+    },
+    {
+      "partfield_id": 3555,
+      "status": "named",
+      "label": "hindquarters",
+      "views": [
+        15,
+        14
+      ]
+    },
+    {
+      "partfield_id": 3586,
+      "status": "named",
+      "label": "ear",
+      "views": [
+        15,
+        22,
+        14
+      ]
+    },
+    {
+      "partfield_id": 4002,
+      "status": "named",
+      "label": "hind leg",
+      "views": [
+        15,
+        14
+      ]
+    },
+    {
+      "partfield_id": 4335,
+      "status": "named",
+      "label": "foreleg",
+      "views": [
+        15,
+        14
+      ]
+    },
+    {
+      "partfield_id": 5074,
+      "status": "named",
+      "label": "hind leg",
+      "views": [
+        15,
+        14
+      ]
+    }
+  ],
+  "metadata_sha256": "eefcb0e7b530173d2d871d2644fb970f97078671bddf71054213bbe97a40e41d",
+  "packet_sha256": "2ce0976f5d9ffc6c0c53d87dac6de5206f22f135c93bac4935dd61fd2255e7ef",
+  "annotator": "Codex visual inspection of the three selected views per region, labels reviewed and accepted by the user in chat",
+  "segmentation_version": "Supplied Marvin PartField partialsmal_demo k=8 face clustering; upstream commit unrecorded; exact array identified by labels_sha256",
+  "prompt_version": "partialsmal-v1/f9bc0d86fa976d7c87d2478dc3f3703f68af6935c73bef37d5a37f8ffbb4ad8d"
+}
