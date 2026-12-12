@@ -1,0 +1,115 @@
+{
+  "images": [
+    {
+      "file": "global.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    },
+    {
+      "file": "region_294.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    },
+    {
+      "file": "region_1155.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    },
+    {
+      "file": "region_2274.png",
+      "original_wh": [
+        1024,
+        552
+      ],
+      "processed_wh": [
+        1024,
+        544
+      ]
+    },
+    {
+      "file": "region_2831.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    },
+    {
+      "file": "region_2974.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    },
+    {
+      "file": "region_3424.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    },
+    {
+      "file": "region_3869.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    },
+    {
+      "file": "region_4530.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    }
+  ],
+  "input_tokens": 7436,
+  "output_tokens": 369,
+  "peak_allocated_bytes": 19855399936,
+  "peak_reserved_bytes": 20474494976,
+  "invalid_json": false,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "duplicate_ids": [],
+  "malformed_ids": 0,
+  "seconds": 17.888764784671366,
+  "session": "session-oloq6bck",
+  "attempt": "attempt-1v8zmaar"
+}

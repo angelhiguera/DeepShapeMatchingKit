@@ -1,0 +1,52 @@
+{
+  "regions": [
+    {
+      "partfield_id": 737,
+      "status": "named",
+      "label": "hind leg",
+      "views": [18, 24, 10]
+    },
+    {
+      "partfield_id": 791,
+      "status": "named",
+      "label": "neck",
+      "views": [18, 24, 10]
+    },
+    {
+      "partfield_id": 826,
+      "status": "named",
+      "label": "hoof",
+      "views": [18, 24]
+    },
+    {
+      "partfield_id": 1018,
+      "status": "named",
+      "label": "tail",
+      "views": [24, 10]
+    },
+    {
+      "partfield_id": 1096,
+      "status": "named",
+      "label": "foreleg",
+      "views": [18, 24, 10]
+    },
+    {
+      "partfield_id": 2450,
+      "status": "named",
+      "label": "thigh",
+      "views": [18, 10]
+    },
+    {
+      "partfield_id": 2914,
+      "status": "named",
+      "label": "head",
+      "views": [18, 24, 10]
+    },
+    {
+      "partfield_id": 3113,
+      "status": "named",
+      "label": "chest",
+      "views": [18, 24, 10]
+    }
+  ]
+}

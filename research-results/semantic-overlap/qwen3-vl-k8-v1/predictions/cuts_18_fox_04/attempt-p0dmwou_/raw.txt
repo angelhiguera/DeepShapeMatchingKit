@@ -1,0 +1,52 @@
+{
+  "regions": [
+    {
+      "partfield_id": 193,
+      "status": "named",
+      "label": "back",
+      "views": [12, 18, 7]
+    },
+    {
+      "partfield_id": 324,
+      "status": "named",
+      "label": "hind leg",
+      "views": [12, 18, 7]
+    },
+    {
+      "partfield_id": 417,
+      "status": "named",
+      "label": "chest",
+      "views": [12, 18, 7]
+    },
+    {
+      "partfield_id": 750,
+      "status": "named",
+      "label": "front leg",
+      "views": [12, 18, 7]
+    },
+    {
+      "partfield_id": 756,
+      "status": "named",
+      "label": "hind leg",
+      "views": [12, 18, 7]
+    },
+    {
+      "partfield_id": 1063,
+      "status": "named",
+      "label": "ear",
+      "views": [12, 18, 7]
+    },
+    {
+      "partfield_id": 1847,
+      "status": "named",
+      "label": "abdomen",
+      "views": [12, 18, 7]
+    },
+    {
+      "partfield_id": 3302,
+      "status": "named",
+      "label": "chest",
+      "views": [12, 18, 7]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "regions": [
+    {
+      "partfield_id": 41,
+      "status": "named",
+      "label": "hind leg",
+      "views": [
+        11,
+        14,
+        6
+      ]
+    },
+    {
+      "partfield_id": 343,
+      "status": "named",
+      "label": "shoulder",
+      "views": [
+        11,
+        14,
+        6
+      ]
+    },
+    {
+      "partfield_id": 538,
+      "status": "ambiguous",
+      "label": null,
+      "views": [
+        11,
+        14,
+        6
+      ]
+    },
+    {
+      "partfield_id": 1494,
+      "status": "named",
+      "label": "back",
+      "views": [
+        11,
+        14,
+        6
+      ]
+    },
+    {
+      "partfield_id": 1937,
+      "status": "named",
+      "label": "foot",
+      "views": [
+        11,
+        14,
+        6
+      ]
+    },
+    {
+      "partfield_id": 2388,
+      "status": "named",
+      "label": "tail",
+      "views": [
+        11,
+        14,
+        6
+      ]
+    },
+    {
+      "partfield_id": 3747,
+      "status": "ambiguous",
+      "label": null,
+      "views": [
+        11,
+        14,
+        6
+      ]
+    },
+    {
+      "partfield_id": 4019,
+      "status": "ambiguous",
+      "label": null,
+      "views": [
+        11,
+        14,
+        6
+      ]
+    }
+  ],
+  "metadata_sha256": "2ea3e2dd452d2e702efa37d3fe2d0408bded17754cda75a8dd282399217f70b6",
+  "packet_sha256": "adb2ba0bc92b70d33558eb26fbd1374d9ef936d96ada2f42abd3e5cce6b4702e",
+  "prompt_version": "partialsmal-v1/75ec3520b679dec3ee3a77e5149a9739f0ca2183d12d14dca67e6e67a03dc206",
+  "annotator": "Qwen/Qwen3-VL-8B-Instruct@0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+  "segmentation_version": "PartField K=8, face labels SHA-256 b9755f24148ec744a12722fe934a4e96321d97e2c2c617c912c2bb8016df6ba2"
+}

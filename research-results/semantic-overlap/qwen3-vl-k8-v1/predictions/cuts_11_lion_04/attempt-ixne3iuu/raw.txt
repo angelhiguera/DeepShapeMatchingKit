@@ -1,0 +1,52 @@
+{
+  "regions": [
+    {
+      "partfield_id": 109,
+      "status": "named",
+      "label": "forehead",
+      "views": [14, 12]
+    },
+    {
+      "partfield_id": 2070,
+      "status": "named",
+      "label": "chest",
+      "views": [14, 12]
+    },
+    {
+      "partfield_id": 2090,
+      "status": "named",
+      "label": "back",
+      "views": [14, 12, 0]
+    },
+    {
+      "partfield_id": 2725,
+      "status": "named",
+      "label": "neck",
+      "views": [14, 0]
+    },
+    {
+      "partfield_id": 2900,
+      "status": "named",
+      "label": "foreleg",
+      "views": [14, 12, 0]
+    },
+    {
+      "partfield_id": 3778,
+      "status": "named",
+      "label": "mouth",
+      "views": [14, 12, 0]
+    },
+    {
+      "partfield_id": 4080,
+      "status": "named",
+      "label": "snout",
+      "views": [14, 12]
+    },
+    {
+      "partfield_id": 4874,
+      "status": "named",
+      "label": "hindleg",
+      "views": [14, 12, 0]
+    }
+  ]
+}

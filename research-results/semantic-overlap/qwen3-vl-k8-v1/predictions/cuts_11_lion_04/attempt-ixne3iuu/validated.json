@@ -1,0 +1,85 @@
+{
+  "regions": [
+    {
+      "partfield_id": 109,
+      "status": "named",
+      "label": "forehead",
+      "views": [
+        14,
+        12
+      ]
+    },
+    {
+      "partfield_id": 2070,
+      "status": "named",
+      "label": "chest",
+      "views": [
+        14,
+        12
+      ]
+    },
+    {
+      "partfield_id": 2090,
+      "status": "named",
+      "label": "back",
+      "views": [
+        14,
+        12,
+        0
+      ]
+    },
+    {
+      "partfield_id": 2725,
+      "status": "named",
+      "label": "neck",
+      "views": [
+        14,
+        0
+      ]
+    },
+    {
+      "partfield_id": 2900,
+      "status": "named",
+      "label": "foreleg",
+      "views": [
+        14,
+        12,
+        0
+      ]
+    },
+    {
+      "partfield_id": 3778,
+      "status": "named",
+      "label": "mouth",
+      "views": [
+        14,
+        12,
+        0
+      ]
+    },
+    {
+      "partfield_id": 4080,
+      "status": "named",
+      "label": "snout",
+      "views": [
+        14,
+        12
+      ]
+    },
+    {
+      "partfield_id": 4874,
+      "status": "named",
+      "label": "hindleg",
+      "views": [
+        14,
+        12,
+        0
+      ]
+    }
+  ],
+  "metadata_sha256": "e7632d77c0481a587218af8f0a0a9c5b1679bd4671fbe080ccdc3ebd6a87f31d",
+  "packet_sha256": "1a3f148eb8e8c493635da6b85204142e869824fc53828fb4eaba498c0c1cc60c",
+  "prompt_version": "partialsmal-v1/60d0fd130a03a89b568d53cc20f61028ea65c010e2c45705e8cceffe04ed8242",
+  "annotator": "Qwen/Qwen3-VL-8B-Instruct@0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+  "segmentation_version": "PartField K=8, face labels SHA-256 ced7956ed757d26c95427b4aec854704997b49843de6b379b40f0b68a00dda65"
+}

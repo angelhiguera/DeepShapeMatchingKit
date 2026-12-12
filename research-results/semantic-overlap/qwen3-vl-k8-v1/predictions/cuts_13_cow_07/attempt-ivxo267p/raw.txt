@@ -1,0 +1,52 @@
+{
+  "regions": [
+    {
+      "partfield_id": 72,
+      "status": "named",
+      "label": "neck",
+      "views": [9, 13, 19]
+    },
+    {
+      "partfield_id": 351,
+      "status": "named",
+      "label": "forehead",
+      "views": [9, 19]
+    },
+    {
+      "partfield_id": 844,
+      "status": "named",
+      "label": "snout",
+      "views": [9, 13, 19]
+    },
+    {
+      "partfield_id": 1738,
+      "status": "ambiguous",
+      "label": null,
+      "views": [9, 13, 19]
+    },
+    {
+      "partfield_id": 1819,
+      "status": "named",
+      "label": "shoulder",
+      "views": [9, 13, 19]
+    },
+    {
+      "partfield_id": 3810,
+      "status": "named",
+      "label": "thigh",
+      "views": [9, 13, 19]
+    },
+    {
+      "partfield_id": 3968,
+      "status": "named",
+      "label": "ear",
+      "views": [9, 13, 19]
+    },
+    {
+      "partfield_id": 4144,
+      "status": "named",
+      "label": "knee",
+      "views": [9, 13, 19]
+    }
+  ]
+}

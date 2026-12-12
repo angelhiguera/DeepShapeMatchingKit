@@ -1,0 +1,31 @@
+{
+  "config": {
+    "model": "Qwen/Qwen3-VL-8B-Instruct",
+    "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "precision": "bfloat16",
+    "attention": "sdpa",
+    "generation": {
+      "do_sample": false,
+      "num_beams": 1,
+      "max_new_tokens": 1536,
+      "use_cache": true
+    },
+    "python": "3.10.8",
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121",
+    "transformers": "4.57.3"
+  },
+  "packets": {
+    "cuts_0_cow_02": "2ce0976f5d9ffc6c0c53d87dac6de5206f22f135c93bac4935dd61fd2255e7ef",
+    "cuts_10_wolf_01": "46105ba1eb0eb7a1b11d9e858cbaf76f28f86f509f7d2267e77c581c1d9365f3",
+    "cuts_11_lion_04": "1a3f148eb8e8c493635da6b85204142e869824fc53828fb4eaba498c0c1cc60c",
+    "cuts_12_cow_04": "4db5d5b825d9f5cf5742f62a15f061cf45971bccae7867ff6bde68b63a74de73",
+    "cuts_13_cow_07": "ef24ff8decb36739549885ef19fd50f8586d9a7982feec42a73fb6bc21aff17f",
+    "cuts_18_fox_04": "876f35a350a5cba7d64e0685df8a3037e5a13649f164a2ffe120a7fea483ae42",
+    "cuts_21_dog_09": "96d3361c6ca4a6862094a88a51cb1d0e1aff76705cff85562ef1acf0e435d9b5",
+    "cuts_22_dog_05": "89cf5518dbb8286be56f208ed5594f1090925a182ee098960d12ec9621458746",
+    "cuts_7_dog_05": "2ddbe149b01a97932b968ba64abb9abff5196fb2a8719257529071c24dff7a61",
+    "cuts_8_fox_02": "adb2ba0bc92b70d33558eb26fbd1374d9ef936d96ada2f42abd3e5cce6b4702e"
+  },
+  "runner": "f5b8492dd0219723d55d0b3f11ae86033286a1fa8e78f757c4d080b161edf9fb"
+}
