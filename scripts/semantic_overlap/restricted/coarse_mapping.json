@@ -1,0 +1,11 @@
+{
+  "head": ["head", "ear", "muzzle", "snout", "jaw", "lower jaw", "mouth", "face", "cheek", "forehead"],
+  "neck": ["neck"],
+  "torso": ["torso", "chest", "back", "abdomen", "belly"],
+  "hindquarters": ["hindquarters", "rump", "hip"],
+  "foreleg": ["foreleg", "front leg"],
+  "hind leg": ["hind leg", "hindleg", "rear leg"],
+  "tail": ["tail"],
+  "leg": ["leg", "paw", "foot", "hoof", "knee", "thigh"],
+  "unresolved": ["shoulder"]
+}

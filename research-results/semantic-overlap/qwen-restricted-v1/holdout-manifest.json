@@ -1,0 +1,34 @@
+{
+  "selected": [
+    "cuts_21_fox_01",
+    "cuts_9_cow_05",
+    "cuts_16_lion_01"
+  ],
+  "meshes": {
+    "cuts_21_fox_01": {
+      "species": "fox",
+      "cut": 21,
+      "vertices": 2135,
+      "faces": 4173,
+      "off_sha256": "fedf9bd7bbaa0642c336e6aa72e7e6d5de6dbdae7206282811647bd9499cf600",
+      "size_bin": 0
+    },
+    "cuts_9_cow_05": {
+      "species": "cow",
+      "cut": 9,
+      "vertices": 2728,
+      "faces": 5348,
+      "off_sha256": "261b6b873c7f9c2debf1a18139ad01e0edb2a4932d193215b950fd553e0d5365",
+      "size_bin": 1
+    },
+    "cuts_16_lion_01": {
+      "species": "lion",
+      "cut": 16,
+      "vertices": 3055,
+      "faces": 5934,
+      "off_sha256": "743217b514db4c2b0f9c3c69540bb645ef2f52d69cddd513e1f50cd28ecdf985",
+      "size_bin": 2
+    }
+  },
+  "source_manifest_sha256": "4f6e6f9f03c0d82990cd4897c99d6d14a65ab9e85abd3c7e524fca26cc12d4ad"
+}
