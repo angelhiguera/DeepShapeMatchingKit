@@ -67,7 +67,7 @@ def score(args):
         signature = read(run / "run.json")
         if set(reference) != set(signature["packets"]):
             raise ValueError(f"{arm}: different mesh cohort")
-        peaks = []
+        peaks, reserved = [], []
         for name, entry in reference.items():
             checksum = entry["review"]["packet_sha256"]
             if checksum != signature["packets"][name]:
@@ -84,6 +84,7 @@ def score(args):
                             seconds=sum(q["seconds"] for q in queries))
             mem = max((q["peak_allocated_bytes"] for q in queries), default=0)
             peaks.append(mem)
+            reserved.append(max((q.get("peak_reserved_bytes",0) for q in queries), default=0))
             for truth in entry["review"]["regions"]:
                 rid = truth["partfield_id"]
                 row = observed.get(rid, {})
@@ -123,9 +124,27 @@ def score(args):
                             strict_region_fraction=total["strict"]/total["reference_named"],
                             strict_vertex_fraction=total["strict_vertices"]/total["reference_vertices"],
                             validated_vertex_coverage=total["validated_vertices"]/total["vertices"],
-                            peak_allocated_bytes=max(peaks), load_seconds=[read(p)["load_seconds"] for p in sessions],
+                            peak_allocated_bytes=max(peaks), peak_reserved_bytes=max(reserved), load_seconds=[read(p)["load_seconds"] for p in sessions],
                             session_seconds=[read(p)["seconds"] for p in run.glob("session-*/elapsed.json")])
+    paired = []
+    for arm1, arm2 in (("A","B"),("A","C"),("B","C")):
+        if arm1 not in summary or arm2 not in summary:
+            continue
+        lhs = {(r["mesh"],r["id"]):r for r in rows if r["arm"] == arm1 and r["reference"] == "named"}
+        rhs = {(r["mesh"],r["id"]):r for r in rows if r["arm"] == arm2 and r["reference"] == "named"}
+        if lhs.keys() != rhs.keys():
+            raise ValueError("Mismatched paired regions")
+        changes = Counter()
+        for key, before in lhs.items():
+            after = rhs[key]
+            transition = {(False,True):"gained",(True,False):"lost",(True,True):"both_correct",
+                          (False,False):"both_incorrect"}[(before["strict"],after["strict"])]
+            changes[transition] += 1
+            changes[transition+"_vertices"] += before["vertices"]
+        paired.append(dict(before=arm1, after=arm2, counts=dict(changes)))
     args.output.mkdir(parents=True, exist_ok=False)
+    if paired:
+        (args.output/"paired.json").write_text(json.dumps(paired,indent=2)+"\n")
     (args.output/"summary.json").write_text(json.dumps(summary,indent=2)+"\n")
     with (args.output/"regions.csv").open("w") as f:
         writer=csv.DictWriter(f, fieldnames=rows[0], lineterminator="\n")
