@@ -1,0 +1,10 @@
+{
+  "regions": [
+    {
+      "partfield_id": 4005,
+      "status": "named",
+      "label": "hind leg",
+      "views": [7, 8, 11]
+    }
+  ]
+}

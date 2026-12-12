@@ -1,0 +1,14 @@
+{
+  "regions": [
+    {
+      "partfield_id": 2090,
+      "status": "named",
+      "label": "tail",
+      "views": [
+        14,
+        12,
+        0
+      ]
+    }
+  ]
+}

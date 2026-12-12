@@ -1,0 +1,251 @@
+{
+  "cuts_21_fox_01": {
+    "vertex_archive_sha256": "02bc95a6ec32b3664bdafb2f1c5b85543bf02927ac83456927883622c1a79ead",
+    "review": {
+      "packet_sha256": "0fba7cd41b96d7729d6fb57ee394bc1556c26e669dc8b93d608aa6db41bdc8f9",
+      "metadata_sha256": "b54f705420042be4cf11e80275383df9923a18dbcbd4a81407e71d42e75c35fa",
+      "regions": [
+        {
+          "partfield_id": 631,
+          "status": "named",
+          "label": "foreleg",
+          "views": [
+            8,
+            11
+          ]
+        },
+        {
+          "partfield_id": 690,
+          "status": "named",
+          "label": "foreleg",
+          "views": [
+            8,
+            11
+          ]
+        },
+        {
+          "partfield_id": 1406,
+          "status": "named",
+          "label": "torso",
+          "views": [
+            7,
+            8,
+            11
+          ]
+        },
+        {
+          "partfield_id": 1558,
+          "status": "named",
+          "label": "torso",
+          "views": [
+            7,
+            8
+          ]
+        },
+        {
+          "partfield_id": 2152,
+          "status": "named",
+          "label": "hind leg",
+          "views": [
+            7,
+            8
+          ]
+        },
+        {
+          "partfield_id": 3837,
+          "status": "named",
+          "label": "hind leg",
+          "views": [
+            7,
+            8
+          ]
+        },
+        {
+          "partfield_id": 4005,
+          "status": "named",
+          "label": "foreleg",
+          "views": [
+            7,
+            8,
+            11
+          ]
+        },
+        {
+          "partfield_id": 4007,
+          "status": "named",
+          "label": "foreleg",
+          "views": [
+            7,
+            8,
+            11
+          ]
+        }
+      ],
+      "annotator": "Codex visual reading, blinded to all held-out Qwen outputs; provisional AI review"
+    }
+  },
+  "cuts_9_cow_05": {
+    "vertex_archive_sha256": "364fa3b7f87ead824e207c37943e0d430a15837922504e1cc9d7f1edf064bfa3",
+    "review": {
+      "packet_sha256": "332a6c1d62f75fcd2a6a56403ff37b21bf36eead04fa289a399f6c7429354c8c",
+      "metadata_sha256": "0f29e562d364bed205b6a1f3293357a49b7b40c47d936b270a0f8cac5aca1f7e",
+      "regions": [
+        {
+          "partfield_id": 183,
+          "status": "named",
+          "label": "neck",
+          "views": [
+            5,
+            23
+          ]
+        },
+        {
+          "partfield_id": 331,
+          "status": "named",
+          "label": "head",
+          "views": [
+            5,
+            1
+          ]
+        },
+        {
+          "partfield_id": 631,
+          "status": "named",
+          "label": "head",
+          "views": [
+            23,
+            1
+          ]
+        },
+        {
+          "partfield_id": 839,
+          "status": "named",
+          "label": "head",
+          "views": [
+            5,
+            23
+          ]
+        },
+        {
+          "partfield_id": 2050,
+          "status": "named",
+          "label": "head",
+          "views": [
+            5,
+            23,
+            1
+          ]
+        },
+        {
+          "partfield_id": 2543,
+          "status": "named",
+          "label": "head",
+          "views": [
+            5,
+            23
+          ]
+        },
+        {
+          "partfield_id": 3863,
+          "status": "named",
+          "label": "foreleg",
+          "views": [
+            5,
+            23,
+            1
+          ]
+        },
+        {
+          "partfield_id": 4058,
+          "status": "ambiguous",
+          "label": null,
+          "views": [
+            5,
+            23,
+            1
+          ]
+        }
+      ],
+      "annotator": "Codex visual reading, blinded to all held-out Qwen outputs; provisional AI review"
+    }
+  },
+  "cuts_16_lion_01": {
+    "vertex_archive_sha256": "3d560d22b8465933e201a04276ff43cbe85bf27154fe8e848cbe7b861275af23",
+    "review": {
+      "packet_sha256": "52cad938779859e3bf55ceb669d7df2dd80a86d758d2110a33ba6914b0a8c810",
+      "metadata_sha256": "aaa2464acdae5a47b8e536e48668ff7dc8e11578b5e100382ef2da3b74c1b208",
+      "regions": [
+        {
+          "partfield_id": 472,
+          "status": "named",
+          "label": "torso",
+          "views": [
+            12,
+            15
+          ]
+        },
+        {
+          "partfield_id": 808,
+          "status": "named",
+          "label": "head",
+          "views": [
+            15,
+            16
+          ]
+        },
+        {
+          "partfield_id": 961,
+          "status": "ambiguous",
+          "label": null,
+          "views": [
+            12,
+            15
+          ]
+        },
+        {
+          "partfield_id": 1397,
+          "status": "insufficient_visibility",
+          "label": null,
+          "views": []
+        },
+        {
+          "partfield_id": 2689,
+          "status": "named",
+          "label": "tail",
+          "views": [
+            12
+          ]
+        },
+        {
+          "partfield_id": 3029,
+          "status": "named",
+          "label": "head",
+          "views": [
+            12,
+            15,
+            16
+          ]
+        },
+        {
+          "partfield_id": 3477,
+          "status": "ambiguous",
+          "label": null,
+          "views": [
+            12,
+            16
+          ]
+        },
+        {
+          "partfield_id": 4913,
+          "status": "named",
+          "label": "hind leg",
+          "views": [
+            12,
+            15
+          ]
+        }
+      ],
+      "annotator": "Codex visual reading, blinded to all held-out Qwen outputs; provisional AI review"
+    }
+  }
+}

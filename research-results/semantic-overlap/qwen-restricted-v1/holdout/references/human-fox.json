@@ -1,0 +1,61 @@
+{
+  "cuts_21_fox_01": {
+    "vertex_archive_sha256": "02bc95a6ec32b3664bdafb2f1c5b85543bf02927ac83456927883622c1a79ead",
+    "review": {
+      "packet_sha256": "0fba7cd41b96d7729d6fb57ee394bc1556c26e669dc8b93d608aa6db41bdc8f9",
+      "metadata_sha256": "b54f705420042be4cf11e80275383df9923a18dbcbd4a81407e71d42e75c35fa",
+      "regions": [
+        {
+          "partfield_id": 631,
+          "status": "named",
+          "label": "foreleg",
+          "views": null
+        },
+        {
+          "partfield_id": 690,
+          "status": "named",
+          "label": "foreleg",
+          "views": null
+        },
+        {
+          "partfield_id": 1406,
+          "status": "named",
+          "label": "torso",
+          "views": null
+        },
+        {
+          "partfield_id": 1558,
+          "status": "ambiguous",
+          "label": null,
+          "views": null,
+          "reviewer_note": "maybe we dont have name for this"
+        },
+        {
+          "partfield_id": 2152,
+          "status": "named",
+          "label": "hind leg",
+          "views": null
+        },
+        {
+          "partfield_id": 3837,
+          "status": "named",
+          "label": "hind leg",
+          "views": null
+        },
+        {
+          "partfield_id": 4005,
+          "status": "named",
+          "label": "foreleg",
+          "views": null
+        },
+        {
+          "partfield_id": 4007,
+          "status": "named",
+          "label": "foreleg",
+          "views": null
+        }
+      ],
+      "annotator": "Human reviewer in chat, blinded to held-out Qwen outputs. Individual camera citations not supplied."
+    }
+  }
+}

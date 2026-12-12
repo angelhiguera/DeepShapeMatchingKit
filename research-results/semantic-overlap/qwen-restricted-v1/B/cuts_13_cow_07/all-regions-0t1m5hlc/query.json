@@ -1,0 +1,114 @@
+{
+  "ids": [
+    72,
+    351,
+    844,
+    1819,
+    3810,
+    3968,
+    4144
+  ],
+  "attempt": "all-regions-0t1m5hlc",
+  "session": "session-aoaipd6u",
+  "seconds": 14.161548393778503,
+  "invalid_json": false,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "duplicate_ids": [],
+  "malformed_ids": 0,
+  "error": "Named regions require a label and qualifying evidence",
+  "images": [
+    {
+      "file": "global.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    },
+    {
+      "file": "region_72.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    },
+    {
+      "file": "region_351.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    },
+    {
+      "file": "region_844.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    },
+    {
+      "file": "region_1819.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    },
+    {
+      "file": "region_3810.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    },
+    {
+      "file": "region_3968.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    },
+    {
+      "file": "region_4144.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    }
+  ],
+  "input_tokens": 6899,
+  "output_tokens": 287,
+  "peak_allocated_bytes": 19686624768,
+  "peak_reserved_bytes": 20474494976
+}

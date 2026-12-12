@@ -1,0 +1,17 @@
+arm,mesh,id,vertices,reference,reference_label,reference_coarse,prediction,raw_label,predicted_coarse,strict,generic_compatible_extra,validated_named
+B,cuts_21_fox_01,631,214,named,foreleg,foreleg,named,hind leg,hind leg,False,False,True
+B,cuts_21_fox_01,690,190,named,foreleg,foreleg,named,hind leg,hind leg,False,False,True
+B,cuts_21_fox_01,1406,347,named,torso,torso,named,hindquarters,hindquarters,False,False,True
+B,cuts_21_fox_01,1558,115,ambiguous,,ambiguous,named,torso,torso,False,False,True
+B,cuts_21_fox_01,2152,498,named,hind leg,hind leg,named,tail,tail,False,False,True
+B,cuts_21_fox_01,3837,416,named,hind leg,hind leg,named,foreleg,foreleg,False,False,True
+B,cuts_21_fox_01,4005,182,named,foreleg,foreleg,named,leg,leg,False,True,True
+B,cuts_21_fox_01,4007,173,named,foreleg,foreleg,named,leg,leg,False,True,True
+C,cuts_21_fox_01,631,214,named,foreleg,foreleg,named,hind leg,hind leg,False,False,True
+C,cuts_21_fox_01,690,190,named,foreleg,foreleg,named,hind leg,hind leg,False,False,True
+C,cuts_21_fox_01,1406,347,named,torso,torso,named,hindquarters,hindquarters,False,False,True
+C,cuts_21_fox_01,1558,115,ambiguous,,ambiguous,named,torso,torso,False,False,True
+C,cuts_21_fox_01,2152,498,named,hind leg,hind leg,named,tail,tail,False,False,True
+C,cuts_21_fox_01,3837,416,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+C,cuts_21_fox_01,4005,182,named,foreleg,foreleg,named,hind leg,hind leg,False,False,True
+C,cuts_21_fox_01,4007,173,named,foreleg,foreleg,named,hind leg,hind leg,False,False,True

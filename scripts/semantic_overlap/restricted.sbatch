@@ -16,7 +16,7 @@ mkdir -p "$runtime/cache/torch/kernels"
 export TMPDIR="$runtime" XDG_CACHE_HOME="$runtime/cache" HF_HOME="$root/hf"
 export CUDA_CACHE_PATH="$runtime/cuda" TRITON_CACHE_DIR="$runtime/triton"
 unset PYTHONPATH PYTHONUSERBASE
-export PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1
+export PYTHONUTF8=1 PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1
 nvidia-smi
 "$root/venv/bin/python" -u "$root/restricted_run.py" --config "$root/qwen3_vl.json" \
     --inputs "$root/inputs" --output "$root/$1" --mode "$1"

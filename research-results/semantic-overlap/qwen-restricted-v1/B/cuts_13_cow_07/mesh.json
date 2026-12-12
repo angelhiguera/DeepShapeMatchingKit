@@ -1,0 +1,16 @@
+{
+  "queries": [
+    "all-regions"
+  ],
+  "errors": [
+    "all-regions"
+  ],
+  "geometric_exclusions": [
+    {
+      "partfield_id": 1738,
+      "status": "insufficient_visibility",
+      "label": null,
+      "views": []
+    }
+  ]
+}

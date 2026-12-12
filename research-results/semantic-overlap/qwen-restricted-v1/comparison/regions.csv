@@ -1,0 +1,241 @@
+arm,mesh,id,vertices,reference,reference_label,reference_coarse,prediction,raw_label,predicted_coarse,strict,generic_compatible_extra,validated_named
+A,cuts_0_cow_02,369,275,named,torso,torso,named,back,torso,True,False,True
+A,cuts_0_cow_02,1562,350,named,tail,tail,named,hind leg,hind leg,False,False,True
+A,cuts_0_cow_02,2567,690,named,head,head,named,head,head,True,False,True
+A,cuts_0_cow_02,3555,398,named,hindquarters,hindquarters,named,back,torso,False,False,True
+A,cuts_0_cow_02,3586,236,named,ear,head,named,ear,head,True,False,True
+A,cuts_0_cow_02,4002,376,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+A,cuts_0_cow_02,4335,287,named,foreleg,foreleg,named,hind leg,hind leg,False,False,True
+A,cuts_0_cow_02,5074,195,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+A,cuts_10_wolf_01,63,314,ambiguous,,ambiguous,ambiguous,,ambiguous,False,False,False
+A,cuts_10_wolf_01,266,385,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+A,cuts_10_wolf_01,776,347,named,tail,tail,named,tail,tail,True,False,True
+A,cuts_10_wolf_01,860,344,named,leg,leg,named,hind leg,hind leg,False,True,True
+A,cuts_10_wolf_01,1372,277,named,hindquarters,hindquarters,named,back,torso,False,False,True
+A,cuts_10_wolf_01,1438,295,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+A,cuts_10_wolf_01,1630,225,named,hindquarters,hindquarters,named,hip,hindquarters,True,False,True
+A,cuts_10_wolf_01,1646,239,named,hindquarters,hindquarters,named,hip,hindquarters,True,False,True
+A,cuts_11_lion_04,109,374,named,head,head,named,forehead,head,True,False,True
+A,cuts_11_lion_04,2070,218,named,chest,torso,named,chest,torso,True,False,True
+A,cuts_11_lion_04,2090,210,named,torso,torso,named,back,torso,True,False,True
+A,cuts_11_lion_04,2725,312,named,head,head,named,neck,neck,False,False,True
+A,cuts_11_lion_04,2900,382,named,foreleg,foreleg,named,foreleg,foreleg,True,False,True
+A,cuts_11_lion_04,3778,517,named,lower jaw,head,named,mouth,head,True,False,True
+A,cuts_11_lion_04,4080,454,named,muzzle,head,named,snout,head,True,False,True
+A,cuts_11_lion_04,4874,421,named,foreleg,foreleg,named,hindleg,hind leg,False,False,True
+A,cuts_12_cow_04,217,454,named,hind leg,hind leg,named,hind leg,hind leg,True,False,False
+A,cuts_12_cow_04,614,141,insufficient_visibility,,insufficient_visibility,named,head,head,False,False,False
+A,cuts_12_cow_04,781,429,named,foreleg,foreleg,named,foreleg,foreleg,True,False,False
+A,cuts_12_cow_04,854,221,ambiguous,,ambiguous,named,back,torso,False,False,False
+A,cuts_12_cow_04,1044,92,named,chest,torso,named,hip,hindquarters,False,False,False
+A,cuts_12_cow_04,1134,84,named,chest,torso,named,thigh,leg,False,False,False
+A,cuts_12_cow_04,1627,279,named,foreleg,foreleg,named,foreleg,foreleg,True,False,False
+A,cuts_12_cow_04,2511,289,named,torso,torso,named,chest,torso,True,False,False
+A,cuts_13_cow_07,72,175,named,torso,torso,named,neck,neck,False,False,False
+A,cuts_13_cow_07,351,569,named,head,head,named,forehead,head,True,False,False
+A,cuts_13_cow_07,844,609,named,head,head,named,snout,head,True,False,False
+A,cuts_13_cow_07,1738,452,insufficient_visibility,,insufficient_visibility,ambiguous,,ambiguous,False,False,False
+A,cuts_13_cow_07,1819,255,named,neck,neck,named,shoulder,unresolved,False,False,False
+A,cuts_13_cow_07,3810,276,named,foreleg,foreleg,named,thigh,leg,False,True,False
+A,cuts_13_cow_07,3968,208,named,ear,head,named,ear,head,True,False,False
+A,cuts_13_cow_07,4144,339,named,foreleg,foreleg,named,knee,leg,False,True,False
+A,cuts_18_fox_04,193,231,ambiguous,,ambiguous,named,back,torso,False,False,True
+A,cuts_18_fox_04,324,338,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+A,cuts_18_fox_04,417,255,ambiguous,,ambiguous,named,chest,torso,False,False,True
+A,cuts_18_fox_04,750,502,named,foreleg,foreleg,named,front leg,foreleg,True,False,True
+A,cuts_18_fox_04,756,471,named,foreleg,foreleg,named,hind leg,hind leg,False,False,True
+A,cuts_18_fox_04,1063,273,ambiguous,,ambiguous,named,ear,head,False,False,True
+A,cuts_18_fox_04,1847,137,named,belly,torso,named,abdomen,torso,True,False,True
+A,cuts_18_fox_04,3302,225,named,chest,torso,named,chest,torso,True,False,True
+A,cuts_21_dog_09,737,366,named,leg,leg,named,hind leg,hind leg,False,True,True
+A,cuts_21_dog_09,791,187,ambiguous,,ambiguous,named,neck,neck,False,False,True
+A,cuts_21_dog_09,826,179,named,paw,leg,named,hoof,leg,True,False,True
+A,cuts_21_dog_09,1018,699,ambiguous,,ambiguous,named,tail,tail,False,False,True
+A,cuts_21_dog_09,1096,443,named,leg,leg,named,foreleg,foreleg,False,True,True
+A,cuts_21_dog_09,2450,219,named,leg,leg,named,thigh,leg,True,False,True
+A,cuts_21_dog_09,2914,153,ambiguous,,ambiguous,named,head,head,False,False,True
+A,cuts_21_dog_09,3113,102,named,torso,torso,named,chest,torso,True,False,True
+A,cuts_22_dog_05,294,330,named,leg,leg,named,hind leg,hind leg,False,True,True
+A,cuts_22_dog_05,1155,360,named,tail,tail,named,tail,tail,True,False,True
+A,cuts_22_dog_05,2274,389,named,leg,leg,named,hind leg,hind leg,False,True,True
+A,cuts_22_dog_05,2831,307,named,hindquarters,hindquarters,named,back,torso,False,False,True
+A,cuts_22_dog_05,2974,387,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+A,cuts_22_dog_05,3424,194,named,hindquarters,hindquarters,named,hip,hindquarters,True,False,True
+A,cuts_22_dog_05,3869,297,named,torso,torso,named,back,torso,True,False,True
+A,cuts_22_dog_05,4530,412,named,leg,leg,named,hind leg,hind leg,False,True,True
+A,cuts_7_dog_05,100,383,named,chest,torso,named,neck,neck,False,False,True
+A,cuts_7_dog_05,921,286,named,ear,head,named,ear,head,True,False,True
+A,cuts_7_dog_05,4325,271,named,torso,torso,named,back,torso,True,False,True
+A,cuts_7_dog_05,4427,265,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+A,cuts_7_dog_05,5729,649,named,head,head,named,face,head,True,False,True
+A,cuts_7_dog_05,6123,847,named,head,head,named,cheek,head,True,False,True
+A,cuts_7_dog_05,6291,307,named,ear,head,named,ear,head,True,False,True
+A,cuts_7_dog_05,6531,387,named,tail,tail,named,tail,tail,True,False,True
+A,cuts_8_fox_02,41,195,named,leg,leg,named,hind leg,hind leg,False,True,True
+A,cuts_8_fox_02,343,345,named,hind leg,hind leg,named,shoulder,unresolved,False,False,True
+A,cuts_8_fox_02,538,189,ambiguous,,ambiguous,ambiguous,,ambiguous,False,False,False
+A,cuts_8_fox_02,1494,322,named,torso,torso,named,back,torso,True,False,True
+A,cuts_8_fox_02,1937,201,named,paw,leg,named,foot,leg,True,False,True
+A,cuts_8_fox_02,2388,376,named,tail,tail,named,tail,tail,True,False,True
+A,cuts_8_fox_02,3747,385,ambiguous,,ambiguous,ambiguous,,ambiguous,False,False,False
+A,cuts_8_fox_02,4019,163,named,paw,leg,ambiguous,,ambiguous,False,False,False
+B,cuts_0_cow_02,369,275,named,torso,torso,named,torso,torso,True,False,True
+B,cuts_0_cow_02,1562,350,named,tail,tail,named,hind leg,hind leg,False,False,True
+B,cuts_0_cow_02,2567,690,named,head,head,named,head,head,True,False,True
+B,cuts_0_cow_02,3555,398,named,hindquarters,hindquarters,named,torso,torso,False,False,True
+B,cuts_0_cow_02,3586,236,named,ear,head,named,head,head,True,False,True
+B,cuts_0_cow_02,4002,376,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+B,cuts_0_cow_02,4335,287,named,foreleg,foreleg,named,hind leg,hind leg,False,False,True
+B,cuts_0_cow_02,5074,195,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+B,cuts_10_wolf_01,63,314,ambiguous,,ambiguous,named,hindquarters,hindquarters,False,False,True
+B,cuts_10_wolf_01,266,385,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+B,cuts_10_wolf_01,776,347,named,tail,tail,named,tail,tail,True,False,True
+B,cuts_10_wolf_01,860,344,named,leg,leg,named,hind leg,hind leg,False,True,True
+B,cuts_10_wolf_01,1372,277,named,hindquarters,hindquarters,named,hindquarters,hindquarters,True,False,True
+B,cuts_10_wolf_01,1438,295,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+B,cuts_10_wolf_01,1630,225,named,hindquarters,hindquarters,named,hindquarters,hindquarters,True,False,True
+B,cuts_10_wolf_01,1646,239,named,hindquarters,hindquarters,named,hind leg,hind leg,False,False,True
+B,cuts_11_lion_04,109,374,named,head,head,named,head,head,True,False,True
+B,cuts_11_lion_04,2070,218,named,chest,torso,named,torso,torso,True,False,True
+B,cuts_11_lion_04,2090,210,named,torso,torso,named,hindquarters,hindquarters,False,False,True
+B,cuts_11_lion_04,2725,312,named,head,head,named,head,head,True,False,True
+B,cuts_11_lion_04,2900,382,named,foreleg,foreleg,named,leg,leg,False,True,True
+B,cuts_11_lion_04,3778,517,named,lower jaw,head,named,neck,neck,False,False,True
+B,cuts_11_lion_04,4080,454,named,muzzle,head,named,head,head,True,False,True
+B,cuts_11_lion_04,4874,421,named,foreleg,foreleg,named,hind leg,hind leg,False,False,True
+B,cuts_12_cow_04,217,454,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+B,cuts_12_cow_04,614,141,insufficient_visibility,,insufficient_visibility,insufficient_visibility,,insufficient_visibility,False,False,False
+B,cuts_12_cow_04,781,429,named,foreleg,foreleg,named,foreleg,foreleg,True,False,True
+B,cuts_12_cow_04,854,221,ambiguous,,ambiguous,named,head,head,False,False,True
+B,cuts_12_cow_04,1044,92,named,chest,torso,named,neck,neck,False,False,True
+B,cuts_12_cow_04,1134,84,named,chest,torso,named,torso,torso,True,False,True
+B,cuts_12_cow_04,1627,279,named,foreleg,foreleg,named,hind leg,hind leg,False,False,True
+B,cuts_12_cow_04,2511,289,named,torso,torso,named,hindquarters,hindquarters,False,False,True
+B,cuts_13_cow_07,72,175,named,torso,torso,named,head,head,False,False,False
+B,cuts_13_cow_07,351,569,named,head,head,named,head,head,True,False,False
+B,cuts_13_cow_07,844,609,named,head,head,named,head,head,True,False,False
+B,cuts_13_cow_07,1738,452,insufficient_visibility,,insufficient_visibility,insufficient_visibility,,insufficient_visibility,False,False,False
+B,cuts_13_cow_07,1819,255,named,neck,neck,named,neck,neck,True,False,False
+B,cuts_13_cow_07,3810,276,named,foreleg,foreleg,named,hind leg,hind leg,False,False,False
+B,cuts_13_cow_07,3968,208,named,ear,head,named,head,head,True,False,False
+B,cuts_13_cow_07,4144,339,named,foreleg,foreleg,named,hind leg,hind leg,False,False,False
+B,cuts_18_fox_04,193,231,ambiguous,,ambiguous,named,head,head,False,False,True
+B,cuts_18_fox_04,324,338,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+B,cuts_18_fox_04,417,255,ambiguous,,ambiguous,named,torso,torso,False,False,True
+B,cuts_18_fox_04,750,502,named,foreleg,foreleg,named,foreleg,foreleg,True,False,True
+B,cuts_18_fox_04,756,471,named,foreleg,foreleg,named,hind leg,hind leg,False,False,True
+B,cuts_18_fox_04,1063,273,ambiguous,,ambiguous,named,head,head,False,False,True
+B,cuts_18_fox_04,1847,137,named,belly,torso,named,neck,neck,False,False,True
+B,cuts_18_fox_04,3302,225,named,chest,torso,named,torso,torso,True,False,True
+B,cuts_21_dog_09,737,366,named,leg,leg,named,hind leg,hind leg,False,True,True
+B,cuts_21_dog_09,791,187,ambiguous,,ambiguous,named,head,head,False,False,True
+B,cuts_21_dog_09,826,179,named,paw,leg,named,leg,leg,True,False,True
+B,cuts_21_dog_09,1018,699,ambiguous,,ambiguous,named,tail,tail,False,False,True
+B,cuts_21_dog_09,1096,443,named,leg,leg,named,head,head,False,False,True
+B,cuts_21_dog_09,2450,219,named,leg,leg,named,hind leg,hind leg,False,True,True
+B,cuts_21_dog_09,2914,153,ambiguous,,ambiguous,named,neck,neck,False,False,True
+B,cuts_21_dog_09,3113,102,named,torso,torso,named,torso,torso,True,False,True
+B,cuts_22_dog_05,294,330,named,leg,leg,named,hind leg,hind leg,False,True,True
+B,cuts_22_dog_05,1155,360,named,tail,tail,named,tail,tail,True,False,True
+B,cuts_22_dog_05,2274,389,named,leg,leg,named,hind leg,hind leg,False,True,True
+B,cuts_22_dog_05,2831,307,named,hindquarters,hindquarters,named,hindquarters,hindquarters,True,False,True
+B,cuts_22_dog_05,2974,387,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+B,cuts_22_dog_05,3424,194,named,hindquarters,hindquarters,named,torso,torso,False,False,True
+B,cuts_22_dog_05,3869,297,named,torso,torso,named,neck,neck,False,False,True
+B,cuts_22_dog_05,4530,412,named,leg,leg,named,hind leg,hind leg,False,True,True
+B,cuts_7_dog_05,100,383,named,chest,torso,named,head,head,False,False,True
+B,cuts_7_dog_05,921,286,named,ear,head,named,head,head,True,False,True
+B,cuts_7_dog_05,4325,271,named,torso,torso,named,torso,torso,True,False,True
+B,cuts_7_dog_05,4427,265,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+B,cuts_7_dog_05,5729,649,named,head,head,named,head,head,True,False,True
+B,cuts_7_dog_05,6123,847,named,head,head,named,head,head,True,False,True
+B,cuts_7_dog_05,6291,307,named,ear,head,named,head,head,True,False,True
+B,cuts_7_dog_05,6531,387,named,tail,tail,named,tail,tail,True,False,True
+B,cuts_8_fox_02,41,195,named,leg,leg,named,leg,leg,True,False,True
+B,cuts_8_fox_02,343,345,named,hind leg,hind leg,named,foreleg,foreleg,False,False,True
+B,cuts_8_fox_02,538,189,ambiguous,,ambiguous,named,head,head,False,False,True
+B,cuts_8_fox_02,1494,322,named,torso,torso,named,torso,torso,True,False,True
+B,cuts_8_fox_02,1937,201,named,paw,leg,named,hind leg,hind leg,False,True,True
+B,cuts_8_fox_02,2388,376,named,tail,tail,named,tail,tail,True,False,True
+B,cuts_8_fox_02,3747,385,ambiguous,,ambiguous,named,foreleg,foreleg,False,False,True
+B,cuts_8_fox_02,4019,163,named,paw,leg,named,hind leg,hind leg,False,True,True
+C,cuts_0_cow_02,369,275,named,torso,torso,named,torso,torso,True,False,True
+C,cuts_0_cow_02,1562,350,named,tail,tail,named,tail,tail,True,False,True
+C,cuts_0_cow_02,2567,690,named,head,head,named,head,head,True,False,True
+C,cuts_0_cow_02,3555,398,named,hindquarters,hindquarters,named,hindquarters,hindquarters,True,False,True
+C,cuts_0_cow_02,3586,236,named,ear,head,named,head,head,True,False,True
+C,cuts_0_cow_02,4002,376,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+C,cuts_0_cow_02,4335,287,named,foreleg,foreleg,named,leg,leg,False,True,True
+C,cuts_0_cow_02,5074,195,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+C,cuts_10_wolf_01,63,314,ambiguous,,ambiguous,named,hind leg,hind leg,False,False,True
+C,cuts_10_wolf_01,266,385,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+C,cuts_10_wolf_01,776,347,named,tail,tail,named,tail,tail,True,False,True
+C,cuts_10_wolf_01,860,344,named,leg,leg,named,hind leg,hind leg,False,True,True
+C,cuts_10_wolf_01,1372,277,named,hindquarters,hindquarters,named,hindquarters,hindquarters,True,False,True
+C,cuts_10_wolf_01,1438,295,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+C,cuts_10_wolf_01,1630,225,named,hindquarters,hindquarters,named,hindquarters,hindquarters,True,False,True
+C,cuts_10_wolf_01,1646,239,named,hindquarters,hindquarters,named,hindquarters,hindquarters,True,False,True
+C,cuts_11_lion_04,109,374,named,head,head,named,head,head,True,False,True
+C,cuts_11_lion_04,2070,218,named,chest,torso,named,torso,torso,True,False,True
+C,cuts_11_lion_04,2090,210,named,torso,torso,named,tail,tail,False,False,True
+C,cuts_11_lion_04,2725,312,named,head,head,named,head,head,True,False,True
+C,cuts_11_lion_04,2900,382,named,foreleg,foreleg,named,leg,leg,False,True,True
+C,cuts_11_lion_04,3778,517,named,lower jaw,head,named,head,head,True,False,True
+C,cuts_11_lion_04,4080,454,named,muzzle,head,named,head,head,True,False,True
+C,cuts_11_lion_04,4874,421,named,foreleg,foreleg,named,foreleg,foreleg,True,False,True
+C,cuts_12_cow_04,217,454,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+C,cuts_12_cow_04,614,141,insufficient_visibility,,insufficient_visibility,insufficient_visibility,,insufficient_visibility,False,False,False
+C,cuts_12_cow_04,781,429,named,foreleg,foreleg,named,hind leg,hind leg,False,False,True
+C,cuts_12_cow_04,854,221,ambiguous,,ambiguous,named,head,head,False,False,True
+C,cuts_12_cow_04,1044,92,named,chest,torso,named,hindquarters,hindquarters,False,False,True
+C,cuts_12_cow_04,1134,84,named,chest,torso,named,neck,neck,False,False,True
+C,cuts_12_cow_04,1627,279,named,foreleg,foreleg,named,hind leg,hind leg,False,False,True
+C,cuts_12_cow_04,2511,289,named,torso,torso,named,hindquarters,hindquarters,False,False,True
+C,cuts_13_cow_07,72,175,named,torso,torso,named,head,head,False,False,True
+C,cuts_13_cow_07,351,569,named,head,head,named,head,head,True,False,True
+C,cuts_13_cow_07,844,609,named,head,head,named,head,head,True,False,True
+C,cuts_13_cow_07,1738,452,insufficient_visibility,,insufficient_visibility,insufficient_visibility,,insufficient_visibility,False,False,False
+C,cuts_13_cow_07,1819,255,named,neck,neck,named,head,head,False,False,True
+C,cuts_13_cow_07,3810,276,named,foreleg,foreleg,named,hind leg,hind leg,False,False,True
+C,cuts_13_cow_07,3968,208,named,ear,head,named,head,head,True,False,True
+C,cuts_13_cow_07,4144,339,named,foreleg,foreleg,named,leg,leg,False,True,True
+C,cuts_18_fox_04,193,231,ambiguous,,ambiguous,named,neck,neck,False,False,True
+C,cuts_18_fox_04,324,338,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+C,cuts_18_fox_04,417,255,ambiguous,,ambiguous,named,tail,tail,False,False,True
+C,cuts_18_fox_04,750,502,named,foreleg,foreleg,named,hind leg,hind leg,False,False,True
+C,cuts_18_fox_04,756,471,named,foreleg,foreleg,named,leg,leg,False,True,True
+C,cuts_18_fox_04,1063,273,ambiguous,,ambiguous,named,head,head,False,False,True
+C,cuts_18_fox_04,1847,137,named,belly,torso,named,torso,torso,True,False,True
+C,cuts_18_fox_04,3302,225,named,chest,torso,named,head,head,False,False,True
+C,cuts_21_dog_09,737,366,named,leg,leg,named,hind leg,hind leg,False,True,True
+C,cuts_21_dog_09,791,187,ambiguous,,ambiguous,named,torso,torso,False,False,True
+C,cuts_21_dog_09,826,179,named,paw,leg,named,leg,leg,True,False,True
+C,cuts_21_dog_09,1018,699,ambiguous,,ambiguous,named,head,head,False,False,True
+C,cuts_21_dog_09,1096,443,named,leg,leg,named,head,head,False,False,True
+C,cuts_21_dog_09,2450,219,named,leg,leg,named,leg,leg,True,False,True
+C,cuts_21_dog_09,2914,153,ambiguous,,ambiguous,named,head,head,False,False,True
+C,cuts_21_dog_09,3113,102,named,torso,torso,named,torso,torso,True,False,True
+C,cuts_22_dog_05,294,330,named,leg,leg,named,hind leg,hind leg,False,True,True
+C,cuts_22_dog_05,1155,360,named,tail,tail,named,tail,tail,True,False,True
+C,cuts_22_dog_05,2274,389,named,leg,leg,named,leg,leg,True,False,True
+C,cuts_22_dog_05,2831,307,named,hindquarters,hindquarters,named,hindquarters,hindquarters,True,False,True
+C,cuts_22_dog_05,2974,387,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+C,cuts_22_dog_05,3424,194,named,hindquarters,hindquarters,named,hindquarters,hindquarters,True,False,True
+C,cuts_22_dog_05,3869,297,named,torso,torso,named,hindquarters,hindquarters,False,False,True
+C,cuts_22_dog_05,4530,412,named,leg,leg,named,hind leg,hind leg,False,True,True
+C,cuts_7_dog_05,100,383,named,chest,torso,named,neck,neck,False,False,True
+C,cuts_7_dog_05,921,286,named,ear,head,named,head,head,True,False,True
+C,cuts_7_dog_05,4325,271,named,torso,torso,named,torso,torso,True,False,True
+C,cuts_7_dog_05,4427,265,named,hind leg,hind leg,named,hind leg,hind leg,True,False,True
+C,cuts_7_dog_05,5729,649,named,head,head,named,head,head,True,False,True
+C,cuts_7_dog_05,6123,847,named,head,head,named,head,head,True,False,True
+C,cuts_7_dog_05,6291,307,named,ear,head,named,head,head,True,False,True
+C,cuts_7_dog_05,6531,387,named,tail,tail,named,hind leg,hind leg,False,False,True
+C,cuts_8_fox_02,41,195,named,leg,leg,named,hind leg,hind leg,False,True,True
+C,cuts_8_fox_02,343,345,named,hind leg,hind leg,named,hindquarters,hindquarters,False,False,True
+C,cuts_8_fox_02,538,189,ambiguous,,ambiguous,named,hindquarters,hindquarters,False,False,True
+C,cuts_8_fox_02,1494,322,named,torso,torso,named,head,head,False,False,True
+C,cuts_8_fox_02,1937,201,named,paw,leg,named,leg,leg,True,False,True
+C,cuts_8_fox_02,2388,376,named,tail,tail,named,tail,tail,True,False,True
+C,cuts_8_fox_02,3747,385,ambiguous,,ambiguous,named,head,head,False,False,True
+C,cuts_8_fox_02,4019,163,named,paw,leg,named,hind leg,hind leg,False,True,True

@@ -1,0 +1,87 @@
+{
+  "regions": [
+    {
+      "partfield_id": 631,
+      "status": "named",
+      "label": "hind leg",
+      "views": [
+        7,
+        8,
+        11
+      ]
+    },
+    {
+      "partfield_id": 690,
+      "status": "named",
+      "label": "hind leg",
+      "views": [
+        7,
+        8,
+        11
+      ]
+    },
+    {
+      "partfield_id": 1406,
+      "status": "named",
+      "label": "hindquarters",
+      "views": [
+        7,
+        8,
+        11
+      ]
+    },
+    {
+      "partfield_id": 1558,
+      "status": "named",
+      "label": "torso",
+      "views": [
+        7
+      ]
+    },
+    {
+      "partfield_id": 2152,
+      "status": "named",
+      "label": "tail",
+      "views": [
+        7,
+        8,
+        11
+      ]
+    },
+    {
+      "partfield_id": 3837,
+      "status": "named",
+      "label": "hind leg",
+      "views": [
+        7,
+        8,
+        11
+      ]
+    },
+    {
+      "partfield_id": 4005,
+      "status": "named",
+      "label": "hind leg",
+      "views": [
+        7,
+        8,
+        11
+      ]
+    },
+    {
+      "partfield_id": 4007,
+      "status": "named",
+      "label": "hind leg",
+      "views": [
+        7,
+        8,
+        11
+      ]
+    }
+  ],
+  "metadata_sha256": "b54f705420042be4cf11e80275383df9923a18dbcbd4a81407e71d42e75c35fa",
+  "packet_sha256": "0fba7cd41b96d7729d6fb57ee394bc1556c26e669dc8b93d608aa6db41bdc8f9",
+  "prompt_version": "restricted-v1/C/5b7554ab3ad9f205d7766a74516520bc59fa2634a0e2018737ef396511134f74/f9c5d7af0bd2c8768ae17150d20b33d009f00fbf8314d0a8370ebfe3387a7555",
+  "annotator": "Qwen/Qwen3-VL-8B-Instruct@0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+  "segmentation_version": "PartField K=8, face labels SHA-256 82107c2867973a059b817317f614518ea2a01be947c128df5eef6629a670e36f"
+}

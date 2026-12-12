@@ -1,0 +1,52 @@
+{
+  "regions": [
+    {
+      "partfield_id": 631,
+      "status": "named",
+      "label": "hind leg",
+      "views": [7, 8, 11]
+    },
+    {
+      "partfield_id": 690,
+      "status": "named",
+      "label": "hind leg",
+      "views": [7, 8, 11]
+    },
+    {
+      "partfield_id": 1406,
+      "status": "named",
+      "label": "hindquarters",
+      "views": [7, 8, 11]
+    },
+    {
+      "partfield_id": 1558,
+      "status": "named",
+      "label": "torso",
+      "views": [7, 8, 11]
+    },
+    {
+      "partfield_id": 2152,
+      "status": "named",
+      "label": "tail",
+      "views": [7, 8, 11]
+    },
+    {
+      "partfield_id": 3837,
+      "status": "named",
+      "label": "foreleg",
+      "views": [7, 8, 11]
+    },
+    {
+      "partfield_id": 4005,
+      "status": "named",
+      "label": "leg",
+      "views": [7, 8, 11]
+    },
+    {
+      "partfield_id": 4007,
+      "status": "named",
+      "label": "leg",
+      "views": [7, 8, 11]
+    }
+  ]
+}

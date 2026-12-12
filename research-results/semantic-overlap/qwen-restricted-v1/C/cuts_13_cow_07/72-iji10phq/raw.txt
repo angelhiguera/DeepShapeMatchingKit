@@ -1,0 +1,10 @@
+{
+  "regions": [
+    {
+      "partfield_id": 72,
+      "status": "named",
+      "label": "head",
+      "views": [9, 13]
+    }
+  ]
+}

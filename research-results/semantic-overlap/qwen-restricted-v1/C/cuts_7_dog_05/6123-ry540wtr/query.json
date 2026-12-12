@@ -1,0 +1,41 @@
+{
+  "ids": [
+    6123
+  ],
+  "attempt": "6123-ry540wtr",
+  "session": "session-pi6bu5hc",
+  "seconds": 2.513450613245368,
+  "invalid_json": false,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "duplicate_ids": [],
+  "malformed_ids": 0,
+  "images": [
+    {
+      "file": "global.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    },
+    {
+      "file": "region_6123.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    }
+  ],
+  "input_tokens": 1961,
+  "output_tokens": 52,
+  "peak_allocated_bytes": 18158598656,
+  "peak_reserved_bytes": 18356371456
+}

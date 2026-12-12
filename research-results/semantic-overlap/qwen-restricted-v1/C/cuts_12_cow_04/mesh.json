@@ -1,0 +1,20 @@
+{
+  "queries": [
+    "217",
+    "781",
+    "854",
+    "1044",
+    "1134",
+    "1627",
+    "2511"
+  ],
+  "errors": [],
+  "geometric_exclusions": [
+    {
+      "partfield_id": 614,
+      "status": "insufficient_visibility",
+      "label": null,
+      "views": []
+    }
+  ]
+}

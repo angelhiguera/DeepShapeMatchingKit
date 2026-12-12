@@ -1,0 +1,41 @@
+{
+  "ids": [
+    4913
+  ],
+  "attempt": "4913-en6ffi22",
+  "session": "session-tuhktvbb",
+  "seconds": 2.915344682522118,
+  "invalid_json": false,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "duplicate_ids": [],
+  "malformed_ids": 0,
+  "images": [
+    {
+      "file": "global.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    },
+    {
+      "file": "region_4913.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    }
+  ],
+  "input_tokens": 1961,
+  "output_tokens": 63,
+  "peak_allocated_bytes": 18158598656,
+  "peak_reserved_bytes": 18356371456
+}

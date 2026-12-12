@@ -1,0 +1,52 @@
+{
+  "regions": [
+    {
+      "partfield_id": 63,
+      "status": "named",
+      "label": "hindquarters",
+      "views": [14, 15, 11]
+    },
+    {
+      "partfield_id": 266,
+      "status": "named",
+      "label": "hind leg",
+      "views": [14, 15, 11]
+    },
+    {
+      "partfield_id": 776,
+      "status": "named",
+      "label": "tail",
+      "views": [14, 15, 11]
+    },
+    {
+      "partfield_id": 860,
+      "status": "named",
+      "label": "hind leg",
+      "views": [14, 15, 11]
+    },
+    {
+      "partfield_id": 1372,
+      "status": "named",
+      "label": "hindquarters",
+      "views": [14, 15, 11]
+    },
+    {
+      "partfield_id": 1438,
+      "status": "named",
+      "label": "hind leg",
+      "views": [14, 15, 11]
+    },
+    {
+      "partfield_id": 1630,
+      "status": "named",
+      "label": "hindquarters",
+      "views": [14, 15, 11]
+    },
+    {
+      "partfield_id": 1646,
+      "status": "named",
+      "label": "hind leg",
+      "views": [14, 15, 11]
+    }
+  ]
+}

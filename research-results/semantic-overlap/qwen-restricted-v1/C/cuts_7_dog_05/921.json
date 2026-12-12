@@ -1,0 +1,41 @@
+{
+  "ids": [
+    921
+  ],
+  "attempt": "921-3sy8n_we",
+  "session": "session-pi6bu5hc",
+  "seconds": 2.874206457287073,
+  "invalid_json": false,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "duplicate_ids": [],
+  "malformed_ids": 0,
+  "images": [
+    {
+      "file": "global.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    },
+    {
+      "file": "region_921.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    }
+  ],
+  "input_tokens": 1960,
+  "output_tokens": 61,
+  "peak_allocated_bytes": 18158499328,
+  "peak_reserved_bytes": 18356371456
+}

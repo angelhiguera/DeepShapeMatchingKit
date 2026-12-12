@@ -1,0 +1,27 @@
+{
+  "config": {
+    "model": "Qwen/Qwen3-VL-8B-Instruct",
+    "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "precision": "bfloat16",
+    "attention": "sdpa",
+    "generation": {
+      "do_sample": false,
+      "num_beams": 1,
+      "max_new_tokens": 1536,
+      "use_cache": true
+    },
+    "python": "3.10.8",
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121",
+    "transformers": "4.57.3"
+  },
+  "packets": {
+    "cuts_21_fox_01": "0fba7cd41b96d7729d6fb57ee394bc1556c26e669dc8b93d608aa6db41bdc8f9",
+    "cuts_9_cow_05": "332a6c1d62f75fcd2a6a56403ff37b21bf36eead04fa289a399f6c7429354c8c",
+    "cuts_16_lion_01": "52cad938779859e3bf55ceb669d7df2dd80a86d758d2110a33ba6914b0a8c810"
+  },
+  "mode": "C",
+  "prompt_version": "restricted-v1/C/5b7554ab3ad9f205d7766a74516520bc59fa2634a0e2018737ef396511134f74/f9c5d7af0bd2c8768ae17150d20b33d009f00fbf8314d0a8370ebfe3387a7555",
+  "runner": "7885acbb5aa5f4d3f49349aa6fe9b966b2ec0724beafd2f232b9e548d455f72a",
+  "backend": "f5b8492dd0219723d55d0b3f11ae86033286a1fa8e78f757c4d080b161edf9fb"
+}

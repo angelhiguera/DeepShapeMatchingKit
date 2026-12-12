@@ -1,0 +1,41 @@
+{
+  "ids": [
+    4080
+  ],
+  "attempt": "4080-jxf2ui35",
+  "session": "session-pi6bu5hc",
+  "seconds": 2.8479745127260685,
+  "invalid_json": false,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "duplicate_ids": [],
+  "malformed_ids": 0,
+  "images": [
+    {
+      "file": "global.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    },
+    {
+      "file": "region_4080.png",
+      "original_wh": [
+        1536,
+        552
+      ],
+      "processed_wh": [
+        1536,
+        544
+      ]
+    }
+  ],
+  "input_tokens": 1961,
+  "output_tokens": 61,
+  "peak_allocated_bytes": 18158598656,
+  "peak_reserved_bytes": 18356371456
+}

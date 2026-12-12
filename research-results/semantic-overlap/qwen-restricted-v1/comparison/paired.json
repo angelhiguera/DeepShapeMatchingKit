@@ -1,0 +1,44 @@
+[
+  {
+    "before": "A",
+    "after": "B",
+    "counts": {
+      "both_correct": 33,
+      "both_correct_vertices": 12142,
+      "both_incorrect": 18,
+      "both_incorrect_vertices": 5984,
+      "gained": 6,
+      "gained_vertices": 1430,
+      "lost": 11,
+      "lost_vertices": 2964
+    }
+  },
+  {
+    "before": "A",
+    "after": "C",
+    "counts": {
+      "both_correct": 34,
+      "both_correct_vertices": 11784,
+      "gained": 7,
+      "gained_vertices": 2454,
+      "both_incorrect": 17,
+      "both_incorrect_vertices": 4960,
+      "lost": 10,
+      "lost_vertices": 3322
+    }
+  },
+  {
+    "before": "B",
+    "after": "C",
+    "counts": {
+      "both_correct": 31,
+      "both_correct_vertices": 11173,
+      "gained": 10,
+      "gained_vertices": 3065,
+      "both_incorrect": 19,
+      "both_incorrect_vertices": 5883,
+      "lost": 8,
+      "lost_vertices": 2399
+    }
+  }
+]

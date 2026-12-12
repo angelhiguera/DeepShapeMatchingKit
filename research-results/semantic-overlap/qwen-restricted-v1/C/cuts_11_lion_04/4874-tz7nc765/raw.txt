@@ -1,0 +1,14 @@
+{
+  "regions": [
+    {
+      "partfield_id": 4874,
+      "status": "named",
+      "label": "foreleg",
+      "views": [
+        14,
+        12,
+        0
+      ]
+    }
+  ]
+}

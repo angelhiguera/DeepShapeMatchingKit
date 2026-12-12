@@ -1,0 +1,12 @@
+[
+  {
+    "before": "B",
+    "after": "C",
+    "counts": {
+      "both_incorrect": 6,
+      "both_incorrect_vertices": 1604,
+      "gained": 1,
+      "gained_vertices": 416
+    }
+  }
+]

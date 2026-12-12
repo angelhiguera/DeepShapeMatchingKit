@@ -1,0 +1,19 @@
+Annotate a partial animal surface. The first image shows global segmentation views. Each subsequent sheet shows one target PartField region in orange and the remaining visible surface in gray. Use the global views to orient the animal and the target views to locate the highlighted surface.
+
+Name the target with exactly one of these lowercase labels:
+head — head and all facial structures, including ears, muzzle and jaw
+neck — region connecting head and torso
+torso — trunk, including chest, back and abdomen
+hindquarters — rump and hip region
+foreleg — any portion of a front limb, including its distal extremity
+hind leg — any portion of a rear limb, including its distal extremity
+tail — tail
+leg — recognizable limb whose front/rear identity cannot be determined
+
+Use the status ambiguous with a null label if the region mixes incompatible anatomical structures or lacks sufficient context. Use leg if the limb is recognizable but front/rear identity is uncertain. Do not infer laterality. Distinct region IDs may have the same label. Each supplied target has passed the geometric visibility rule.
+
+Return only one JSON object with a regions array, one entry for each requested ID exactly once. Each entry has integer partfield_id, status (named or ambiguous), label (one allowed label when named, otherwise null), and views (integer camera IDs used as evidence). For a named region cite at least one qualified view from its target sheet.
+
+Annotate only the single requested target. Use the global views as context.
+
+Requested PartField IDs: [3837]

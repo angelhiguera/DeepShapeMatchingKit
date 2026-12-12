@@ -65,7 +65,9 @@ def score(args):
     for arm, run in args.runs.items():
         total, confusion, shapes = Counter(), Counter(), {}
         signature = read(run / "run.json")
-        if set(reference) != set(signature["packets"]):
+        cohort = set(signature["packets"])
+        partial = getattr(args, "reviewed_subset", False)
+        if not reference or not set(reference) <= cohort or (not partial and set(reference) != cohort):
             raise ValueError(f"{arm}: different mesh cohort")
         peaks, reserved = [], []
         for name, entry in reference.items():
@@ -121,6 +123,7 @@ def score(args):
             total.update(count)
         sessions = list(run.glob("session-*/runtime.json"))
         summary[arm] = dict(counts=dict(total), per_mesh=shapes, limb_confusion=dict(confusion),
+                            unscored_meshes=sorted(cohort-set(reference)),
                             strict_region_fraction=total["strict"]/total["reference_named"],
                             strict_vertex_fraction=total["strict_vertices"]/total["reference_vertices"],
                             validated_vertex_coverage=total["validated_vertices"]/total["vertices"],
@@ -157,6 +160,7 @@ if __name__ == "__main__":
     p.add_argument("--reference",type=Path,default=ROOT/"docs/research-protocols/manifests/partialsmal-k8-reviewed-v2.json")
     p.add_argument("--archives",type=Path,default=ROOT/"results/semantic_overlap/pilot/annotations")
     p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--reviewed-subset", action="store_true", help="Score only the fully reviewed meshes in the supplied reference")
     for arm in "ABC":
         p.add_argument("--"+arm,type=Path)
     a=p.parse_args()

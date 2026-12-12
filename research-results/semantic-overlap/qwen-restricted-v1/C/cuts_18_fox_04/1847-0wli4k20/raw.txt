@@ -1,0 +1,12 @@
+{
+  "regions": [
+    {
+      "partfield_id": 1847,
+      "status": "named",
+      "label": "torso",
+      "views": [
+        12
+      ]
+    }
+  ]
+}

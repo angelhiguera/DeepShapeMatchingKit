@@ -45,10 +45,10 @@ def annotate_mesh(model, src, dest, mode, checksum, cfg, prompt, version, sessio
             images = ["global.png", *(f"region_{i}.png" for i in ids)]
             if not set(images) <= set(packet["images"]):
                 raise ValueError("Missing indexed image")
-            (attempt / "prompt.txt").write_text(query)
+            (attempt / "prompt.txt").write_text(query, encoding="utf-8")
             began = time.monotonic()
             raw, stats = model.predict(query, [src / n for n in images])
-            (attempt / "raw.txt").write_text(raw)
+            (attempt / "raw.txt").write_text(raw, encoding="utf-8")
             diagnostic = {}
             sub = dict(meta, regions=[r for r in meta["regions"] if r["partfield_id"] in ids],
                        selection=dict(regions=[r for r in meta["selection"]["regions"] if r["partfield_id"] in ids]))
@@ -65,19 +65,19 @@ def annotate_mesh(model, src, dest, mode, checksum, cfg, prompt, version, sessio
                           seconds=time.monotonic()-began, **diagnostic, **stats)
             write_new(attempt / "query.json", record)
             done.hardlink_to(attempt / "query.json")
-        result = json.loads(done.read_text())
+        result = json.loads(done.read_text(encoding="utf-8"))
         results.append(key)
         if "error" in result:
             errors.append(key)
         else:
-            rows.extend(json.loads((dest / result["attempt"] / "raw.txt").read_text())["regions"])
+            rows.extend(json.loads((dest / result["attempt"] / "raw.txt").read_text(encoding="utf-8"))["regions"])
     if not errors:
         ordered = sorted(rows, key=lambda row: row["partfield_id"])
         validated = validate(json.dumps(dict(regions=ordered)), meta, packet, checksum, cfg, {})
         validated["prompt_version"] = version
         complete = dest / "validated.json"
         if complete.exists():
-            if json.loads(complete.read_text()) != validated:
+            if json.loads(complete.read_text(encoding="utf-8")) != validated:
                 raise ValueError("Incomplete run differs from recovered predictions")
         else:
             write_new(complete, validated)
@@ -87,10 +87,10 @@ def annotate_mesh(model, src, dest, mode, checksum, cfg, prompt, version, sessio
 
 
 def main(args):
-    cfg = json.loads(args.config.read_text())
-    index = json.loads((args.inputs / "index.json").read_text())
+    cfg = json.loads(args.config.read_text(encoding="utf-8"))
+    index = json.loads((args.inputs / "index.json").read_text(encoding="utf-8"))
     files = [PROMPTS / "prompt.txt", PROMPTS / (args.mode.lower()+".txt")]
-    prompt = "\n".join(f.read_text() for f in files)
+    prompt = "\n".join(f.read_text(encoding="utf-8") for f in files)
     version = "restricted-v1/" + args.mode + "/" + "/".join(digest(f) for f in files)
     signature = dict(config=cfg, packets=index, mode=args.mode, prompt_version=version,
                      runner=digest(Path(__file__)), backend=digest(Path(__file__).with_name("vlm_inference.py")))
@@ -100,7 +100,7 @@ def main(args):
         manifest = args.output / "run.json"
         if not manifest.exists():
             write_new(manifest, signature)
-        if json.loads(manifest.read_text()) != signature:
+        if json.loads(manifest.read_text(encoding="utf-8")) != signature:
             raise ValueError("Resume inputs differ")
         pending = [n for n in sorted(index) if not (args.output/n/"mesh.json").exists()]
         if not pending:

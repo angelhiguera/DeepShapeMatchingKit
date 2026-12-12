@@ -1,0 +1,137 @@
+{
+  "B": {
+    "counts": {
+      "vertices": 2135,
+      "queries": 1,
+      "geometry_assigned": 0,
+      "valid_meshes": 1,
+      "errors": 0,
+      "invalid_json": 0,
+      "seconds": 17.949122679419816,
+      "regions": 8,
+      "validated_named": 8,
+      "validated_vertices": 2135,
+      "named -> named": 7,
+      "reference_named": 7,
+      "reference_vertices": 2020,
+      "strict": 0,
+      "strict_vertices": 0,
+      "validated_strict": 0,
+      "generic_compatible_extra": 2,
+      "generic_compatible_extra_vertices": 355,
+      "ambiguous -> named": 1
+    },
+    "per_mesh": {
+      "cuts_21_fox_01": {
+        "vertices": 2135,
+        "queries": 1,
+        "geometry_assigned": 0,
+        "valid_meshes": 1,
+        "errors": 0,
+        "invalid_json": 0,
+        "seconds": 17.949122679419816,
+        "regions": 8,
+        "validated_named": 8,
+        "validated_vertices": 2135,
+        "named -> named": 7,
+        "reference_named": 7,
+        "reference_vertices": 2020,
+        "strict": 0,
+        "strict_vertices": 0,
+        "validated_strict": 0,
+        "generic_compatible_extra": 2,
+        "generic_compatible_extra_vertices": 355,
+        "ambiguous -> named": 1,
+        "peak_allocated_bytes": 19943891968
+      }
+    },
+    "limb_confusion": {
+      "foreleg -> hind leg": 2,
+      "hind leg -> tail": 1,
+      "hind leg -> foreleg": 1,
+      "foreleg -> leg": 2
+    },
+    "unscored_meshes": [
+      "cuts_16_lion_01",
+      "cuts_9_cow_05"
+    ],
+    "strict_region_fraction": 0.0,
+    "strict_vertex_fraction": 0.0,
+    "validated_vertex_coverage": 1.0,
+    "peak_allocated_bytes": 19943891968,
+    "peak_reserved_bytes": 20919091200,
+    "load_seconds": [
+      23.260160146281123
+    ],
+    "session_seconds": [
+      74.37933189142495
+    ]
+  },
+  "C": {
+    "counts": {
+      "vertices": 2135,
+      "queries": 8,
+      "geometry_assigned": 0,
+      "valid_meshes": 1,
+      "errors": 0,
+      "invalid_json": 0,
+      "seconds": 21.222962694242597,
+      "regions": 8,
+      "validated_named": 8,
+      "validated_vertices": 2135,
+      "named -> named": 7,
+      "reference_named": 7,
+      "reference_vertices": 2020,
+      "strict": 1,
+      "strict_vertices": 416,
+      "validated_strict": 1,
+      "generic_compatible_extra": 0,
+      "generic_compatible_extra_vertices": 0,
+      "ambiguous -> named": 1
+    },
+    "per_mesh": {
+      "cuts_21_fox_01": {
+        "vertices": 2135,
+        "queries": 8,
+        "geometry_assigned": 0,
+        "valid_meshes": 1,
+        "errors": 0,
+        "invalid_json": 0,
+        "seconds": 21.222962694242597,
+        "regions": 8,
+        "validated_named": 8,
+        "validated_vertices": 2135,
+        "named -> named": 7,
+        "reference_named": 7,
+        "reference_vertices": 2020,
+        "strict": 1,
+        "strict_vertices": 416,
+        "validated_strict": 1,
+        "generic_compatible_extra": 0,
+        "generic_compatible_extra_vertices": 0,
+        "ambiguous -> named": 1,
+        "peak_allocated_bytes": 18158598656
+      }
+    },
+    "limb_confusion": {
+      "foreleg -> hind leg": 4,
+      "hind leg -> tail": 1,
+      "hind leg -> hind leg": 1
+    },
+    "unscored_meshes": [
+      "cuts_16_lion_01",
+      "cuts_9_cow_05"
+    ],
+    "strict_region_fraction": 0.14285714285714285,
+    "strict_vertex_fraction": 0.20594059405940593,
+    "validated_vertex_coverage": 1.0,
+    "peak_allocated_bytes": 18158598656,
+    "peak_reserved_bytes": 18356371456,
+    "load_seconds": [
+      21.240539482794702
+    ],
+    "session_seconds": [
+      83.979889777489
+    ]
+  }
+}
