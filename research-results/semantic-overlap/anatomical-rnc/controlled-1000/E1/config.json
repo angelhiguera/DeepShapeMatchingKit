@@ -1,0 +1,85 @@
+{
+  "backend": "dp",
+  "type": "SemanticOverlapModel",
+  "num_gpu": 1,
+  "manual_seed": 1234,
+  "path": {
+    "resume": false,
+    "models": "/lustre/scratch/data/s23ahigu_hpc-echomatch/semantic-pilot-v1/anatomical-1000-NUSceh/run-29602638/diagnostic"
+  },
+  "datasets": {
+    "train_dataset": {
+      "name": "PartialSMALTrain",
+      "type": "AnatomicalPartialSMALDataset",
+      "subset_manifest": "research-results/semantic-overlap/anatomical-rnc/subset/manifest.json",
+      "data_root": "../data/PARTIALSMAL/train",
+      "load_anatomy": true,
+      "return_evecs": true,
+      "return_faces": true,
+      "num_evecs": 50,
+      "return_corr": true,
+      "return_dist": false,
+      "return_dino": true
+    },
+    "val_dataset": {
+      "name": "PartialSMALTrainMonitor",
+      "type": "AnatomicalPartialSMALDataset",
+      "subset_manifest": "research-results/semantic-overlap/anatomical-rnc/subset/manifest.json",
+      "data_root": "../data/PARTIALSMAL/train",
+      "return_evecs": true,
+      "return_faces": true,
+      "num_evecs": 50,
+      "return_corr": true,
+      "return_dist": false,
+      "return_dino": true,
+      "load_anatomy": true
+    },
+    "batch_size": 1,
+    "num_worker": 1
+  },
+  "networks": {
+    "semantic_overlap_net": {
+      "type": "SemanticOverlapNet",
+      "feature_dim": 128,
+      "num_heads": 4
+    }
+  },
+  "train": {
+    "total_epochs": 200,
+    "measure_extractor_gradients": false,
+    "rnc_type": "anatomical",
+    "rnc_weight": 0.1,
+    "rnc_options": {
+      "temperature": 0.1,
+      "chunk_size": 256,
+      "symmetric": true
+    },
+    "optims": {
+      "semantic_overlap_net": {
+        "type": "AdamW",
+        "lr": 0.001,
+        "weight_decay": 0.01,
+        "betas": [
+          0.9,
+          0.99
+        ]
+      }
+    },
+    "schedulers": {
+      "semantic_overlap_net": {
+        "type": "none"
+      }
+    }
+  },
+  "val": {
+    "val_freq": 100000
+  },
+  "logger": {
+    "print_freq": 1,
+    "save_checkpoint_freq": 3040
+  },
+  "is_train": true,
+  "dist": false,
+  "world_size": 1,
+  "rank": 0
+}

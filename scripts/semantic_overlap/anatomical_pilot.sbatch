@@ -10,9 +10,9 @@ set -eo pipefail
 module load Python/3.10.8-GCCcore-12.2.0
 source "$HOME/.venvs/deepshapematchingkit/bin/activate"
 set -u
-mode=${1:?Specify smoke, anatomical_e0 or anatomical_e1}
+mode=${1:?Specify a smoke, controlled or diagnostic arm}
 case "$mode" in
-    smoke|anatomical_e0|anatomical_e1) ;;
+    smoke|anatomical_e0|anatomical_e1|diagnostic_E0|diagnostic_E1) ;;
     *) exit 2 ;;
 esac
 work="$SLURM_SUBMIT_DIR/run-$SLURM_JOB_ID"
@@ -35,6 +35,8 @@ prepare_split() {
 prepare_split train
 if [[ $mode == smoke ]]; then
     python -u -m scripts.semantic_overlap.anatomical_smoke
+elif [[ $mode == diagnostic_* ]]; then
+    python -u -m scripts.semantic_overlap.anatomical_diagnostic "${mode#diagnostic_}" "$work/diagnostic"
 else
     python -u train.py --opt "options/semantic_overlap/train/$mode.yaml"
     test -s "experiments/semantic_overlap/$mode/models/final.pth"

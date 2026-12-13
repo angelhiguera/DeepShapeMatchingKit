@@ -1,0 +1,5 @@
+{
+  "total_epochs": 200,
+  "measure_extractor_gradients": false,
+  "schedulers": {"semantic_overlap_net": {"type": "none"}}
+}

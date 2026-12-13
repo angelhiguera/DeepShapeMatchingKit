@@ -95,6 +95,10 @@ Both endpoints classified every vertex as outside the overlap at the fixed 0.5 t
 
 E1 reduced held-out BCE by 0.000435 and increased training BCE by 0.002676 relative to E0. Neither difference changed a thresholded decision. E1's mean unweighted anatomical loss fell from 0.7530 over the five updates of epoch 1 to 0.5129 in epoch 10. Its weighted auxiliary extractor gradient norm exceeded the BCE norm on 26 of 50 updates. The median of the 50 per-step ratios was 1.032. Thus the auxiliary objective received a measurable optimization signal, while both models failed to recover any overlap at this budget. This single-seed run leaves the effect on overlap under longer or larger-scale training unresolved. [Per-update losses and pre-clipping extractor gradients](../../research-results/semantic-overlap/anatomical-rnc/controlled-50/steps.csv)
 
+## Longer training diagnostic
+
+A second fixed-budget comparison uses 1,000 updates per arm at constant LR 0.001. Both arms are measured on the same five training pairs every 50 updates, including anatomical ranks and gradient probes on E0 descriptors. [Learning curves, controls and endpoint measurements](../../research-results/semantic-overlap/anatomical-rnc/controlled-1000/README.md)
+
 ## Reproduction
 
 Run from the root of this branch. The local frozen render metadata references the pilot's original asset paths. The committed subset also allows training and smoke verification directly on Marvin without the render assets.

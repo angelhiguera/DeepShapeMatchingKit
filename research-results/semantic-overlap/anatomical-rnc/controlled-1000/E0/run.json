@@ -1,0 +1,17 @@
+{
+  "arm": "E0",
+  "job": "29602637",
+  "gpu": "NVIDIA A40",
+  "torch": "2.3.0+cu121",
+  "seed": 1234,
+  "optimizer_updates": 1000,
+  "observed_update_lrs": [
+    0.001
+  ],
+  "scheduler": "LambdaLR",
+  "initial_network_sha256": "3410d12e1c00d1f22a43f0dbcc689671b427486e5d90a6f1cc4e18836f38434f",
+  "sample_order_sha256": "818e8480562bf2469e8d50946a168efb04e6e156cc6e76f249469a4acafd759d",
+  "subset_sha256": "8f9b851b1e59b626a43a039e4339b8ed9d34b8a871e0c7e54bbff57850c72bb7",
+  "checkpoint": "/lustre/scratch/data/s23ahigu_hpc-echomatch/semantic-pilot-v1/anatomical-1000-NUSceh/run-29602637/diagnostic/step-1000.pth",
+  "checkpoint_sha256": "4ee37429df2eeb49ce52c331d614e4056065a68c41ea34a9ad186a5f9de49939"
+}
