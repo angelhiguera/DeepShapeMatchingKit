@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_21_fox_01",
+  "metadata_sha256": "b54f705420042be4cf11e80275383df9923a18dbcbd4a81407e71d42e75c35fa",
+  "packet_sha256": "0fba7cd41b96d7729d6fb57ee394bc1556c26e669dc8b93d608aa6db41bdc8f9",
+  "packet_hashes": {
+    "global.png": "83725a7f30b22ddf40ec2bd6a7ed88cad49b6b431b1cf6ed210a147b77128393",
+    "region_631.png": "cbbb767dd891cf79c5566f37836b4d27398ca179752c821dac63712b43056d34",
+    "region_690.png": "cfdc75d166033a09966b9e93ee09e97479bd171f0f77023c07b97394c952951c",
+    "region_1406.png": "7b2f29ce9d8ddaf12af15c5f9794a934cdf9949dbf0993846783520f71fcd4f6",
+    "region_1558.png": "0ec8c7a3d9a98005b899f188e7e5951a42c668a8e3a194e7d75d25d55114084f",
+    "region_2152.png": "c30d782623badcf2caaae9f242d482988e4477c9b9907bddf0883410cdef6d71",
+    "region_3837.png": "c44adf0175bdd4a85ffa7f058b97872b01d709e63249b0522851fa7ae672f2db",
+    "region_4005.png": "ce23300845a0a3bbfa2ff8ea8699fd9f90beb66525086e00ae7514c655c86a1e",
+    "region_4007.png": "21f9c7ae8ba33ee7a17e94c8cf55d22b839326c0c8bb51959f88da176f7d8352",
+    "prompt.txt": "4b6d9fcfc6e6cc56993f3bf38fb8c1768c44287dcc9ec1606ed8b7117404867f"
+  },
+  "annotator": "OpenAI Codex (model identity and reasoning configuration not exposed)",
+  "prompt_version": "native visual pilot protocol 1",
+  "segmentation_version": "PartField K=8; see bundle partfield.json",
+  "effort_estimate": "approximately 2 minutes",
+  "regions": [
+    {
+      "partfield_id": 631,
+      "status": "named",
+      "label": "leg",
+      "description": "Lower limb above a separately segmented paw.",
+      "views": [
+        7,
+        8,
+        11
+      ],
+      "justification": "Elongated surface connects the body to the foot.",
+      "uncertainty": "Fore versus hind is uncertain because the head and tail are missing."
+    },
+    {
+      "partfield_id": 690,
+      "status": "named",
+      "label": "leg",
+      "description": "Lower limb above a separately segmented paw.",
+      "views": [
+        7,
+        11
+      ],
+      "justification": "Surface descends from the body toward a rounded foot.",
+      "uncertainty": "Fore versus hind is uncertain in this cut."
+    },
+    {
+      "partfield_id": 1406,
+      "status": "named",
+      "label": "trunk",
+      "description": "Broad side of the partial body around two limb roots.",
+      "views": [
+        7,
+        8,
+        11
+      ],
+      "justification": "Surface occupies the body above the two lower limbs.",
+      "uncertainty": "The missing head and tail prevent confident orientation."
+    },
+    {
+      "partfield_id": 1558,
+      "status": "named",
+      "label": "underside of trunk",
+      "description": "Surface between the limb pairs on the underside.",
+      "views": [
+        7
+      ],
+      "justification": "The highlight lies centrally between the limb attachments.",
+      "uncertainty": "The partial geometry does not resolve chest versus abdomen confidently."
+    },
+    {
+      "partfield_id": 2152,
+      "status": "named",
+      "label": "upper leg and paw",
+      "description": "Upper limb continuing to a lower leg and paw.",
+      "views": [
+        7,
+        8,
+        11
+      ],
+      "justification": "Broad upper limb narrows into a leg ending in a paw.",
+      "uncertainty": "Fore versus hind is uncertain without head or tail."
+    },
+    {
+      "partfield_id": 3837,
+      "status": "named",
+      "label": "leg and paw",
+      "description": "Bent limb and paw.",
+      "views": [
+        7,
+        8
+      ],
+      "justification": "The limb descends from the body and terminates in a paw.",
+      "uncertainty": "The upper limb is partly cut and fore versus hind is uncertain."
+    },
+    {
+      "partfield_id": 4005,
+      "status": "named",
+      "label": "paw",
+      "description": "Paw at the end of a limb.",
+      "views": [
+        7
+      ],
+      "justification": "Rounded terminal surface at the end of the leg.",
+      "uncertainty": "The paw is separated from the leg by segmentation."
+    },
+    {
+      "partfield_id": 4007,
+      "status": "named",
+      "label": "paw",
+      "description": "Paw at the end of a limb.",
+      "views": [
+        7,
+        8,
+        11
+      ],
+      "justification": "Rounded foot terminates the highlighted lower limb.",
+      "uncertainty": "The paw is separated from the leg by segmentation."
+    }
+  ]
+}

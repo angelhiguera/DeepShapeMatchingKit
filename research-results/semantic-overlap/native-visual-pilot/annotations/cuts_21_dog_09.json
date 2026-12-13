@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_21_dog_09",
+  "metadata_sha256": "f51e0bd1d452e76b0990c87784646098ac4b11ebbc42e6d13b85e25d6b94d8b1",
+  "packet_sha256": "96d3361c6ca4a6862094a88a51cb1d0e1aff76705cff85562ef1acf0e435d9b5",
+  "packet_hashes": {
+    "global.png": "f67d5cf3bf40d1bfada75fe3bcd3b13210ec208fb3c2ccf3bd79f14b515885d5",
+    "region_737.png": "21ea8cb24b3868ee09f957cae91dbc0c1c035fe0d7008e8a2a38803b3224bba6",
+    "region_791.png": "b21a6bc599f7831b9b4c1be3a9e46ffe25157406fed2e876520106a6eba9d742",
+    "region_826.png": "bcbeb7197f9765762144e735b1b533f962d06da0cf03f63c8f60efe002f3a814",
+    "region_1018.png": "ce74ef0c323da78ccd0c86dbee654a31be23bcdfd525646ba3f4143005a14d8a",
+    "region_1096.png": "22b10ea525f2b7a4bcc7ec560cb717ecb705e83a51be070d0e63231d18eab814",
+    "region_2450.png": "ffcbf1c7a7f4325daacfdcae5722c562a512d6852c5e30198ec68e0bef0d1760",
+    "region_2914.png": "bc903dd51ca9030373c8b5f090411d770e1ef9bae6e431447e270689beb46cb0",
+    "region_3113.png": "779f5b27aef9204ca0d5bc92894c0adffe38efa870f4f53c7dda6b1316f961d4",
+    "prompt.txt": "5934b002274df0919fb9b167d93e665d4953d3350ffc1ff6fed2a3b169a99f20"
+  },
+  "annotator": "OpenAI Codex (model identity and reasoning configuration not exposed)",
+  "prompt_version": "native visual pilot protocol 1",
+  "segmentation_version": "PartField K=8; see bundle partfield.json",
+  "effort_estimate": "approximately 2 minutes",
+  "regions": [
+    {
+      "partfield_id": 737,
+      "status": "named",
+      "label": "foreleg and paw",
+      "description": "Front lower limb and paw.",
+      "views": [
+        18,
+        24,
+        10
+      ],
+      "justification": "Limb descends from the front body toward a paw.",
+      "uncertainty": "Exact joint boundaries are not visible."
+    },
+    {
+      "partfield_id": 791,
+      "status": "named",
+      "label": "trunk",
+      "description": "Central body surface between the limbs.",
+      "views": [
+        18,
+        24,
+        10
+      ],
+      "justification": "Broad surface connects the rear limb and front chest.",
+      "uncertainty": "The partial cut removes much of the trunk."
+    },
+    {
+      "partfield_id": 826,
+      "status": "named",
+      "label": "paw",
+      "description": "Paw at the end of a front limb.",
+      "views": [
+        18,
+        24
+      ],
+      "justification": "Rounded terminal surface at the end of the leg.",
+      "uncertainty": "The segmentation separates the paw from the leg."
+    },
+    {
+      "partfield_id": 1018,
+      "status": "named",
+      "label": "muzzle",
+      "description": "Protruding tip of the head.",
+      "views": [
+        24
+      ],
+      "justification": "The small forward projection is located at the end of the head.",
+      "uncertainty": "The partial head makes finer facial distinctions uncertain."
+    },
+    {
+      "partfield_id": 1096,
+      "status": "named",
+      "label": "hind leg and paw",
+      "description": "Bent hind limb and paw.",
+      "views": [
+        18,
+        24,
+        10
+      ],
+      "justification": "Limb extends from the rear of the trunk and bends to a paw.",
+      "uncertainty": "The adjoining rump is partly cut."
+    },
+    {
+      "partfield_id": 2450,
+      "status": "named",
+      "label": "foreleg",
+      "description": "Front limb above the paw.",
+      "views": [
+        18,
+        10
+      ],
+      "justification": "Elongated surface connects the chest to a separately segmented paw.",
+      "uncertainty": "The precise joint divisions are not visible."
+    },
+    {
+      "partfield_id": 2914,
+      "status": "named",
+      "label": "neck and head",
+      "description": "Upper neck extending toward the head.",
+      "views": [
+        18,
+        24,
+        10
+      ],
+      "justification": "A strip runs from the front trunk to the head projection.",
+      "uncertainty": "The partial cut obscures the exact boundary between neck and head."
+    },
+    {
+      "partfield_id": 3113,
+      "status": "named",
+      "label": "chest and neck",
+      "description": "Front body and underside of neck.",
+      "views": [
+        18,
+        24,
+        10
+      ],
+      "justification": "Surface sits above the forelegs and continues toward the head.",
+      "uncertainty": "The region combines chest and neck."
+    }
+  ]
+}

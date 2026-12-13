@@ -1,0 +1,124 @@
+{
+  "protocol": "protocol.md",
+  "entries": [
+    {
+      "mesh": "cuts_0_cow_02",
+      "packet": "results/semantic_overlap/cow_packet",
+      "metadata": "results/semantic_overlap/cow_k8_verified/metadata.json",
+      "packet_sha256": "2ce0976f5d9ffc6c0c53d87dac6de5206f22f135c93bac4935dd61fd2255e7ef",
+      "packet_check_errors": [],
+      "status": "validated",
+      "effort_estimate": "approximately 3 minutes"
+    },
+    {
+      "mesh": "cuts_10_wolf_01",
+      "packet": "results/semantic_overlap/pilot/local/cuts_10_wolf_01/packet",
+      "metadata": "results/semantic_overlap/pilot/local/cuts_10_wolf_01/render/metadata.json",
+      "packet_sha256": "46105ba1eb0eb7a1b11d9e858cbaf76f28f86f509f7d2267e77c581c1d9365f3",
+      "packet_check_errors": [],
+      "status": "validated",
+      "effort_estimate": "approximately 2 minutes"
+    },
+    {
+      "mesh": "cuts_11_lion_04",
+      "packet": "results/semantic_overlap/pilot/local/cuts_11_lion_04/packet",
+      "metadata": "results/semantic_overlap/pilot/local/cuts_11_lion_04/render/metadata.json",
+      "packet_sha256": "1a3f148eb8e8c493635da6b85204142e869824fc53828fb4eaba498c0c1cc60c",
+      "packet_check_errors": [],
+      "status": "validated"
+    },
+    {
+      "mesh": "cuts_12_cow_04",
+      "packet": "results/semantic_overlap/pilot/local/cuts_12_cow_04/packet",
+      "metadata": "results/semantic_overlap/pilot/local/cuts_12_cow_04/render/metadata.json",
+      "packet_sha256": "4db5d5b825d9f5cf5742f62a15f061cf45971bccae7867ff6bde68b63a74de73",
+      "packet_check_errors": [],
+      "status": "validated",
+      "effort_estimate": "approximately 2 minutes"
+    },
+    {
+      "mesh": "cuts_13_cow_07",
+      "packet": "results/semantic_overlap/pilot/local/cuts_13_cow_07/packet",
+      "metadata": "results/semantic_overlap/pilot/local/cuts_13_cow_07/render/metadata.json",
+      "packet_sha256": "ef24ff8decb36739549885ef19fd50f8586d9a7982feec42a73fb6bc21aff17f",
+      "packet_check_errors": [],
+      "status": "validated",
+      "effort_estimate": "approximately 2 minutes"
+    },
+    {
+      "mesh": "cuts_18_fox_04",
+      "packet": "results/semantic_overlap/pilot/local/cuts_18_fox_04/packet",
+      "metadata": "results/semantic_overlap/pilot/local/cuts_18_fox_04/render/metadata.json",
+      "packet_sha256": "876f35a350a5cba7d64e0685df8a3037e5a13649f164a2ffe120a7fea483ae42",
+      "packet_check_errors": [],
+      "status": "validated",
+      "effort_estimate": "approximately 2 minutes"
+    },
+    {
+      "mesh": "cuts_21_dog_09",
+      "packet": "results/semantic_overlap/pilot/local/cuts_21_dog_09/packet",
+      "metadata": "results/semantic_overlap/pilot/local/cuts_21_dog_09/render/metadata.json",
+      "packet_sha256": "96d3361c6ca4a6862094a88a51cb1d0e1aff76705cff85562ef1acf0e435d9b5",
+      "packet_check_errors": [],
+      "status": "validated",
+      "effort_estimate": "approximately 2 minutes"
+    },
+    {
+      "mesh": "cuts_22_dog_05",
+      "packet": "results/semantic_overlap/pilot/local/cuts_22_dog_05/packet",
+      "metadata": "results/semantic_overlap/pilot/local/cuts_22_dog_05/render/metadata.json",
+      "packet_sha256": "89cf5518dbb8286be56f208ed5594f1090925a182ee098960d12ec9621458746",
+      "packet_check_errors": [],
+      "status": "validated",
+      "effort_estimate": "approximately 2 minutes"
+    },
+    {
+      "mesh": "cuts_7_dog_05",
+      "packet": "results/semantic_overlap/pilot/local/cuts_7_dog_05/packet",
+      "metadata": "results/semantic_overlap/pilot/local/cuts_7_dog_05/render/metadata.json",
+      "packet_sha256": "2ddbe149b01a97932b968ba64abb9abff5196fb2a8719257529071c24dff7a61",
+      "packet_check_errors": [],
+      "status": "validated",
+      "effort_estimate": "approximately 2 minutes"
+    },
+    {
+      "mesh": "cuts_8_fox_02",
+      "packet": "results/semantic_overlap/pilot/local/cuts_8_fox_02/packet",
+      "metadata": "results/semantic_overlap/pilot/local/cuts_8_fox_02/render/metadata.json",
+      "packet_sha256": "adb2ba0bc92b70d33558eb26fbd1374d9ef936d96ada2f42abd3e5cce6b4702e",
+      "packet_check_errors": [],
+      "status": "validated",
+      "effort_estimate": "approximately 2 minutes"
+    },
+    {
+      "mesh": "cuts_16_lion_01",
+      "packet": "results/semantic_overlap/qwen-restricted-Y7XnO0/local/cuts_16_lion_01/packet",
+      "metadata": "results/semantic_overlap/qwen-restricted-Y7XnO0/local/cuts_16_lion_01/render/metadata.json",
+      "packet_sha256": "52cad938779859e3bf55ceb669d7df2dd80a86d758d2110a33ba6914b0a8c810",
+      "packet_check_errors": [],
+      "status": "validated",
+      "effort_estimate": "approximately 2 minutes"
+    },
+    {
+      "mesh": "cuts_9_cow_05",
+      "packet": "results/semantic_overlap/qwen-restricted-Y7XnO0/local/cuts_9_cow_05/packet",
+      "metadata": "results/semantic_overlap/qwen-restricted-Y7XnO0/local/cuts_9_cow_05/render/metadata.json",
+      "packet_sha256": "332a6c1d62f75fcd2a6a56403ff37b21bf36eead04fa289a399f6c7429354c8c",
+      "packet_check_errors": [],
+      "status": "validated",
+      "effort_estimate": "approximately 2 minutes"
+    },
+    {
+      "mesh": "cuts_21_fox_01",
+      "packet": "results/semantic_overlap/qwen-restricted-Y7XnO0/local/cuts_21_fox_01/packet",
+      "metadata": "results/semantic_overlap/qwen-restricted-Y7XnO0/local/cuts_21_fox_01/render/metadata.json",
+      "packet_sha256": "0fba7cd41b96d7729d6fb57ee394bc1556c26e669dc8b93d608aa6db41bdc8f9",
+      "packet_check_errors": [],
+      "status": "validated",
+      "effort_estimate": "approximately 2 minutes"
+    }
+  ],
+  "completed": 13,
+  "validated": 13,
+  "pending": 0
+}

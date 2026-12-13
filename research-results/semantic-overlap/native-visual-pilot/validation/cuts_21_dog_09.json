@@ -1,0 +1,15 @@
+{
+  "valid": true,
+  "checks": [
+    "packet and metadata hashes",
+    "mesh and face-label hashes",
+    "OFF and PLY vertex order",
+    "existing validated_labels region and camera evidence",
+    "visibility qualification",
+    "description justification and uncertainty"
+  ],
+  "vertices": 2348,
+  "named_vertices": 2348,
+  "coverage": 1.0,
+  "effort_estimate": "approximately 2 minutes"
+}

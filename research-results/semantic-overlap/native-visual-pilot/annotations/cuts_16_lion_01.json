@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_16_lion_01",
+  "metadata_sha256": "aaa2464acdae5a47b8e536e48668ff7dc8e11578b5e100382ef2da3b74c1b208",
+  "packet_sha256": "52cad938779859e3bf55ceb669d7df2dd80a86d758d2110a33ba6914b0a8c810",
+  "packet_hashes": {
+    "global.png": "4e71f172177906cb60cb2d575f4833d521a255b021e1a3b7928ec5b0df65ace1",
+    "region_472.png": "39b98396cb3f6505a18927e782a871ae418a459ad65039cb9c85f2eec03ef0af",
+    "region_808.png": "2c082ccf22b6f3f9481ed63eb007612f34b170018ad03d87c845d055b810e410",
+    "region_961.png": "320637e6786aaa4ed3d48782baa19fea97ff6bc444379e457a41672c4646af1d",
+    "region_1397.png": "b05eda49f64870a240bf2bfdab24e0c8f078a9976aa4e4f34cc1b7288b3c0051",
+    "region_2689.png": "52b5d87779a3bcdf84c311167270880d74e9d0a54f3ca548bba36330b9fa5eae",
+    "region_3029.png": "792e0990ccb57909bc4490ec746e354bc62623cd6f7ffa504b283747e6df7441",
+    "region_3477.png": "bc66e0e8a76410c5e5f01971bfbc790560af7500ae173e1bd405abdd0f565c7c",
+    "region_4913.png": "73e13a38e17b4e0d0dc0f104192db4ffc7ac2e8cbdcb42764ea96b86717e73c5",
+    "prompt.txt": "5a410c7499fed059204cb7c34c87ef26d6658407ea790c800093a24de3204bc3"
+  },
+  "annotator": "OpenAI Codex (model identity and reasoning configuration not exposed)",
+  "prompt_version": "native visual pilot protocol 1",
+  "segmentation_version": "PartField K=8; see bundle partfield.json",
+  "effort_estimate": "approximately 2 minutes",
+  "regions": [
+    {
+      "partfield_id": 472,
+      "status": "named",
+      "label": "trunk and neck",
+      "description": "Broad side of the trunk extending forward toward the neck.",
+      "views": [
+        15,
+        12,
+        16
+      ],
+      "justification": "Surface runs from the hindquarters toward the head on the side of the body.",
+      "uncertainty": "The underside is cut and the neck boundary is indistinct."
+    },
+    {
+      "partfield_id": 808,
+      "status": "named",
+      "label": "ear and side of head",
+      "description": "Ear and adjacent side of the head.",
+      "views": [
+        15,
+        16
+      ],
+      "justification": "Highlight occupies the lateral projecting structure beside the face.",
+      "uncertainty": "Includes neighboring head surface."
+    },
+    {
+      "partfield_id": 961,
+      "status": "named",
+      "label": "head and neck",
+      "description": "Side of the head and adjoining neck.",
+      "views": [
+        15,
+        12
+      ],
+      "justification": "Surface wraps behind the face and joins the front trunk.",
+      "uncertainty": "The ear and neck boundaries are not sharply defined."
+    },
+    {
+      "partfield_id": 1397,
+      "status": "insufficient_visibility",
+      "label": null,
+      "description": "Small surface beneath the face.",
+      "views": [
+        15,
+        12,
+        16
+      ],
+      "justification": "None of the selected camera views qualifies under the geometric rule.",
+      "uncertainty": "Anatomical interpretation withheld because no view qualifies."
+    },
+    {
+      "partfield_id": 2689,
+      "status": "named",
+      "label": "tail",
+      "description": "Partial tail hanging from the rump.",
+      "views": [
+        12
+      ],
+      "justification": "Narrow appendage descends from the back of the body.",
+      "uncertainty": "The tip is truncated."
+    },
+    {
+      "partfield_id": 3029,
+      "status": "named",
+      "label": "face and muzzle",
+      "description": "Front of the head including the muzzle.",
+      "views": [
+        15,
+        16
+      ],
+      "justification": "The highlighted surface contains the protruding snout and front face.",
+      "uncertainty": "Includes a small adjacent cheek or jaw patch."
+    },
+    {
+      "partfield_id": 3477,
+      "status": "named",
+      "label": "back and upper head",
+      "description": "Long dorsal strip extending from the head along the back to the rump.",
+      "views": [
+        12,
+        16
+      ],
+      "justification": "Highlight runs along the upper surface of the partial body.",
+      "uncertainty": "The region spans the head, back and rump."
+    },
+    {
+      "partfield_id": 4913,
+      "status": "named",
+      "label": "hindquarters and hind leg",
+      "description": "Rump and partial rear limb.",
+      "views": [
+        15,
+        12
+      ],
+      "justification": "Surface lies beneath the rear back beside the tail and narrows down the limb.",
+      "uncertainty": "The limb is truncated before the foot."
+    }
+  ]
+}

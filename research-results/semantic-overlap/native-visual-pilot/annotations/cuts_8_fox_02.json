@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_8_fox_02",
+  "metadata_sha256": "2ea3e2dd452d2e702efa37d3fe2d0408bded17754cda75a8dd282399217f70b6",
+  "packet_sha256": "adb2ba0bc92b70d33558eb26fbd1374d9ef936d96ada2f42abd3e5cce6b4702e",
+  "packet_hashes": {
+    "global.png": "95ce4ed2ced757397487813c859ae11cdf15b8d7b7de0d7f669b27223b6f4774",
+    "region_41.png": "70cf53e60cf303c309dab994388e027f077ab52f4a07902a556a4ff39051c8b1",
+    "region_343.png": "2ae7aee40874b835fa912d61d6a4380c1a2551ac7b023e0ae04ea8180d63ecd2",
+    "region_538.png": "0ad46b86916247350301a9b3a6e146893a1795fdabdeaefb6251a174bd61426e",
+    "region_1494.png": "0c0388f1698780d9b74e832f98de1b97a597ea16df54c48b6e6ab1b845f40461",
+    "region_1937.png": "0a544633cf1daaa67db65b2559e6810056f4b17cd78db1d269c8cb87006491e8",
+    "region_2388.png": "76aee3faf8111efa6c4923b93687bd8d75ee4b020a8f20a661f197cc693a11dc",
+    "region_3747.png": "962941f7ceda0bb51513afbf88685f875fed0b2b8b349a512792bda97ed2cc64",
+    "region_4019.png": "f06afc7843c3898cba7846cbd8aaac6ab387c9baca6a0b5588ed4ca97a11b5fa",
+    "prompt.txt": "75ec3520b679dec3ee3a77e5149a9739f0ca2183d12d14dca67e6e67a03dc206"
+  },
+  "annotator": "OpenAI Codex (model identity and reasoning configuration not exposed)",
+  "prompt_version": "native visual pilot protocol 1",
+  "segmentation_version": "PartField K=8; see bundle partfield.json",
+  "effort_estimate": "approximately 2 minutes",
+  "regions": [
+    {
+      "partfield_id": 41,
+      "status": "named",
+      "label": "leg",
+      "description": "Partial limb descending from the trunk.",
+      "views": [
+        11,
+        14,
+        6
+      ],
+      "justification": "Elongated surface connects the body to a truncated foot.",
+      "uncertainty": "Fore versus hind is uncertain because the front is cut away."
+    },
+    {
+      "partfield_id": 343,
+      "status": "named",
+      "label": "hindquarters and upper hind leg",
+      "description": "Rump and upper bent hind limb.",
+      "views": [
+        11,
+        14,
+        6
+      ],
+      "justification": "Broad muscle surface beside the tail continues into a bent hind limb.",
+      "uncertainty": "Rump and leg are combined."
+    },
+    {
+      "partfield_id": 538,
+      "status": "ambiguous",
+      "label": null,
+      "description": "Small fragmented patches around the rear body and between limbs.",
+      "views": [
+        11
+      ],
+      "justification": "The qualified view shows several disconnected surfaces without a clear single anatomical extent.",
+      "uncertainty": "Possible rump or inner limb surfaces cannot be separated confidently."
+    },
+    {
+      "partfield_id": 1494,
+      "status": "named",
+      "label": "trunk",
+      "description": "Broad central and rear trunk surface.",
+      "views": [
+        11,
+        14,
+        6
+      ],
+      "justification": "Surface bridges the limbs and extends across the back toward the rump.",
+      "uncertainty": "The cut obscures boundaries between torso and rump."
+    },
+    {
+      "partfield_id": 1937,
+      "status": "named",
+      "label": "hind paw and lower leg",
+      "description": "Bent distal hind limb and paw.",
+      "views": [
+        11,
+        14,
+        6
+      ],
+      "justification": "Surface continues from the upper hind limb to a rounded paw.",
+      "uncertainty": "The joint boundary is not distinct."
+    },
+    {
+      "partfield_id": 2388,
+      "status": "named",
+      "label": "tail",
+      "description": "Long thick tail hanging from the rump.",
+      "views": [
+        11,
+        14,
+        6
+      ],
+      "justification": "Tapered appendage emerges from the rear above the hind limbs.",
+      "uncertainty": "A small disconnected highlighted patch appears near the root."
+    },
+    {
+      "partfield_id": 3747,
+      "status": "named",
+      "label": "hindquarters and hind leg",
+      "description": "Rear underside and upper limb surface.",
+      "views": [
+        11,
+        6
+      ],
+      "justification": "Surface lies beneath the rump and extends onto a hind limb.",
+      "uncertainty": "The region combines inner hindquarters and leg."
+    },
+    {
+      "partfield_id": 4019,
+      "status": "named",
+      "label": "hind paw and lower leg",
+      "description": "Distal hind limb and paw.",
+      "views": [
+        11,
+        6
+      ],
+      "justification": "Rounded foot terminates a limb descending from the rear body.",
+      "uncertainty": "The upper limb is in another region."
+    }
+  ]
+}

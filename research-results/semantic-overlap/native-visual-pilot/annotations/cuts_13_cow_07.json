@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_13_cow_07",
+  "metadata_sha256": "f7b05f3e54b56bf78b78720f66cdf292cb67538ba70849737e0fc3666745686d",
+  "packet_sha256": "ef24ff8decb36739549885ef19fd50f8586d9a7982feec42a73fb6bc21aff17f",
+  "packet_hashes": {
+    "global.png": "9f03660a25f46ede94658d914edd02e6347dacdd40c07b2b762eb81f7bc7abf4",
+    "region_72.png": "d66e19bac227d2b66a86437c2838b59fe36663bb95631eade4ca2b80c754127c",
+    "region_351.png": "a0696ec5f4363b3af8377c85eb00048d51e55e2950f32bd653b8c99709c6ef80",
+    "region_844.png": "6d428aafd860d33ca8136335b31da14618f2ee6fe991336e50485fa46a4ca0d5",
+    "region_1738.png": "d19af3efd4b2a9314e1b9ac85afefde15360b008c18aab46aaed75bc44fe520b",
+    "region_1819.png": "9840dbc4ef005dc4cf277d32c83d19893d8f9a0705a5343684cfabb4134bddf9",
+    "region_3810.png": "7f3a4b83c80caf05472869fcbbe81589279cd32ff846fff70ae165f1f8595931",
+    "region_3968.png": "b825f1cce79a47c571c4ab6c8626837df16729ff10666f457547163a04b8dcab",
+    "region_4144.png": "fa75ebd1020b59267af75797423c431b5b1c15eceead6d7b8baf342605d90f70",
+    "prompt.txt": "821cc04239a4fb727af76d227102b263608edaebd0bfa6e43695d8d3d21c70b8"
+  },
+  "annotator": "OpenAI Codex (model identity and reasoning configuration not exposed)",
+  "prompt_version": "native visual pilot protocol 1",
+  "segmentation_version": "PartField K=8; see bundle partfield.json",
+  "effort_estimate": "approximately 2 minutes",
+  "regions": [
+    {
+      "partfield_id": 72,
+      "status": "named",
+      "label": "trunk",
+      "description": "Broad side and back of the partial trunk.",
+      "views": [
+        19,
+        9,
+        13
+      ],
+      "justification": "Large surface behind the neck above the legs.",
+      "uncertainty": "The rear part of the body is cut away."
+    },
+    {
+      "partfield_id": 351,
+      "status": "named",
+      "label": "head and lower jaw",
+      "description": "Side of the face extending along the lower jaw.",
+      "views": [
+        19,
+        9
+      ],
+      "justification": "Highlight follows the face down to the mouth and jaw.",
+      "uncertainty": "The head is divided between multiple regions."
+    },
+    {
+      "partfield_id": 844,
+      "status": "named",
+      "label": "head and neck",
+      "description": "Upper and side head surface extending onto the neck.",
+      "views": [
+        19,
+        9,
+        13
+      ],
+      "justification": "Surface surrounds the ear and extends from the face back toward the trunk.",
+      "uncertainty": "Head and neck are combined in this region."
+    },
+    {
+      "partfield_id": 1738,
+      "status": "insufficient_visibility",
+      "label": null,
+      "description": "Small surface at the front of the face.",
+      "views": [
+        19,
+        9,
+        13
+      ],
+      "justification": "No selected camera meets the existing visibility qualification.",
+      "uncertainty": "Anatomical interpretation withheld under the visibility rule."
+    },
+    {
+      "partfield_id": 1819,
+      "status": "named",
+      "label": "neck and chest",
+      "description": "Underside of the neck extending onto the chest.",
+      "views": [
+        19,
+        9,
+        13
+      ],
+      "justification": "A long surface runs from beneath the head to the front of the body.",
+      "uncertainty": "The boundary between neck and chest is gradual."
+    },
+    {
+      "partfield_id": 3810,
+      "status": "named",
+      "label": "foreleg and hoof",
+      "description": "Front limb and foot.",
+      "views": [
+        19,
+        9,
+        13
+      ],
+      "justification": "Limb extends from beneath the front body to a hoof.",
+      "uncertainty": "The upper limb is partially obscured."
+    },
+    {
+      "partfield_id": 3968,
+      "status": "named",
+      "label": "ear",
+      "description": "Ear projecting from the side of the head.",
+      "views": [
+        19
+      ],
+      "justification": "Flattened projection extends laterally from the upper head.",
+      "uncertainty": "The ear base abuts the surrounding head."
+    },
+    {
+      "partfield_id": 4144,
+      "status": "named",
+      "label": "foreleg and hoof",
+      "description": "Front limb and hoof with a small shoulder patch.",
+      "views": [
+        19,
+        9,
+        13
+      ],
+      "justification": "Limb descends from the chest and terminates in a hoof.",
+      "uncertainty": "A small highlighted patch extends onto the adjacent trunk."
+    }
+  ]
+}

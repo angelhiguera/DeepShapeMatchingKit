@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_10_wolf_01",
+  "metadata_sha256": "7e39fc288da83b440fafb2350adc217b6b63f3344b6f461be638af4a7afe9aeb",
+  "packet_sha256": "46105ba1eb0eb7a1b11d9e858cbaf76f28f86f509f7d2267e77c581c1d9365f3",
+  "packet_hashes": {
+    "global.png": "84d39e1ecb4cc3d05020903a93ad2aa71ef7ca05ec352f5d2368fd12de84118d",
+    "region_63.png": "95d76569f485f230e2a0182c817f9f68e812f020a733b8aa313bef0e2ba6c020",
+    "region_266.png": "db9b82621be2b834be94bdc7c2438ef22c7508fa22696ca9b33d4bb7e4fa5e74",
+    "region_776.png": "e9e34f4bdb9e69d77c3bc0c47b5ffef0667bd943d6346ec2cc192441252b4e76",
+    "region_860.png": "b48a5286bbcc96bcb397eaf1339da87709d51e552b4f2868e0256af9b08cccbf",
+    "region_1372.png": "222d3f3645b8a24acbb5a3e0ac7eac35df968af56be6cd8f14db3e6e92458356",
+    "region_1438.png": "aba2b73ede2248baeb0a00633487f979b31fb704bee78aebb6fe6d58a218b1f7",
+    "region_1630.png": "97d854f7eebbe843ffc6e21c079e15a6c2c9ee3ea28f171d951505211cf516c5",
+    "region_1646.png": "db55915d96009c0da9896f994d58dc91bae7d2892217fff2e0ae53f709d99cc3",
+    "prompt.txt": "6f2c52fdf12e2960bca7fb96dccc5a5843b3b75528b651e7532184356d5288a2"
+  },
+  "annotator": "OpenAI Codex (model identity and reasoning configuration not exposed)",
+  "prompt_version": "native visual pilot protocol 1",
+  "segmentation_version": "PartField K=8; see bundle partfield.json",
+  "effort_estimate": "approximately 2 minutes",
+  "regions": [
+    {
+      "partfield_id": 63,
+      "status": "named",
+      "label": "trunk and upper leg",
+      "description": "Patch on the lower side of the trunk extending to a leg root.",
+      "views": [
+        14,
+        11
+      ],
+      "justification": "Highlight follows the lower body and the attachment above a leg.",
+      "uncertainty": "The cut obscures whether this leg is fore or hind."
+    },
+    {
+      "partfield_id": 266,
+      "status": "named",
+      "label": "hind leg and paw",
+      "description": "Bent hind limb ending in a paw.",
+      "views": [
+        14,
+        15,
+        11
+      ],
+      "justification": "Limb descends from the rump below the tail and bends toward its paw.",
+      "uncertainty": "The upper limb is split across regions."
+    },
+    {
+      "partfield_id": 776,
+      "status": "named",
+      "label": "tail",
+      "description": "Tail descending from the rear of the body.",
+      "views": [
+        14,
+        15,
+        11
+      ],
+      "justification": "A tapered appendage emerges above the hind limbs.",
+      "uncertainty": "No material uncertainty at this level."
+    },
+    {
+      "partfield_id": 860,
+      "status": "named",
+      "label": "leg and paw",
+      "description": "Lower limb and paw.",
+      "views": [
+        14,
+        15,
+        11
+      ],
+      "justification": "Elongated lower limb terminates in a paw.",
+      "uncertainty": "The cut and view make fore versus hind uncertain."
+    },
+    {
+      "partfield_id": 1372,
+      "status": "named",
+      "label": "trunk and upper leg",
+      "description": "Broad side of the rear trunk extending onto an upper limb.",
+      "views": [
+        14,
+        11
+      ],
+      "justification": "Continuous highlighted surface covers body side and the upper part of a limb.",
+      "uncertainty": "The exact anatomical boundaries are not clear."
+    },
+    {
+      "partfield_id": 1438,
+      "status": "named",
+      "label": "hind leg and paw",
+      "description": "Lower hind limb and paw.",
+      "views": [
+        14,
+        15
+      ],
+      "justification": "This limb descends from the rump beside the tail and terminates in a paw.",
+      "uncertainty": "The upper limb is split across regions."
+    },
+    {
+      "partfield_id": 1630,
+      "status": "named",
+      "label": "hindquarters and underside",
+      "description": "Rear body surface under the tail with a separate patch on the underside.",
+      "views": [
+        14,
+        15
+      ],
+      "justification": "Highlighted patches occur around the inner rear body and lower trunk.",
+      "uncertainty": "The region covers noncontiguous surfaces and exact boundaries are unclear."
+    },
+    {
+      "partfield_id": 1646,
+      "status": "named",
+      "label": "hindquarters and upper hind leg",
+      "description": "Rump and upper hind limb surface.",
+      "views": [
+        14,
+        15
+      ],
+      "justification": "Broad surface below the tail narrows into a hind limb.",
+      "uncertainty": "The region combines rump and upper leg."
+    }
+  ]
+}

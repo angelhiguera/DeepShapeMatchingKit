@@ -1,0 +1,16 @@
+{
+  "valid": true,
+  "checks": [
+    "packet image and prompt hashes",
+    "render metadata hash",
+    "mesh and face-label hashes",
+    "OFF and PLY vertex order",
+    "one annotation per original PartField ID",
+    "status, label and supporting camera evidence using export_annotation.validated_labels",
+    "visibility qualification",
+    "description, justification and uncertainty"
+  ],
+  "vertices": 2888,
+  "named_vertices": 2888,
+  "coverage": 1.0
+}

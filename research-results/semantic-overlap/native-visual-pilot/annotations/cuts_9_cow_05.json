@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_9_cow_05",
+  "metadata_sha256": "0f29e562d364bed205b6a1f3293357a49b7b40c47d936b270a0f8cac5aca1f7e",
+  "packet_sha256": "332a6c1d62f75fcd2a6a56403ff37b21bf36eead04fa289a399f6c7429354c8c",
+  "packet_hashes": {
+    "global.png": "5cebecc8b485bc9c8a2309711e8d1236024106483e1b6c68741429816e5d366f",
+    "region_183.png": "892e4094b4159d8ae1966203a2c71c3c7c012a667f9f692e73958c62146e7f38",
+    "region_331.png": "f4930e868293b65cf834b64c59ccd1502729602a233987d87d39b4c6552cb1c7",
+    "region_631.png": "87d1893ca3e15d23ed233cceb0ea1b90a5f98af296dadd9f7ed2f389834bf3f9",
+    "region_839.png": "5a34ed630bf262cd427522a4898f75f15965c5b9b2dd657b7ec1a54c4eb309d5",
+    "region_2050.png": "b3aac3996fe9295496bd1d7c202fe5e820e5827134996148bcf3906a7d6c41b6",
+    "region_2543.png": "e7724cba94e97e4fa23adbe115f2951d03fd9d8c7223b62731ce8299da2940df",
+    "region_3863.png": "bd40104f3932ec4c6ae84e9f2e7ad8b4f8f45df8a5f38d547f0a434d0b296496",
+    "region_4058.png": "ba860f19bf54df74a00d794a20c5d61345341cb21d793d86408d8983e028e4f4",
+    "prompt.txt": "058379b6ed1c12bd27cb4db7c181276c8f3ed59e4baf284a27c67ad30219219a"
+  },
+  "annotator": "OpenAI Codex (model identity and reasoning configuration not exposed)",
+  "prompt_version": "native visual pilot protocol 1",
+  "segmentation_version": "PartField K=8; see bundle partfield.json",
+  "effort_estimate": "approximately 2 minutes",
+  "regions": [
+    {
+      "partfield_id": 183,
+      "status": "named",
+      "label": "neck and trunk",
+      "description": "Upper neck and front trunk surface.",
+      "views": [
+        5,
+        23
+      ],
+      "justification": "Surface lies behind the head and extends across the partial body.",
+      "uncertainty": "The rear body is cut away."
+    },
+    {
+      "partfield_id": 331,
+      "status": "named",
+      "label": "lower jaw and muzzle",
+      "description": "Lower muzzle and jaw extending back toward the cheek.",
+      "views": [
+        5,
+        1
+      ],
+      "justification": "The surface forms the lower portion of the elongated face below the mouth line.",
+      "uncertainty": "Includes adjacent cheek and throat surface."
+    },
+    {
+      "partfield_id": 631,
+      "status": "named",
+      "label": "ear",
+      "description": "Ear projecting from the side of the head.",
+      "views": [
+        23
+      ],
+      "justification": "Flattened projection extends laterally from the upper head.",
+      "uncertainty": "Includes a small area around its base."
+    },
+    {
+      "partfield_id": 839,
+      "status": "named",
+      "label": "head",
+      "description": "Upper face and side of the head between ears and muzzle.",
+      "views": [
+        5,
+        23,
+        1
+      ],
+      "justification": "The surface occupies the forehead and side of the face behind the muzzle.",
+      "uncertainty": "It includes both forehead and cheek."
+    },
+    {
+      "partfield_id": 2050,
+      "status": "named",
+      "label": "muzzle",
+      "description": "Upper and front surface of the muzzle.",
+      "views": [
+        5,
+        23,
+        1
+      ],
+      "justification": "Highlight follows the elongated front of the face to its tip.",
+      "uncertainty": "The lower jaw is a separate region."
+    },
+    {
+      "partfield_id": 2543,
+      "status": "named",
+      "label": "ear",
+      "description": "Ear projecting from the upper side of the head.",
+      "views": [
+        5
+      ],
+      "justification": "A flattened appendage projects from the head beside the face.",
+      "uncertainty": "Some adjacent surface near its base is included."
+    },
+    {
+      "partfield_id": 3863,
+      "status": "named",
+      "label": "foreleg and hoof",
+      "description": "Partial front limb and hoof.",
+      "views": [
+        5,
+        23,
+        1
+      ],
+      "justification": "Limb descends from the remaining front trunk and terminates in a hoof.",
+      "uncertainty": "Most of the upper limb is cut."
+    },
+    {
+      "partfield_id": 4058,
+      "status": "named",
+      "label": "neck and trunk",
+      "description": "Broad side of the neck and front trunk, including a partial limb root.",
+      "views": [
+        5,
+        23,
+        1
+      ],
+      "justification": "Surface extends behind the head across the body above the leg.",
+      "uncertainty": "The region combines body and adjacent limb surface."
+    }
+  ]
+}
