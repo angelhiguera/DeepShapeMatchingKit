@@ -1,0 +1,674 @@
+{
+  "pilot_sha256": "4f6e6f9f03c0d82990cd4897c99d6d14a65ab9e85abd3c7e524fca26cc12d4ad",
+  "categories": [
+    "head",
+    "neck",
+    "torso",
+    "hindquarters",
+    "foreleg",
+    "hind leg",
+    "tail"
+  ],
+  "edges": [
+    [
+      "head",
+      "neck"
+    ],
+    [
+      "neck",
+      "torso"
+    ],
+    [
+      "torso",
+      "hindquarters"
+    ],
+    [
+      "hindquarters",
+      "tail"
+    ],
+    [
+      "torso",
+      "foreleg"
+    ],
+    [
+      "hindquarters",
+      "hind leg"
+    ]
+  ],
+  "distances": [
+    [
+      0,
+      1,
+      2,
+      3,
+      3,
+      4,
+      4
+    ],
+    [
+      1,
+      0,
+      1,
+      2,
+      2,
+      3,
+      3
+    ],
+    [
+      2,
+      1,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    [
+      3,
+      2,
+      1,
+      0,
+      2,
+      1,
+      1
+    ],
+    [
+      3,
+      2,
+      1,
+      2,
+      0,
+      3,
+      3
+    ],
+    [
+      4,
+      3,
+      2,
+      1,
+      3,
+      0,
+      2
+    ],
+    [
+      4,
+      3,
+      2,
+      1,
+      3,
+      2,
+      0
+    ]
+  ],
+  "meshes": {
+    "cuts_0_cow_02": {
+      "off_sha256": "5e220d548ec2c75b0731bcb4a69c6c2a184e72ccabff04473c80efc10941942b",
+      "annotation_sha256": "d1cbdb9f891b97b4afa90bda03d542bceb50776fbe44025f096474775899ecb9",
+      "metadata_sha256": "eefcb0e7b530173d2d871d2644fb970f97078671bddf71054213bbe97a40e41d",
+      "archive_sha256": "8feeb9264df4c967e7d0aa8754e124ebac962d898cc04fcaf2a50c58130171d4",
+      "vertices": 2807,
+      "eligible_vertices": 1767,
+      "categories": {
+        "head": 236,
+        "torso": 275,
+        "hindquarters": 398,
+        "foreleg": 287,
+        "hind leg": 571
+      }
+    },
+    "cuts_10_wolf_01": {
+      "off_sha256": "ef026d3805c314bff148b8f102a92cee182a41e4cea28e04c643c219a89a1617",
+      "annotation_sha256": "357d9451a897a0c5e3da6b70875444d8eed50ca65ce498295e44bbd4ed5118f9",
+      "metadata_sha256": "7e39fc288da83b440fafb2350adc217b6b63f3344b6f461be638af4a7afe9aeb",
+      "archive_sha256": "52128e6eff399f1b4e7d564e6ca1aae39e980a8fec9642c3d69fa63d17230863",
+      "vertices": 2426,
+      "eligible_vertices": 1266,
+      "categories": {
+        "hindquarters": 239,
+        "hind leg": 680,
+        "tail": 347
+      }
+    },
+    "cuts_11_lion_04": {
+      "off_sha256": "f6a420dd594b1756ba66fe45844d6eab3710439ec666a0007911a4a51a779156",
+      "annotation_sha256": "9c07589a78dcc4aa3c1d6e2845bd9bebc02f2d6b5f259ab22847a9a096061117",
+      "metadata_sha256": "e7632d77c0481a587218af8f0a0a9c5b1679bd4671fbe080ccdc3ebd6a87f31d",
+      "archive_sha256": "5c8a70e53b55017e1ebb6befbc515cbbbf009c2bf3b18410532ae168b6275e27",
+      "vertices": 2888,
+      "eligible_vertices": 1459,
+      "categories": {
+        "head": 828,
+        "torso": 210,
+        "foreleg": 421
+      }
+    },
+    "cuts_12_cow_04": {
+      "off_sha256": "2efb59eb17eff218092b30a78f889de218f73d1482a9ba80e9a2d472d1e19985",
+      "annotation_sha256": "96e4559ded95d62e0d61457451bad25cd6e7ce1a91e187583c8e64f294584931",
+      "metadata_sha256": "941fd1acd07d8fe2ef08064ed0c90040985f3d669823c94a90cbff726ac94663",
+      "archive_sha256": "a6b094f17e027f27eabf0d47cc722dcc91e72157bedd8827d92002c19545a6cb",
+      "vertices": 1989,
+      "eligible_vertices": 1162,
+      "categories": {
+        "foreleg": 708,
+        "hind leg": 454
+      }
+    },
+    "cuts_13_cow_07": {
+      "off_sha256": "b3460c55aea0e32f16f486b73cebdf79a37ef18ab5ff4d14ad78917abe1ccd01",
+      "annotation_sha256": "fb882fa27c6e4bacaa6c9ebaca248826cdf64bc39fdffc97c70ad57485c0e737",
+      "metadata_sha256": "f7b05f3e54b56bf78b78720f66cdf292cb67538ba70849737e0fc3666745686d",
+      "archive_sha256": "89190a1ec7c3c637941e952cbb24aa18a92a940816d214e2344a8f1c4b624524",
+      "vertices": 2883,
+      "eligible_vertices": 1053,
+      "categories": {
+        "head": 777,
+        "foreleg": 276
+      }
+    },
+    "cuts_18_fox_04": {
+      "off_sha256": "482ff048cf457d888f4590a3adc964de0caefb3007c9fe368b6212819bdd5e76",
+      "annotation_sha256": "60ea34d77bc43631517a1c627511d14265d95506ecf157256ed591d33f08c2df",
+      "metadata_sha256": "31fd30068e39511a21d8884e69a64f576187d6dacccad21bfc6e168251018c2f",
+      "archive_sha256": "946658afbd1f052873c94db948de604bc8e4a4b20f0e77f3de881cc25533df4e",
+      "vertices": 2432,
+      "eligible_vertices": 1383,
+      "categories": {
+        "head": 273,
+        "torso": 137,
+        "foreleg": 973
+      }
+    },
+    "cuts_21_dog_09": {
+      "off_sha256": "cbabcd9abf2b5b741e4e88d0ccdb7c823881371880c33850c818e1dad219700d",
+      "annotation_sha256": "fc443ff25efe07b4157a0c42790d3274232f9b709632d817517c35433fc43937",
+      "metadata_sha256": "f51e0bd1d452e76b0990c87784646098ac4b11ebbc42e6d13b85e25d6b94d8b1",
+      "archive_sha256": "f99f2ad829716937e4ce1248592e50df71aa93a06180a300db6eb7377172ae8b",
+      "vertices": 2348,
+      "eligible_vertices": 1905,
+      "categories": {
+        "torso": 187,
+        "hindquarters": 255,
+        "hind leg": 764,
+        "tail": 699
+      }
+    },
+    "cuts_22_dog_05": {
+      "off_sha256": "43b23f024143fd92943ba4fcfc4f51960de1176f1ffb8f8f18d8efe977169c71",
+      "annotation_sha256": "ee3637489c441dee8900a3a723f416b8753f76d792b2a5724564d6c693dcc6ef",
+      "metadata_sha256": "c5c39c791a2eb7e301dfa42c845058982d914215fef53d1b2edb058e02bbf34c",
+      "archive_sha256": "0127717ecfb8986b1dc83622d6cf96c792eabc4578c68690009af44cbe645434",
+      "vertices": 2676,
+      "eligible_vertices": 1578,
+      "categories": {
+        "hindquarters": 501,
+        "hind leg": 717,
+        "tail": 360
+      }
+    },
+    "cuts_7_dog_05": {
+      "off_sha256": "7adddfca11ae88e141ddc668e2e5a9b6c5b362c33d532cd63721cfa7a0dc06ab",
+      "annotation_sha256": "20fa0204cc24c01976ace1efb4167b1fbd028eded471137de34c2632a9615612",
+      "metadata_sha256": "59203886297df15470a01c50d25db3807103db6561ea240a8d985a7fbfab33bb",
+      "archive_sha256": "dd23291cf54a84ed19a5d851237e49b49bd3fe63d8aa18ecb7686b770b119fda",
+      "vertices": 3395,
+      "eligible_vertices": 2089,
+      "categories": {
+        "head": 2089
+      }
+    },
+    "cuts_8_fox_02": {
+      "off_sha256": "c243be59098de315926f3c7c021ca514a8f7441447e8fc0b24d5fb6e96ee9908",
+      "annotation_sha256": "1c3691c07b9a1ff8096b150e79d60c867ab03be807859705ee5cb7d553a7b7df",
+      "metadata_sha256": "2ea3e2dd452d2e702efa37d3fe2d0408bded17754cda75a8dd282399217f70b6",
+      "archive_sha256": "aaf5360397cc184eb2a7ef5a142e2c3b6db1a924d865979a94488108d26b7883",
+      "vertices": 2176,
+      "eligible_vertices": 740,
+      "categories": {
+        "hind leg": 364,
+        "tail": 376
+      }
+    },
+    "cuts_16_lion_01": {
+      "off_sha256": "743217b514db4c2b0f9c3c69540bb645ef2f52d69cddd513e1f50cd28ecdf985",
+      "annotation_sha256": "c1c111a013e768b491ca77f95ac35f93c7eef72c46116f0ad52a5b38a6451861",
+      "metadata_sha256": "aaa2464acdae5a47b8e536e48668ff7dc8e11578b5e100382ef2da3b74c1b208",
+      "archive_sha256": "58a3a3c7921e0b89f2dbc4c95765e8a5db327edda2e6fc5b13767876096bce0f",
+      "vertices": 3055,
+      "eligible_vertices": 1415,
+      "categories": {
+        "head": 1171,
+        "tail": 244
+      }
+    },
+    "cuts_9_cow_05": {
+      "off_sha256": "261b6b873c7f9c2debf1a18139ad01e0edb2a4932d193215b950fd553e0d5365",
+      "annotation_sha256": "35830de63f4d7fe83bc0e6516ff75915de998bb5604a73ecb0e9b00b85a3841e",
+      "metadata_sha256": "0f29e562d364bed205b6a1f3293357a49b7b40c47d936b270a0f8cac5aca1f7e",
+      "archive_sha256": "dd4aa82fbfc88cda163289391063bd5f326873d1d90513e9d70174faa89ef248",
+      "vertices": 2728,
+      "eligible_vertices": 1986,
+      "categories": {
+        "head": 1986
+      }
+    },
+    "cuts_21_fox_01": {
+      "off_sha256": "fedf9bd7bbaa0642c336e6aa72e7e6d5de6dbdae7206282811647bd9499cf600",
+      "annotation_sha256": "1aad9aa2ae8e7449d072673c1cfa8ab4d1039d88e77688e1cdd038e2b3224917",
+      "metadata_sha256": "b54f705420042be4cf11e80275383df9923a18dbcbd4a81407e71d42e75c35fa",
+      "archive_sha256": "ef652971e960a3fc69e660ba9c5e2a6a0ab54b6298e493f43cd8f53c154b5e48",
+      "vertices": 2135,
+      "eligible_vertices": 0,
+      "categories": {}
+    }
+  },
+  "pairs": [
+    {
+      "meshes": [
+        "cuts_0_cow_02",
+        "cuts_22_dog_05"
+      ],
+      "sample_map": "cuts_0_cow_02_cuts_22_dog_05.vts",
+      "directions": [
+        {
+          "source": "cuts_0_cow_02",
+          "target": "cuts_22_dog_05",
+          "map": "cuts_0_cow_02_cuts_22_dog_05.vts",
+          "sha256": "9bf2f4d6b0d13fd2607010d912909003ab8fec5a0dc67c299fd89183c2dd25be",
+          "eligible_anchors": 1767,
+          "counts": {
+            "informative": 1767,
+            "tie_only": 0,
+            "trivial": 0
+          },
+          "distance_levels_by_category": {
+            "head": [
+              3,
+              4
+            ],
+            "torso": [
+              1,
+              2
+            ],
+            "hindquarters": [
+              0,
+              1
+            ],
+            "foreleg": [
+              2,
+              3
+            ],
+            "hind leg": [
+              0,
+              1,
+              2
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "trivial": 0.0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.6294976843605272,
+            "tie_only": 0.0,
+            "trivial": 0.0
+          }
+        },
+        {
+          "source": "cuts_22_dog_05",
+          "target": "cuts_0_cow_02",
+          "map": "cuts_22_dog_05_cuts_0_cow_02.vts",
+          "sha256": "67da5af40805249f0b6409af6994ae2c53386afa485feb572150d9b07335e7a5",
+          "eligible_anchors": 1578,
+          "counts": {
+            "informative": 1578,
+            "tie_only": 0,
+            "trivial": 0
+          },
+          "distance_levels_by_category": {
+            "hindquarters": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "hind leg": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "tail": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "trivial": 0.0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5896860986547086,
+            "tie_only": 0.0,
+            "trivial": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_10_wolf_01",
+        "cuts_18_fox_04"
+      ],
+      "sample_map": "cuts_10_wolf_01_cuts_18_fox_04.vts",
+      "directions": [
+        {
+          "source": "cuts_10_wolf_01",
+          "target": "cuts_18_fox_04",
+          "map": "cuts_10_wolf_01_cuts_18_fox_04.vts",
+          "sha256": "565d5bd362bfb0c2743c6bd4a2e8c2237cbb74e531df85491f96f5d0f0ca1077",
+          "eligible_anchors": 1266,
+          "counts": {
+            "informative": 1266,
+            "tie_only": 0,
+            "trivial": 0
+          },
+          "distance_levels_by_category": {
+            "hindquarters": [
+              1,
+              2,
+              3
+            ],
+            "hind leg": [
+              2,
+              3,
+              4
+            ],
+            "tail": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "trivial": 0.0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5218466611706513,
+            "tie_only": 0.0,
+            "trivial": 0.0
+          }
+        },
+        {
+          "source": "cuts_18_fox_04",
+          "target": "cuts_10_wolf_01",
+          "map": "cuts_18_fox_04_cuts_10_wolf_01.vts",
+          "sha256": "c27f4bfab475a700cd0dcadb0914217ef0a47f399ea0df1544ef1dc3a42e85ef",
+          "eligible_anchors": 1383,
+          "counts": {
+            "informative": 1383,
+            "tie_only": 0,
+            "trivial": 0
+          },
+          "distance_levels_by_category": {
+            "head": [
+              3,
+              4
+            ],
+            "torso": [
+              1,
+              2
+            ],
+            "foreleg": [
+              2,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "trivial": 0.0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5686677631578947,
+            "tie_only": 0.0,
+            "trivial": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_11_lion_04",
+        "cuts_8_fox_02"
+      ],
+      "sample_map": "cuts_11_lion_04_cuts_8_fox_02.vts",
+      "directions": [
+        {
+          "source": "cuts_11_lion_04",
+          "target": "cuts_8_fox_02",
+          "map": "cuts_11_lion_04_cuts_8_fox_02.vts",
+          "sha256": "032dcbc56a3c0a86034bb35dbe33f215c635619c08fcc86f69a0fe4526757ffc",
+          "eligible_anchors": 1459,
+          "counts": {
+            "informative": 0,
+            "tie_only": 1459,
+            "trivial": 0
+          },
+          "distance_levels_by_category": {
+            "head": [
+              4
+            ],
+            "torso": [
+              2
+            ],
+            "foreleg": [
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 0.0,
+            "tie_only": 1.0,
+            "trivial": 0.0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.5051939058171745,
+            "trivial": 0.0
+          }
+        },
+        {
+          "source": "cuts_8_fox_02",
+          "target": "cuts_11_lion_04",
+          "map": "cuts_8_fox_02_cuts_11_lion_04.vts",
+          "sha256": "a9b02221e35d3f1547b0e6923e9b503f6657366e810d69160a0f94709717408d",
+          "eligible_anchors": 740,
+          "counts": {
+            "informative": 740,
+            "tie_only": 0,
+            "trivial": 0
+          },
+          "distance_levels_by_category": {
+            "hind leg": [
+              2,
+              3,
+              4
+            ],
+            "tail": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "trivial": 0.0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.3400735294117647,
+            "tie_only": 0.0,
+            "trivial": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_12_cow_04",
+        "cuts_7_dog_05"
+      ],
+      "sample_map": "cuts_12_cow_04_cuts_7_dog_05.vts",
+      "directions": [
+        {
+          "source": "cuts_12_cow_04",
+          "target": "cuts_7_dog_05",
+          "map": "cuts_12_cow_04_cuts_7_dog_05.vts",
+          "sha256": "05113244c69f8b95c006cd49efe46881b560333115444bb91678248e4bdb210a",
+          "eligible_anchors": 1162,
+          "counts": {
+            "informative": 0,
+            "tie_only": 0,
+            "trivial": 1162
+          },
+          "distance_levels_by_category": {
+            "foreleg": [
+              3
+            ],
+            "hind leg": [
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "trivial": 1.0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "trivial": 0.5842131724484666
+          }
+        },
+        {
+          "source": "cuts_7_dog_05",
+          "target": "cuts_12_cow_04",
+          "map": "cuts_7_dog_05_cuts_12_cow_04.vts",
+          "sha256": "8e7651cfee4164fa70c51cb3405d5eac1a598fd7739679a0578c7503b3658baa",
+          "eligible_anchors": 2089,
+          "counts": {
+            "informative": 2089,
+            "tie_only": 0,
+            "trivial": 0
+          },
+          "distance_levels_by_category": {
+            "head": [
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "trivial": 0.0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.6153166421207659,
+            "tie_only": 0.0,
+            "trivial": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_13_cow_07",
+        "cuts_21_dog_09"
+      ],
+      "sample_map": "cuts_13_cow_07_cuts_21_dog_09.vts",
+      "directions": [
+        {
+          "source": "cuts_13_cow_07",
+          "target": "cuts_21_dog_09",
+          "map": "cuts_13_cow_07_cuts_21_dog_09.vts",
+          "sha256": "2865143f1bc10711bae033d870d4a07e2ef0827ed3871c1cda66d5f14dc33ffe",
+          "eligible_anchors": 1053,
+          "counts": {
+            "informative": 1053,
+            "tie_only": 0,
+            "trivial": 0
+          },
+          "distance_levels_by_category": {
+            "head": [
+              2,
+              3,
+              4
+            ],
+            "foreleg": [
+              1,
+              2,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "trivial": 0.0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.36524453694068676,
+            "tie_only": 0.0,
+            "trivial": 0.0
+          }
+        },
+        {
+          "source": "cuts_21_dog_09",
+          "target": "cuts_13_cow_07",
+          "map": "cuts_21_dog_09_cuts_13_cow_07.vts",
+          "sha256": "0a4ca6191d10aff17b44c861ff40f0925e1aafcf8989739645d4eb4b215cca30",
+          "eligible_anchors": 1905,
+          "counts": {
+            "informative": 1905,
+            "tie_only": 0,
+            "trivial": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              1,
+              2
+            ],
+            "hindquarters": [
+              2,
+              3
+            ],
+            "hind leg": [
+              3,
+              4
+            ],
+            "tail": [
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "trivial": 0.0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.811328790459966,
+            "tie_only": 0.0,
+            "trivial": 0.0
+          }
+        }
+      ]
+    }
+  ]
+}

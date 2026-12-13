@@ -54,3 +54,7 @@ The supervised rank objective adapts [UniMatch](https://arxiv.org/html/2602.1911
 5. **D5, matching refinement.** First rerank existing correspondence candidates with profile agreement without training. Explore centered similarity functions and smooth, geodesically weighted path functions as descriptor constraints in a truncated Laplace–Beltrami basis. Thin paths can lose spectral resolution. Equivalent anchors and paths must be discoverable at inference. Integrate operators into a learned matcher only if simpler tests show incremental value.
 
 Use training-derived data for method selection. Keep the official test for fixed evaluations. Report negative results and sampling uncertainty. Preserve experimental versions, seeds, hashes and software provenance. Establish related work before making novelty claims.
+
+### C4 · Five-pair anatomical overlap pilot
+
+The seven-node graph from the thirteen-mesh anatomical pilot now supplies category-level ranks for training. The five complete pairs support a matched BCE versus BCE + anatomical RnC comparison. Four pairs have disjoint eligible categories, which tests the ability to learn ordinal relations without a same-class positive. The initial milestone is the real-data smoke test and a fixed 50-update proposal per arm. [Protocol, evidence and reproduction commands](research-protocols/anatomical-overlap-rnc.md)

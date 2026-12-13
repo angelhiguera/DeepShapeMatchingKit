@@ -6,7 +6,7 @@ import torch
 import torch.nn.functional as F
 
 from .base_model import BaseModel
-from losses.groupwise_rnc import groupwise_rnc_loss
+from losses.groupwise_rnc import anatomical_rnc_loss, groupwise_rnc_loss
 from utils import get_root_logger
 from utils.registry import MODEL_REGISTRY
 from utils.tensor_util import to_device
@@ -49,6 +49,9 @@ class SemanticOverlapModel(BaseModel):
         super().__init__(opt)
         self.rnc_weight = float(opt.get("train", {}).get("rnc_weight", 0.0))
         self.rnc_options = opt.get("train", {}).get("rnc_options", {})
+        self.anatomical = opt.get("train", {}).get("rnc_type") == "anatomical"
+        self.measure_gradients = opt.get("train", {}).get("measure_extractor_gradients", False)
+        self.gradient_metrics = {}
         if self.rnc_weight < 0:
             raise ValueError("rnc_weight must be nonnegative")
 
@@ -65,13 +68,33 @@ class SemanticOverlapModel(BaseModel):
         bx = F.binary_cross_entropy_with_logits(lx, overlap_target(x, lx))
         by = F.binary_cross_entropy_with_logits(ly, overlap_target(y, ly))
         self.loss_metrics = {"bce_loss": 0.5 * (bx + by)}
-        if self.rnc_weight:
+        if self.rnc_weight and self.anatomical:
+            loss = anatomical_rnc_loss(fx[0], fy[0], x["anatomical_ids"][0],
+                                       y["anatomical_ids"][0], **self.rnc_options)
+            self.loss_metrics["rnc_loss_weighted"] = self.rnc_weight * loss
+        elif self.rnc_weight:
             loss = groupwise_rnc_loss(
                 fx[0], fy[0], x["region_ids"][0], y["region_ids"][0],
                 x["text_embeddings"][0], y["text_embeddings"][0],
                 **self.rnc_options,
             )
             self.loss_metrics["rnc_loss_weighted"] = self.rnc_weight * loss
+
+        if self.measure_gradients:
+            extractor = self.networks["semantic_overlap_net"].feature_extractor
+            def norm(objective):
+                grads = torch.autograd.grad(objective, tuple(extractor.parameters()), retain_graph=True,
+                                            allow_unused=True)
+                return torch.stack([g.detach().norm() for g in grads if g is not None]).norm()
+            self.gradient_metrics = {"bce_extractor_grad_norm": norm(self.loss_metrics["bce_loss"])}
+            if self.rnc_weight:
+                aux_norm = norm(loss)
+                self.gradient_metrics.update(rnc_extractor_grad_norm=aux_norm,
+                                             weighted_rnc_extractor_grad_norm=self.rnc_weight * aux_norm)
+
+    def get_loss_metrics(self):
+        # BaseModel sums loss_metrics before backward. Keep diagnostics outside that dictionary.
+        return {**super().get_loss_metrics(), **self.gradient_metrics}
 
     @torch.no_grad()
     def validation(self, dataloader, tb_logger, update=True):

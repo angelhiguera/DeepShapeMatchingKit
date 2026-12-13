@@ -1,0 +1,62 @@
+{
+  "job": "29602609",
+  "gpu": "NVIDIA A40",
+  "torch": "2.3.0+cu121",
+  "seed": 1234,
+  "map": "cuts_10_wolf_01_cuts_18_fox_04.vts",
+  "dataset_samples": 5,
+  "shapes": {
+    "cuts_18_fox_04": {
+      "vertices": 2432,
+      "eligible": 1383,
+      "groups": {
+        "head": 273,
+        "torso": 137,
+        "foreleg": 973
+      },
+      "contributing_regions": {
+        "head": [
+          1063
+        ],
+        "torso": [
+          1847
+        ],
+        "foreleg": [
+          750,
+          756
+        ]
+      }
+    },
+    "cuts_10_wolf_01": {
+      "vertices": 2426,
+      "eligible": 1266,
+      "groups": {
+        "hindquarters": 239,
+        "hind leg": 680,
+        "tail": 347
+      },
+      "contributing_regions": {
+        "hindquarters": [
+          1646
+        ],
+        "hind leg": [
+          266,
+          1438
+        ],
+        "tail": [
+          776
+        ]
+      }
+    }
+  },
+  "step_seconds": 0.6804583487100899,
+  "peak_allocated_mib": 232.00146484375,
+  "bce_loss": 0.6938204765319824,
+  "rnc_loss_weighted": 0.09605563431978226,
+  "l_total": 0.7898761034011841,
+  "bce_extractor_grad_norm": 0.04708505794405937,
+  "rnc_extractor_grad_norm": 2.3875396251678467,
+  "weighted_rnc_extractor_grad_norm": 0.23875395953655243,
+  "rnc_loss": 0.9605563431978226,
+  "inference_without_annotations_or_targets": true
+}
