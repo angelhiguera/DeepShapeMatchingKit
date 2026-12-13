@@ -1,0 +1,24 @@
+{
+  "source_chat": "Scale anatomical training pairs",
+  "source_chat_id": "01a26f4b-14bf-7023-a76c-32a653e5d6bc",
+  "source_path": "~/.codex/sessions/2026/12/13/rollout-2026-12-13T13-05-21-01a26f4b-14bf-7023-a76c-32a653e5d6bc.jsonl",
+  "source_line": 13,
+  "message_id": "msg_01a26f4b-1ee4-7a81-954b-81cb6996e849",
+  "source_field": "payload.content[0].text (UTF-8, no newline normalization)",
+  "original_request": "original-expansion-request.md",
+  "original_request_sha256": "6376f03356989ad4f03c18f6013ef58fb11a61f2a28a6285e3f0877d8b2b09c7",
+  "visual_instruction_section": "annotation-prompt.md",
+  "visual_instruction_sha256": "b6b174338c856120fae3c15d9e03f4b2c29be9d3d61fa1986891c4099f1ac844",
+  "section_extraction": "Exact body of Visual anatomical annotation through its final sentence, with one trailing LF.",
+  "packet_template": "scripts/semantic_overlap/annotation_prompt.md",
+  "packet_template_sha256": "284db1c556fd0d697e37fb87bd61cfb2200a52101ea3a91f6eaa8433cb0c4ac7",
+  "previous_configuration": {
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high"
+  },
+  "current_configuration": {
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high"
+  },
+  "sampling_parameters": "Not exposed"
+}

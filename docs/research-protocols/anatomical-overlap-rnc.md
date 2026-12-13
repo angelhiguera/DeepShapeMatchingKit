@@ -1,5 +1,9 @@
 # Anatomical Rank-n-Contrast for partial shape overlap
 
+## Canonical visual annotation instructions
+
+Future native anatomical annotation runs use the [verbatim visual annotation prompt](../../research-results/semantic-overlap/anatomical-expansion-v2/annotation-prompt.md). The [recovery receipt](../../research-results/semantic-overlap/anatomical-expansion-v2/prompt-provenance.json) identifies the original source and the Astra High configuration. To verify the prompt bytes, run `shasum -a 256 -c annotation-prompt.sha256` in the prompt directory.
+
 Does ranking pre-attention vertex descriptors by anatomical proximity help a pair-conditioned overlap predictor learn from five PartialSMAL training pairs? E0 trains the existing overlap network with BCE. E1 adds a graph-ranked auxiliary loss during fitting. Both use the same DINO inputs, DiffusionNet extractor, attention head and two directional overlap masks. This pilot measures feasibility and early learning dynamics on a small training set.
 
 ## Frozen supervision
