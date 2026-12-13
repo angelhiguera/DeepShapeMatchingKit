@@ -1,0 +1,130 @@
+{
+  "mesh": "cuts_6_wolf_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:10:43.088498+00:00",
+  "ended_utc": "2026-12-13T23:10:48.322028+00:00",
+  "elapsed_seconds": 5.234,
+  "metadata_sha256": "1653813b25ad55d8d06c5e1649dd070bbbd5ef4ac1699fb3b3725ca4a2c688da",
+  "packet_sha256": "11927d87ab249bd5bae40c823778d41c2a141fcd851180273dac586e17a33126",
+  "regions": [
+    {
+      "partfield_id": 171,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        24,
+        19
+      ],
+      "justification": "Long dorsal remnant narrows toward neck end."
+    },
+    {
+      "partfield_id": 364,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        24,
+        15
+      ],
+      "justification": "Rear shank tucked behind hip."
+    },
+    {
+      "partfield_id": 1193,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        15,
+        19
+      ],
+      "justification": "Belly between girdles."
+    },
+    {
+      "partfield_id": 2032,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        15,
+        19
+      ],
+      "justification": "Haunch runs into proximal rear leg."
+    },
+    {
+      "partfield_id": 3157,
+      "primary": "foreleg",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        15
+      ],
+      "justification": "Truncated foreleg meets chest."
+    },
+    {
+      "partfield_id": 3364,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        15
+      ],
+      "justification": "Rear shank and paw."
+    },
+    {
+      "partfield_id": 3762,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        24,
+        15,
+        19
+      ],
+      "justification": "Cropped central appendage below rump."
+    },
+    {
+      "partfield_id": 4545,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "neck",
+        "head"
+      ],
+      "confidence": "low",
+      "views": [
+        24,
+        19
+      ],
+      "justification": "Anterior cut tip without sufficient facial landmarks."
+    }
+  ]
+}

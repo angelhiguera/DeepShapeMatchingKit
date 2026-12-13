@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_24_dog_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:08:02.749653+00:00",
+  "ended_utc": "2026-12-13T23:08:07.359505+00:00",
+  "elapsed_seconds": 4.61,
+  "metadata_sha256": "ac24ded3837e2336231fc6c47ad9af814f79655288f938d5e14a279395ee50c1",
+  "packet_sha256": "d3a62f31c850d09025ff7a4d9a92e0c051003bb10b6b1e334276c1fc1b420247",
+  "regions": [
+    {
+      "partfield_id": 267,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        10,
+        9
+      ],
+      "justification": "Long truncated side of barrel."
+    },
+    {
+      "partfield_id": 510,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        10
+      ],
+      "justification": "Narrow dorsal strip along trunk."
+    },
+    {
+      "partfield_id": 1154,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        10,
+        9
+      ],
+      "justification": "Slender upcurled tail."
+    },
+    {
+      "partfield_id": 1195,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        9
+      ],
+      "justification": "Side of hip below tail base."
+    },
+    {
+      "partfield_id": 1317,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        10,
+        9
+      ],
+      "justification": "Rear shank and paw."
+    },
+    {
+      "partfield_id": 1976,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        10,
+        9
+      ],
+      "justification": "Opposite thigh and shank."
+    },
+    {
+      "partfield_id": 3341,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        10,
+        9
+      ],
+      "justification": "Rump patch extends onto rear thighs."
+    },
+    {
+      "partfield_id": 4423,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [],
+      "justification": "No qualifying camera."
+    }
+  ]
+}

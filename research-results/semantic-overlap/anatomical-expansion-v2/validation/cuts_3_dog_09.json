@@ -1,0 +1,11 @@
+{
+  "mesh": "cuts_3_dog_09",
+  "annotation_sha256": "649d95b32e847102e5af671d085f8d8b97b0da94436d7ec697ad9af741f80213",
+  "packet_sha256": "ca9702074ef5303c881326b4ddfe4116b843879911f7d2b4457142f6a7d635f1",
+  "regions": 8,
+  "primary_assigned": 8,
+  "composition": 2,
+  "uncertainty": 0,
+  "unknown": 0,
+  "valid": true
+}

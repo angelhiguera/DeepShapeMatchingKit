@@ -1,0 +1,143 @@
+{
+  "mesh": "cuts_2_cow_05",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:08:45.377705+00:00",
+  "ended_utc": "2026-12-13T23:08:55.802654+00:00",
+  "elapsed_seconds": 10.425,
+  "metadata_sha256": "01f26224f2eeed3c4f5700bcda640ad071fb902e6778c09968aef93a4f646367",
+  "packet_sha256": "f94065b01666966e215e48df7a14504a66b852710ebe9b2ac7524a63fffecfb3",
+  "regions": [
+    {
+      "partfield_id": 131,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        11,
+        14,
+        23
+      ],
+      "justification": "Hoofed leg; cut leaves no clear girdle landmarks."
+    },
+    {
+      "partfield_id": 729,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        23
+      ],
+      "justification": "Belly between four limb roots."
+    },
+    {
+      "partfield_id": 817,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        11,
+        14
+      ],
+      "justification": "Hoof of opposite pair with unresolved orientation."
+    },
+    {
+      "partfield_id": 975,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        11,
+        14,
+        23
+      ],
+      "justification": "Upper leg with small adjoining cut; anterior position unclear."
+    },
+    {
+      "partfield_id": 1998,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        11,
+        14,
+        23
+      ],
+      "justification": "Shank of other hoofed limb; no head or tail landmark."
+    },
+    {
+      "partfield_id": 2120,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        11,
+        14,
+        23
+      ],
+      "justification": "Long planted leg; fore versus hind unclear."
+    },
+    {
+      "partfield_id": 2252,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "torso",
+        "hindquarters"
+      ],
+      "confidence": "low",
+      "views": [
+        11,
+        14,
+        23
+      ],
+      "justification": "Rounded ventral fragment by leg root, unable to localize pelvis."
+    },
+    {
+      "partfield_id": 2993,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        11
+      ],
+      "justification": "Hoof below an ambiguously located limb."
+    }
+  ]
+}

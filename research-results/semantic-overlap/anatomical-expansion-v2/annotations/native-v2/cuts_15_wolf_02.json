@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_15_wolf_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:03:40.287789+00:00",
+  "ended_utc": "2026-12-13T23:03:59.969446+00:00",
+  "elapsed_seconds": 19.682,
+  "metadata_sha256": "76f6929831c27ac31ed815cc348b39318fa629bd2fffc457d7772c106286fc1c",
+  "packet_sha256": "85cf42af26cbefd55447f05b5a403e97454a03f5a8ec5aa9bca74472f32ad216",
+  "regions": [
+    {
+      "partfield_id": 402,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        11
+      ],
+      "justification": "Rear limb alongside the tail-bearing rump."
+    },
+    {
+      "partfield_id": 556,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        11,
+        16
+      ],
+      "justification": "Ribcage between rear haunch and front cut."
+    },
+    {
+      "partfield_id": 666,
+      "primary": "foreleg",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        16
+      ],
+      "justification": "Cut anterior strip includes chest and forelimb remnant."
+    },
+    {
+      "partfield_id": 691,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "tail",
+        "hindquarters"
+      ],
+      "confidence": "low",
+      "views": [
+        7
+      ],
+      "justification": "Small patch around tail attachment."
+    },
+    {
+      "partfield_id": 1002,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7
+      ],
+      "justification": "Curled projecting tail."
+    },
+    {
+      "partfield_id": 1115,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11
+      ],
+      "justification": "Free tip continuing the curved tail."
+    },
+    {
+      "partfield_id": 1804,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        16
+      ],
+      "justification": "Broad rear thigh and hip."
+    },
+    {
+      "partfield_id": 3122,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        11,
+        16
+      ],
+      "justification": "Shank and paw below near thigh."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_3_dog_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:09:54.802756+00:00",
+  "ended_utc": "2026-12-13T23:09:59.376754+00:00",
+  "elapsed_seconds": 4.574,
+  "metadata_sha256": "37247a38c27705f1a4312acb02f6047de939f9967603085a96aa090fc03a189c",
+  "packet_sha256": "16db71a7194b1ed0dbde0492d450852ccaa9ab10944cb7ca7f1af9baabceae73",
+  "regions": [
+    {
+      "partfield_id": 275,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        11,
+        10
+      ],
+      "justification": "Leg under front chest behind head."
+    },
+    {
+      "partfield_id": 845,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        11,
+        10
+      ],
+      "justification": "Face surrounding muzzle."
+    },
+    {
+      "partfield_id": 916,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [],
+      "justification": "No qualifying camera."
+    },
+    {
+      "partfield_id": 948,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Snout tip."
+    },
+    {
+      "partfield_id": 1190,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        11,
+        10
+      ],
+      "justification": "Narrow trunk along cut extends to throat."
+    },
+    {
+      "partfield_id": 1768,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        14,
+        11,
+        10
+      ],
+      "justification": "Lifted limb appears attached at front chest."
+    },
+    {
+      "partfield_id": 2668,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        14,
+        11,
+        10
+      ],
+      "justification": "Leg at posterior end of the trunk remnant."
+    },
+    {
+      "partfield_id": 3466,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Paw continuous with front leg."
+    }
+  ]
+}

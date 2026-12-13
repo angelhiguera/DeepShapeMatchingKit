@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_10_lion_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:01:33.871229+00:00",
+  "ended_utc": "2026-12-13T23:01:41.173798+00:00",
+  "elapsed_seconds": 7.303,
+  "metadata_sha256": "5e09f8a3bff810a1f7d15fdd9d8b9d1903668ea5704de8ce5beb4e280ada3825",
+  "packet_sha256": "7d1f67001c5e1494cf5750cfd762ead26f64ee3feb9a617021e2d68e871428ef",
+  "regions": [
+    {
+      "partfield_id": 745,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        12
+      ],
+      "justification": "Straight forelimb below mane."
+    },
+    {
+      "partfield_id": 765,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "head",
+        "neck"
+      ],
+      "confidence": "low",
+      "views": [
+        10,
+        15
+      ],
+      "justification": "Narrow mane strip follows rear margin of face."
+    },
+    {
+      "partfield_id": 1230,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        15
+      ],
+      "justification": "Muzzle, jaw and face."
+    },
+    {
+      "partfield_id": 1414,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        12
+      ],
+      "justification": "Rear leg rises into hip."
+    },
+    {
+      "partfield_id": 1675,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        12
+      ],
+      "justification": "Mid-body barrel."
+    },
+    {
+      "partfield_id": 2345,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        12
+      ],
+      "justification": "Thin appendage with terminal tuft."
+    },
+    {
+      "partfield_id": 3920,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        12
+      ],
+      "justification": "Mane and chest span neck to shoulder."
+    },
+    {
+      "partfield_id": 4983,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15
+      ],
+      "justification": "Paw continuous with the rear leg."
+    }
+  ]
+}

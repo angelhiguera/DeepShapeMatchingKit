@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_18_fox_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:04:49.602422+00:00",
+  "ended_utc": "2026-12-13T23:04:54.501311+00:00",
+  "elapsed_seconds": 4.899,
+  "metadata_sha256": "57930aff92a450c929baeb7d022c6ef55a523d38dc2c1d0316b0828251fca37f",
+  "packet_sha256": "d9847129ee865f6f1cbc4272fc53fededd242f35f2dc7c5d6fc39e30cf8c73c3",
+  "regions": [
+    {
+      "partfield_id": 254,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        19,
+        14
+      ],
+      "justification": "Dorsal ridge of truncated barrel."
+    },
+    {
+      "partfield_id": 445,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        19,
+        14
+      ],
+      "justification": "Front leg and paw ahead of belly."
+    },
+    {
+      "partfield_id": 1393,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        19
+      ],
+      "justification": "Upper rear leg includes proximal haunch."
+    },
+    {
+      "partfield_id": 1735,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [],
+      "justification": "No qualifying camera."
+    },
+    {
+      "partfield_id": 2256,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        14
+      ],
+      "justification": "Long bushy tail."
+    },
+    {
+      "partfield_id": 3233,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        19,
+        14
+      ],
+      "justification": "Side and underside of trunk."
+    },
+    {
+      "partfield_id": 3665,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        14
+      ],
+      "justification": "Rear leg and paw below haunch."
+    },
+    {
+      "partfield_id": 4250,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        19
+      ],
+      "justification": "Terminal paw of other hind limb."
+    }
+  ]
+}

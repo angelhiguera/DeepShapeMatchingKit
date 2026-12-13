@@ -3,7 +3,12 @@ import base64, html, io, json
 from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw
-from expansion import ROOT, OUT, LOCAL, manifest, paths, validate
+import sys
+if sys.argv[1:] == ["--expansion-v2"]:
+ sys.path.insert(0, str(Path(__file__).resolve().parent.with_name("anatomical-expansion-v2")))
+ from freeze import ROOT, OUT, LOCAL, manifest, paths, validate
+else:
+ from expansion import ROOT, OUT, LOCAL, manifest, paths, validate
 
 COLORS = {'head':(31,119,180), 'neck':(255,127,14), 'torso':(44,160,44), 'hindquarters':(214,39,40), 'foreleg':(148,103,189), 'hind leg':(140,86,75), 'tail':(227,119,194), None:(128,128,128)}
 review=OUT/'review'; review.mkdir(exist_ok=True)

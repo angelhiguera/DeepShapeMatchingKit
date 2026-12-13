@@ -1,0 +1,97 @@
+{
+  "common_fitting": {
+    "meshes": 77,
+    "pairs": 50,
+    "regions": {
+      "high_single": 379,
+      "composition": 153,
+      "unknown": 18,
+      "other_single": 35,
+      "uncertainty": 31
+    },
+    "excluded_regions": 237,
+    "vertex_counts": {
+      "unassigned": 0,
+      "high_single": 132019,
+      "composition": 45625,
+      "unknown_with_qualifying_view": 344,
+      "other_single": 10360,
+      "uncertainty": 8715,
+      "insufficient_visibility": 3723
+    },
+    "vertices": 200786,
+    "eligible_vertices": 132019,
+    "informative_pairs": 47,
+    "direction_anchor_counts": {
+      "informative": 138139,
+      "tie_only": 3914,
+      "single_target": 21892,
+      "no_target": 7240
+    },
+    "both_directions": 34,
+    "tie_only_pairs": 0
+  },
+  "additional_fitting": {
+    "meshes": 88,
+    "pairs": 44,
+    "regions": {
+      "high_single": 444,
+      "composition": 166,
+      "other_single": 26,
+      "uncertainty": 46,
+      "unknown": 22
+    },
+    "excluded_regions": 260,
+    "vertex_counts": {
+      "unassigned": 0,
+      "high_single": 152405,
+      "composition": 49178,
+      "other_single": 6456,
+      "uncertainty": 12614,
+      "insufficient_visibility": 4279
+    },
+    "vertices": 224932,
+    "eligible_vertices": 152405,
+    "informative_pairs": 43,
+    "direction_anchor_counts": {
+      "informative": 136561,
+      "tie_only": 537,
+      "single_target": 14228,
+      "no_target": 1079
+    },
+    "both_directions": 36,
+    "tie_only_pairs": 0
+  },
+  "full_fitting": {
+    "meshes": 165,
+    "pairs": 94,
+    "regions": {
+      "high_single": 823,
+      "composition": 319,
+      "unknown": 40,
+      "other_single": 61,
+      "uncertainty": 77
+    },
+    "excluded_regions": 497,
+    "vertex_counts": {
+      "unassigned": 0,
+      "high_single": 284424,
+      "composition": 94803,
+      "unknown_with_qualifying_view": 344,
+      "other_single": 16816,
+      "uncertainty": 21329,
+      "insufficient_visibility": 8002
+    },
+    "vertices": 425718,
+    "eligible_vertices": 284424,
+    "informative_pairs": 90,
+    "direction_anchor_counts": {
+      "informative": 274700,
+      "tie_only": 4451,
+      "single_target": 36120,
+      "no_target": 8319
+    },
+    "both_directions": 70,
+    "tie_only_pairs": 0
+  }
+}

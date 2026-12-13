@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_24_lion_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:08:16.937123+00:00",
+  "ended_utc": "2026-12-13T23:08:22.999874+00:00",
+  "elapsed_seconds": 6.063,
+  "metadata_sha256": "7ccac0b10b841b6e3c4142e569541fa7499d59c3b1d672bd90b88b77cdb23ee1",
+  "packet_sha256": "6079594b4f6c2708daeca99ae5ef6b7d2aa0e18e66a719f781fba34e26a14062",
+  "regions": [
+    {
+      "partfield_id": 287,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        10
+      ],
+      "justification": "Central rump around tail insertion."
+    },
+    {
+      "partfield_id": 777,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        1,
+        22,
+        10
+      ],
+      "justification": "Cropped trunk rises toward a neck remnant."
+    },
+    {
+      "partfield_id": 2411,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22,
+        10
+      ],
+      "justification": "Long tail with tuft."
+    },
+    {
+      "partfield_id": 2497,
+      "primary": "hindquarters",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22
+      ],
+      "justification": "Long dorsal patch across rump and back."
+    },
+    {
+      "partfield_id": 2921,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1
+      ],
+      "justification": "Rear paw."
+    },
+    {
+      "partfield_id": 3183,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        22,
+        10
+      ],
+      "justification": "Hind leg beside tail."
+    },
+    {
+      "partfield_id": 3885,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        10
+      ],
+      "justification": "Opposite hind leg from thigh to paw base."
+    },
+    {
+      "partfield_id": 4401,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1
+      ],
+      "justification": "Other rear paw."
+    }
+  ]
+}

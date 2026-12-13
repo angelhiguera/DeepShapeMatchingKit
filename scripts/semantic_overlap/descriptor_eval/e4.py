@@ -32,8 +32,8 @@ def evidence(seed,arm):
 
 
 @torch.inference_mode()
-def measure(seed,arm):
-    folder=evidence(seed,arm)
+def measure(seed,arm,*,folder=None,out=OUT,cache=CACHE):
+    folder = folder if folder is not None else evidence(seed,arm)
     relative=folder.relative_to(ROOT)
     checkpoint=Path("results/semantic_overlap")/relative/"step-15200.pth"
     assert sha(checkpoint)==json.loads((folder/"checkpoint-hashes.json").read_text())[checkpoint.name]
@@ -74,14 +74,15 @@ def measure(seed,arm):
                 if anchor["source"]==source:
                     loc=int(np.searchsorted(q,anchor["query"]))
                     assert q[loc]==anchor["query"] and gt[loc]==anchor["truth"] and target==anchor["target"]
-                    np.savez(CACHE/f"{seed}-{arm}-{source}.npz",cosine=sim[loc],rank=ranks[loc])
+                    np.savez(cache/f"{seed}-{arm}-{source}.npz",cosine=sim[loc],rank=ranks[loc])
     assert sum(r["queries"] for r in rows)==13594
-    write_csv(OUT/f"descriptor-{seed}-{arm}.csv",rows)
+    write_csv(out/f"descriptor-{seed}-{arm}.csv",rows)
 
 
-def heatmap(seed):
+def heatmap(seed,arms=ARMS,out=OUT,cache_by_arm=None):
+    cache_by_arm = cache_by_arm or {arm:CACHE for arm in arms}
     anchors=json.loads((DIRECT/"visual-anchors.json").read_text())
-    fig,axes=plt.subplots(len(anchors),4,figsize=(10,9))
+    fig,axes=plt.subplots(len(anchors),len(arms)+1,figsize=(2.5*(len(arms)+1),9))
     for i,anchor in enumerate(anchors):
         source,target=anchor["source"],anchor["target"]
         v,f=read_shape(str(TRAIN/"shapes"/(source+".off")))
@@ -89,8 +90,8 @@ def heatmap(seed):
         ax=axes[i,0]; xy=draw_mesh(ax,v,f)
         ax.scatter(*xy[anchor["query"]],s=60,marker="*",color="orange",edgecolor="black")
         ax.set_title(anchor["structure"],fontsize=10)
-        for j,arm in enumerate(ARMS,1):
-            with np.load(CACHE/f"{seed}-{arm}-{source}.npz") as z:
+        for j,arm in enumerate(arms,1):
+            with np.load(cache_by_arm[arm]/f"{seed}-{arm}-{source}.npz") as z:
                 ax=axes[i,j];xy=draw_mesh(ax,w,g,z["cosine"])
                 for c,width in (("white",3),("black",.9)):
                     ax.scatter(*xy[anchor["truth"]],s=50,facecolor="none",edgecolor=c,linewidth=width)
@@ -98,7 +99,7 @@ def heatmap(seed):
     fig.subplots_adjust(bottom=.1,top=.95,hspace=.22,wspace=.04)
     bar=fig.colorbar(ScalarMappable(norm=Normalize(-1,1),cmap="viridis"),cax=fig.add_axes([.32,.04,.36,.016]),orientation="horizontal")
     bar.set_label(f"Cosine similarity   ·   seed {seed}")
-    fig.savefig(OUT/f"heatmaps-{seed}.png",dpi=150)
+    fig.savefig(out/f"heatmaps-{seed}.png",dpi=150)
     plt.close(fig)
 
 

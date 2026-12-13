@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_11_cow_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:01:45.840629+00:00",
+  "ended_utc": "2026-12-13T23:01:50.728994+00:00",
+  "elapsed_seconds": 4.888,
+  "metadata_sha256": "5ba3af329b396d20054804ff7ce979760f998219a2f7d513668708b402891489",
+  "packet_sha256": "9bd7a0e631f597f77bff52386541fb177b3e5bb8469bb906c83be57f37f7d014",
+  "regions": [
+    {
+      "partfield_id": 11,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        1,
+        21
+      ],
+      "justification": "Chest and truncated barrel above the forelegs."
+    },
+    {
+      "partfield_id": 186,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        1
+      ],
+      "justification": "Lower jaw projects below the muzzle."
+    },
+    {
+      "partfield_id": 1020,
+      "primary": "neck",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        21
+      ],
+      "justification": "Broad neck between jaw and chest."
+    },
+    {
+      "partfield_id": 3149,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        21
+      ],
+      "justification": "Ear and adjacent crown."
+    },
+    {
+      "partfield_id": 4186,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        1
+      ],
+      "justification": "Foreleg and hoof beneath neck."
+    },
+    {
+      "partfield_id": 4987,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        21
+      ],
+      "justification": "Forehead and snout."
+    },
+    {
+      "partfield_id": 5111,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        21
+      ],
+      "justification": "Cheek at side of muzzle."
+    },
+    {
+      "partfield_id": 5642,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        1
+      ],
+      "justification": "Other foreleg under the truncated chest."
+    }
+  ]
+}

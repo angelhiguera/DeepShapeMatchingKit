@@ -1,0 +1,143 @@
+{
+  "mesh": "cuts_2_fox_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:09:06.658071+00:00",
+  "ended_utc": "2026-12-13T23:09:11.512170+00:00",
+  "elapsed_seconds": 4.854,
+  "metadata_sha256": "63650a29ebb3f50278539e677280c371a567e174d7826d34cfca4ab950972a20",
+  "packet_sha256": "544c43894275838aa1038e86e559fd0286942826cfec9396adf299b44e8e51b4",
+  "regions": [
+    {
+      "partfield_id": 306,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "hind leg",
+        "foreleg"
+      ],
+      "confidence": "low",
+      "views": [
+        7,
+        15,
+        11
+      ],
+      "justification": "Truncated limb with uncertain girdle."
+    },
+    {
+      "partfield_id": 418,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        15,
+        11
+      ],
+      "justification": "Ventral strip of trunk between legs."
+    },
+    {
+      "partfield_id": 765,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        7,
+        15,
+        11
+      ],
+      "justification": "Straight limb at one end; no clear front landmark."
+    },
+    {
+      "partfield_id": 1257,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "hind leg",
+        "hindquarters"
+      ],
+      "confidence": "low",
+      "views": [
+        7
+      ],
+      "justification": "Tiny cut patch at root of possibly rear limb."
+    },
+    {
+      "partfield_id": 1442,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "hind leg",
+        "foreleg"
+      ],
+      "confidence": "low",
+      "views": [
+        7,
+        15,
+        11
+      ],
+      "justification": "Entire stepped limb under cropped belly."
+    },
+    {
+      "partfield_id": 2086,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        7,
+        15,
+        11
+      ],
+      "justification": "Near-straight limb on opposite pair."
+    },
+    {
+      "partfield_id": 3332,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        7
+      ],
+      "justification": "Paw below similarly ambiguous limb."
+    },
+    {
+      "partfield_id": 3667,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "hind leg",
+        "foreleg"
+      ],
+      "confidence": "low",
+      "views": [
+        7,
+        15,
+        11
+      ],
+      "justification": "Other distal paw without directional landmark."
+    }
+  ]
+}

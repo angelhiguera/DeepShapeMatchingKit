@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_11_lion_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:02:01.172248+00:00",
+  "ended_utc": "2026-12-13T23:02:35.193012+00:00",
+  "elapsed_seconds": 34.021,
+  "metadata_sha256": "c1745b99d35767d48524a7599a14aad3ecd1350c710b4ca3f5cb8ca235364991",
+  "packet_sha256": "270755ff0687d98ee151c2dbb1c70334921e4c64f7655a0ebec31094ac25da83",
+  "regions": [
+    {
+      "partfield_id": 159,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        25
+      ],
+      "justification": "Side of neck extends back over shoulder."
+    },
+    {
+      "partfield_id": 782,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        25,
+        23
+      ],
+      "justification": "Face and crown above muzzle."
+    },
+    {
+      "partfield_id": 994,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [],
+      "justification": "No qualifying view of lower muzzle patch."
+    },
+    {
+      "partfield_id": 1683,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        25
+      ],
+      "justification": "Brisket and neck underside."
+    },
+    {
+      "partfield_id": 2142,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        23
+      ],
+      "justification": "Rounded muzzle."
+    },
+    {
+      "partfield_id": 2172,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        25,
+        23
+      ],
+      "justification": "Foreleg immediately below chest."
+    },
+    {
+      "partfield_id": 2341,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        25
+      ],
+      "justification": "Other foreleg and paw."
+    },
+    {
+      "partfield_id": 3432,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        25,
+        23
+      ],
+      "justification": "Cut portion of barrel behind the chest."
+    }
+  ]
+}

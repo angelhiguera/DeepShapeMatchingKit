@@ -1,0 +1,142 @@
+{
+  "mesh": "cuts_20_fox_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:06:27.461391+00:00",
+  "ended_utc": "2026-12-13T23:06:36.591622+00:00",
+  "elapsed_seconds": 9.13,
+  "metadata_sha256": "ab747e5b8f9a694b4581bc641cdb07088f7daa04a65af70b92928f26c912fd16",
+  "packet_sha256": "29f2316ad008bb1479511c99458ddde91aae0e582d2b7e53d062a90c11a934a4",
+  "regions": [
+    {
+      "partfield_id": 155,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "torso",
+        "hindquarters"
+      ],
+      "confidence": "low",
+      "views": [
+        20,
+        21
+      ],
+      "justification": "Broad rounded body surface; no reliable girdle landmark."
+    },
+    {
+      "partfield_id": 287,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "torso",
+        "hindquarters"
+      ],
+      "confidence": "low",
+      "views": [
+        7,
+        21
+      ],
+      "justification": "Truncated underside between paired limbs."
+    },
+    {
+      "partfield_id": 550,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        7,
+        21
+      ],
+      "justification": "Bent limb with obscured attachment on fragment."
+    },
+    {
+      "partfield_id": 719,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        20,
+        7
+      ],
+      "justification": "Opposite paw and shank, orientation unresolved."
+    },
+    {
+      "partfield_id": 820,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "tail",
+        "head"
+      ],
+      "confidence": "low",
+      "views": [
+        20,
+        21
+      ],
+      "justification": "Tapered appendage at cut end lacks clear facial or tail landmarks."
+    },
+    {
+      "partfield_id": 1015,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "tail",
+        "head"
+      ],
+      "confidence": "low",
+      "views": [
+        20,
+        7
+      ],
+      "justification": "Rough tapered end could be tail or facial remnant."
+    },
+    {
+      "partfield_id": 2882,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "hind leg",
+        "foreleg"
+      ],
+      "confidence": "low",
+      "views": [
+        20,
+        21
+      ],
+      "justification": "Upper limb stretches from body to shank without clear girdle."
+    },
+    {
+      "partfield_id": 3291,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        20,
+        7
+      ],
+      "justification": "Paw on bent leg; front versus rear unclear."
+    }
+  ]
+}

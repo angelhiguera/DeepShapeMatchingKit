@@ -1,0 +1,128 @@
+{
+  "mesh": "cuts_2_lion_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:09:11.517809+00:00",
+  "ended_utc": "2026-12-13T23:09:54.797847+00:00",
+  "elapsed_seconds": 43.28,
+  "metadata_sha256": "1a21af9ab3f4ae0a01f3860ada373471b157b80a3203ae8da1ee8dbdc91d1a7f",
+  "packet_sha256": "80db4cfcdf1b549d930ed3aa91910789f393548495e74f0ac621c8ed9fb262e5",
+  "regions": [
+    {
+      "partfield_id": 745,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        10,
+        13,
+        9
+      ],
+      "justification": "Shank below cropped trunk, orientation uncertain."
+    },
+    {
+      "partfield_id": 818,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [],
+      "justification": "No qualifying camera."
+    },
+    {
+      "partfield_id": 1300,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Belly strip connecting limb roots."
+    },
+    {
+      "partfield_id": 3020,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        10,
+        13,
+        9
+      ],
+      "justification": "Limb tapers into paw but girdle is absent."
+    },
+    {
+      "partfield_id": 3308,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        10,
+        13,
+        9
+      ],
+      "justification": "Opposite straight limb without front or rear landmark."
+    },
+    {
+      "partfield_id": 3428,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        13
+      ],
+      "justification": "Cut trunk bridging two legs."
+    },
+    {
+      "partfield_id": 3511,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [],
+      "justification": "No qualifying camera."
+    },
+    {
+      "partfield_id": 3556,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        10,
+        13,
+        9
+      ],
+      "justification": "Straight leg and paw beneath opposite end."
+    }
+  ]
+}

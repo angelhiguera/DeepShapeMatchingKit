@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_21_dog_05",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:06:40.674495+00:00",
+  "ended_utc": "2026-12-13T23:07:32.410573+00:00",
+  "elapsed_seconds": 51.736,
+  "metadata_sha256": "0edc5b1b8509f65450b7febbd61c6a0179eb557d4a4ac6d21823f8063c5e9b3d",
+  "packet_sha256": "63ac45bcdd90266e22d9aca2c119f96ad5a658461114f3148b6314ba331b8875",
+  "regions": [
+    {
+      "partfield_id": 600,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        15
+      ],
+      "justification": "Truncated flank in front of rump."
+    },
+    {
+      "partfield_id": 893,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        11,
+        15
+      ],
+      "justification": "Front limb beneath anterior cut."
+    },
+    {
+      "partfield_id": 994,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        11,
+        15
+      ],
+      "justification": "Bent leg beneath tail-bearing hip."
+    },
+    {
+      "partfield_id": 1391,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        11,
+        15
+      ],
+      "justification": "Opposite foreleg and paw."
+    },
+    {
+      "partfield_id": 2631,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        11
+      ],
+      "justification": "Short tail projecting from rump."
+    },
+    {
+      "partfield_id": 2933,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        11
+      ],
+      "justification": "Dorsal rump around tail insertion."
+    },
+    {
+      "partfield_id": 4151,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        11
+      ],
+      "justification": "Opposite haunch and thigh."
+    },
+    {
+      "partfield_id": 4210,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        11,
+        15
+      ],
+      "justification": "Other rear shank and paw."
+    }
+  ]
+}

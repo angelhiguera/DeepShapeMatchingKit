@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_23_lion_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:07:53.108246+00:00",
+  "ended_utc": "2026-12-13T23:07:57.477094+00:00",
+  "elapsed_seconds": 4.369,
+  "metadata_sha256": "e1e1dfa339266c17474909f74f9e05502d79a2366d45e7941ce573a5713122ce",
+  "packet_sha256": "779c946ef8d70c66d0320fd5ca73c1ca82b424700eb5fd0dfa7d65ebe6810e0c",
+  "regions": [
+    {
+      "partfield_id": 713,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        9
+      ],
+      "justification": "Slender tail between rear legs."
+    },
+    {
+      "partfield_id": 891,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        1,
+        21,
+        9
+      ],
+      "justification": "Cropped mane and crown ahead of trunk."
+    },
+    {
+      "partfield_id": 1341,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        21,
+        9
+      ],
+      "justification": "Broad middle trunk."
+    },
+    {
+      "partfield_id": 1418,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        21,
+        9
+      ],
+      "justification": "Rump over both thighs."
+    },
+    {
+      "partfield_id": 1821,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        9
+      ],
+      "justification": "Near rear shank."
+    },
+    {
+      "partfield_id": 3627,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        21,
+        9
+      ],
+      "justification": "Opposite hind limb below hip."
+    },
+    {
+      "partfield_id": 4412,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1
+      ],
+      "justification": "Paw continuous with near hind leg."
+    },
+    {
+      "partfield_id": 4978,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1
+      ],
+      "justification": "Other hind paw."
+    }
+  ]
+}

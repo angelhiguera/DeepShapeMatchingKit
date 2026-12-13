@@ -1,0 +1,11 @@
+{
+  "mesh": "cuts_24_wolf_02",
+  "annotation_sha256": "8877f8d3fc8037b3e43a52bea918ab1ac98325c83d9c4939a802cb91d55ba0a6",
+  "packet_sha256": "cde30f61a14b965785f4ddbaebc7a4d7e0e0babdddd12dc4ab20925f89529502",
+  "regions": 8,
+  "primary_assigned": 8,
+  "composition": 3,
+  "uncertainty": 0,
+  "unknown": 0,
+  "valid": true
+}

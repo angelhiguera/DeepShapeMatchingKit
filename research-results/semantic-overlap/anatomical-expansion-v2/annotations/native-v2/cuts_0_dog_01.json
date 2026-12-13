@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_0_dog_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:01:17.923732+00:00",
+  "ended_utc": "2026-12-13T23:01:22.869132+00:00",
+  "elapsed_seconds": 4.945,
+  "metadata_sha256": "c82038600a8981caad2e0d6c7ac51967cc2341d0436a394328e3530ea1fa5a62",
+  "packet_sha256": "f1a3dc1a772601f849ca417f1596b2c2d6558da99f3274cde81b8729a309aa72",
+  "regions": [
+    {
+      "partfield_id": 752,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        8
+      ],
+      "justification": "Dorsal rump above tail."
+    },
+    {
+      "partfield_id": 1611,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        8,
+        12
+      ],
+      "justification": "Paw and shank below the near haunch."
+    },
+    {
+      "partfield_id": 2160,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        12
+      ],
+      "justification": "Hip patch extends onto upper rear limb."
+    },
+    {
+      "partfield_id": 2816,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        8
+      ],
+      "justification": "Curved projecting tail."
+    },
+    {
+      "partfield_id": 3895,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        12
+      ],
+      "justification": "Distal leg at anterior end of trunk."
+    },
+    {
+      "partfield_id": 3937,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        12
+      ],
+      "justification": "Thigh ascending onto side of rump."
+    },
+    {
+      "partfield_id": 3980,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        12
+      ],
+      "justification": "Barrel between the two limb girdles."
+    },
+    {
+      "partfield_id": 4367,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        12
+      ],
+      "justification": "Rear shank beneath opposite haunch."
+    }
+  ]
+}

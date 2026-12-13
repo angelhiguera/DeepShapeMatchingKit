@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_11_dog_09",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:01:55.808465+00:00",
+  "ended_utc": "2026-12-13T23:02:01.168659+00:00",
+  "elapsed_seconds": 5.36,
+  "metadata_sha256": "02c734737303f593bf938634fe366679cdf139c4022a6f7deebbabcb2ca07c67",
+  "packet_sha256": "544ff759905a9545cc1ef41f8108212cfe3ef542fb542aa8b84163b8d512f132",
+  "regions": [
+    {
+      "partfield_id": 434,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        14
+      ],
+      "justification": "Straight leg ahead of tail-bearing hindquarters."
+    },
+    {
+      "partfield_id": 482,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        14
+      ],
+      "justification": "Dorsal hip continues along thigh."
+    },
+    {
+      "partfield_id": 1557,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        15
+      ],
+      "justification": "Long appendage with free tip between hind legs."
+    },
+    {
+      "partfield_id": 1787,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        14
+      ],
+      "justification": "Truncated barrel in front of hip."
+    },
+    {
+      "partfield_id": 2075,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        15
+      ],
+      "justification": "Rear thigh and adjoining rump beside tail."
+    },
+    {
+      "partfield_id": 2583,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [],
+      "justification": "No qualifying camera."
+    },
+    {
+      "partfield_id": 2913,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Paw below rear thigh beside tail."
+    },
+    {
+      "partfield_id": 2978,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        14,
+        15
+      ],
+      "justification": "Other hind shank and paw."
+    }
+  ]
+}

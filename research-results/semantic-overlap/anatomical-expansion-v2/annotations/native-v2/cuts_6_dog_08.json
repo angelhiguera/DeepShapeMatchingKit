@@ -1,0 +1,133 @@
+{
+  "mesh": "cuts_6_dog_08",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:10:36.046463+00:00",
+  "ended_utc": "2026-12-13T23:10:43.083926+00:00",
+  "elapsed_seconds": 7.037,
+  "metadata_sha256": "92fb438180ed00117a270f37b4a015282cffe96e01f0b5208d630e5a47145ffb",
+  "packet_sha256": "e62c2a1f5734642f788ec52e827f9cfdfab72297b75e17af05410464ca496e61",
+  "regions": [
+    {
+      "partfield_id": 443,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters",
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        11
+      ],
+      "justification": "Dorsal strip from nape across back to rump."
+    },
+    {
+      "partfield_id": 1125,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        10
+      ],
+      "justification": "Ear and forehead."
+    },
+    {
+      "partfield_id": 1296,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11
+      ],
+      "justification": "Flank between chest and hind leg."
+    },
+    {
+      "partfield_id": 1424,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "tail",
+        "hindquarters"
+      ],
+      "confidence": "low",
+      "views": [
+        6
+      ],
+      "justification": "Short caudal stub at rump, boundary obscured."
+    },
+    {
+      "partfield_id": 1743,
+      "primary": "torso",
+      "secondary": [
+        "foreleg",
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        11,
+        10
+      ],
+      "justification": "Chest and cut foreleg continue up throat."
+    },
+    {
+      "partfield_id": 2072,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        11,
+        10
+      ],
+      "justification": "Haunch extends onto truncated rear leg."
+    },
+    {
+      "partfield_id": 4562,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        11,
+        10
+      ],
+      "justification": "Ear and cheek."
+    },
+    {
+      "partfield_id": 5209,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        11,
+        10
+      ],
+      "justification": "Muzzle and lower jaw continue into upper throat."
+    }
+  ]
+}

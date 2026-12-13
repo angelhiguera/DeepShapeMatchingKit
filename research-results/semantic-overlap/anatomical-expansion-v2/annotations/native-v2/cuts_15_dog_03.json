@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_15_dog_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:03:33.932726+00:00",
+  "ended_utc": "2026-12-13T23:03:40.283498+00:00",
+  "elapsed_seconds": 6.351,
+  "metadata_sha256": "f126c8d15bf3205db507227c31b3aecd776d345c4df9b6495ea902b37e6158fb",
+  "packet_sha256": "ef8bd9b0d0c6ec1604be9b011741c02406c56c4a30a766816b757d3aefacc293",
+  "regions": [
+    {
+      "partfield_id": 187,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6
+      ],
+      "justification": "Lower jaw under nose."
+    },
+    {
+      "partfield_id": 619,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        6,
+        14
+      ],
+      "justification": "Truncated foreleg at shoulder."
+    },
+    {
+      "partfield_id": 952,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Upright ear."
+    },
+    {
+      "partfield_id": 1187,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        14
+      ],
+      "justification": "Side of neck extends over cheek to muzzle base."
+    },
+    {
+      "partfield_id": 1583,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11
+      ],
+      "justification": "Rounded cut flank above limb."
+    },
+    {
+      "partfield_id": 2253,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        6
+      ],
+      "justification": "Chest and back meet the base of the neck."
+    },
+    {
+      "partfield_id": 3967,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11
+      ],
+      "justification": "Ear, eye and cheek."
+    },
+    {
+      "partfield_id": 4325,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        6,
+        14
+      ],
+      "justification": "Nose and upper muzzle."
+    }
+  ]
+}

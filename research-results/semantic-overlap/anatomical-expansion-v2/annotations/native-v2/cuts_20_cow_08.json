@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_20_cow_08",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:06:15.795870+00:00",
+  "ended_utc": "2026-12-13T23:06:20.145207+00:00",
+  "elapsed_seconds": 4.349,
+  "metadata_sha256": "a1ffff2c9ff8ff6e2cbf17b6a1517b98e04bd30bae47ecdf9b6390d9e14c9067",
+  "packet_sha256": "80c318306f284a8efc134625f64337b3b13348eeb33e5e91b6d78ac6a9bbb8a4",
+  "regions": [
+    {
+      "partfield_id": 111,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        12
+      ],
+      "justification": "Side and belly of cut barrel."
+    },
+    {
+      "partfield_id": 360,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        12
+      ],
+      "justification": "Rear leg extends onto side of hip."
+    },
+    {
+      "partfield_id": 1461,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        10,
+        12
+      ],
+      "justification": "Other rear shank."
+    },
+    {
+      "partfield_id": 1572,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        10
+      ],
+      "justification": "Ribcage between girdles."
+    },
+    {
+      "partfield_id": 1703,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        10,
+        12
+      ],
+      "justification": "Rump over tail and upper thighs."
+    },
+    {
+      "partfield_id": 2616,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        10,
+        12
+      ],
+      "justification": "Long tail along rear."
+    },
+    {
+      "partfield_id": 4433,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        10,
+        12
+      ],
+      "justification": "Foreleg at cut end of chest."
+    },
+    {
+      "partfield_id": 4671,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        10
+      ],
+      "justification": "Other foreleg including proximal stump."
+    }
+  ]
+}

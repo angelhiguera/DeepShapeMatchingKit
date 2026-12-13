@@ -53,17 +53,17 @@ def validate(name):
     return validate_files(name, ap, mp, packet, OUT / 'validation' / (name + '.json'))
 
 
-def summarize():
-    checked(ROOT / manifest['source'], manifest['source_sha256'])
-    checked(OUT / 'manifest.json', read(OUT / 'provenance.json')['manifest_sha256'])
+def summarize(output=OUT, selection=manifest, resolve=paths, verify=validate):
+    checked(ROOT / selection['source'], selection['source_sha256'])
+    checked(output / 'manifest.json', read(output / 'provenance.json')['manifest_sha256'])
     meshes = {}
-    totals = {'fitting': Counter(), 'validation': Counter()}
+    totals = {split: Counter() for split in selection['pairs']}
     summary = {}
-    for name, spec in manifest['meshes'].items():
-        ap, mp, packet = paths(name)
+    for name, spec in selection['meshes'].items():
+        ap, mp, packet = resolve(name)
         if not ap.is_file():
             continue
-        validation = validate(name)
+        validation = verify(name)
         ann, meta = read(ap), read(mp)
         ply, labels = Path(meta['mesh']), Path(meta['labels'])
         checked(ply, meta['mesh_sha256'])
@@ -85,7 +85,7 @@ def summarize():
             counts[kind] += int(np.sum(regions == rid))
         assert sum(counts.values()) == spec['vertices'] == len(categories)
         assert counts['high_single'] == sum(eligible.values())
-        archive = OUT / 'vertices' / (name + '.npz')
+        archive = output / 'vertices' / (name + '.npz')
         archive.parent.mkdir(exist_ok=True)
         if not archive.exists():
             np.savez_compressed(archive, vertex_partfield_ids=regions, anatomical_ids=categories)
@@ -99,7 +99,7 @@ def summarize():
                             metadata_sha256=digest(mp), vertex_archive_sha256=digest(archive))
         totals[split].update(counts)
     splits = {}
-    for split, pairs in manifest['pairs'].items():
+    for split, pairs in selection['pairs'].items():
         results = []
         all_counts = Counter()
         for row in pairs:
@@ -126,13 +126,13 @@ def summarize():
                                 informative=any(d['counts']['informative'] for d in dirs)))
         selected_names = sorted({n for pair in pairs for n in pair['meshes']})
         if all(n in meshes for n in selected_names):
-            loader_meshes = {n: dict(vertices=meshes[n]['vertices'], off_sha256=manifest['meshes'][n]['off_sha256'],
+            loader_meshes = {n: dict(vertices=meshes[n]['vertices'], off_sha256=selection['meshes'][n]['off_sha256'],
                                      archive_sha256=meshes[n]['vertex_archive_sha256'],
                                      annotation_sha256=meshes[n]['annotation_sha256']) for n in selected_names}
             loader_pairs = [dict(meshes=p['meshes'], sample_map=p['directions'][0]['map'],
                                  directions=p['directions']) for p in pairs]
-            write(OUT / 'vertices' / (split + '.json'),
-                  dict(split=split, selection_sha256=digest(OUT / 'manifest.json'), categories=CATEGORIES,
+            write(output / 'vertices' / (split + '.json'),
+                  dict(split=split, selection_sha256=digest(output / 'manifest.json'), categories=CATEGORIES,
                        edges=EDGES, distances=DISTANCES, meshes=loader_meshes, pairs=loader_pairs))
         splits[split] = results
         summary[split] = dict(selected_pairs=len(results), annotated_pairs=sum(r['status']=='validated' for r in results),
@@ -140,9 +140,9 @@ def summarize():
                               ordinal_in_both_directions=sum(all(d['counts']['informative']>0 for d in r['directions'])
                                                              for r in results if r['status']=='validated'),
                               directional_anchor_counts=all_counts, coverage=totals[split])
-    write(OUT / 'coverage.json', dict(categories=CATEGORIES, edges=EDGES, distances=DISTANCES, meshes=meshes))
-    write(OUT / 'pair-supervision.json', splits)
-    write(OUT / 'summary.json', summary)
+    write(output / 'coverage.json', dict(categories=CATEGORIES, edges=EDGES, distances=DISTANCES, meshes=meshes))
+    write(output / 'pair-supervision.json', splits)
+    write(output / 'summary.json', summary)
     print(json.dumps(summary, indent=2))
 
 

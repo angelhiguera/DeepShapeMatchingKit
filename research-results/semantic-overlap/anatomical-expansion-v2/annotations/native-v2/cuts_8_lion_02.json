@@ -1,0 +1,127 @@
+{
+  "mesh": "cuts_8_lion_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:11:09.295930+00:00",
+  "ended_utc": "2026-12-13T23:11:14.824079+00:00",
+  "elapsed_seconds": 5.528,
+  "metadata_sha256": "2e99eb51a7d1ffbc47e1e6b52a77df1b48876f212ebc936ac42178b231687b64",
+  "packet_sha256": "8caa5c4bd83a4c7616ec7ff5ccd8bb1b2b221b3ebadd431318aa175d145d79e7",
+  "regions": [
+    {
+      "partfield_id": 1272,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2
+      ],
+      "justification": "Mane from shoulder region onto cheek."
+    },
+    {
+      "partfield_id": 1397,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22,
+        0
+      ],
+      "justification": "Muzzle and lower jaw."
+    },
+    {
+      "partfield_id": 1651,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22,
+        2,
+        0
+      ],
+      "justification": "Front paw and distal limb under shoulder."
+    },
+    {
+      "partfield_id": 2847,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22,
+        2,
+        0
+      ],
+      "justification": "Other bent foreleg."
+    },
+    {
+      "partfield_id": 3148,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22,
+        2,
+        0
+      ],
+      "justification": "Brisket extends up lower mane."
+    },
+    {
+      "partfield_id": 3380,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22
+      ],
+      "justification": "Forehead and side of cheek."
+    },
+    {
+      "partfield_id": 3542,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22,
+        2,
+        0
+      ],
+      "justification": "Mane across crown and nape."
+    },
+    {
+      "partfield_id": 4300,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22,
+        2,
+        0
+      ],
+      "justification": "Cut trunk behind shoulder."
+    }
+  ]
+}

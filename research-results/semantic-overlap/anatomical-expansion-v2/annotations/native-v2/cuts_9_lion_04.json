@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_9_lion_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:11:44.569444+00:00",
+  "ended_utc": "2026-12-13T23:11:49.217278+00:00",
+  "elapsed_seconds": 4.648,
+  "metadata_sha256": "621e2a1bf7582d5feb89139d1bb356909aff699eb208be1ec382873155e41ad2",
+  "packet_sha256": "5e68f6113a2ab610f61a3e7733ba9235c9a5048376d3b228566833bbfdd30b56",
+  "regions": [
+    {
+      "partfield_id": 610,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        10,
+        8
+      ],
+      "justification": "Lifted forelimb beneath chest."
+    },
+    {
+      "partfield_id": 1610,
+      "primary": "torso",
+      "secondary": [
+        "neck",
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        10,
+        8
+      ],
+      "justification": "Broad trunk spans mane base to cut hindquarters."
+    },
+    {
+      "partfield_id": 2298,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [],
+      "justification": "No qualifying camera."
+    },
+    {
+      "partfield_id": 3245,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        10
+      ],
+      "justification": "Mane frames face and extends below jaw."
+    },
+    {
+      "partfield_id": 3552,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        10
+      ],
+      "justification": "Face around eyes and muzzle."
+    },
+    {
+      "partfield_id": 4257,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13
+      ],
+      "justification": "Nose."
+    },
+    {
+      "partfield_id": 4970,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        10
+      ],
+      "justification": "Other foreleg and paw."
+    },
+    {
+      "partfield_id": 5446,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        10,
+        8
+      ],
+      "justification": "Opposite side of head and mane."
+    }
+  ]
+}

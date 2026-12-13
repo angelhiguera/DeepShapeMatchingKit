@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_9_cow_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:11:21.738381+00:00",
+  "ended_utc": "2026-12-13T23:11:29.310954+00:00",
+  "elapsed_seconds": 7.573,
+  "metadata_sha256": "2113508ae346a792f15491265c083fa4a514e8d5ca7e8496de039d9a5a3f770f",
+  "packet_sha256": "2b1ff63b02c1394431074a4d111db22ba4af8d0b519126ada7364f044f74cfb8",
+  "regions": [
+    {
+      "partfield_id": 48,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        13
+      ],
+      "justification": "Full rear limb extends up to side of rump."
+    },
+    {
+      "partfield_id": 62,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        13,
+        25
+      ],
+      "justification": "Dorsal back crosses croup."
+    },
+    {
+      "partfield_id": 206,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15
+      ],
+      "justification": "Haunch and upper thigh beside tail."
+    },
+    {
+      "partfield_id": 499,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        25
+      ],
+      "justification": "Side of ribcage."
+    },
+    {
+      "partfield_id": 1158,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15
+      ],
+      "justification": "Rear lower leg beneath haunch."
+    },
+    {
+      "partfield_id": 1934,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        13
+      ],
+      "justification": "Long tail with tuft."
+    },
+    {
+      "partfield_id": 3156,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        25
+      ],
+      "justification": "Opposite flank ahead of hip."
+    },
+    {
+      "partfield_id": 3573,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        13
+      ],
+      "justification": "Foreleg below anterior cut."
+    }
+  ]
+}

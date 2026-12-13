@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_2_fox_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:09:01.114889+00:00",
+  "ended_utc": "2026-12-13T23:09:06.653680+00:00",
+  "elapsed_seconds": 5.539,
+  "metadata_sha256": "354c4d9896140b3193f465bdc7edfc738d4eefaab479b34a54a5de1003e7854e",
+  "packet_sha256": "8f9fcefcb843f0e20edd7ab93a98872357828bb4c63d520565f4f29936849167",
+  "regions": [
+    {
+      "partfield_id": 394,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        10,
+        15,
+        11
+      ],
+      "justification": "Straight limb opposite the hock-shaped leg."
+    },
+    {
+      "partfield_id": 938,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        10,
+        15,
+        11
+      ],
+      "justification": "Other straight limb next to anterior paw."
+    },
+    {
+      "partfield_id": 966,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        10
+      ],
+      "justification": "Oblique upper segment above apparent hock."
+    },
+    {
+      "partfield_id": 1104,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        10,
+        15
+      ],
+      "justification": "Proximal part of the angled limb."
+    },
+    {
+      "partfield_id": 1484,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        10,
+        15,
+        11
+      ],
+      "justification": "Flexed hock and paw at rear of belly fragment."
+    },
+    {
+      "partfield_id": 1929,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        15,
+        11
+      ],
+      "justification": "Thin ventral strip connecting limb roots."
+    },
+    {
+      "partfield_id": 1979,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        10,
+        15,
+        11
+      ],
+      "justification": "Paw continuous with first straight limb."
+    },
+    {
+      "partfield_id": 2505,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        10,
+        15,
+        11
+      ],
+      "justification": "Paw continuous with other straight limb."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_9_lion_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:11:39.738819+00:00",
+  "ended_utc": "2026-12-13T23:11:44.566312+00:00",
+  "elapsed_seconds": 4.827,
+  "metadata_sha256": "23bcde6891597f0ce4ee31ac873a9b805eb8003c43835bcafa329a2a2c135d29",
+  "packet_sha256": "ec8771ec6edfc54ba0784bd75a5663bd40708cba3f8e92c19a34d60ac22481d8",
+  "regions": [
+    {
+      "partfield_id": 395,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        23,
+        22
+      ],
+      "justification": "Front leg and paw beside head."
+    },
+    {
+      "partfield_id": 1160,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        23
+      ],
+      "justification": "Mane from jaw around to nape."
+    },
+    {
+      "partfield_id": 1361,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [],
+      "justification": "No qualifying view."
+    },
+    {
+      "partfield_id": 1595,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        23,
+        22
+      ],
+      "justification": "Opposite foreleg and paw."
+    },
+    {
+      "partfield_id": 1745,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24
+      ],
+      "justification": "Cut chest around limb root."
+    },
+    {
+      "partfield_id": 2981,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        23,
+        22
+      ],
+      "justification": "Nose and muzzle."
+    },
+    {
+      "partfield_id": 3751,
+      "primary": "neck",
+      "secondary": [
+        "head",
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        23,
+        22
+      ],
+      "justification": "Mane crosses side of head, neck and shoulder."
+    },
+    {
+      "partfield_id": 5870,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        23
+      ],
+      "justification": "Ear beside face."
+    }
+  ]
+}

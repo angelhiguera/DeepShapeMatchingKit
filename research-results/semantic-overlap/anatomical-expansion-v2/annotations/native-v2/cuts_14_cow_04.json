@@ -1,0 +1,118 @@
+{
+  "mesh": "cuts_14_cow_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:02:48.347024+00:00",
+  "ended_utc": "2026-12-13T23:02:53.755200+00:00",
+  "elapsed_seconds": 5.408,
+  "metadata_sha256": "ce5142ab4e8f9d3cfda25bc96253d69da7d34d3d973d8d91cbe0d14ffa620b42",
+  "packet_sha256": "247772f603930f468dc1c27a4d500d994987de51857d7c1f4830c37d26ce4a3c",
+  "regions": [
+    {
+      "partfield_id": 471,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        0
+      ],
+      "justification": "Lower jaw below mouth."
+    },
+    {
+      "partfield_id": 531,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        13,
+        0
+      ],
+      "justification": "Truncated limb stub below shoulder."
+    },
+    {
+      "partfield_id": 635,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [],
+      "justification": "Neither selected view qualifies."
+    },
+    {
+      "partfield_id": 2022,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        0,
+        16
+      ],
+      "justification": "Neck stripe continues over chest and back."
+    },
+    {
+      "partfield_id": 2038,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        0,
+        16
+      ],
+      "justification": "Broad cut trunk continues up the neck."
+    },
+    {
+      "partfield_id": 4553,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        16
+      ],
+      "justification": "Forehead and upper muzzle."
+    },
+    {
+      "partfield_id": 4764,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        0
+      ],
+      "justification": "Cheek and side of jaw."
+    },
+    {
+      "partfield_id": 5106,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        16
+      ],
+      "justification": "Ear projecting laterally."
+    }
+  ]
+}

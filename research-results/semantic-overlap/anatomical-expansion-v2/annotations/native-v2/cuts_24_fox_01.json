@@ -1,0 +1,125 @@
+{
+  "mesh": "cuts_24_fox_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:08:11.269176+00:00",
+  "ended_utc": "2026-12-13T23:08:16.932366+00:00",
+  "elapsed_seconds": 5.663,
+  "metadata_sha256": "44a2a5a36fce06140fadbedf13ad97396c1bc02f4650a380f65f0122465c4a89",
+  "packet_sha256": "f77d75e81e1c67a72551bd445a670e1834fc4f6567eb07f7a97548721b7a825b",
+  "regions": [
+    {
+      "partfield_id": 316,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        12
+      ],
+      "justification": "Patch on pelvis at base of brush."
+    },
+    {
+      "partfield_id": 666,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        19
+      ],
+      "justification": "Back extends from shoulder onto croup."
+    },
+    {
+      "partfield_id": 673,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        8,
+        19
+      ],
+      "justification": "Chest and neck below ears."
+    },
+    {
+      "partfield_id": 2343,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        8
+      ],
+      "justification": "Thick bushy tail."
+    },
+    {
+      "partfield_id": 2693,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        19
+      ],
+      "justification": "Crown and ear-bearing portion of head."
+    },
+    {
+      "partfield_id": 3086,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        8
+      ],
+      "justification": "Truncated front shank."
+    },
+    {
+      "partfield_id": 3304,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        8,
+        19
+      ],
+      "justification": "Hind leg extends up over hip."
+    },
+    {
+      "partfield_id": 3838,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        8
+      ],
+      "justification": "Belly between foreleg and haunch."
+    }
+  ]
+}

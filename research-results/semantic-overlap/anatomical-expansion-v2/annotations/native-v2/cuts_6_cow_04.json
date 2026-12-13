@@ -1,0 +1,127 @@
+{
+  "mesh": "cuts_6_cow_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:10:30.959806+00:00",
+  "ended_utc": "2026-12-13T23:10:36.042158+00:00",
+  "elapsed_seconds": 5.082,
+  "metadata_sha256": "358f8b89f4d3fd84b8bb0c7048a2a7b04e0085080e5d0758e4938ba02155a6e8",
+  "packet_sha256": "fb5acd276a3c2beb49c7b1111d8a674ea87067eb162cd96b66c3269776622d5d",
+  "regions": [
+    {
+      "partfield_id": 559,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        10,
+        21
+      ],
+      "justification": "Rear limb continues into hip alongside tail."
+    },
+    {
+      "partfield_id": 580,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        21
+      ],
+      "justification": "Truncated dorsal trunk extends toward head end."
+    },
+    {
+      "partfield_id": 804,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "head",
+        "neck"
+      ],
+      "confidence": "low",
+      "views": [
+        1,
+        21
+      ],
+      "justification": "Narrow anterior cut surface lacks a decisive landmark."
+    },
+    {
+      "partfield_id": 1058,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        10
+      ],
+      "justification": "Belly and flank ahead of hip."
+    },
+    {
+      "partfield_id": 2517,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Tail extends down from rump."
+    },
+    {
+      "partfield_id": 3745,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [],
+      "justification": "No qualifying camera."
+    },
+    {
+      "partfield_id": 3766,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "neck",
+        "torso"
+      ],
+      "confidence": "low",
+      "views": [
+        1
+      ],
+      "justification": "Anterior body fragment with poorly defined boundary."
+    },
+    {
+      "partfield_id": 4005,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        10,
+        21
+      ],
+      "justification": "Rump merges into cut upper hind limb."
+    }
+  ]
+}

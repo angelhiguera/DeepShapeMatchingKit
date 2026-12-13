@@ -1,0 +1,126 @@
+{
+  "mesh": "cuts_7_lion_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:11:04.506192+00:00",
+  "ended_utc": "2026-12-13T23:11:09.291434+00:00",
+  "elapsed_seconds": 4.785,
+  "metadata_sha256": "fbfeb6ebe74cf021917029ef9e17bc1208f29b31b56cd08c6796fe58e5020508",
+  "packet_sha256": "93046e91c9e8b2875b060f81a780a525739d909d8d0370e88ad84e9c73095b6d",
+  "regions": [
+    {
+      "partfield_id": 394,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        14
+      ],
+      "justification": "Face above nose."
+    },
+    {
+      "partfield_id": 776,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        14,
+        10
+      ],
+      "justification": "Dorsal mane crosses crown and neck."
+    },
+    {
+      "partfield_id": 842,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        10
+      ],
+      "justification": "Lateral mane beside face and down neck."
+    },
+    {
+      "partfield_id": 1093,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [],
+      "justification": "No qualifying camera."
+    },
+    {
+      "partfield_id": 1159,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        14,
+        10
+      ],
+      "justification": "Cut portion behind mane."
+    },
+    {
+      "partfield_id": 1635,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        14,
+        10
+      ],
+      "justification": "Brisket and underside of mane."
+    },
+    {
+      "partfield_id": 2993,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        14
+      ],
+      "justification": "Facial side and mane under jaw."
+    },
+    {
+      "partfield_id": 3834,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        14
+      ],
+      "justification": "Upper muzzle and nose."
+    }
+  ]
+}

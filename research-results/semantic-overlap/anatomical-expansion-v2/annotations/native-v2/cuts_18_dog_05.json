@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_18_dog_05",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:04:34.588592+00:00",
+  "ended_utc": "2026-12-13T23:04:39.448443+00:00",
+  "elapsed_seconds": 4.86,
+  "metadata_sha256": "d59f57ecdbde58a36dddd3a2db6ce467e2c9068f356b5cf89d6cdeccca8b2e36",
+  "packet_sha256": "c232ab180b58edda72cad57df4ef31233cae5047cf1d10890728212e79135295",
+  "regions": [
+    {
+      "partfield_id": 267,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        11,
+        15
+      ],
+      "justification": "Leg below near hip beside tail."
+    },
+    {
+      "partfield_id": 362,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        11
+      ],
+      "justification": "Opposite rear shank."
+    },
+    {
+      "partfield_id": 487,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        11,
+        15
+      ],
+      "justification": "Barrel cut anteriorly, seen ahead of haunch."
+    },
+    {
+      "partfield_id": 989,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        11,
+        15
+      ],
+      "justification": "Curved paw and leg beneath front cut."
+    },
+    {
+      "partfield_id": 1023,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        11,
+        15
+      ],
+      "justification": "Opposite foreleg under trunk."
+    },
+    {
+      "partfield_id": 1339,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        15
+      ],
+      "justification": "Rounded haunch next to tail root."
+    },
+    {
+      "partfield_id": 2817,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        11
+      ],
+      "justification": "Short projecting tail."
+    },
+    {
+      "partfield_id": 3775,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        11
+      ],
+      "justification": "Rump continues onto upper rear thigh."
+    }
+  ]
+}

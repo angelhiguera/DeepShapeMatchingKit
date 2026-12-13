@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_24_wolf_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:08:23.004776+00:00",
+  "ended_utc": "2026-12-13T23:08:27.140803+00:00",
+  "elapsed_seconds": 4.136,
+  "metadata_sha256": "e25ec1b1997078a0a29223c2fb48706b17e7cd83656997c144ffcf5282b2c6fd",
+  "packet_sha256": "cde30f61a14b965785f4ddbaebc7a4d7e0e0babdddd12dc4ab20925f89529502",
+  "regions": [
+    {
+      "partfield_id": 17,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        14
+      ],
+      "justification": "Dorsal neck extends along cropped trunk."
+    },
+    {
+      "partfield_id": 932,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11
+      ],
+      "justification": "Upright ear."
+    },
+    {
+      "partfield_id": 1842,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        15
+      ],
+      "justification": "Rear cut surface of chest."
+    },
+    {
+      "partfield_id": 2371,
+      "primary": "head",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        14
+      ],
+      "justification": "Separate cheek and shoulder patches share this ID."
+    },
+    {
+      "partfield_id": 3477,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        14,
+        15
+      ],
+      "justification": "Front leg and paw under shoulder."
+    },
+    {
+      "partfield_id": 3676,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11
+      ],
+      "justification": "Snout tip."
+    },
+    {
+      "partfield_id": 4137,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11
+      ],
+      "justification": "Brow and other ear."
+    },
+    {
+      "partfield_id": 4498,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        14,
+        15
+      ],
+      "justification": "Throat and lower chest around shoulder."
+    }
+  ]
+}

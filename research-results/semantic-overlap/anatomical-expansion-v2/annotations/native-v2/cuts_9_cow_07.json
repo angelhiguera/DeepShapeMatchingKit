@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_9_cow_07",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:11:29.313662+00:00",
+  "ended_utc": "2026-12-13T23:11:34.968626+00:00",
+  "elapsed_seconds": 5.655,
+  "metadata_sha256": "d06b7cc462b79316923f591443e1da637865bc76ebbcfddb74737c952173786b",
+  "packet_sha256": "53732d0bb974e028f8c1f8149b2152340d36b1883a1d248242ae190520b51759",
+  "regions": [
+    {
+      "partfield_id": 398,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        15,
+        5
+      ],
+      "justification": "Cut chest and shoulder extend up neck."
+    },
+    {
+      "partfield_id": 690,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        5
+      ],
+      "justification": "External ear."
+    },
+    {
+      "partfield_id": 751,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15
+      ],
+      "justification": "Opposite external ear."
+    },
+    {
+      "partfield_id": 1283,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        15,
+        5
+      ],
+      "justification": "Front leg and hoof below chest."
+    },
+    {
+      "partfield_id": 1696,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24
+      ],
+      "justification": "Lower jaw beneath muzzle."
+    },
+    {
+      "partfield_id": 1814,
+      "primary": "neck",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        15,
+        5
+      ],
+      "justification": "Broad neck connecting jaw to chest."
+    },
+    {
+      "partfield_id": 4594,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        15,
+        5
+      ],
+      "justification": "Crown and entire upper face."
+    },
+    {
+      "partfield_id": 4821,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        5
+      ],
+      "justification": "Lateral cheek and side of muzzle."
+    }
+  ]
+}

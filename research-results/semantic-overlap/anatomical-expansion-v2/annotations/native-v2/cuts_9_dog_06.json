@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_9_dog_06",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:11:34.971172+00:00",
+  "ended_utc": "2026-12-13T23:11:39.736209+00:00",
+  "elapsed_seconds": 4.765,
+  "metadata_sha256": "60cca189ec4d1316ec4fed367e51d09ebfd4c58381db188584851f512588dc1d",
+  "packet_sha256": "91253fc5bbdba82b796e13c5f8b01587358fd8c896e355aebdfdc48ce89cf0f6",
+  "regions": [
+    {
+      "partfield_id": 255,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6
+      ],
+      "justification": "Lower jaw."
+    },
+    {
+      "partfield_id": 402,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        21
+      ],
+      "justification": "Nose and upper muzzle."
+    },
+    {
+      "partfield_id": 484,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        21
+      ],
+      "justification": "Foreleg and paw under neck."
+    },
+    {
+      "partfield_id": 1181,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17
+      ],
+      "justification": "Ear."
+    },
+    {
+      "partfield_id": 1566,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        17
+      ],
+      "justification": "Chest and base of neck."
+    },
+    {
+      "partfield_id": 1687,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        21,
+        17
+      ],
+      "justification": "Other foreleg and paw."
+    },
+    {
+      "partfield_id": 2925,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        21,
+        17
+      ],
+      "justification": "Head and neck span brow to throat."
+    },
+    {
+      "partfield_id": 2970,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21
+      ],
+      "justification": "Opposite external ear."
+    }
+  ]
+}

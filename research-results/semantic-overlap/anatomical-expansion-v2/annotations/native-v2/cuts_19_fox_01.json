@@ -1,0 +1,125 @@
+{
+  "mesh": "cuts_19_fox_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:05:04.187510+00:00",
+  "ended_utc": "2026-12-13T23:05:09.991039+00:00",
+  "elapsed_seconds": 5.804,
+  "metadata_sha256": "3ca9702c6f1bf9e07981aaeb8d2fd8071e255231ed27b11edd6c7e3704080533",
+  "packet_sha256": "fab6b76a47522237f8f68b2be487857fcf0e3af1db450ffc7b04bdf2e4371ec9",
+  "regions": [
+    {
+      "partfield_id": 351,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        19
+      ],
+      "justification": "Side of cut chest behind neck."
+    },
+    {
+      "partfield_id": 421,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        21
+      ],
+      "justification": "Ventral chest extends under neck."
+    },
+    {
+      "partfield_id": 758,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        19
+      ],
+      "justification": "Upright ear."
+    },
+    {
+      "partfield_id": 930,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        21,
+        19
+      ],
+      "justification": "Face around muzzle and brow."
+    },
+    {
+      "partfield_id": 953,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        19
+      ],
+      "justification": "Nape extends onto dorsal chest."
+    },
+    {
+      "partfield_id": 1425,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        21,
+        19
+      ],
+      "justification": "Leg and paw below chest."
+    },
+    {
+      "partfield_id": 1590,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        21
+      ],
+      "justification": "Other ear and temple."
+    },
+    {
+      "partfield_id": 5204,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        21,
+        19
+      ],
+      "justification": "Snout."
+    }
+  ]
+}

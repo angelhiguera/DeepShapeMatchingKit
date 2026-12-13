@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_11_lion_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:02:35.196731+00:00",
+  "ended_utc": "2026-12-13T23:02:39.976610+00:00",
+  "elapsed_seconds": 4.78,
+  "metadata_sha256": "a54c47b3b7ac5c22c7a331b17e32f654ad9d9226b938f36cb500ff1dd1602c55",
+  "packet_sha256": "a8ab7877f42f30f518148e9e420cc2950d2cdc473954098db1b550907a6663e7",
+  "regions": [
+    {
+      "partfield_id": 249,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        20,
+        4
+      ],
+      "justification": "Chest surface extends toward throat."
+    },
+    {
+      "partfield_id": 537,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        20,
+        4
+      ],
+      "justification": "Dorsal trunk continues over nape."
+    },
+    {
+      "partfield_id": 681,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        20,
+        4
+      ],
+      "justification": "Front limb beneath chest."
+    },
+    {
+      "partfield_id": 861,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        20,
+        4
+      ],
+      "justification": "Face around eyes and muzzle."
+    },
+    {
+      "partfield_id": 3523,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        20
+      ],
+      "justification": "Mane reaches side of head."
+    },
+    {
+      "partfield_id": 3839,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [],
+      "justification": "No qualifying view."
+    },
+    {
+      "partfield_id": 4612,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13
+      ],
+      "justification": "Blunt muzzle at front of face."
+    },
+    {
+      "partfield_id": 5033,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        20,
+        4
+      ],
+      "justification": "Opposite foreleg and paw."
+    }
+  ]
+}

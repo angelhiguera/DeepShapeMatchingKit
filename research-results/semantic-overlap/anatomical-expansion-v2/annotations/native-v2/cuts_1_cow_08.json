@@ -1,0 +1,125 @@
+{
+  "mesh": "cuts_1_cow_08",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:05:23.791201+00:00",
+  "ended_utc": "2026-12-13T23:05:29.327867+00:00",
+  "elapsed_seconds": 5.537,
+  "metadata_sha256": "a80d9db385c9d3d14e62f4cbd303909e80ee98683110c819a71a6e3304f32117",
+  "packet_sha256": "7deff39dd10555240707c9b48de5c33b77615f336f6b8c2acec1c7f68d4a6dfd",
+  "regions": [
+    {
+      "partfield_id": 240,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Central rump beside tail root."
+    },
+    {
+      "partfield_id": 866,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        9,
+        15
+      ],
+      "justification": "Hoofed foreleg under cut."
+    },
+    {
+      "partfield_id": 1061,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        9,
+        15
+      ],
+      "justification": "Anterior barrel."
+    },
+    {
+      "partfield_id": 1209,
+      "primary": "hindquarters",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        9
+      ],
+      "justification": "Entire rear side extends forward onto flank."
+    },
+    {
+      "partfield_id": 2086,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        9
+      ],
+      "justification": "Slender dependent tail."
+    },
+    {
+      "partfield_id": 2309,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        9,
+        15
+      ],
+      "justification": "Near rear shank and hoof."
+    },
+    {
+      "partfield_id": 3153,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Opposite rear shank and hoof."
+    },
+    {
+      "partfield_id": 3280,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Rear hip and proximal thigh."
+    }
+  ]
+}

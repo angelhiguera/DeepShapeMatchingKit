@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_20_cow_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:06:10.026845+00:00",
+  "ended_utc": "2026-12-13T23:06:15.791387+00:00",
+  "elapsed_seconds": 5.765,
+  "metadata_sha256": "609500ce42508eb52794ba89ac4867db7dbec617d988302f27b3b2e6dbff776f",
+  "packet_sha256": "54342c274e2e875f6ba49e9b63c8a257c5408258fdfd823c19ead7a9f2341fdd",
+  "regions": [
+    {
+      "partfield_id": 49,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        16,
+        24
+      ],
+      "justification": "Cut chest surrounds foreleg root."
+    },
+    {
+      "partfield_id": 387,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        16,
+        24
+      ],
+      "justification": "Broad middle barrel."
+    },
+    {
+      "partfield_id": 978,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        24
+      ],
+      "justification": "Rear haunch extends onto proximal leg."
+    },
+    {
+      "partfield_id": 1930,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        16
+      ],
+      "justification": "Slender tail."
+    },
+    {
+      "partfield_id": 2350,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        16,
+        24
+      ],
+      "justification": "Bent rear limb and hoof."
+    },
+    {
+      "partfield_id": 3183,
+      "primary": "hindquarters",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        16
+      ],
+      "justification": "Dorsal rump extends forward onto loin."
+    },
+    {
+      "partfield_id": 3261,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Other rear shank."
+    },
+    {
+      "partfield_id": 3598,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Foreleg under anterior barrel."
+    }
+  ]
+}

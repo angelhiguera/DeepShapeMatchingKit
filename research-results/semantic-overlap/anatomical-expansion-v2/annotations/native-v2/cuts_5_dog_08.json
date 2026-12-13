@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_5_dog_08",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:10:25.485007+00:00",
+  "ended_utc": "2026-12-13T23:10:30.955643+00:00",
+  "elapsed_seconds": 5.471,
+  "metadata_sha256": "67e2e4d6faf8f7f2ca92164a37deda9d8ea8be6c6152c4465f2dc3e5a971961e",
+  "packet_sha256": "0cf624cf0af800ee03db42d6fe83cfc154b43adb5bb38d1d7f1c5c502c967993",
+  "regions": [
+    {
+      "partfield_id": 182,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        15
+      ],
+      "justification": "Side of ribcage behind shoulder."
+    },
+    {
+      "partfield_id": 535,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        14,
+        15
+      ],
+      "justification": "Rounded hindquarters at rear cut."
+    },
+    {
+      "partfield_id": 771,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Ear."
+    },
+    {
+      "partfield_id": 1251,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Forehead and eye region."
+    },
+    {
+      "partfield_id": 1952,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        15
+      ],
+      "justification": "Throat under jaw extends onto cheek."
+    },
+    {
+      "partfield_id": 2822,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        15
+      ],
+      "justification": "Back strip extends up nape."
+    },
+    {
+      "partfield_id": 3492,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        14,
+        15
+      ],
+      "justification": "Other ear and crown."
+    },
+    {
+      "partfield_id": 3849,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Muzzle."
+    }
+  ]
+}

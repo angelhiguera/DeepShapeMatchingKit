@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_18_cow_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:04:11.192358+00:00",
+  "ended_utc": "2026-12-13T23:04:16.919400+00:00",
+  "elapsed_seconds": 5.727,
+  "metadata_sha256": "44f4a9ad06506581fbaf08df08df28f546c19b4f4923513fce715d84612da802",
+  "packet_sha256": "b9953feb152e158ce3d30afb34099f5baf5d8600e7832dc632f015369a6cf723",
+  "regions": [
+    {
+      "partfield_id": 3,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        5
+      ],
+      "justification": "Shoulder and chest merge into the forelimb root."
+    },
+    {
+      "partfield_id": 101,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        18,
+        5
+      ],
+      "justification": "Lower jaw and throat-side face."
+    },
+    {
+      "partfield_id": 145,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        18,
+        5
+      ],
+      "justification": "Broad nape extends into cut trunk."
+    },
+    {
+      "partfield_id": 428,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        5
+      ],
+      "justification": "Ear extending out from head."
+    },
+    {
+      "partfield_id": 597,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6
+      ],
+      "justification": "Opposite upright ear."
+    },
+    {
+      "partfield_id": 3101,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        18
+      ],
+      "justification": "Forehead and upper cheek."
+    },
+    {
+      "partfield_id": 4079,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        18,
+        5
+      ],
+      "justification": "Hoofed foreleg next to head."
+    },
+    {
+      "partfield_id": 5153,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        18
+      ],
+      "justification": "Nose and muzzle tip."
+    }
+  ]
+}

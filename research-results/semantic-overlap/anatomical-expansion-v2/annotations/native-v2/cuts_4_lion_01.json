@@ -1,0 +1,125 @@
+{
+  "mesh": "cuts_4_lion_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:10:15.394170+00:00",
+  "ended_utc": "2026-12-13T23:10:20.136553+00:00",
+  "elapsed_seconds": 4.742,
+  "metadata_sha256": "bea97aa4b215a2eb3d3753a70b220d6db863a335ba9d3187edff40dafa791095",
+  "packet_sha256": "cd03fe6ec9400d776bf9bb0d1f3fcca8430e6539fb88d76da04daf2dd5279604",
+  "regions": [
+    {
+      "partfield_id": 514,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        16
+      ],
+      "justification": "Lateral belly strip reaches the rear hip."
+    },
+    {
+      "partfield_id": 1052,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        11
+      ],
+      "justification": "Long tail with rounded tuft."
+    },
+    {
+      "partfield_id": 1435,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        11,
+        16
+      ],
+      "justification": "Rump encircling tail root."
+    },
+    {
+      "partfield_id": 1502,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        11,
+        16
+      ],
+      "justification": "Front paw and distal leg at opposite end of trunk."
+    },
+    {
+      "partfield_id": 1919,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        11,
+        16
+      ],
+      "justification": "Hind leg next to tail."
+    },
+    {
+      "partfield_id": 2804,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        11,
+        16
+      ],
+      "justification": "Opposite hind leg extending to hip."
+    },
+    {
+      "partfield_id": 3755,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        16
+      ],
+      "justification": "Main flank and cut anterior chest."
+    },
+    {
+      "partfield_id": 4763,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3
+      ],
+      "justification": "Rear paw at end of long hind leg."
+    }
+  ]
+}

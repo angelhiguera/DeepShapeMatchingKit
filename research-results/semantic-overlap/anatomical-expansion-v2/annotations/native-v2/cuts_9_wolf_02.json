@@ -1,0 +1,127 @@
+{
+  "mesh": "cuts_9_wolf_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:11:49.219909+00:00",
+  "ended_utc": "2026-12-13T23:11:54.039681+00:00",
+  "elapsed_seconds": 4.82,
+  "metadata_sha256": "79ddfd1de51affa657690949a33b7772e9bdc4cc3e2dbe8b8133be9a2be0337e",
+  "packet_sha256": "f8e69a0a4421660c61e14f585faba40dfb4b11bcb7281c2042a47eefe6deedbe",
+  "regions": [
+    {
+      "partfield_id": 220,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        25
+      ],
+      "justification": "Proximal part of hanging tail."
+    },
+    {
+      "partfield_id": 1006,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        9,
+        25
+      ],
+      "justification": "Belly and lateral barrel."
+    },
+    {
+      "partfield_id": 1164,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Distal tail below thicker base."
+    },
+    {
+      "partfield_id": 1976,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        9,
+        25
+      ],
+      "justification": "Dorsal surface spans back and rump."
+    },
+    {
+      "partfield_id": 2117,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        9,
+        25
+      ],
+      "justification": "Extended rear limb reaches onto hip."
+    },
+    {
+      "partfield_id": 3111,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        9
+      ],
+      "justification": "Opposite rear shank."
+    },
+    {
+      "partfield_id": 3492,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        9
+      ],
+      "justification": "Upper rear thigh meets rump."
+    },
+    {
+      "partfield_id": 3670,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        9,
+        25
+      ],
+      "justification": "Front leg beneath anterior cut."
+    }
+  ]
+}

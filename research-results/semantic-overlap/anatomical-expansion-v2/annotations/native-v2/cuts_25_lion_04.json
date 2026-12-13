@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_25_lion_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:08:40.580292+00:00",
+  "ended_utc": "2026-12-13T23:08:45.373424+00:00",
+  "elapsed_seconds": 4.793,
+  "metadata_sha256": "f7fb3946638819c184cb5704331adaa2c1911b2471193d50d762116f0ada1488",
+  "packet_sha256": "e6f960ee3d2acd28817a60c0d6baf09702b1c199cb7f1fd4a76e7bc22e758e52",
+  "regions": [
+    {
+      "partfield_id": 203,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        22
+      ],
+      "justification": "Dorsal mane extends over shoulders and back."
+    },
+    {
+      "partfield_id": 1170,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        2
+      ],
+      "justification": "Tail ending in tuft."
+    },
+    {
+      "partfield_id": 1353,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        2
+      ],
+      "justification": "Narrow belly surface between chest and hind leg."
+    },
+    {
+      "partfield_id": 1471,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        2
+      ],
+      "justification": "Rear flank runs down upper thigh."
+    },
+    {
+      "partfield_id": 2063,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2
+      ],
+      "justification": "Paw below rear limb."
+    },
+    {
+      "partfield_id": 2095,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        2,
+        22
+      ],
+      "justification": "Mane and upper chest at cut front end."
+    },
+    {
+      "partfield_id": 3991,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        2,
+        22
+      ],
+      "justification": "Rounded rump surrounding tail insertion."
+    },
+    {
+      "partfield_id": 4172,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Shank below rear thigh."
+    }
+  ]
+}

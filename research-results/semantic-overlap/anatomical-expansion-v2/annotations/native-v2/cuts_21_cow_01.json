@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_21_cow_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:06:36.595966+00:00",
+  "ended_utc": "2026-12-13T23:06:40.670386+00:00",
+  "elapsed_seconds": 4.074,
+  "metadata_sha256": "05891ea8c8f70122625078f4e18f72a74b215617bf2af6e02a13a212a1399aa9",
+  "packet_sha256": "789307d0b93868e9f6d57c557c0f1a52d882ba631a2b2b9dfa102e41cd92bc37",
+  "regions": [
+    {
+      "partfield_id": 697,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        5,
+        25
+      ],
+      "justification": "Foreleg beside hanging muzzle."
+    },
+    {
+      "partfield_id": 1369,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        5,
+        25
+      ],
+      "justification": "Face from ear root to snout."
+    },
+    {
+      "partfield_id": 1511,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        5,
+        25
+      ],
+      "justification": "Opposite side of face and nose bridge."
+    },
+    {
+      "partfield_id": 1853,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        5,
+        25
+      ],
+      "justification": "Other foreleg and hoof."
+    },
+    {
+      "partfield_id": 3753,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5
+      ],
+      "justification": "Rounded underside of muzzle."
+    },
+    {
+      "partfield_id": 3972,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        5,
+        25
+      ],
+      "justification": "Cut chest around foreleg roots joins throat."
+    },
+    {
+      "partfield_id": 5265,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        5,
+        25
+      ],
+      "justification": "External ear."
+    },
+    {
+      "partfield_id": 5353,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17
+      ],
+      "justification": "Muzzle tip."
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "source_commit": "d0f2bf9",
+  "manifest_sha256": "0bb9a8133252cb4565f4b5a78940807812948f142c98f3851c1ffb7c78654333",
+  "partfield": {
+    "commit": "373025dbd283bb44cc4a6dc78c99994dbc91de32",
+    "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checkpoint": "/home/s23ahigu_hpc/PartField/model/model_objaverse.ckpt",
+    "checkpoint_sha256": "463efc8a3afd3913142aa025e0125c00f16ef452b8de6a132ebe32bbe7877ee4",
+    "config_sha256": "a258a27c48618075b9d9890fc3039220a8732995261761c378a8ba67e78ad500",
+    "torch": "2.4.0+cu124",
+    "python": "3.10.8",
+    "numpy": "2.2.6",
+    "gpu": "NVIDIA A40",
+    "level": 8,
+    "max_levels": 12,
+    "adjacency_option": 0,
+    "preprocess_mesh": false
+  },
+  "scripts": {
+    "scripts/semantic_overlap/partfield_pilot.sbatch": "dd910796d12045c9498917584153a630c0df054644f4bce3b13c158cab75d5a9",
+    "scripts/semantic_overlap/partfield_batch.py": "563a4b92af9de033de8dc8289e32068134b1538a5409838f58e53461e1ee371a",
+    "scripts/semantic_overlap/export_annotation.py": "173b1cfc41321f6fff431e2169a67f6d8d460c4853e77f72452f3442ce82dd79",
+    "scripts/semantic_overlap/render_multiview.py": "1e1b5dc9dac63b093a8142e2b10943fd147cb321cf05a9ec1792243a48c74651",
+    "scripts/semantic_overlap/local_batch.py": "529edd869f81d114a3be8c180045655fbee1457752fe1de8ad2fdad1f6c51bc4",
+    "scripts/semantic_overlap/annotate_regions.py": "7248bfcb5a8d93ac1b5adb4fa9197118d31f134118f0d5a9c4b880b8aaee48e1"
+  },
+  "marvin_scratch": "/lustre/scratch/data/s23ahigu_hpc-echomatch/semantic-pilot-v1/e5-full-NoahPA",
+  "partfield_jobs": [
+    29612664,
+    29612665,
+    29612666,
+    29612667,
+    29612668,
+    29612669,
+    29612670
+  ],
+  "visual_model": {
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "source": "Current native annotation session turn configuration, independently matched against expansion v1.",
+    "input": "Native visual inspection of a single partial\u2019s global and per-region highlight images in packet order, with qualified cameras marked.",
+    "sampling_parameters": "Not exposed."
+  },
+  "prompt": "prompt-provenance.json",
+  "render_environment": {
+    "python": "~/shape-rendering/.venv/bin/python",
+    "mode": "macOS VTK with an OpenGL context; original 26-camera settings",
+    "renderer_sha256": "1e1b5dc9dac63b093a8142e2b10943fd147cb321cf05a9ec1792243a48c74651"
+  },
+  "annotation_timing": "Elapsed time from staging each packet for native visual inspection to submitting its eight decisions, including tool round trips, closer inspections, validation retries and incidental interruptions. Measured wall time, excluding batch preprocessing/rendering; one mesh at a time.",
+  "batches": [
+    {
+      "batch": 1,
+      "job": 29612664,
+      "manifest_sha256": "e02a2f801dfcb2f5d1b91fcd864fbf4b38809b08bafc018ef905a8ad1e15fa55",
+      "render_seconds": {
+        "cuts_0_cow_04": 4.427,
+        "cuts_0_cow_07": 2.398,
+        "cuts_0_dog_01": 2.573,
+        "cuts_0_dog_09": 2.526,
+        "cuts_0_fox_01": 2.628,
+        "cuts_10_lion_01": 2.515,
+        "cuts_10_lion_04": 2.705,
+        "cuts_11_cow_04": 2.615,
+        "cuts_11_dog_02": 2.638,
+        "cuts_11_dog_09": 2.659,
+        "cuts_11_lion_01": 2.625,
+        "cuts_11_lion_03": 2.555,
+        "cuts_12_cow_07": 2.537
+      },
+      "annotation_seconds": {
+        "cuts_0_cow_04": 9.641,
+        "cuts_0_cow_07": 5.375,
+        "cuts_0_dog_01": 4.945,
+        "cuts_0_dog_09": 6.134,
+        "cuts_0_fox_01": 4.856,
+        "cuts_10_lion_01": 7.303,
+        "cuts_10_lion_04": 4.66,
+        "cuts_11_cow_04": 4.888,
+        "cuts_11_dog_02": 5.074,
+        "cuts_11_dog_09": 5.36,
+        "cuts_11_lion_01": 34.021,
+        "cuts_11_lion_03": 4.78,
+        "cuts_12_cow_07": 4.45
+      }
+    },
+    {
+      "batch": 2,
+      "job": 29612665,
+      "manifest_sha256": "136caf8aa717917948df220ddc734a44e3d0316fd93f441c48910b73dfc8d59c",
+      "render_seconds": {
+        "cuts_13_dog_06": 2.559,
+        "cuts_14_cow_04": 2.567,
+        "cuts_14_dog_06": 2.547,
+        "cuts_14_dog_08": 2.512,
+        "cuts_14_fox_01": 2.524,
+        "cuts_14_fox_02": 2.493,
+        "cuts_14_lion_04": 2.651,
+        "cuts_15_dog_03": 2.629,
+        "cuts_15_wolf_02": 2.656,
+        "cuts_17_dog_02": 2.64,
+        "cuts_17_dog_09": 2.699,
+        "cuts_18_cow_01": 2.626,
+        "cuts_18_cow_04": 2.673
+      },
+      "annotation_seconds": {
+        "cuts_13_dog_06": 3.907,
+        "cuts_14_cow_04": 5.408,
+        "cuts_14_dog_06": 5.745,
+        "cuts_14_dog_08": 9.765,
+        "cuts_14_fox_01": 12.85,
+        "cuts_14_fox_02": 5.167,
+        "cuts_14_lion_04": 6.627,
+        "cuts_15_dog_03": 6.351,
+        "cuts_15_wolf_02": 19.682,
+        "cuts_17_dog_02": 5.677,
+        "cuts_17_dog_09": 5.533,
+        "cuts_18_cow_01": 5.727,
+        "cuts_18_cow_04": 6.163
+      }
+    },
+    {
+      "batch": 3,
+      "job": 29612666,
+      "manifest_sha256": "5b906172be9eb7f4a6de09a6ff050242ba003b7efca738b47d7095082f338c67",
+      "render_seconds": {
+        "cuts_18_cow_05": 2.757,
+        "cuts_18_cow_07": 2.672,
+        "cuts_18_dog_05": 2.569,
+        "cuts_18_dog_08": 2.592,
+        "cuts_18_fox_02": 2.593,
+        "cuts_19_cow_01": 2.632,
+        "cuts_19_dog_02": 2.655,
+        "cuts_19_fox_01": 2.649,
+        "cuts_19_lion_04": 2.621,
+        "cuts_1_cow_07": 2.566,
+        "cuts_1_cow_08": 2.624,
+        "cuts_1_dog_01": 2.5,
+        "cuts_1_dog_04": 2.442
+      },
+      "annotation_seconds": {
+        "cuts_18_cow_05": 4.728,
+        "cuts_18_cow_07": 6.756,
+        "cuts_18_dog_05": 4.86,
+        "cuts_18_dog_08": 10.145,
+        "cuts_18_fox_02": 4.899,
+        "cuts_19_cow_01": 4.742,
+        "cuts_19_dog_02": 4.931,
+        "cuts_19_fox_01": 5.804,
+        "cuts_19_lion_04": 7.497,
+        "cuts_1_cow_07": 6.288,
+        "cuts_1_cow_08": 5.537,
+        "cuts_1_dog_01": 4.126,
+        "cuts_1_dog_04": 4.842
+      }
+    },
+    {
+      "batch": 4,
+      "job": 29612667,
+      "manifest_sha256": "3613670e7fc04da973bd5134aaa40cd91384be3b438dd5ffe95f86373b84fb97",
+      "render_seconds": {
+        "cuts_1_dog_06": 2.524,
+        "cuts_1_lion_03": 2.682,
+        "cuts_20_cow_04": 2.641,
+        "cuts_20_cow_08": 2.717,
+        "cuts_20_dog_09": 2.62,
+        "cuts_20_fox_04": 2.643,
+        "cuts_21_cow_01": 2.66,
+        "cuts_21_dog_05": 2.597,
+        "cuts_21_lion_01": 2.649,
+        "cuts_22_fox_04": 2.624,
+        "cuts_22_lion_02": 2.624,
+        "cuts_23_fox_01": 2.676,
+        "cuts_23_lion_02": 2.529
+      },
+      "annotation_seconds": {
+        "cuts_1_dog_06": 27.013,
+        "cuts_1_lion_03": 4.697,
+        "cuts_20_cow_04": 5.765,
+        "cuts_20_cow_08": 4.349,
+        "cuts_20_dog_09": 7.308,
+        "cuts_20_fox_04": 9.13,
+        "cuts_21_cow_01": 4.074,
+        "cuts_21_dog_05": 51.736,
+        "cuts_21_lion_01": 5.46,
+        "cuts_22_fox_04": 6.448,
+        "cuts_22_lion_02": 4.724,
+        "cuts_23_fox_01": 4.042,
+        "cuts_23_lion_02": 4.369
+      }
+    },
+    {
+      "batch": 5,
+      "job": 29612668,
+      "manifest_sha256": "8f416f80256883964b2d4921a64194a4d2cda1efa7a68a51791272c039e8dd35",
+      "render_seconds": {
+        "cuts_24_cow_08": 2.632,
+        "cuts_24_dog_04": 2.474,
+        "cuts_24_dog_06": 2.631,
+        "cuts_24_fox_01": 2.707,
+        "cuts_24_lion_02": 2.518,
+        "cuts_24_wolf_02": 2.516,
+        "cuts_25_cow_04": 2.552,
+        "cuts_25_cow_06": 2.559,
+        "cuts_25_lion_04": 2.527,
+        "cuts_2_cow_05": 2.65,
+        "cuts_2_dog_03": 2.619,
+        "cuts_2_fox_02": 2.648,
+        "cuts_2_fox_04": 2.726
+      },
+      "annotation_seconds": {
+        "cuts_24_cow_08": 5.263,
+        "cuts_24_dog_04": 4.61,
+        "cuts_24_dog_06": 3.902,
+        "cuts_24_fox_01": 5.663,
+        "cuts_24_lion_02": 6.063,
+        "cuts_24_wolf_02": 4.136,
+        "cuts_25_cow_04": 7.279,
+        "cuts_25_cow_06": 6.148,
+        "cuts_25_lion_04": 4.793,
+        "cuts_2_cow_05": 10.425,
+        "cuts_2_dog_03": 5.303,
+        "cuts_2_fox_02": 5.539,
+        "cuts_2_fox_04": 4.854
+      }
+    },
+    {
+      "batch": 6,
+      "job": 29612669,
+      "manifest_sha256": "07764d95ee09b6450342694c2cc263bfeff0d7cd8d50a8417122d9edff68a98c",
+      "render_seconds": {
+        "cuts_2_lion_02": 2.595,
+        "cuts_3_dog_02": 2.564,
+        "cuts_3_dog_09": 2.659,
+        "cuts_4_cow_01": 2.633,
+        "cuts_4_fox_02": 2.723,
+        "cuts_4_lion_01": 2.637,
+        "cuts_4_wolf_01": 2.654,
+        "cuts_5_dog_08": 2.576,
+        "cuts_6_cow_04": 2.632,
+        "cuts_6_dog_08": 2.645,
+        "cuts_6_wolf_02": 2.571,
+        "cuts_7_cow_02": 2.576,
+        "cuts_7_cow_04": 2.585
+      },
+      "annotation_seconds": {
+        "cuts_2_lion_02": 43.28,
+        "cuts_3_dog_02": 4.574,
+        "cuts_3_dog_09": 4.627,
+        "cuts_4_cow_01": 4.873,
+        "cuts_4_fox_02": 6.498,
+        "cuts_4_lion_01": 4.742,
+        "cuts_4_wolf_01": 5.339,
+        "cuts_5_dog_08": 5.471,
+        "cuts_6_cow_04": 5.082,
+        "cuts_6_dog_08": 7.037,
+        "cuts_6_wolf_02": 5.234,
+        "cuts_7_cow_02": 5.147,
+        "cuts_7_cow_04": 5.392
+      }
+    },
+    {
+      "batch": 7,
+      "job": 29612670,
+      "manifest_sha256": "ad11a05149be20d59957968f2d28bb710eb829e05b32325a87849ec00ecd5ce1",
+      "render_seconds": {
+        "cuts_7_dog_01": 2.59,
+        "cuts_7_lion_04": 2.628,
+        "cuts_8_lion_02": 2.84,
+        "cuts_8_wolf_01": 2.71,
+        "cuts_9_cow_02": 2.654,
+        "cuts_9_cow_07": 2.614,
+        "cuts_9_dog_06": 2.61,
+        "cuts_9_lion_01": 2.799,
+        "cuts_9_lion_04": 2.656,
+        "cuts_9_wolf_02": 2.629
+      },
+      "annotation_seconds": {
+        "cuts_7_dog_01": 5.625,
+        "cuts_7_lion_04": 4.785,
+        "cuts_8_lion_02": 5.528,
+        "cuts_8_wolf_01": 6.909,
+        "cuts_9_cow_02": 7.573,
+        "cuts_9_cow_07": 5.655,
+        "cuts_9_dog_06": 4.765,
+        "cuts_9_lion_01": 4.827,
+        "cuts_9_lion_04": 4.648,
+        "cuts_9_wolf_02": 4.82
+      }
+    }
+  ],
+  "total_annotation_seconds": 650.768,
+  "total_render_seconds": 231.774,
+  "renderer": {
+    "camera_count": 26,
+    "regions": 8,
+    "selection": "Original global views and highlighted regions, with qualifying cameras marked in the inspection sheet.",
+    "render_script": "scripts/semantic_overlap/render_multiview.py"
+  },
+  "validation": {
+    "prior_annotations_and_archives_checked": 95,
+    "original_fitting_directions_checked": 100,
+    "additional_fitting_directions_checked": 88,
+    "reserved_validation_directions_checked": 18
+  }
+}

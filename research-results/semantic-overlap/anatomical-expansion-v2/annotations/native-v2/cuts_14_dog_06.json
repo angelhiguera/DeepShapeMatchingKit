@@ -1,0 +1,117 @@
+{
+  "mesh": "cuts_14_dog_06",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:02:53.759057+00:00",
+  "ended_utc": "2026-12-13T23:02:59.504272+00:00",
+  "elapsed_seconds": 5.745,
+  "metadata_sha256": "c9593caa9bc961f0d03a574c04e3f51c752ac29ccc34a49b0fec499f95d5c875",
+  "packet_sha256": "760460e7ecaf3955e25b1a66e9f7f2dd0e40cfbfb2d08c91411a880198767576",
+  "regions": [
+    {
+      "partfield_id": 722,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18
+      ],
+      "justification": "Triangular ear."
+    },
+    {
+      "partfield_id": 785,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        18,
+        21
+      ],
+      "justification": "Crown and cheeks."
+    },
+    {
+      "partfield_id": 881,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18
+      ],
+      "justification": "Opposite ear and temple."
+    },
+    {
+      "partfield_id": 1394,
+      "primary": "neck",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        18
+      ],
+      "justification": "Ventral and lateral neck behind jaw."
+    },
+    {
+      "partfield_id": 1785,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        18,
+        21
+      ],
+      "justification": "Neck widens toward truncated shoulders."
+    },
+    {
+      "partfield_id": 2059,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        21
+      ],
+      "justification": "Snout tip."
+    },
+    {
+      "partfield_id": 3204,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6
+      ],
+      "justification": "Chin beneath muzzle."
+    },
+    {
+      "partfield_id": 4334,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6
+      ],
+      "justification": "Border around lower mouth."
+    }
+  ]
+}

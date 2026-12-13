@@ -1,0 +1,126 @@
+{
+  "mesh": "cuts_1_lion_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:06:05.325713+00:00",
+  "ended_utc": "2026-12-13T23:06:10.022262+00:00",
+  "elapsed_seconds": 4.697,
+  "metadata_sha256": "8f8d6e4a38bd79f2dc48f7f93d6b443c626aff0ca2c2f872e00fb1353c613d8f",
+  "packet_sha256": "9addd842f2f2ebd2150083f2e3e843084a88cba7f06e247fe4c91ec803f32082",
+  "regions": [
+    {
+      "partfield_id": 1546,
+      "primary": "neck",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        22
+      ],
+      "justification": "Narrow strip behind the head along cut neck."
+    },
+    {
+      "partfield_id": 1853,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        22
+      ],
+      "justification": "Chest surface joins throat between front legs and jaw."
+    },
+    {
+      "partfield_id": 2170,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3
+      ],
+      "justification": "Rounded muzzle at end of head."
+    },
+    {
+      "partfield_id": 3585,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "neck",
+        "head"
+      ],
+      "confidence": "low",
+      "views": [
+        3
+      ],
+      "justification": "Patch at jaw-neck junction on truncated underside."
+    },
+    {
+      "partfield_id": 3887,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        22,
+        14
+      ],
+      "justification": "Long foreleg and paw."
+    },
+    {
+      "partfield_id": 4436,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        22,
+        14
+      ],
+      "justification": "Other foreleg and paw."
+    },
+    {
+      "partfield_id": 5031,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        22,
+        14
+      ],
+      "justification": "Face and cheek along cut."
+    },
+    {
+      "partfield_id": 5046,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        3,
+        22,
+        14
+      ],
+      "justification": "Side of head merges with mane."
+    }
+  ]
+}

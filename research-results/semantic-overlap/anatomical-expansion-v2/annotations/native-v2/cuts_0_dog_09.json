@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_0_dog_09",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:01:22.873460+00:00",
+  "ended_utc": "2026-12-13T23:01:29.007815+00:00",
+  "elapsed_seconds": 6.134,
+  "metadata_sha256": "931a6f21fcc8787a96eefe4add8a2d274b5d4f825953746985fa1f261d7f3c2d",
+  "packet_sha256": "d79ad0a28d5a9ce8dd150716edcf4683135b43a608b970d3eddec6b37ae7641c",
+  "regions": [
+    {
+      "partfield_id": 671,
+      "primary": "foreleg",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        9
+      ],
+      "justification": "Upper forelimb and shoulder at front cut."
+    },
+    {
+      "partfield_id": 990,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        9
+      ],
+      "justification": "Ribcage extends over front shoulder."
+    },
+    {
+      "partfield_id": 1492,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        9
+      ],
+      "justification": "Thigh broadens into the near haunch."
+    },
+    {
+      "partfield_id": 1901,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        9
+      ],
+      "justification": "Straight limb below anterior shoulder."
+    },
+    {
+      "partfield_id": 2133,
+      "primary": "hindquarters",
+      "secondary": [
+        "torso",
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13
+      ],
+      "justification": "Rear flank runs from mid-back down thigh."
+    },
+    {
+      "partfield_id": 2236,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        13
+      ],
+      "justification": "Rear shank and paw."
+    },
+    {
+      "partfield_id": 2861,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        13,
+        9
+      ],
+      "justification": "Long tapering projection from rump."
+    },
+    {
+      "partfield_id": 4813,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15
+      ],
+      "justification": "Distal leg beneath the tail root."
+    }
+  ]
+}

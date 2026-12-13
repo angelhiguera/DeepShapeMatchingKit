@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_7_cow_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:10:48.326582+00:00",
+  "ended_utc": "2026-12-13T23:10:53.473335+00:00",
+  "elapsed_seconds": 5.147,
+  "metadata_sha256": "2c937f82ff2b6fab10ed685f8185eeb06e0c395e5201605fee8c15088624d41e",
+  "packet_sha256": "78954003dc7e21bdeed3a5f4cbf8715a50fb43b64dbecdb1a2e6db34bc6b5ec1",
+  "regions": [
+    {
+      "partfield_id": 496,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        23
+      ],
+      "justification": "Neck strip continues along truncated trunk."
+    },
+    {
+      "partfield_id": 851,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        14
+      ],
+      "justification": "Ear."
+    },
+    {
+      "partfield_id": 934,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        23
+      ],
+      "justification": "Long side of truncated barrel."
+    },
+    {
+      "partfield_id": 1255,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Forehead and cheek."
+    },
+    {
+      "partfield_id": 1503,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "hindquarters",
+        "torso"
+      ],
+      "confidence": "low",
+      "views": [
+        10,
+        14,
+        23
+      ],
+      "justification": "Rear end of dorsal fragment lacks clear hip landmark."
+    },
+    {
+      "partfield_id": 1883,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Muzzle and lower mouth."
+    },
+    {
+      "partfield_id": 2253,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        10
+      ],
+      "justification": "Wide cut surface behind throat."
+    },
+    {
+      "partfield_id": 2646,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        14,
+        23
+      ],
+      "justification": "Other ear and temple."
+    }
+  ]
+}

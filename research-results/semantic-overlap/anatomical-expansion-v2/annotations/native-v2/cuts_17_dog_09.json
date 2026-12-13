@@ -1,0 +1,126 @@
+{
+  "mesh": "cuts_17_dog_09",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:04:05.654758+00:00",
+  "ended_utc": "2026-12-13T23:04:11.188134+00:00",
+  "elapsed_seconds": 5.533,
+  "metadata_sha256": "0042171219e9e525475ac088012abffbc6170a56af35f035c523c368c8a619b8",
+  "packet_sha256": "0ce030f89104d8bc9a1add3965d5067df76510ad92a28759ee1f63fd656ec2bd",
+  "regions": [
+    {
+      "partfield_id": 816,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        25
+      ],
+      "justification": "Long neck strip runs across cheek."
+    },
+    {
+      "partfield_id": 1274,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        24
+      ],
+      "justification": "Foreleg beside jaw."
+    },
+    {
+      "partfield_id": 2491,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        25,
+        24
+      ],
+      "justification": "Chest and throat between legs."
+    },
+    {
+      "partfield_id": 3025,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        25
+      ],
+      "justification": "Ear and brow."
+    },
+    {
+      "partfield_id": 3936,
+      "primary": "neck",
+      "secondary": [
+        "torso",
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        25,
+        24
+      ],
+      "justification": "Side of neck extends from truncated shoulder onto crown."
+    },
+    {
+      "partfield_id": 4832,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        25
+      ],
+      "justification": "Opposite external ear."
+    },
+    {
+      "partfield_id": 5145,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        24
+      ],
+      "justification": "Other foreleg and paw."
+    },
+    {
+      "partfield_id": 5768,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        25,
+        24
+      ],
+      "justification": "Snout and lower face."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_18_cow_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:04:16.923900+00:00",
+  "ended_utc": "2026-12-13T23:04:23.086965+00:00",
+  "elapsed_seconds": 6.163,
+  "metadata_sha256": "375e70b02a42a35d14d5140f794a524654c0497431a399a808ea2a3557edb57f",
+  "packet_sha256": "f1f3f05bbf8234d71e6b9771057848ebdb3e2625601d8a479633b5d27e3b4a11",
+  "regions": [
+    {
+      "partfield_id": 69,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        8
+      ],
+      "justification": "Foreleg under anterior barrel."
+    },
+    {
+      "partfield_id": 172,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        19
+      ],
+      "justification": "Haunch continues into upper hind limb."
+    },
+    {
+      "partfield_id": 460,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8
+      ],
+      "justification": "Cut barrel ahead of hip."
+    },
+    {
+      "partfield_id": 642,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        8
+      ],
+      "justification": "Opposite hip extends down thigh."
+    },
+    {
+      "partfield_id": 858,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        19
+      ],
+      "justification": "Broad ribcage and back."
+    },
+    {
+      "partfield_id": 2024,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Slender tail with tuft."
+    },
+    {
+      "partfield_id": 2416,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        8,
+        19
+      ],
+      "justification": "Shank and hoof beneath near thigh."
+    },
+    {
+      "partfield_id": 2501,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        8
+      ],
+      "justification": "Other rear shank beneath tail."
+    }
+  ]
+}

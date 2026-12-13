@@ -1,0 +1,118 @@
+{
+  "mesh": "cuts_25_cow_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:08:27.145092+00:00",
+  "ended_utc": "2026-12-13T23:08:34.424016+00:00",
+  "elapsed_seconds": 7.279,
+  "metadata_sha256": "390f19448c9f81157e62c3e02dd5aced9fa67e5876d44147a625da351e643021",
+  "packet_sha256": "ce933925810134507788ca989f74dada05f636e75d68a6440eb36f7e078eb569",
+  "regions": [
+    {
+      "partfield_id": 862,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22
+      ],
+      "justification": "Ear and adjacent crown."
+    },
+    {
+      "partfield_id": 1078,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Slender tail dropping from rump."
+    },
+    {
+      "partfield_id": 2994,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        22
+      ],
+      "justification": "Upper face and muzzle."
+    },
+    {
+      "partfield_id": 3046,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        22,
+        9
+      ],
+      "justification": "Back strip runs into neck behind head."
+    },
+    {
+      "partfield_id": 3630,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Broad barrel between hip and neck."
+    },
+    {
+      "partfield_id": 4624,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Rump around tail."
+    },
+    {
+      "partfield_id": 4655,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Cut hind limb below hip."
+    },
+    {
+      "partfield_id": 5196,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Cheek and lower jaw."
+    }
+  ]
+}

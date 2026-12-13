@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_21_lion_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:07:32.415658+00:00",
+  "ended_utc": "2026-12-13T23:07:37.875722+00:00",
+  "elapsed_seconds": 5.46,
+  "metadata_sha256": "fab2ca89bfd0af5de8811e17af388b1d4480e54e8d0edfd4cd2f5e6a791f9e43",
+  "packet_sha256": "036fbe053fefc9c5504cc97d2741cf14ac4b8f2578790d30e87f76d029b59b27",
+  "regions": [
+    {
+      "partfield_id": 744,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        25
+      ],
+      "justification": "Ventral strip of belly and chest."
+    },
+    {
+      "partfield_id": 915,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        11,
+        25
+      ],
+      "justification": "Broad middle ribcage."
+    },
+    {
+      "partfield_id": 1037,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        12,
+        11,
+        25
+      ],
+      "justification": "Straight leg below broad chest end."
+    },
+    {
+      "partfield_id": 1434,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        12,
+        11,
+        25
+      ],
+      "justification": "Proximal limb at narrow rear of ribcage."
+    },
+    {
+      "partfield_id": 2019,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        12,
+        11
+      ],
+      "justification": "Paw on same rear limb."
+    },
+    {
+      "partfield_id": 2062,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "torso",
+        "neck"
+      ],
+      "confidence": "low",
+      "views": [
+        12,
+        25
+      ],
+      "justification": "Broad truncated end over paired forelegs could include neck."
+    },
+    {
+      "partfield_id": 2588,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        12,
+        25
+      ],
+      "justification": "Small hip remnant over rear leg."
+    },
+    {
+      "partfield_id": 2947,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        12,
+        11
+      ],
+      "justification": "Opposite straight limb under chest."
+    }
+  ]
+}

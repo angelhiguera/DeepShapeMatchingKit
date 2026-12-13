@@ -1,0 +1,130 @@
+{
+  "mesh": "cuts_25_cow_06",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:08:34.428054+00:00",
+  "ended_utc": "2026-12-13T23:08:40.576050+00:00",
+  "elapsed_seconds": 6.148,
+  "metadata_sha256": "134887fd5930700c37ab10c7447082705e9a1efc89ba4830363edeb6a4479a20",
+  "packet_sha256": "e211125ac13a8dfb0ffce9592390ee913e55fc8fb77fb58f8c1701b06af02ff6",
+  "regions": [
+    {
+      "partfield_id": 344,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        10,
+        21
+      ],
+      "justification": "Shank and hoof beneath haunch."
+    },
+    {
+      "partfield_id": 787,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        10,
+        21
+      ],
+      "justification": "Crown, ears and face remnant."
+    },
+    {
+      "partfield_id": 1087,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        10
+      ],
+      "justification": "Rump beside tail insertion."
+    },
+    {
+      "partfield_id": 1285,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        10,
+        21
+      ],
+      "justification": "Anterior flank and neck at head base."
+    },
+    {
+      "partfield_id": 1411,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        10
+      ],
+      "justification": "Other hind leg extends into hip."
+    },
+    {
+      "partfield_id": 2060,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        10
+      ],
+      "justification": "Long tail between hind limbs."
+    },
+    {
+      "partfield_id": 2327,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        21
+      ],
+      "justification": "Dorsal strip crosses back and nape."
+    },
+    {
+      "partfield_id": 3523,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        10,
+        21
+      ],
+      "justification": "Rear flank extends onto proximal thigh."
+    }
+  ]
+}

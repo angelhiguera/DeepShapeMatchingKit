@@ -1,0 +1,1913 @@
+{
+  "categories": [
+    "head",
+    "neck",
+    "torso",
+    "hindquarters",
+    "foreleg",
+    "hind leg",
+    "tail"
+  ],
+  "edges": [
+    [
+      "head",
+      "neck"
+    ],
+    [
+      "neck",
+      "torso"
+    ],
+    [
+      "torso",
+      "hindquarters"
+    ],
+    [
+      "hindquarters",
+      "tail"
+    ],
+    [
+      "torso",
+      "foreleg"
+    ],
+    [
+      "hindquarters",
+      "hind leg"
+    ]
+  ],
+  "distances": [
+    [
+      0,
+      1,
+      2,
+      3,
+      3,
+      4,
+      4
+    ],
+    [
+      1,
+      0,
+      1,
+      2,
+      2,
+      3,
+      3
+    ],
+    [
+      2,
+      1,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    [
+      3,
+      2,
+      1,
+      0,
+      2,
+      1,
+      1
+    ],
+    [
+      3,
+      2,
+      1,
+      2,
+      0,
+      3,
+      3
+    ],
+    [
+      4,
+      3,
+      2,
+      1,
+      3,
+      0,
+      2
+    ],
+    [
+      4,
+      3,
+      2,
+      1,
+      3,
+      2,
+      0
+    ]
+  ],
+  "meshes": {
+    "cuts_0_cow_04": {
+      "split": "additional_fitting",
+      "vertices": 2676,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2166,
+        "composition": 510
+      },
+      "eligible_categories": {
+        "torso": 652,
+        "hindquarters": 241,
+        "foreleg": 687,
+        "hind leg": 317,
+        "tail": 269
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_0_cow_04.json",
+      "annotation_sha256": "be89d5e3a14d1383a45f5acaa473b7aa5cf273162c2b83bdc4cfb3fffe197b26",
+      "packet_sha256": "9e492a3daf3fd5d03c9de8a076de1cf9517468c4c8a62565730a7eac54fae1f5",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-01/local/cuts_0_cow_04/render/metadata.json",
+      "metadata_sha256": "4c887376596fc25ec488a7f84a9fa89d2b12208c397e9a40193ff9509c90c0c2",
+      "vertex_archive_sha256": "e115dee56011dded603aea4077debfe7417fd26e54ba03d8173abacde0fbb6c6"
+    },
+    "cuts_0_cow_07": {
+      "split": "additional_fitting",
+      "vertices": 2954,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2128,
+        "composition": 483,
+        "other_single": 343
+      },
+      "eligible_categories": {
+        "torso": 157,
+        "hind leg": 289,
+        "head": 1379,
+        "foreleg": 303
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_0_cow_07.json",
+      "annotation_sha256": "bb2c7f8a08a99e28351787277d9817d9b0224404d992b9897b8202b9e115bcbd",
+      "packet_sha256": "99a2a9ec23e3bab59cbbbaa470f75af4cbc462b6225f907df5ba122d8dc6978e",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-01/local/cuts_0_cow_07/render/metadata.json",
+      "metadata_sha256": "38f9d4c710ac8f0dae89e5054cf87c139d37f9afd9177cc51f2710dc4ba0f447",
+      "vertex_archive_sha256": "2ca50d7c5bc0c180d2fea4c58082ff92aac5c995501c078389f5e95ed493f6d6"
+    },
+    "cuts_0_dog_01": {
+      "split": "additional_fitting",
+      "vertices": 2551,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1970,
+        "composition": 581
+      },
+      "eligible_categories": {
+        "torso": 466,
+        "hindquarters": 132,
+        "foreleg": 353,
+        "hind leg": 569,
+        "tail": 450
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_0_dog_01.json",
+      "annotation_sha256": "3f0a303b1a3f385c3153a6ff271afd2b49c7f3fb60db2c63af9b5533b7067a86",
+      "packet_sha256": "f1a3dc1a772601f849ca417f1596b2c2d6558da99f3274cde81b8729a309aa72",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-01/local/cuts_0_dog_01/render/metadata.json",
+      "metadata_sha256": "c82038600a8981caad2e0d6c7ac51967cc2341d0436a394328e3530ea1fa5a62",
+      "vertex_archive_sha256": "b7fb1742eb082dce7c70380356cb300d26ba94ae4f453659119b66ef39ab9e20"
+    },
+    "cuts_0_dog_09": {
+      "split": "additional_fitting",
+      "vertices": 2560,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 852,
+        "high_single": 1708
+      },
+      "eligible_categories": {
+        "torso": 197,
+        "foreleg": 387,
+        "hind leg": 490,
+        "tail": 634
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_0_dog_09.json",
+      "annotation_sha256": "0708fe1ecd011571684bb4e2b255ccf292fc8518dd5fd3e46354d6885da2c864",
+      "packet_sha256": "d79ad0a28d5a9ce8dd150716edcf4683135b43a608b970d3eddec6b37ae7641c",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-01/local/cuts_0_dog_09/render/metadata.json",
+      "metadata_sha256": "931a6f21fcc8787a96eefe4add8a2d274b5d4f825953746985fa1f261d7f3c2d",
+      "vertex_archive_sha256": "5a54bbfc50f7175e7a17bfaf4e89c314cf8cb8396bcbe63e2b8562c63d7603d0"
+    },
+    "cuts_0_fox_01": {
+      "split": "additional_fitting",
+      "vertices": 2610,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1976,
+        "composition": 478,
+        "uncertainty": 156
+      },
+      "eligible_categories": {
+        "torso": 455,
+        "foreleg": 401,
+        "hind leg": 752,
+        "tail": 368
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_0_fox_01.json",
+      "annotation_sha256": "2c1fe29c7cec65b66701268b4838f4cbb9987bf3086e5e43e68bf3130ec86ad2",
+      "packet_sha256": "e5f1bac9b64226b9c98ae32ad1650c695024814df989d56673332587d3dde3fa",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-01/local/cuts_0_fox_01/render/metadata.json",
+      "metadata_sha256": "c918408724104140662f3ad258d7eca0406669e0f6f1dcc8d4be4a74ca30597c",
+      "vertex_archive_sha256": "15d4fb66ef0e01c2d914c96a1c3489bf30dd1df289792f8937cdcee3ced623c1"
+    },
+    "cuts_10_lion_01": {
+      "split": "additional_fitting",
+      "vertices": 2917,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1905,
+        "uncertainty": 280,
+        "composition": 732
+      },
+      "eligible_categories": {
+        "torso": 175,
+        "foreleg": 397,
+        "head": 734,
+        "hind leg": 104,
+        "tail": 495
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_10_lion_01.json",
+      "annotation_sha256": "c1b902e7dce033179ce4b15999011b55ff74022f7dc90c951d66a6b10327b9f8",
+      "packet_sha256": "7d1f67001c5e1494cf5750cfd762ead26f64ee3feb9a617021e2d68e871428ef",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-01/local/cuts_10_lion_01/render/metadata.json",
+      "metadata_sha256": "5e09f8a3bff810a1f7d15fdd9d8b9d1903668ea5704de8ce5beb4e280ada3825",
+      "vertex_archive_sha256": "3958e2ba10c70512fa14a85a34b4c3726d3b7fdbe4958453c4e8a3377939c030"
+    },
+    "cuts_10_lion_04": {
+      "split": "additional_fitting",
+      "vertices": 3049,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1948,
+        "composition": 1101
+      },
+      "eligible_categories": {
+        "torso": 210,
+        "foreleg": 793,
+        "head": 945
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_10_lion_04.json",
+      "annotation_sha256": "6594a5d3cc03cd5b6c825418f4c1607b4b6a076d6261c899de1853656b377909",
+      "packet_sha256": "a84a27a25257e117fa38518c627b2fa9dd4d25783584764ca815718d7d7c96ab",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-01/local/cuts_10_lion_04/render/metadata.json",
+      "metadata_sha256": "7a4a374ce6a172c9ff1c1bfd5424fe4c15dd22515e462418f905a214e9f27dd0",
+      "vertex_archive_sha256": "3532db99e11179dbff911dae985e18d267b82cb8425e26a3d2653265e4e6e3fa"
+    },
+    "cuts_11_cow_04": {
+      "split": "additional_fitting",
+      "vertices": 3007,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 3007
+      },
+      "eligible_categories": {
+        "torso": 389,
+        "neck": 156,
+        "head": 1765,
+        "foreleg": 697
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_11_cow_04.json",
+      "annotation_sha256": "5e1a7f658becc54ea43c5ad9226a28bd8f23e82e9bca7bc26ffa36e459431e18",
+      "packet_sha256": "9bd7a0e631f597f77bff52386541fb177b3e5bb8469bb906c83be57f37f7d014",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-01/local/cuts_11_cow_04/render/metadata.json",
+      "metadata_sha256": "5ba3af329b396d20054804ff7ce979760f998219a2f7d513668708b402891489",
+      "vertex_archive_sha256": "4b00f9b4dc4cd450736837cd61d6cac0c8a49b881624a6e27940c25efac7976e"
+    },
+    "cuts_11_dog_02": {
+      "split": "additional_fitting",
+      "vertices": 2876,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2319,
+        "composition": 557
+      },
+      "eligible_categories": {
+        "foreleg": 708,
+        "head": 1611
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_11_dog_02.json",
+      "annotation_sha256": "6b5effa8af610f2a33236c145918694eb3253c773c39e5cd98b446f795fa7ae3",
+      "packet_sha256": "fb01c8bd424835548a2d8f7618235bb53e9f014735d54cb91cf4d02ef1415dee",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-01/local/cuts_11_dog_02/render/metadata.json",
+      "metadata_sha256": "d3a2433fcbdba7bddb19aabe522588e3d483b8a0585c666d3bf0da2bb28fafa6",
+      "vertex_archive_sha256": "804768ebf9e5f5a1395dc5fd320ab0119b7aff9170d8c797936f88b628cc0030"
+    },
+    "cuts_11_dog_09": {
+      "split": "additional_fitting",
+      "vertices": 2435,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1498,
+        "composition": 644,
+        "insufficient_visibility": 293
+      },
+      "eligible_categories": {
+        "torso": 197,
+        "foreleg": 376,
+        "hind leg": 543,
+        "tail": 382
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_11_dog_09.json",
+      "annotation_sha256": "78277c979872f1e7459dfe74b58517201e9c33a01966d68ec1236a0f50d82f61",
+      "packet_sha256": "544ff759905a9545cc1ef41f8108212cfe3ef542fb542aa8b84163b8d512f132",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-01/local/cuts_11_dog_09/render/metadata.json",
+      "metadata_sha256": "02c734737303f593bf938634fe366679cdf139c4022a6f7deebbabcb2ca07c67",
+      "vertex_archive_sha256": "c25d47c5319d6517ffc9c3048a2fb6abda34f1bdadc88dbd8374f2ad5176597c"
+    },
+    "cuts_11_lion_01": {
+      "split": "additional_fitting",
+      "vertices": 2596,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 547,
+        "high_single": 1864,
+        "insufficient_visibility": 185
+      },
+      "eligible_categories": {
+        "torso": 217,
+        "foreleg": 690,
+        "head": 957
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_11_lion_01.json",
+      "annotation_sha256": "f744ceec18704ad5f6a549e4afe77383ff52473e67c3a538a404441a3b99f826",
+      "packet_sha256": "270755ff0687d98ee151c2dbb1c70334921e4c64f7655a0ebec31094ac25da83",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-01/local/cuts_11_lion_01/render/metadata.json",
+      "metadata_sha256": "c1745b99d35767d48524a7599a14aad3ecd1350c710b4ca3f5cb8ca235364991",
+      "vertex_archive_sha256": "0f2047c10399cd74c46aae163b9bfafcf5432d3ab3de91044b9f423cfd69b2c0"
+    },
+    "cuts_11_lion_03": {
+      "split": "additional_fitting",
+      "vertices": 2691,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 915,
+        "high_single": 1367,
+        "insufficient_visibility": 409
+      },
+      "eligible_categories": {
+        "foreleg": 413,
+        "head": 954
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_11_lion_03.json",
+      "annotation_sha256": "a0425d697ca1bace8c5db262f1058cfda2e49b6aa77bd5da788b9a482721423b",
+      "packet_sha256": "a8ab7877f42f30f518148e9e420cc2950d2cdc473954098db1b550907a6663e7",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-01/local/cuts_11_lion_03/render/metadata.json",
+      "metadata_sha256": "a54c47b3b7ac5c22c7a331b17e32f654ad9d9226b938f36cb500ff1dd1602c55",
+      "vertex_archive_sha256": "2b5b03ee1e5a328a1c6416bb5db3abc9fea5d56ef3be56d1cb2dd350e7bfe223"
+    },
+    "cuts_12_cow_07": {
+      "split": "additional_fitting",
+      "vertices": 3087,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 649,
+        "high_single": 2438
+      },
+      "eligible_categories": {
+        "foreleg": 643,
+        "head": 1795
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_12_cow_07.json",
+      "annotation_sha256": "17172000f1e2ff168b7f63a2ea7c6f9c641fb44c0250a3ae8c60f581dbb54d13",
+      "packet_sha256": "04f8131440bc581c0db397f11a8b297f4a2254b348dcc901cf131e76618fbcde",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-01/local/cuts_12_cow_07/render/metadata.json",
+      "metadata_sha256": "d40f8306ee6b66189d4b3891a7c3f248638cd8feeafeac1308d0848d938c9b45",
+      "vertex_archive_sha256": "acdaf80931a7ce6e251a03aa740291e3de9fb420bc280a8baff784041188b3c4"
+    },
+    "cuts_13_dog_06": {
+      "split": "additional_fitting",
+      "vertices": 2633,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2633
+      },
+      "eligible_categories": {
+        "torso": 156,
+        "foreleg": 691,
+        "neck": 213,
+        "head": 1573
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_13_dog_06.json",
+      "annotation_sha256": "c4021309c0876bfd0936156779098d6a3667d87d5b5ad00bc007c7e7c171b2d7",
+      "packet_sha256": "47e1bfc1915c716669f2d1ec5bfbe379701cecca8d176315e989ce113610c3a6",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-02/local/cuts_13_dog_06/render/metadata.json",
+      "metadata_sha256": "53a93a9220dfab90d68aa2e25d350d029bb54d41082cc763de03e0bb4f81626d",
+      "vertex_archive_sha256": "f0fbe054c49efb777f435393ecdd884233647645e0d776cd479fe01f58d1ccca"
+    },
+    "cuts_14_cow_04": {
+      "split": "additional_fitting",
+      "vertices": 2766,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1819,
+        "other_single": 137,
+        "insufficient_visibility": 248,
+        "composition": 562
+      },
+      "eligible_categories": {
+        "head": 1819
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_14_cow_04.json",
+      "annotation_sha256": "e124a8005baf615cb64d5935c75e1bda2ddb8db6b9d16f4239eb0b4cd984af87",
+      "packet_sha256": "247772f603930f468dc1c27a4d500d994987de51857d7c1f4830c37d26ce4a3c",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-02/local/cuts_14_cow_04/render/metadata.json",
+      "metadata_sha256": "ce5142ab4e8f9d3cfda25bc96253d69da7d34d3d973d8d91cbe0d14ffa620b42",
+      "vertex_archive_sha256": "b8bb0ac8e5ad29e68fa4808eb55b28703208eaeec1f6efbd8d5b10510c4e2808"
+    },
+    "cuts_14_dog_06": {
+      "split": "additional_fitting",
+      "vertices": 2385,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2224,
+        "composition": 161
+      },
+      "eligible_categories": {
+        "neck": 241,
+        "head": 1983
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_14_dog_06.json",
+      "annotation_sha256": "520f56fc0443fd68a451c960d40658d340f55ffeecaadc8e5369b145c06b7186",
+      "packet_sha256": "760460e7ecaf3955e25b1a66e9f7f2dd0e40cfbfb2d08c91411a880198767576",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-02/local/cuts_14_dog_06/render/metadata.json",
+      "metadata_sha256": "c9593caa9bc961f0d03a574c04e3f51c752ac29ccc34a49b0fec499f95d5c875",
+      "vertex_archive_sha256": "5163d8c2786579cd3a1d4011c053237d161ea0d6f0c15f3a77a5117511c2b03a"
+    },
+    "cuts_14_dog_08": {
+      "split": "additional_fitting",
+      "vertices": 2184,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1291,
+        "composition": 679,
+        "other_single": 214
+      },
+      "eligible_categories": {
+        "torso": 370,
+        "hindquarters": 116,
+        "hind leg": 343,
+        "tail": 462
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_14_dog_08.json",
+      "annotation_sha256": "dcefb10dce8abe1d3d5a6ca51f16a1875b1647d9ae2bc042b17026485883abe8",
+      "packet_sha256": "b03a224dfd8245cd2c050cf06313249cdf8131817f10bc8bf009ebab2596e388",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-02/local/cuts_14_dog_08/render/metadata.json",
+      "metadata_sha256": "ae10a37d4350d818ee97e79f5b45092a9777969a92c0149a21c20b553d835811",
+      "vertex_archive_sha256": "81cc1e6c1df7305cce8cfe58c7ec5981accacf07f235a7aa9ba6b14b056d7ead"
+    },
+    "cuts_14_fox_01": {
+      "split": "additional_fitting",
+      "vertices": 2525,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2280,
+        "uncertainty": 245
+      },
+      "eligible_categories": {
+        "torso": 371,
+        "hindquarters": 187,
+        "hind leg": 725,
+        "head": 646,
+        "tail": 351
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_14_fox_01.json",
+      "annotation_sha256": "455e0958f89b0e7b297695d932aff23f91b34484c8cf3a866a5751404ec0ee25",
+      "packet_sha256": "ce4eda16cd5dd280605cc34f4450794ec8b2800b5acfb3db57469c00baa430fb",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-02/local/cuts_14_fox_01/render/metadata.json",
+      "metadata_sha256": "44bb5a7a9754dce33f7725d34bf97616b1e76009bd1e001e3a859f7b9ffca94e",
+      "vertex_archive_sha256": "acfe9b82b83499a328f90c7d1a41c996a26489079bf4591bf04c134d54fed561"
+    },
+    "cuts_14_fox_02": {
+      "split": "additional_fitting",
+      "vertices": 2644,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2140,
+        "composition": 396,
+        "insufficient_visibility": 108
+      },
+      "eligible_categories": {
+        "torso": 416,
+        "hind leg": 318,
+        "hindquarters": 159,
+        "head": 821,
+        "tail": 426
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_14_fox_02.json",
+      "annotation_sha256": "4e1387297e6828b9c0b38e02b93c72ace6b311a95460e3a9e98737fe02fe6cab",
+      "packet_sha256": "fd640160441f1dd6f03d11134d63fab523a540076ff8cf1067072a1dd5814eb9",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-02/local/cuts_14_fox_02/render/metadata.json",
+      "metadata_sha256": "2d806f303fd9e63089ddac8ecfebb08b9bb38f9ce4e3271de57067610ed9e770",
+      "vertex_archive_sha256": "93e2c2e65f0b3a00238130446227c20195b83d99010801652ea428303cd7dc73"
+    },
+    "cuts_14_lion_04": {
+      "split": "additional_fitting",
+      "vertices": 2685,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1501,
+        "composition": 937,
+        "insufficient_visibility": 247
+      },
+      "eligible_categories": {
+        "torso": 437,
+        "foreleg": 439,
+        "head": 625
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_14_lion_04.json",
+      "annotation_sha256": "05f4784022c84121698ff5a850bb8b32b5970567674be8f2f7c2fef65c94f8b2",
+      "packet_sha256": "e55c06e74abb42ea9207b6f6ebc62b8753fce08961816d38443c9a79820a14ab",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-02/local/cuts_14_lion_04/render/metadata.json",
+      "metadata_sha256": "42bb5a2e56c398ac9faff7a624c04e8552900b429fdfb63000f7813720f905ad",
+      "vertex_archive_sha256": "c17f929f8733241f7a70b724463810803b17cd9aba798b73b6d1c6aa86ab1d5c"
+    },
+    "cuts_15_dog_03": {
+      "split": "additional_fitting",
+      "vertices": 2777,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1920,
+        "composition": 696,
+        "other_single": 161
+      },
+      "eligible_categories": {
+        "foreleg": 182,
+        "head": 1738
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_15_dog_03.json",
+      "annotation_sha256": "7afe26c29ca30f7886ce88e08a421be089a880ae68b4f6998db6778d425ac325",
+      "packet_sha256": "ef8bd9b0d0c6ec1604be9b011741c02406c56c4a30a766816b757d3aefacc293",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-02/local/cuts_15_dog_03/render/metadata.json",
+      "metadata_sha256": "f126c8d15bf3205db507227c31b3aecd776d345c4df9b6495ea902b37e6158fb",
+      "vertex_archive_sha256": "cf84f8d51cd14c0383396289790b8459f445442a7d02b7eb0cfb4f15992f3668"
+    },
+    "cuts_15_wolf_02": {
+      "split": "additional_fitting",
+      "vertices": 2207,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1483,
+        "composition": 329,
+        "uncertainty": 229,
+        "other_single": 166
+      },
+      "eligible_categories": {
+        "torso": 358,
+        "hind leg": 829,
+        "tail": 296
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_15_wolf_02.json",
+      "annotation_sha256": "0600b6aa6dbdc3d0007666270cfa8098910e164ef06d7f51d41afeeab7ea37f3",
+      "packet_sha256": "85cf42af26cbefd55447f05b5a403e97454a03f5a8ec5aa9bca74472f32ad216",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-02/local/cuts_15_wolf_02/render/metadata.json",
+      "metadata_sha256": "76f6929831c27ac31ed815cc348b39318fa629bd2fffc457d7772c106286fc1c",
+      "vertex_archive_sha256": "4b187ae96f20806f373a181933ef95f6265a6ce5fe003667ce4d36a09452ba53"
+    },
+    "cuts_17_dog_02": {
+      "split": "additional_fitting",
+      "vertices": 2233,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1625,
+        "composition": 389,
+        "other_single": 219
+      },
+      "eligible_categories": {
+        "torso": 366,
+        "hind leg": 828,
+        "tail": 431
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_17_dog_02.json",
+      "annotation_sha256": "f099ac86c5472b1b0ba3f873bec3c8d260f9f0f506b167bb3d074020fc868a05",
+      "packet_sha256": "f2760f28201b469aa87febaa16759b759755b728f7340ea4e55aba56041dcef3",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-02/local/cuts_17_dog_02/render/metadata.json",
+      "metadata_sha256": "653fc24708649a052d98424ae9523c7ac452d88e47344e7af396cbd7ce849e15",
+      "vertex_archive_sha256": "c69c605ed8290077adde0cf6abf5b0452a32bdeffa7c90a8dd3b3a1a072cf9d2"
+    },
+    "cuts_17_dog_09": {
+      "split": "additional_fitting",
+      "vertices": 3115,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 676,
+        "high_single": 2439
+      },
+      "eligible_categories": {
+        "foreleg": 732,
+        "head": 1707
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_17_dog_09.json",
+      "annotation_sha256": "6b319378792bbc23cfe50d8737456d2d093222ff48e3f3777a645114db534230",
+      "packet_sha256": "0ce030f89104d8bc9a1add3965d5067df76510ad92a28759ee1f63fd656ec2bd",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-02/local/cuts_17_dog_09/render/metadata.json",
+      "metadata_sha256": "0042171219e9e525475ac088012abffbc6170a56af35f035c523c368c8a619b8",
+      "vertex_archive_sha256": "9f16ee6c3dcfbd1d6b2c5dc300926fd8917ce8a39f677402cce2a02a63c25dc2"
+    },
+    "cuts_18_cow_01": {
+      "split": "additional_fitting",
+      "vertices": 2653,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 458,
+        "high_single": 2195
+      },
+      "eligible_categories": {
+        "head": 1919,
+        "foreleg": 276
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_18_cow_01.json",
+      "annotation_sha256": "1eaaacd81ece38a5f169ef5c31fe0615c752902e24fbd1fc200f3a1f43507acb",
+      "packet_sha256": "b9953feb152e158ce3d30afb34099f5baf5d8600e7832dc632f015369a6cf723",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-02/local/cuts_18_cow_01/render/metadata.json",
+      "metadata_sha256": "44f4a9ad06506581fbaf08df08df28f546c19b4f4923513fce715d84612da802",
+      "vertex_archive_sha256": "2fda748a8ec0e97f398c32a6a1b2925f0c2d077d93101038c57f16966cc93996"
+    },
+    "cuts_18_cow_04": {
+      "split": "additional_fitting",
+      "vertices": 2087,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1665,
+        "composition": 422
+      },
+      "eligible_categories": {
+        "torso": 429,
+        "foreleg": 243,
+        "hind leg": 758,
+        "tail": 235
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_18_cow_04.json",
+      "annotation_sha256": "c2c09d38df180ee763714313518127f035ee161978df194064d1441775b7e3a0",
+      "packet_sha256": "f1f3f05bbf8234d71e6b9771057848ebdb3e2625601d8a479633b5d27e3b4a11",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-02/local/cuts_18_cow_04/render/metadata.json",
+      "metadata_sha256": "375e70b02a42a35d14d5140f794a524654c0497431a399a808ea2a3557edb57f",
+      "vertex_archive_sha256": "1efb33c09c77f758d945320309991a59bc74c58a3fa9dc9c4d7d61afda2ab06f"
+    },
+    "cuts_18_cow_05": {
+      "split": "additional_fitting",
+      "vertices": 2312,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1917,
+        "composition": 395
+      },
+      "eligible_categories": {
+        "torso": 374,
+        "hind leg": 884,
+        "foreleg": 363,
+        "tail": 296
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_18_cow_05.json",
+      "annotation_sha256": "a7081d330c68720eb19b5573f9c353464a2241efd81ea63495295a86e07ebb7b",
+      "packet_sha256": "b02bb40db985b66b6bc177988608b68dee08c647c0747d1e7cb97f6629e0fcc5",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-03/local/cuts_18_cow_05/render/metadata.json",
+      "metadata_sha256": "74c24d4b5671855c8449fde6c604cebf7e12a26c73dbf5319d0495549cc8bde7",
+      "vertex_archive_sha256": "2948472700f2164a352e35dca73432349a555682f44b31a6dad8c62874ff8675"
+    },
+    "cuts_18_cow_07": {
+      "split": "additional_fitting",
+      "vertices": 2310,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 624,
+        "high_single": 1686
+      },
+      "eligible_categories": {
+        "torso": 263,
+        "hind leg": 889,
+        "foreleg": 295,
+        "tail": 239
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_18_cow_07.json",
+      "annotation_sha256": "d7ba932efb0f66be7e67d3c9f5d634bdb265071923b70fc62141f0f34bbb0171",
+      "packet_sha256": "6d75495141cb8df03770ddbbf6deaa9481b120baf1474644032875449fba6463",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-03/local/cuts_18_cow_07/render/metadata.json",
+      "metadata_sha256": "4aaaa12b9424a393fdad8abf92de63e465de45d2d78e1627306688e0cffa2a80",
+      "vertex_archive_sha256": "872aae0a51083dfaa03be72ed9553bad2ec2af6680e6702afcafcfe740cf97b9"
+    },
+    "cuts_18_dog_05": {
+      "split": "additional_fitting",
+      "vertices": 2807,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2573,
+        "composition": 234
+      },
+      "eligible_categories": {
+        "torso": 461,
+        "hindquarters": 167,
+        "tail": 391,
+        "foreleg": 797,
+        "hind leg": 757
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_18_dog_05.json",
+      "annotation_sha256": "b872e28ec9f94ce89eb2742720e784f2b9d8692983bddae0f3f369d17c11c8f6",
+      "packet_sha256": "c232ab180b58edda72cad57df4ef31233cae5047cf1d10890728212e79135295",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-03/local/cuts_18_dog_05/render/metadata.json",
+      "metadata_sha256": "d59f57ecdbde58a36dddd3a2db6ce467e2c9068f356b5cf89d6cdeccca8b2e36",
+      "vertex_archive_sha256": "b77709cfba019ca957b8032928d05184acb91aa0a390af5da6b4cb01a97f12ad"
+    },
+    "cuts_18_dog_08": {
+      "split": "additional_fitting",
+      "vertices": 3049,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2592,
+        "composition": 304,
+        "insufficient_visibility": 153
+      },
+      "eligible_categories": {
+        "torso": 267,
+        "foreleg": 770,
+        "neck": 361,
+        "head": 1194
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_18_dog_08.json",
+      "annotation_sha256": "16078b53cd3278d235f6094447e158a2b9d6fc0ddd489a1f87515a6c66fc5189",
+      "packet_sha256": "fd33489d5817e8b762e16f28829b168b24a19943f35120a4d7a03a6b1ff7b237",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-03/local/cuts_18_dog_08/render/metadata.json",
+      "metadata_sha256": "f49cfc33c7c448b428988ac54584e204295d485e8ba8320406a6d3989bb5d926",
+      "vertex_archive_sha256": "30083b5e6882526d30bc0881115de851de811120ca055a90b830e1e473f85662"
+    },
+    "cuts_18_fox_02": {
+      "split": "additional_fitting",
+      "vertices": 2393,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1911,
+        "composition": 393,
+        "insufficient_visibility": 89
+      },
+      "eligible_categories": {
+        "torso": 655,
+        "tail": 233,
+        "foreleg": 428,
+        "hind leg": 595
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_18_fox_02.json",
+      "annotation_sha256": "6819c189ece8ee796d53a75c173e2cfa04ab743deb3ca8654f59343ee7b6746b",
+      "packet_sha256": "d9847129ee865f6f1cbc4272fc53fededd242f35f2dc7c5d6fc39e30cf8c73c3",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-03/local/cuts_18_fox_02/render/metadata.json",
+      "metadata_sha256": "57930aff92a450c929baeb7d022c6ef55a523d38dc2c1d0316b0828251fca37f",
+      "vertex_archive_sha256": "f1fdde089f171d052ad6d3b15ba9610414fef3c1d4577ae4f3d2876db3e1bae4"
+    },
+    "cuts_19_cow_01": {
+      "split": "additional_fitting",
+      "vertices": 3311,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 1709,
+        "high_single": 1602
+      },
+      "eligible_categories": {
+        "head": 976,
+        "foreleg": 626
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_19_cow_01.json",
+      "annotation_sha256": "d722033ad99883c177a0574244d9dfd624d594bb556497c37d886cec1dbf86b1",
+      "packet_sha256": "2d20ae8ebfcea39d2b3ddd8cc8e719270d1662fa9bd342f8a6fbbbc0d1ee7965",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-03/local/cuts_19_cow_01/render/metadata.json",
+      "metadata_sha256": "24e5d6fdde28270eb3ec5aff998095b87c710909432512c66b4dc4bd288a9573",
+      "vertex_archive_sha256": "1b0bf34263e59badb48870adb388946795d68f5680b1bff7ce19d2e5aeceebdf"
+    },
+    "cuts_19_dog_02": {
+      "split": "additional_fitting",
+      "vertices": 2346,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 1125,
+        "high_single": 1065,
+        "other_single": 156
+      },
+      "eligible_categories": {
+        "torso": 336,
+        "hind leg": 276,
+        "tail": 453
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_19_dog_02.json",
+      "annotation_sha256": "a8a872b3111f672faae3e6929851484c8bb8782689113615cfff1bb37744506d",
+      "packet_sha256": "f677a02f788a48fe109dfc942b0a376916e60381c7ec2f29eefcad7f9c7f9803",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-03/local/cuts_19_dog_02/render/metadata.json",
+      "metadata_sha256": "839df1aca54553dcb1b7734db723bdf57f0bb999443656324f32912d73e6727a",
+      "vertex_archive_sha256": "bc189e30ce95383f8a163b5472deb5b7e1f11cf656dafade1b5cba38fe11fb20"
+    },
+    "cuts_19_fox_01": {
+      "split": "additional_fitting",
+      "vertices": 2720,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2483,
+        "composition": 237
+      },
+      "eligible_categories": {
+        "torso": 201,
+        "foreleg": 356,
+        "head": 1926
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_19_fox_01.json",
+      "annotation_sha256": "dcad1c49bf319ae472e3edd6085047412caafb5d33ab06afa5951359990f9dec",
+      "packet_sha256": "fab6b76a47522237f8f68b2be487857fcf0e3af1db450ffc7b04bdf2e4371ec9",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-03/local/cuts_19_fox_01/render/metadata.json",
+      "metadata_sha256": "3ca9702c6f1bf9e07981aaeb8d2fd8071e255231ed27b11edd6c7e3704080533",
+      "vertex_archive_sha256": "4c9075d6edded61ec58074cff016d9d1da72b466130b9a6c991dad6081422d37"
+    },
+    "cuts_19_lion_04": {
+      "split": "additional_fitting",
+      "vertices": 2296,
+      "coverage": {
+        "unassigned": 0,
+        "uncertainty": 139,
+        "high_single": 1331,
+        "composition": 826
+      },
+      "eligible_categories": {
+        "torso": 163,
+        "hind leg": 678,
+        "tail": 490
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_19_lion_04.json",
+      "annotation_sha256": "139b58b1705e9f3bf9375ea69200387a0636b9af980eb84def7e2dabafd4e876",
+      "packet_sha256": "0eb6593fdf48a2e3a231950a7fe87118c97a119d575cbc7e1fafbcea660e8bf9",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-03/local/cuts_19_lion_04/render/metadata.json",
+      "metadata_sha256": "eed19af0e7d5402b55bac7bf5e1bec9ecf10c0aaed3247ff33f9ff369e640da8",
+      "vertex_archive_sha256": "7238df31bdf21bf079f7a03372985551c5dd1f0dc574dc0ac7ed204238446cd7"
+    },
+    "cuts_1_cow_07": {
+      "split": "additional_fitting",
+      "vertices": 2151,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1391,
+        "composition": 760
+      },
+      "eligible_categories": {
+        "torso": 204,
+        "hindquarters": 237,
+        "foreleg": 355,
+        "hind leg": 371,
+        "tail": 224
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_1_cow_07.json",
+      "annotation_sha256": "427004824d91415602491a344a32d8178dd37d839df8d5e32b9717a03a583d22",
+      "packet_sha256": "4d544f0671482d43e6a9acadaac8a5cb8446f6560b8e3a75f425749b948bfa01",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-03/local/cuts_1_cow_07/render/metadata.json",
+      "metadata_sha256": "c4414b7ee251c211751336439852298eb3ea17fb2e64de9823c0214e6ec036db",
+      "vertex_archive_sha256": "4cdae5687beff85994c5868b315aefdbe704ec2d41ba11a25405961eb2a1d26a"
+    },
+    "cuts_1_cow_08": {
+      "split": "additional_fitting",
+      "vertices": 2211,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1660,
+        "composition": 551
+      },
+      "eligible_categories": {
+        "torso": 260,
+        "foreleg": 327,
+        "hindquarters": 122,
+        "hind leg": 664,
+        "tail": 287
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_1_cow_08.json",
+      "annotation_sha256": "6def9f0e4efff890c2037e3eacb3031be30f92f667321111e2d9323d85e45f04",
+      "packet_sha256": "7deff39dd10555240707c9b48de5c33b77615f336f6b8c2acec1c7f68d4a6dfd",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-03/local/cuts_1_cow_08/render/metadata.json",
+      "metadata_sha256": "a80d9db385c9d3d14e62f4cbd303909e80ee98683110c819a71a6e3304f32117",
+      "vertex_archive_sha256": "56bd2bbdb18a546cfeff74f75e399ca949a2ce43aab1da567df0680b296d3d11"
+    },
+    "cuts_1_dog_01": {
+      "split": "additional_fitting",
+      "vertices": 2660,
+      "coverage": {
+        "unassigned": 0,
+        "insufficient_visibility": 297,
+        "high_single": 2240,
+        "composition": 123
+      },
+      "eligible_categories": {
+        "neck": 408,
+        "foreleg": 381,
+        "head": 1451
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_1_dog_01.json",
+      "annotation_sha256": "0906b56e853f31a6b7dd664a4dbef3cd72030a19ffa2a7ae85640d35d898594c",
+      "packet_sha256": "6a66a7ef635241bcbfaf9bf40bf6e4728bd9c2b4103e6e30c7224d44400458ee",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-03/local/cuts_1_dog_01/render/metadata.json",
+      "metadata_sha256": "a40362a1cefa02d195fe3d94a6d8913010627f94591d5f695b7031f7c769ee36",
+      "vertex_archive_sha256": "b0661c2f2f86fad35ba63eaf3d97753845c6cbd27caf31a30e28a7217fca2025"
+    },
+    "cuts_1_dog_04": {
+      "split": "additional_fitting",
+      "vertices": 2228,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1337,
+        "uncertainty": 177,
+        "insufficient_visibility": 114,
+        "composition": 600
+      },
+      "eligible_categories": {
+        "torso": 441,
+        "foreleg": 623,
+        "hind leg": 273
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_1_dog_04.json",
+      "annotation_sha256": "477e40573122a9236252301f2757e8c56255b778a7ab40b942dc9ba82df7502f",
+      "packet_sha256": "480b1e49160bf4b3030faa7125c6b1d06491bec8a285eb44f3a40ea70c472e7e",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-03/local/cuts_1_dog_04/render/metadata.json",
+      "metadata_sha256": "05765ab91aace9ce0b39e38c7b65dbce5dd1772f866f35373ccbeef764e67500",
+      "vertex_archive_sha256": "9deba316f15c9574d75f36a10de474cb31f7dbd53caf2556306618416ae9d959"
+    },
+    "cuts_1_dog_06": {
+      "split": "additional_fitting",
+      "vertices": 2684,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2093,
+        "composition": 591
+      },
+      "eligible_categories": {
+        "torso": 111,
+        "foreleg": 333,
+        "hind leg": 267,
+        "head": 1132,
+        "tail": 250
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_1_dog_06.json",
+      "annotation_sha256": "69fdf512ae73900dee36f89e36e173a031b186c3af042dfae34b6a274cab3712",
+      "packet_sha256": "a95544298ce3fb3fe1db5bb41bb023e10535e79aa24596ae584ebec205b44758",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-04/local/cuts_1_dog_06/render/metadata.json",
+      "metadata_sha256": "b4b061c669c23093b96aefd128000788c57214e083553c94e66d6f682a44fdf8",
+      "vertex_archive_sha256": "bcd84044342e93ae84e32219222d05e18e4c774afddba5455b5a1bf91eaa7a5a"
+    },
+    "cuts_1_lion_03": {
+      "split": "additional_fitting",
+      "vertices": 2718,
+      "coverage": {
+        "unassigned": 0,
+        "other_single": 166,
+        "composition": 530,
+        "high_single": 1546,
+        "uncertainty": 476
+      },
+      "eligible_categories": {
+        "foreleg": 769,
+        "head": 777
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_1_lion_03.json",
+      "annotation_sha256": "1d983945e0d1ce7b11fd4a24b223439f40965cb73a0f9dfc06af7cf52f242138",
+      "packet_sha256": "9addd842f2f2ebd2150083f2e3e843084a88cba7f06e247fe4c91ec803f32082",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-04/local/cuts_1_lion_03/render/metadata.json",
+      "metadata_sha256": "8f8d6e4a38bd79f2dc48f7f93d6b443c626aff0ca2c2f872e00fb1353c613d8f",
+      "vertex_archive_sha256": "b1544c973510f9cad946751416b9ce788381ccdabed4902aa1fa2005658ae173"
+    },
+    "cuts_20_cow_04": {
+      "split": "additional_fitting",
+      "vertices": 2105,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 589,
+        "high_single": 1516
+      },
+      "eligible_categories": {
+        "torso": 233,
+        "hind leg": 800,
+        "foreleg": 262,
+        "tail": 221
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_20_cow_04.json",
+      "annotation_sha256": "16cfcf0e384c662c1e7e2bab11af998929897094bff927ccec66547365f83dca",
+      "packet_sha256": "54342c274e2e875f6ba49e9b63c8a257c5408258fdfd823c19ead7a9f2341fdd",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-04/local/cuts_20_cow_04/render/metadata.json",
+      "metadata_sha256": "609500ce42508eb52794ba89ac4867db7dbec617d988302f27b3b2e6dbff776f",
+      "vertex_archive_sha256": "80efdb560b06ffa67a8db5d903551d1871e2afa81ce1d3cdaeb2fd6bd8d3962f"
+    },
+    "cuts_20_cow_08": {
+      "split": "additional_fitting",
+      "vertices": 2736,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2204,
+        "composition": 532
+      },
+      "eligible_categories": {
+        "torso": 540,
+        "hindquarters": 239,
+        "foreleg": 754,
+        "hind leg": 409,
+        "tail": 262
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_20_cow_08.json",
+      "annotation_sha256": "fdc4c301ad0b06e734cbf8d853e4e1fdeef76b846c8211e89faa045fea9d5caa",
+      "packet_sha256": "80c318306f284a8efc134625f64337b3b13348eeb33e5e91b6d78ac6a9bbb8a4",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-04/local/cuts_20_cow_08/render/metadata.json",
+      "metadata_sha256": "a1ffff2c9ff8ff6e2cbf17b6a1517b98e04bd30bae47ecdf9b6390d9e14c9067",
+      "vertex_archive_sha256": "39543e53f64a5db231365a941e311f97a1dc9bf455493ebac8c69a223d22215d"
+    },
+    "cuts_20_dog_09": {
+      "split": "additional_fitting",
+      "vertices": 2594,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2128,
+        "composition": 466
+      },
+      "eligible_categories": {
+        "torso": 89,
+        "foreleg": 549,
+        "head": 1490
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_20_dog_09.json",
+      "annotation_sha256": "567a65e6606d3d0bb301ceb166354151e3d9f74da4c00e8e17637dd4fd5c5afd",
+      "packet_sha256": "6a74f6c17d156dba455860b334b00b04414e56ac5c5edae642a4f33d0d88fde9",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-04/local/cuts_20_dog_09/render/metadata.json",
+      "metadata_sha256": "e1cc34f21916051b0010a0b252e12d67394888eee92328dd7ec035f94b7f6c42",
+      "vertex_archive_sha256": "0c03088a952bf0c699134c9c5b03a263f2061824e70c7e7363900001733ba6c8"
+    },
+    "cuts_20_fox_04": {
+      "split": "additional_fitting",
+      "vertices": 2225,
+      "coverage": {
+        "unassigned": 0,
+        "uncertainty": 2225
+      },
+      "eligible_categories": {},
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_20_fox_04.json",
+      "annotation_sha256": "a0a670085162437a244d2800919773a4447b49cacc168e744a5b67f293d5583e",
+      "packet_sha256": "29f2316ad008bb1479511c99458ddde91aae0e582d2b7e53d062a90c11a934a4",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-04/local/cuts_20_fox_04/render/metadata.json",
+      "metadata_sha256": "ab747e5b8f9a694b4581bc641cdb07088f7daa04a65af70b92928f26c912fd16",
+      "vertex_archive_sha256": "1bed61118a99bb10e057dc51acc9878f8580c2629a61987014b9f95312197786"
+    },
+    "cuts_21_cow_01": {
+      "split": "additional_fitting",
+      "vertices": 2850,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2513,
+        "composition": 337
+      },
+      "eligible_categories": {
+        "foreleg": 710,
+        "head": 1803
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_21_cow_01.json",
+      "annotation_sha256": "3841eeeef9f38bd629b2ddc00b14962dc683bd7bde0b64d08c965911c1935368",
+      "packet_sha256": "789307d0b93868e9f6d57c557c0f1a52d882ba631a2b2b9dfa102e41cd92bc37",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-04/local/cuts_21_cow_01/render/metadata.json",
+      "metadata_sha256": "05891ea8c8f70122625078f4e18f72a74b215617bf2af6e02a13a212a1399aa9",
+      "vertex_archive_sha256": "6164822fa815cfc7c360a4189202b46165827ef583511916826d339328fbc7e8"
+    },
+    "cuts_21_dog_05": {
+      "split": "additional_fitting",
+      "vertices": 2751,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2484,
+        "composition": 267
+      },
+      "eligible_categories": {
+        "torso": 208,
+        "hindquarters": 208,
+        "foreleg": 967,
+        "hind leg": 736,
+        "tail": 365
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_21_dog_05.json",
+      "annotation_sha256": "07073b987a56bc6dcc5c2544f7c9e7c1608ff55398f4f05693ca6ebffc44f03a",
+      "packet_sha256": "63ac45bcdd90266e22d9aca2c119f96ad5a658461114f3148b6314ba331b8875",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-04/local/cuts_21_dog_05/render/metadata.json",
+      "metadata_sha256": "0edc5b1b8509f65450b7febbd61c6a0179eb557d4a4ac6d21823f8063c5e9b3d",
+      "vertex_archive_sha256": "473d12c85153d0ae5b2435e99d20ba261f01343c36c04c379873554a095dd9cf"
+    },
+    "cuts_21_lion_01": {
+      "split": "additional_fitting",
+      "vertices": 1815,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 397,
+        "other_single": 1254,
+        "uncertainty": 164
+      },
+      "eligible_categories": {
+        "torso": 397
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_21_lion_01.json",
+      "annotation_sha256": "acb9f672d820c6a8abdb63d703e983c4b7cac5d8feaa70b971114c4e42590fe8",
+      "packet_sha256": "036fbe053fefc9c5504cc97d2741cf14ac4b8f2578790d30e87f76d029b59b27",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-04/local/cuts_21_lion_01/render/metadata.json",
+      "metadata_sha256": "fab2ca89bfd0af5de8811e17af388b1d4480e54e8d0edfd4cd2f5e6a791f9e43",
+      "vertex_archive_sha256": "13f2b36beeb70432d4bffc554d1b0d2509cd8c9ccce2f90b58efb9ea918a765e"
+    },
+    "cuts_22_fox_04": {
+      "split": "additional_fitting",
+      "vertices": 2905,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2616,
+        "composition": 289
+      },
+      "eligible_categories": {
+        "foreleg": 955,
+        "torso": 136,
+        "head": 1525
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_22_fox_04.json",
+      "annotation_sha256": "505b1db91248677374c23c542c6db506f188e08b5e7c8c5e465f630430580803",
+      "packet_sha256": "7dcae3baeff8773348be0a2090375058983a5559d4a854f5f3eb993da2397733",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-04/local/cuts_22_fox_04/render/metadata.json",
+      "metadata_sha256": "ac03a2481579270d6e520656b8618c8078ef2b28972eccccce7e3c033c07b731",
+      "vertex_archive_sha256": "60de622b92e6109cded15d174e50d2b7c45bd71bb35df937bee104f864803e94"
+    },
+    "cuts_22_lion_02": {
+      "split": "additional_fitting",
+      "vertices": 2481,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1803,
+        "composition": 304,
+        "other_single": 374
+      },
+      "eligible_categories": {
+        "hind leg": 1175,
+        "tail": 487,
+        "hindquarters": 141
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_22_lion_02.json",
+      "annotation_sha256": "48c6740729d84fa4cad5ff1e65284f2909bd601b81bde567ae6cde54a1ca14f1",
+      "packet_sha256": "42253d3ff4ab687e09ce9ae963946d9ec5a99bee18ce79fb5284df8a10e6cb43",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-04/local/cuts_22_lion_02/render/metadata.json",
+      "metadata_sha256": "2bec70a8cfabf98d60051c99638fd11ccbcadfbd06efd189926e4622dd261e69",
+      "vertex_archive_sha256": "9ce8ccfb01f746d7e8db3d5dbda17ed1db8c583148398d976f5acecf3d0b329d"
+    },
+    "cuts_23_fox_01": {
+      "split": "additional_fitting",
+      "vertices": 2511,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 330,
+        "high_single": 2181
+      },
+      "eligible_categories": {
+        "torso": 307,
+        "head": 1874
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_23_fox_01.json",
+      "annotation_sha256": "0ae2116958a42ae6624c9bc2b50770aa5c0c92cac2519926778345d813dbee2e",
+      "packet_sha256": "a399965635a6acc54945b2f105adf761bade5d661b36adf00a6d3f509415c002",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-04/local/cuts_23_fox_01/render/metadata.json",
+      "metadata_sha256": "773831f5f5422b6f00e11bcfc61abcbea89a5cea745c5f48328ab501195d4455",
+      "vertex_archive_sha256": "44eff228242167bb1b37444dd760000afd7973abaf268f3bfea416b1e4d3d963"
+    },
+    "cuts_23_lion_02": {
+      "split": "additional_fitting",
+      "vertices": 2580,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2184,
+        "composition": 396
+      },
+      "eligible_categories": {
+        "torso": 265,
+        "hindquarters": 323,
+        "hind leg": 1151,
+        "tail": 445
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_23_lion_02.json",
+      "annotation_sha256": "b0480b635baeca7a8fbf12589bc1e79eac749612966222b19f083d03ffcfb336",
+      "packet_sha256": "779c946ef8d70c66d0320fd5ca73c1ca82b424700eb5fd0dfa7d65ebe6810e0c",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-04/local/cuts_23_lion_02/render/metadata.json",
+      "metadata_sha256": "e1e1dfa339266c17474909f74f9e05502d79a2366d45e7941ce573a5713122ce",
+      "vertex_archive_sha256": "10d81fdeaa20b78d5da6162cda78ac5f3cafd7a8960816f0d9fcdbdd4f43d288"
+    },
+    "cuts_24_cow_08": {
+      "split": "additional_fitting",
+      "vertices": 2741,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 862,
+        "high_single": 1756,
+        "insufficient_visibility": 123
+      },
+      "eligible_categories": {
+        "hind leg": 101,
+        "head": 1399,
+        "tail": 256
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_24_cow_08.json",
+      "annotation_sha256": "9f9581f87cf5062c80566f8da1fd26bbe32479c420b031744883868f23d161c6",
+      "packet_sha256": "f9291775c79550c7ab2b7a1e7ec7a70cc948167b5b33ab31b5829f1950767823",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-05/local/cuts_24_cow_08/render/metadata.json",
+      "metadata_sha256": "a5d8914d5219c2d50b7f00d0dacc37af60e40695e00ec2d7c573fb40a73f1bcf",
+      "vertex_archive_sha256": "a698c1d99e6dfc67517ceb9a27933e3c7e1c075208e879720d700b67f4f6df84"
+    },
+    "cuts_24_dog_04": {
+      "split": "additional_fitting",
+      "vertices": 2265,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1840,
+        "composition": 322,
+        "insufficient_visibility": 103
+      },
+      "eligible_categories": {
+        "torso": 562,
+        "hindquarters": 102,
+        "hind leg": 743,
+        "tail": 433
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_24_dog_04.json",
+      "annotation_sha256": "94bd541fd70437ef33802d9b4fd727610711c5725bbbd7c2ba6c6162707ff27a",
+      "packet_sha256": "d3a62f31c850d09025ff7a4d9a92e0c051003bb10b6b1e334276c1fc1b420247",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-05/local/cuts_24_dog_04/render/metadata.json",
+      "metadata_sha256": "ac24ded3837e2336231fc6c47ad9af814f79655288f938d5e14a279395ee50c1",
+      "vertex_archive_sha256": "bd7582d6a52809ec10b5ff94eddb1265b77327a23b40f1e875e92eed1fe3d783"
+    },
+    "cuts_24_dog_06": {
+      "split": "additional_fitting",
+      "vertices": 2386,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 830,
+        "high_single": 1118,
+        "insufficient_visibility": 121,
+        "uncertainty": 317
+      },
+      "eligible_categories": {
+        "torso": 569,
+        "hind leg": 169,
+        "tail": 380
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_24_dog_06.json",
+      "annotation_sha256": "5c604bceae385db340f89d326cb55808ce1416c27125ef8ecdd8d0e1111f47a9",
+      "packet_sha256": "266f697e892b5ba3848705926ffbce0be38d266c02bdcb5ddfc303d3d117787b",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-05/local/cuts_24_dog_06/render/metadata.json",
+      "metadata_sha256": "150b6c5174c30100467a8aca594c5718cd01eeb10eb3e876546c18482bf14c34",
+      "vertex_archive_sha256": "65486f6d0068210af6ce8582375b9b94d524b75468809871714b6d52ae4078fd"
+    },
+    "cuts_24_fox_01": {
+      "split": "additional_fitting",
+      "vertices": 2290,
+      "coverage": {
+        "unassigned": 0,
+        "other_single": 262,
+        "composition": 949,
+        "high_single": 1079
+      },
+      "eligible_categories": {
+        "torso": 168,
+        "foreleg": 205,
+        "head": 438,
+        "tail": 268
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_24_fox_01.json",
+      "annotation_sha256": "97df3ff5f16805809ae1a631ae807dcd89fabf4559403f5c049a08965c90de09",
+      "packet_sha256": "f77d75e81e1c67a72551bd445a670e1834fc4f6567eb07f7a97548721b7a825b",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-05/local/cuts_24_fox_01/render/metadata.json",
+      "metadata_sha256": "44a2a5a36fce06140fadbedf13ad97396c1bc02f4650a380f65f0122465c4a89",
+      "vertex_archive_sha256": "04d32dc071d5c6a857f1ed57ba1859fe40e2d2dbbbdc056572fd95f29092e2a9"
+    },
+    "cuts_24_lion_02": {
+      "split": "additional_fitting",
+      "vertices": 2288,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1887,
+        "composition": 401
+      },
+      "eligible_categories": {
+        "hindquarters": 188,
+        "hind leg": 1299,
+        "tail": 400
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_24_lion_02.json",
+      "annotation_sha256": "52bcdd8f6011adb3a8937c508a9e6fdcbd6ee806f2bb33e72cd9b86eb6876b19",
+      "packet_sha256": "6079594b4f6c2708daeca99ae5ef6b7d2aa0e18e66a719f781fba34e26a14062",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-05/local/cuts_24_lion_02/render/metadata.json",
+      "metadata_sha256": "7ccac0b10b841b6e3c4142e569541fa7499d59c3b1d672bd90b88b77cdb23ee1",
+      "vertex_archive_sha256": "a8c76a0d85432315550e282dbeb6f7aabc70f935f0f118b7791343254149ec68"
+    },
+    "cuts_24_wolf_02": {
+      "split": "additional_fitting",
+      "vertices": 3115,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 670,
+        "high_single": 2445
+      },
+      "eligible_categories": {
+        "torso": 180,
+        "foreleg": 417,
+        "head": 1848
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_24_wolf_02.json",
+      "annotation_sha256": "8877f8d3fc8037b3e43a52bea918ab1ac98325c83d9c4939a802cb91d55ba0a6",
+      "packet_sha256": "cde30f61a14b965785f4ddbaebc7a4d7e0e0babdddd12dc4ab20925f89529502",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-05/local/cuts_24_wolf_02/render/metadata.json",
+      "metadata_sha256": "e25ec1b1997078a0a29223c2fb48706b17e7cd83656997c144ffcf5282b2c6fd",
+      "vertex_archive_sha256": "8dc4d7c327f6e3f0f5994ece9ee67298429453ceef67dc9950897f182757a8f1"
+    },
+    "cuts_25_cow_04": {
+      "split": "additional_fitting",
+      "vertices": 3082,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2784,
+        "composition": 298
+      },
+      "eligible_categories": {
+        "torso": 286,
+        "hindquarters": 193,
+        "hind leg": 229,
+        "head": 1816,
+        "tail": 260
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_25_cow_04.json",
+      "annotation_sha256": "0c6f62692cc905a718861e0baefd8c25e212007ffa3fc2a35d24bd7abee0ff4d",
+      "packet_sha256": "ce933925810134507788ca989f74dada05f636e75d68a6440eb36f7e078eb569",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-05/local/cuts_25_cow_04/render/metadata.json",
+      "metadata_sha256": "390f19448c9f81157e62c3e02dd5aced9fa67e5876d44147a625da351e643021",
+      "vertex_archive_sha256": "aee49784c2e3cbe5a675e52815f7a23f94d98121a9be67417eb68eb52d8b5094"
+    },
+    "cuts_25_cow_06": {
+      "split": "additional_fitting",
+      "vertices": 2136,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1197,
+        "composition": 939
+      },
+      "eligible_categories": {
+        "hindquarters": 144,
+        "hind leg": 385,
+        "head": 344,
+        "tail": 324
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_25_cow_06.json",
+      "annotation_sha256": "e91259742736b0caac9ca69671fffc1da5fd87c4ab550a1fae6f7361d4230a98",
+      "packet_sha256": "e211125ac13a8dfb0ffce9592390ee913e55fc8fb77fb58f8c1701b06af02ff6",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-05/local/cuts_25_cow_06/render/metadata.json",
+      "metadata_sha256": "134887fd5930700c37ab10c7447082705e9a1efc89ba4830363edeb6a4479a20",
+      "vertex_archive_sha256": "ff424b7d0a633194cb33642f475dc54716bee95af57600c51e4ca0ca551d8f42"
+    },
+    "cuts_25_lion_04": {
+      "split": "additional_fitting",
+      "vertices": 2341,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 1054,
+        "high_single": 1287
+      },
+      "eligible_categories": {
+        "torso": 211,
+        "hindquarters": 272,
+        "hind leg": 383,
+        "tail": 421
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_25_lion_04.json",
+      "annotation_sha256": "f76220156fc8e3d2d7b890c2540c5ab5a21cee54b2137e866dc66df0c696fb63",
+      "packet_sha256": "e6f960ee3d2acd28817a60c0d6baf09702b1c199cb7f1fd4a76e7bc22e758e52",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-05/local/cuts_25_lion_04/render/metadata.json",
+      "metadata_sha256": "f7fb3946638819c184cb5704331adaa2c1911b2471193d50d762116f0ada1488",
+      "vertex_archive_sha256": "03cdc3b6a934253838f287a88a5840dbc3b3573ed452f97b56859f80e9afcb96"
+    },
+    "cuts_2_cow_05": {
+      "split": "additional_fitting",
+      "vertices": 2045,
+      "coverage": {
+        "unassigned": 0,
+        "uncertainty": 1830,
+        "high_single": 215
+      },
+      "eligible_categories": {
+        "torso": 215
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_2_cow_05.json",
+      "annotation_sha256": "d7ebc7673cd8a81d60871bdea88d525feca20b53a17707be6e594cf2514e75ff",
+      "packet_sha256": "f94065b01666966e215e48df7a14504a66b852710ebe9b2ac7524a63fffecfb3",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-05/local/cuts_2_cow_05/render/metadata.json",
+      "metadata_sha256": "01f26224f2eeed3c4f5700bcda640ad071fb902e6778c09968aef93a4f646367",
+      "vertex_archive_sha256": "484df7a710de46c97f015dcf516cd4eff9731555f98808a8c870570218d3fc44"
+    },
+    "cuts_2_dog_03": {
+      "split": "additional_fitting",
+      "vertices": 2073,
+      "coverage": {
+        "unassigned": 0,
+        "uncertainty": 1744,
+        "high_single": 329
+      },
+      "eligible_categories": {
+        "torso": 329
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_2_dog_03.json",
+      "annotation_sha256": "479f19c9517057b6e02e1e91ec1e1d5c7d056db31eef97c2feef9f3c320d9423",
+      "packet_sha256": "6e1debf0e23a0ecf792b5daeba27478ca34e46788a85d8fbdfb30c47df0cbe67",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-05/local/cuts_2_dog_03/render/metadata.json",
+      "metadata_sha256": "8ba1970f93ce5b18a57f61ac3cba24571cf1bade998329bd57dd3e07769d7aee",
+      "vertex_archive_sha256": "3d79814555433fe39bd2a1e961ecd7de8c76c99c66439c2a9024cf4e0376f87f"
+    },
+    "cuts_2_fox_02": {
+      "split": "additional_fitting",
+      "vertices": 1540,
+      "coverage": {
+        "unassigned": 0,
+        "other_single": 1384,
+        "high_single": 156
+      },
+      "eligible_categories": {
+        "torso": 156
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_2_fox_02.json",
+      "annotation_sha256": "2710a574f3dc75fd2d5b06d634fe3bd3018b78fafe9f6d387b2426bf2895b34a",
+      "packet_sha256": "8f9fcefcb843f0e20edd7ab93a98872357828bb4c63d520565f4f29936849167",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-05/local/cuts_2_fox_02/render/metadata.json",
+      "metadata_sha256": "354c4d9896140b3193f465bdc7edfc738d4eefaab479b34a54a5de1003e7854e",
+      "vertex_archive_sha256": "af3902adabc367134db11c669a060acb72f62247f3da8cd56fc4a66454957f2c"
+    },
+    "cuts_2_fox_04": {
+      "split": "additional_fitting",
+      "vertices": 2071,
+      "coverage": {
+        "unassigned": 0,
+        "uncertainty": 1884,
+        "high_single": 187
+      },
+      "eligible_categories": {
+        "torso": 187
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_2_fox_04.json",
+      "annotation_sha256": "865b5dd04db1b26fef54a783ef50f7419d045fe1a059bc322bddddf7fa734dda",
+      "packet_sha256": "544c43894275838aa1038e86e559fd0286942826cfec9396adf299b44e8e51b4",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-05/local/cuts_2_fox_04/render/metadata.json",
+      "metadata_sha256": "63650a29ebb3f50278539e677280c371a567e174d7826d34cfca4ab950972a20",
+      "vertex_archive_sha256": "2b03a2bb7aa82556274128992fadaf6607dde9a1d42e97cc62288c6f06d6bb02"
+    },
+    "cuts_2_lion_02": {
+      "split": "additional_fitting",
+      "vertices": 2323,
+      "coverage": {
+        "unassigned": 0,
+        "uncertainty": 1489,
+        "insufficient_visibility": 389,
+        "high_single": 445
+      },
+      "eligible_categories": {
+        "torso": 445
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_2_lion_02.json",
+      "annotation_sha256": "2769ecb6c32c17b5ecc0dd5d3db1ef860f82b5607a69d58386960188e4237135",
+      "packet_sha256": "80db4cfcdf1b549d930ed3aa91910789f393548495e74f0ac621c8ed9fb262e5",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-06/local/cuts_2_lion_02/render/metadata.json",
+      "metadata_sha256": "1a21af9ab3f4ae0a01f3860ada373471b157b80a3203ae8da1ee8dbdc91d1a7f",
+      "vertex_archive_sha256": "65815a0e27f84cb738b94cba97e99dad5e934323e83d5d6e2c0cf82829fa2e50"
+    },
+    "cuts_3_dog_02": {
+      "split": "additional_fitting",
+      "vertices": 2523,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1379,
+        "insufficient_visibility": 266,
+        "composition": 163,
+        "other_single": 715
+      },
+      "eligible_categories": {
+        "foreleg": 377,
+        "head": 1002
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_3_dog_02.json",
+      "annotation_sha256": "2a0cc6afadae5c3d7578997ba6882c5287e58db4e9f5c675f267581a317f62fc",
+      "packet_sha256": "16db71a7194b1ed0dbde0492d450852ccaa9ab10944cb7ca7f1af9baabceae73",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-06/local/cuts_3_dog_02/render/metadata.json",
+      "metadata_sha256": "37247a38c27705f1a4312acb02f6047de939f9967603085a96aa090fc03a189c",
+      "vertex_archive_sha256": "9f4f799d4131fd547abf27909e4fbfcba8f060ef4c2f52d7fa456ab6489b2e1f"
+    },
+    "cuts_3_dog_09": {
+      "split": "additional_fitting",
+      "vertices": 2844,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2158,
+        "composition": 686
+      },
+      "eligible_categories": {
+        "torso": 258,
+        "foreleg": 717,
+        "hind leg": 546,
+        "tail": 637
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_3_dog_09.json",
+      "annotation_sha256": "649d95b32e847102e5af671d085f8d8b97b0da94436d7ec697ad9af741f80213",
+      "packet_sha256": "ca9702074ef5303c881326b4ddfe4116b843879911f7d2b4457142f6a7d635f1",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-06/local/cuts_3_dog_09/render/metadata.json",
+      "metadata_sha256": "b5b45f79734b2d74722598af999dd26dbd93e3cd2b91e710c327c083c51c0cf8",
+      "vertex_archive_sha256": "20154386da56918193a7283903d47b550474c8db35a243e06746c649cabdb2eb"
+    },
+    "cuts_4_cow_01": {
+      "split": "additional_fitting",
+      "vertices": 2176,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 680,
+        "high_single": 1496
+      },
+      "eligible_categories": {
+        "torso": 122,
+        "foreleg": 738,
+        "hind leg": 636
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_4_cow_01.json",
+      "annotation_sha256": "a0dc87f50fba17b3ba8051b90f8858fab5e3c866d0236a721ebc53f9817dccf7",
+      "packet_sha256": "029c081aee568e5a2b954b1e8fd74f8edeca5e9c5551467b4cec8722ce20a39d",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-06/local/cuts_4_cow_01/render/metadata.json",
+      "metadata_sha256": "7ae47516d52207be64a1717cff25277ab05110e38b1764b1c7eca1fb0c1b5936",
+      "vertex_archive_sha256": "5719a642e8ca30c90f6e83924c987783de7a18189de7951aa6423305511a3a58"
+    },
+    "cuts_4_fox_02": {
+      "split": "additional_fitting",
+      "vertices": 2469,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1974,
+        "composition": 495
+      },
+      "eligible_categories": {
+        "foreleg": 822,
+        "head": 1152
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_4_fox_02.json",
+      "annotation_sha256": "a8a77e4d290743ff9c58e0c7a44f1ad65f14752207f6e00e92f5e97a9000614c",
+      "packet_sha256": "baddb04340d252c437db89e3a78f5ff815bfd9982044a9b54cc98e840433fbf0",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-06/local/cuts_4_fox_02/render/metadata.json",
+      "metadata_sha256": "6702a4f7255a91caf07dace20b5d0f43fe40ac9711cfc909afc10ee84517c471",
+      "vertex_archive_sha256": "d1f20deb545551928cc31f323c6f72ca9a2031783f1eee2e79f660eec9d4514c"
+    },
+    "cuts_4_lion_01": {
+      "split": "additional_fitting",
+      "vertices": 2422,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 612,
+        "high_single": 1810
+      },
+      "eligible_categories": {
+        "torso": 271,
+        "hindquarters": 188,
+        "foreleg": 354,
+        "hind leg": 559,
+        "tail": 438
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_4_lion_01.json",
+      "annotation_sha256": "8821a91f81bbfc723655d38b5aed175148b043722b88dab1304cf7b92c279384",
+      "packet_sha256": "cd03fe6ec9400d776bf9bb0d1f3fcca8430e6539fb88d76da04daf2dd5279604",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-06/local/cuts_4_lion_01/render/metadata.json",
+      "metadata_sha256": "bea97aa4b215a2eb3d3753a70b220d6db863a335ba9d3187edff40dafa791095",
+      "vertex_archive_sha256": "728ea19d42c715eac24efb7208f5e7465dd4cf2bd88ff2956fcd248f6a118932"
+    },
+    "cuts_4_wolf_01": {
+      "split": "additional_fitting",
+      "vertices": 2798,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2601,
+        "composition": 197
+      },
+      "eligible_categories": {
+        "torso": 208,
+        "foreleg": 727,
+        "head": 1666
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_4_wolf_01.json",
+      "annotation_sha256": "670ae79a6ec80495eca8acd75fb4dc7e1d4a7602922c99be437ac692f0e8cec2",
+      "packet_sha256": "4bb0fa5466abba340bda3b496837b41d9664a778a37b4975074e6940e1b563c4",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-06/local/cuts_4_wolf_01/render/metadata.json",
+      "metadata_sha256": "3d5fb05555ba642d54ef647081c6d3fb117a9fe502f5aa7a190f330f4b5db45a",
+      "vertex_archive_sha256": "5c725e759baa22f85780b686bd37aebda92b4426b14c922ed06f3a3caa6749c5"
+    },
+    "cuts_5_dog_08": {
+      "split": "additional_fitting",
+      "vertices": 2593,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1986,
+        "composition": 607
+      },
+      "eligible_categories": {
+        "torso": 150,
+        "hindquarters": 310,
+        "head": 1526
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_5_dog_08.json",
+      "annotation_sha256": "c6dec89adf789c7cea66b547a9b840879d72ded1ca4623089695a504437633f1",
+      "packet_sha256": "0cf624cf0af800ee03db42d6fe83cfc154b43adb5bb38d1d7f1c5c502c967993",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-06/local/cuts_5_dog_08/render/metadata.json",
+      "metadata_sha256": "67e2e4d6faf8f7f2ca92164a37deda9d8ea8be6c6152c4465f2dc3e5a971961e",
+      "vertex_archive_sha256": "5cee6873fd1190b141206c6178b8e2f1ad4f82d52647d03cc6722ed9aa719668"
+    },
+    "cuts_6_cow_04": {
+      "split": "additional_fitting",
+      "vertices": 2346,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 1249,
+        "uncertainty": 400,
+        "high_single": 475,
+        "insufficient_visibility": 222
+      },
+      "eligible_categories": {
+        "torso": 189,
+        "tail": 286
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_6_cow_04.json",
+      "annotation_sha256": "b9135cbb9e83161e8714ed78f77e2eaf95b1c32c0e8bb95f5e450e30cb0942eb",
+      "packet_sha256": "fb5acd276a3c2beb49c7b1111d8a674ea87067eb162cd96b66c3269776622d5d",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-06/local/cuts_6_cow_04/render/metadata.json",
+      "metadata_sha256": "358f8b89f4d3fd84b8bb0c7048a2a7b04e0085080e5d0758e4938ba02155a6e8",
+      "vertex_archive_sha256": "059de393228cd377082a4136cda7b7ee3bdc0fd9f48fcea3f6b57b4f9d296e03"
+    },
+    "cuts_6_dog_08": {
+      "split": "additional_fitting",
+      "vertices": 3013,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 1837,
+        "high_single": 904,
+        "uncertainty": 272
+      },
+      "eligible_categories": {
+        "torso": 95,
+        "head": 809
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_6_dog_08.json",
+      "annotation_sha256": "bed723faea48eeb45a42693684008e3c007a7a9e2f4e33c6a3801130b2b86bdb",
+      "packet_sha256": "e62c2a1f5734642f788ec52e827f9cfdfab72297b75e17af05410464ca496e61",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-06/local/cuts_6_dog_08/render/metadata.json",
+      "metadata_sha256": "92fb438180ed00117a270f37b4a015282cffe96e01f0b5208d630e5a47145ffb",
+      "vertex_archive_sha256": "76dcc9848c8c54ae90c7d4f656fbf4c3c5cff7974787e0a6e191efb4e2004199"
+    },
+    "cuts_6_wolf_02": {
+      "split": "additional_fitting",
+      "vertices": 2466,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 769,
+        "other_single": 905,
+        "high_single": 510,
+        "uncertainty": 282
+      },
+      "eligible_categories": {
+        "torso": 166,
+        "hind leg": 344
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_6_wolf_02.json",
+      "annotation_sha256": "a5652816eed07c8ae300585d03d96e5006de070365f886c964127a3b1304fa2b",
+      "packet_sha256": "11927d87ab249bd5bae40c823778d41c2a141fcd851180273dac586e17a33126",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-06/local/cuts_6_wolf_02/render/metadata.json",
+      "metadata_sha256": "1653813b25ad55d8d06c5e1649dd070bbbd5ef4ac1699fb3b3725ca4a2c688da",
+      "vertex_archive_sha256": "dd25a679e20cd0a7c5f73ce6aa1f6d10f6a702997a1b736af2ddce58d0b71fa2"
+    },
+    "cuts_7_cow_02": {
+      "split": "additional_fitting",
+      "vertices": 2914,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 351,
+        "high_single": 2258,
+        "uncertainty": 305
+      },
+      "eligible_categories": {
+        "torso": 187,
+        "head": 2071
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_7_cow_02.json",
+      "annotation_sha256": "0b5ddc65c24182ad82bec21f1cdd55b03232f2a1c4a02efad82dbddfd13cb82f",
+      "packet_sha256": "78954003dc7e21bdeed3a5f4cbf8715a50fb43b64dbecdb1a2e6db34bc6b5ec1",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-06/local/cuts_7_cow_02/render/metadata.json",
+      "metadata_sha256": "2c937f82ff2b6fab10ed685f8185eeb06e0c395e5201605fee8c15088624d41e",
+      "vertex_archive_sha256": "049be21e20366287d8244651f5a97484d5fdbeebb0c33d910bf0ca0d9ec0a9cb"
+    },
+    "cuts_7_cow_04": {
+      "split": "additional_fitting",
+      "vertices": 2567,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 350,
+        "insufficient_visibility": 244,
+        "high_single": 1973
+      },
+      "eligible_categories": {
+        "neck": 181,
+        "head": 1792
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_7_cow_04.json",
+      "annotation_sha256": "f4753f74526f709573ba3ced1bbb8d26f13d9925fc52e43c15259cafb612755e",
+      "packet_sha256": "5ce8e8e5a1d1326139917a1672dda05fac25493e62deecc5c80348ed349d78c3",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-06/local/cuts_7_cow_04/render/metadata.json",
+      "metadata_sha256": "2f1635be1753565e84f11d713bb198916978075acaa74e8c1df685856f576a5b",
+      "vertex_archive_sha256": "d111129c297da3781171ecc7d143c109cf884959e3ea91aad4478dc27f3318f5"
+    },
+    "cuts_7_dog_01": {
+      "split": "additional_fitting",
+      "vertices": 2279,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 325,
+        "high_single": 1954
+      },
+      "eligible_categories": {
+        "neck": 207,
+        "head": 1747
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_7_dog_01.json",
+      "annotation_sha256": "638541ab02a8a909cf2675a67ff877b7d53a362c2ff04f8892a3df4a0155b508",
+      "packet_sha256": "1142b1cea94ba87fbc0608c0710007305a05f0cb79312480683a45cc7a6b8632",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-07/local/cuts_7_dog_01/render/metadata.json",
+      "metadata_sha256": "84867e2d0a86ef95c23fedc092b826ecc905bc6cac0bc18a8da71f922257af07",
+      "vertex_archive_sha256": "de3e0b21b7c85871f841424207ebc92426c110d3b6f47cd9c2dc3669a505a4d6"
+    },
+    "cuts_7_lion_04": {
+      "split": "additional_fitting",
+      "vertices": 2256,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 902,
+        "composition": 1119,
+        "insufficient_visibility": 235
+      },
+      "eligible_categories": {
+        "torso": 125,
+        "head": 777
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_7_lion_04.json",
+      "annotation_sha256": "15fe75ce4a630349569246624e83d409a7f0dc186eedeb9f2114947e86cffefd",
+      "packet_sha256": "93046e91c9e8b2875b060f81a780a525739d909d8d0370e88ad84e9c73095b6d",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-07/local/cuts_7_lion_04/render/metadata.json",
+      "metadata_sha256": "fbfeb6ebe74cf021917029ef9e17bc1208f29b31b56cd08c6796fe58e5020508",
+      "vertex_archive_sha256": "80eecdad3393c724fc7c7f0f1b8ecb834c11753dc36b091d173fb61bf6646134"
+    },
+    "cuts_8_lion_02": {
+      "split": "additional_fitting",
+      "vertices": 3030,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 1049,
+        "high_single": 1981
+      },
+      "eligible_categories": {
+        "torso": 128,
+        "foreleg": 715,
+        "head": 1138
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_8_lion_02.json",
+      "annotation_sha256": "a4a4d6786a671d4cb3088e5a83b4f9e6babc3848df1807fe90445f818f9807bd",
+      "packet_sha256": "8caa5c4bd83a4c7616ec7ff5ccd8bb1b2b221b3ebadd431318aa175d145d79e7",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-07/local/cuts_8_lion_02/render/metadata.json",
+      "metadata_sha256": "2e99eb51a7d1ffbc47e1e6b52a77df1b48876f212ebc936ac42178b231687b64",
+      "vertex_archive_sha256": "1c55625e1d5f78ec0f04b8d19aae019ddf2e4c06dd9651162c51b8e0268e4465"
+    },
+    "cuts_8_wolf_01": {
+      "split": "additional_fitting",
+      "vertices": 2448,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1421,
+        "composition": 1027
+      },
+      "eligible_categories": {
+        "torso": 121,
+        "foreleg": 356,
+        "hind leg": 619,
+        "tail": 325
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_8_wolf_01.json",
+      "annotation_sha256": "fcd37528031050fbff8367d7161eb77b5d0bf81831ec2ab3cd6e50d89a1c6565",
+      "packet_sha256": "3a1e2cf6a9edef46a0dcdaeddc7f1414133b461e86b61378aef15f630876d398",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-07/local/cuts_8_wolf_01/render/metadata.json",
+      "metadata_sha256": "63c2567b41b5ebfed35da7f5634960b2abb1c8b186c7f933fde3a49ba9825846",
+      "vertex_archive_sha256": "1035b6a0f0fa5ee5d3a0b1a1ceb7077e2b3b0f3a46f483e5c8284c03285aa580"
+    },
+    "cuts_9_cow_02": {
+      "split": "additional_fitting",
+      "vertices": 2132,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 964,
+        "high_single": 1168
+      },
+      "eligible_categories": {
+        "torso": 330,
+        "foreleg": 226,
+        "hind leg": 350,
+        "tail": 262
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_9_cow_02.json",
+      "annotation_sha256": "6e1d3c6d73c79c4907cde14f233f7d9139b8805641b3d020875d0f1a9d95c9a6",
+      "packet_sha256": "2b1ff63b02c1394431074a4d111db22ba4af8d0b519126ada7364f044f74cfb8",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-07/local/cuts_9_cow_02/render/metadata.json",
+      "metadata_sha256": "2113508ae346a792f15491265c083fa4a514e8d5ca7e8496de039d9a5a3f770f",
+      "vertex_archive_sha256": "abf098a9d69b0f5d16fbb2050b5ffd6148488432a2a9e4b2d4c72842a59f2ece"
+    },
+    "cuts_9_cow_07": {
+      "split": "additional_fitting",
+      "vertices": 2828,
+      "coverage": {
+        "unassigned": 0,
+        "composition": 283,
+        "high_single": 2545
+      },
+      "eligible_categories": {
+        "neck": 222,
+        "foreleg": 333,
+        "head": 1990
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_9_cow_07.json",
+      "annotation_sha256": "df594025d5cb5fba1725bd08e1a8056b45c2d3f67a9ac3bf8ddb0926f7cb864a",
+      "packet_sha256": "53732d0bb974e028f8c1f8149b2152340d36b1883a1d248242ae190520b51759",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-07/local/cuts_9_cow_07/render/metadata.json",
+      "metadata_sha256": "d06b7cc462b79316923f591443e1da637865bc76ebbcfddb74737c952173786b",
+      "vertex_archive_sha256": "896ca199d9716e0fbd94a97282ac52e9f8bf63d86f994b8ab2ad5e0a96e0bba6"
+    },
+    "cuts_9_dog_06": {
+      "split": "additional_fitting",
+      "vertices": 3006,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2140,
+        "composition": 866
+      },
+      "eligible_categories": {
+        "foreleg": 612,
+        "head": 1528
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_9_dog_06.json",
+      "annotation_sha256": "1fe03acf05e5208490c3b70e82b54485303f3ccadb3c6f830d68d0ec24a2150c",
+      "packet_sha256": "91253fc5bbdba82b796e13c5f8b01587358fd8c896e355aebdfdc48ce89cf0f6",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-07/local/cuts_9_dog_06/render/metadata.json",
+      "metadata_sha256": "60cca189ec4d1316ec4fed367e51d09ebfd4c58381db188584851f512588dc1d",
+      "vertex_archive_sha256": "89224b2f47731722ae7317f81096fcdc8e76b1ffaeea9f69ad2441ec508a6a02"
+    },
+    "cuts_9_lion_01": {
+      "split": "additional_fitting",
+      "vertices": 3133,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 2071,
+        "composition": 852,
+        "insufficient_visibility": 210
+      },
+      "eligible_categories": {
+        "torso": 252,
+        "foreleg": 721,
+        "head": 1098
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_9_lion_01.json",
+      "annotation_sha256": "2d5437d22f465d90791b596a318b026f21aba27a4654349b7a6ab0e555df742d",
+      "packet_sha256": "ec8771ec6edfc54ba0784bd75a5663bd40708cba3f8e92c19a34d60ac22481d8",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-07/local/cuts_9_lion_01/render/metadata.json",
+      "metadata_sha256": "23bcde6891597f0ce4ee31ac873a9b805eb8003c43835bcafa329a2a2c135d29",
+      "vertex_archive_sha256": "bbee728dd4dcba9019e520d82fc88a314385a6b5bd89a2c8d425bff8a7b7dce1"
+    },
+    "cuts_9_lion_04": {
+      "split": "additional_fitting",
+      "vertices": 2917,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1425,
+        "composition": 1269,
+        "insufficient_visibility": 223
+      },
+      "eligible_categories": {
+        "foreleg": 615,
+        "head": 810
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_9_lion_04.json",
+      "annotation_sha256": "11c12dab96e4192ddc2713f8fd2f389ccb5a0395803eaec95660a070209e932b",
+      "packet_sha256": "5e68f6113a2ab610f61a3e7733ba9235c9a5048376d3b228566833bbfdd30b56",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-07/local/cuts_9_lion_04/render/metadata.json",
+      "metadata_sha256": "621e2a1bf7582d5feb89139d1bb356909aff699eb208be1ec382873155e41ad2",
+      "vertex_archive_sha256": "4c0cdab74875adaafb0dc6b9f27afc5a2941ea35bc4a644144e23aca7269dc98"
+    },
+    "cuts_9_wolf_02": {
+      "split": "additional_fitting",
+      "vertices": 2424,
+      "coverage": {
+        "unassigned": 0,
+        "high_single": 1587,
+        "composition": 837
+      },
+      "eligible_categories": {
+        "torso": 243,
+        "foreleg": 424,
+        "tail": 654,
+        "hind leg": 266
+      },
+      "annotation": "research-results/semantic-overlap/anatomical-expansion-v2/annotations/native-v2/cuts_9_wolf_02.json",
+      "annotation_sha256": "0a16ac3edf39f22765ab95016c3994baf04e93b8c0f33c42dab4ae29dfb68a2e",
+      "packet_sha256": "f8e69a0a4421660c61e14f585faba40dfb4b11bcb7281c2042a47eefe6deedbe",
+      "metadata": "results/semantic_overlap/anatomical-expansion-v2/batch-07/local/cuts_9_wolf_02/render/metadata.json",
+      "metadata_sha256": "79ddfd1de51affa657690949a33b7772e9bdc4cc3e2dbe8b8133be9a2be0337e",
+      "vertex_archive_sha256": "e4c78a3eb09415b121616c5cf024dce8f234919b296e2f0b5e7068a323d8bfd5"
+    }
+  }
+}

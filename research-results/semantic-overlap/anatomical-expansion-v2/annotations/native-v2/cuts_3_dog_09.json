@@ -1,0 +1,128 @@
+{
+  "mesh": "cuts_3_dog_09",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:09:59.381536+00:00",
+  "ended_utc": "2026-12-13T23:10:04.008742+00:00",
+  "elapsed_seconds": 4.627,
+  "metadata_sha256": "b5b45f79734b2d74722598af999dd26dbd93e3cd2b91e710c327c083c51c0cf8",
+  "packet_sha256": "ca9702074ef5303c881326b4ddfe4116b843879911f7d2b4457142f6a7d635f1",
+  "regions": [
+    {
+      "partfield_id": 63,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        14,
+        10
+      ],
+      "justification": "Front leg at cut anterior to rump."
+    },
+    {
+      "partfield_id": 87,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg",
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        14,
+        10
+      ],
+      "justification": "Rear flank and thigh reach forward onto trunk."
+    },
+    {
+      "partfield_id": 1586,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        14
+      ],
+      "justification": "Opposite hip extends onto proximal hind leg."
+    },
+    {
+      "partfield_id": 1717,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        14,
+        10
+      ],
+      "justification": "Tail hangs from rump between limbs."
+    },
+    {
+      "partfield_id": 1838,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        10
+      ],
+      "justification": "Other foreleg and paw."
+    },
+    {
+      "partfield_id": 3431,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        14,
+        10
+      ],
+      "justification": "Shank below rear thigh."
+    },
+    {
+      "partfield_id": 4426,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        10
+      ],
+      "justification": "Cut belly and chest ahead of hip."
+    },
+    {
+      "partfield_id": 4646,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        14,
+        10
+      ],
+      "justification": "Other hind shank and paw."
+    }
+  ]
+}

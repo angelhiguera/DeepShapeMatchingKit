@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_4_wolf_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:10:20.141189+00:00",
+  "ended_utc": "2026-12-13T23:10:25.480424+00:00",
+  "elapsed_seconds": 5.339,
+  "metadata_sha256": "3d5fb05555ba642d54ef647081c6d3fb117a9fe502f5aa7a190f330f4b5db45a",
+  "packet_sha256": "4bb0fa5466abba340bda3b496837b41d9664a778a37b4975074e6940e1b563c4",
+  "regions": [
+    {
+      "partfield_id": 604,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        10,
+        17
+      ],
+      "justification": "Front leg beneath cut shoulder."
+    },
+    {
+      "partfield_id": 1422,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        17
+      ],
+      "justification": "Rim of truncated chest."
+    },
+    {
+      "partfield_id": 2080,
+      "primary": "neck",
+      "secondary": [
+        "torso",
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        17
+      ],
+      "justification": "Shoulder and nape extend forward onto crown."
+    },
+    {
+      "partfield_id": 2754,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        10,
+        17
+      ],
+      "justification": "Snout and bridge of nose."
+    },
+    {
+      "partfield_id": 3823,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Erect ear."
+    },
+    {
+      "partfield_id": 4325,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        10,
+        17
+      ],
+      "justification": "Opposite extended foreleg."
+    },
+    {
+      "partfield_id": 4925,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        17
+      ],
+      "justification": "Cheek and lower jaw."
+    },
+    {
+      "partfield_id": 5443,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        10
+      ],
+      "justification": "Forehead around eye."
+    }
+  ]
+}

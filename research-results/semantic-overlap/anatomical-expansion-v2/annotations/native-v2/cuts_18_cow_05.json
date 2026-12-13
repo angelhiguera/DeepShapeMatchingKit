@@ -1,0 +1,128 @@
+{
+  "mesh": "cuts_18_cow_05",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:04:23.095804+00:00",
+  "ended_utc": "2026-12-13T23:04:27.823553+00:00",
+  "elapsed_seconds": 4.728,
+  "metadata_sha256": "74c24d4b5671855c8449fde6c604cebf7e12a26c73dbf5319d0495549cc8bde7",
+  "packet_sha256": "b02bb40db985b66b6bc177988608b68dee08c647c0747d1e7cb97f6629e0fcc5",
+  "regions": [
+    {
+      "partfield_id": 340,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        12,
+        0
+      ],
+      "justification": "Bent rear leg and hoof below rump."
+    },
+    {
+      "partfield_id": 457,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        12,
+        0
+      ],
+      "justification": "Belly and lateral ribcage."
+    },
+    {
+      "partfield_id": 545,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        12,
+        0
+      ],
+      "justification": "Dorsal barrel along spine."
+    },
+    {
+      "partfield_id": 562,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        12,
+        0
+      ],
+      "justification": "Truncated brisket merges with upper forelimb."
+    },
+    {
+      "partfield_id": 681,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        12,
+        0
+      ],
+      "justification": "Lower foreleg below brisket."
+    },
+    {
+      "partfield_id": 1134,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        0
+      ],
+      "justification": "Rear flank extends onto proximal thigh."
+    },
+    {
+      "partfield_id": 2012,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        12,
+        0
+      ],
+      "justification": "Other hind shank and hoof."
+    },
+    {
+      "partfield_id": 2357,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        12
+      ],
+      "justification": "Thin tail and tuft."
+    }
+  ]
+}

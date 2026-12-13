@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_12_cow_07",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:02:39.980631+00:00",
+  "ended_utc": "2026-12-13T23:02:44.430853+00:00",
+  "elapsed_seconds": 4.45,
+  "metadata_sha256": "d40f8306ee6b66189d4b3891a7c3f248638cd8feeafeac1308d0848d938c9b45",
+  "packet_sha256": "04f8131440bc581c0db397f11a8b297f4a2254b348dcc901cf131e76618fbcde",
+  "regions": [
+    {
+      "partfield_id": 54,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5,
+        1
+      ],
+      "justification": "Neck broadens into the cut chest."
+    },
+    {
+      "partfield_id": 733,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5,
+        22
+      ],
+      "justification": "Projecting ear."
+    },
+    {
+      "partfield_id": 855,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5,
+        22,
+        1
+      ],
+      "justification": "Foreleg extends from shoulder."
+    },
+    {
+      "partfield_id": 1283,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5,
+        1
+      ],
+      "justification": "Other hoof and lower foreleg."
+    },
+    {
+      "partfield_id": 1571,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5
+      ],
+      "justification": "Cheek extends beneath jaw into throat."
+    },
+    {
+      "partfield_id": 1854,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5,
+        22,
+        1
+      ],
+      "justification": "Snout and nose."
+    },
+    {
+      "partfield_id": 4356,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22,
+        1
+      ],
+      "justification": "Opposite ear projecting from skull."
+    },
+    {
+      "partfield_id": 6080,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5,
+        22
+      ],
+      "justification": "Forehead between ears."
+    }
+  ]
+}

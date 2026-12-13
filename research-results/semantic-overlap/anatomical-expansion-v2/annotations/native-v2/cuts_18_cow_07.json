@@ -1,0 +1,130 @@
+{
+  "mesh": "cuts_18_cow_07",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:04:27.827883+00:00",
+  "ended_utc": "2026-12-13T23:04:34.584251+00:00",
+  "elapsed_seconds": 6.756,
+  "metadata_sha256": "4aaaa12b9424a393fdad8abf92de63e465de45d2d78e1627306688e0cffa2a80",
+  "packet_sha256": "6d75495141cb8df03770ddbbf6deaa9481b120baf1474644032875449fba6463",
+  "regions": [
+    {
+      "partfield_id": 618,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        9
+      ],
+      "justification": "Shoulder and upper forelimb at front cut."
+    },
+    {
+      "partfield_id": 833,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        9,
+        11
+      ],
+      "justification": "Mid-trunk flank and belly."
+    },
+    {
+      "partfield_id": 956,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        9,
+        11
+      ],
+      "justification": "Foreleg below anterior shoulder."
+    },
+    {
+      "partfield_id": 2116,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        9,
+        11
+      ],
+      "justification": "Back strip extends onto rump."
+    },
+    {
+      "partfield_id": 2154,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        11
+      ],
+      "justification": "Thigh merges with rear flank."
+    },
+    {
+      "partfield_id": 2209,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        9,
+        11
+      ],
+      "justification": "Long tail with tuft."
+    },
+    {
+      "partfield_id": 4329,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        9,
+        11
+      ],
+      "justification": "Hind leg from upper thigh to hoof."
+    },
+    {
+      "partfield_id": 4338,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        9,
+        11
+      ],
+      "justification": "Opposite distal hind limb."
+    }
+  ]
+}

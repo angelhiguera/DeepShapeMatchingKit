@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_1_dog_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:05:33.462257+00:00",
+  "ended_utc": "2026-12-13T23:05:38.304246+00:00",
+  "elapsed_seconds": 4.842,
+  "metadata_sha256": "05765ab91aace9ce0b39e38c7b65dbce5dd1772f866f35373ccbeef764e67500",
+  "packet_sha256": "480b1e49160bf4b3030faa7125c6b1d06491bec8a285eb44f3a40ea70c472e7e",
+  "regions": [
+    {
+      "partfield_id": 298,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        14
+      ],
+      "justification": "Side of chest above front legs."
+    },
+    {
+      "partfield_id": 538,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        14
+      ],
+      "justification": "Extended foreleg below anterior neck cut."
+    },
+    {
+      "partfield_id": 789,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        10,
+        14
+      ],
+      "justification": "Other foreleg under chest."
+    },
+    {
+      "partfield_id": 800,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "neck",
+        "head"
+      ],
+      "confidence": "low",
+      "views": [
+        9,
+        14
+      ],
+      "justification": "Small remnant ahead of chest lacks a clear face boundary."
+    },
+    {
+      "partfield_id": 1857,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [],
+      "justification": "No qualifying view."
+    },
+    {
+      "partfield_id": 2333,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        10
+      ],
+      "justification": "Rear shank and paw."
+    },
+    {
+      "partfield_id": 2354,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        10
+      ],
+      "justification": "Full rear limb extends onto hip."
+    },
+    {
+      "partfield_id": 3040,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        10,
+        14
+      ],
+      "justification": "Barrel between shoulders and rump."
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "mesh": "cuts_20_dog_09",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:06:20.149292+00:00",
+  "ended_utc": "2026-12-13T23:06:27.456870+00:00",
+  "elapsed_seconds": 7.308,
+  "metadata_sha256": "e1cc34f21916051b0010a0b252e12d67394888eee92328dd7ec035f94b7f6c42",
+  "packet_sha256": "6a74f6c17d156dba455860b334b00b04414e56ac5c5edae642a4f33d0d88fde9",
+  "regions": [
+    {
+      "partfield_id": 190,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        19,
+        6,
+        18
+      ],
+      "justification": "Rounded muzzle below truncated face."
+    },
+    {
+      "partfield_id": 249,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        19,
+        6,
+        18
+      ],
+      "justification": "Leg next to head."
+    },
+    {
+      "partfield_id": 295,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        19,
+        6
+      ],
+      "justification": "Cut flank and shoulder above limbs."
+    },
+    {
+      "partfield_id": 523,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        19,
+        6,
+        18
+      ],
+      "justification": "Paw below opposite front limb."
+    },
+    {
+      "partfield_id": 1254,
+      "primary": "foreleg",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        18
+      ],
+      "justification": "Foreleg extends onto shoulder."
+    },
+    {
+      "partfield_id": 1745,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        19,
+        6
+      ],
+      "justification": "Left side of face above muzzle."
+    },
+    {
+      "partfield_id": 1882,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        18
+      ],
+      "justification": "Brisket continues to underside of throat."
+    },
+    {
+      "partfield_id": 2610,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        19,
+        18
+      ],
+      "justification": "Forehead and cheek above muzzle."
+    }
+  ]
+}

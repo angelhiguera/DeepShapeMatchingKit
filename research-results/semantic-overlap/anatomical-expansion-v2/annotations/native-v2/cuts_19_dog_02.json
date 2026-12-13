@@ -1,0 +1,125 @@
+{
+  "mesh": "cuts_19_dog_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:04:59.252073+00:00",
+  "ended_utc": "2026-12-13T23:05:04.182925+00:00",
+  "elapsed_seconds": 4.931,
+  "metadata_sha256": "839df1aca54553dcb1b7734db723bdf57f0bb999443656324f32912d73e6727a",
+  "packet_sha256": "f677a02f788a48fe109dfc942b0a376916e60381c7ec2f29eefcad7f9c7f9803",
+  "regions": [
+    {
+      "partfield_id": 414,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        13
+      ],
+      "justification": "Rear leg extends to top of haunch."
+    },
+    {
+      "partfield_id": 465,
+      "primary": "foreleg",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        13
+      ],
+      "justification": "Truncated forelimb and adjacent anterior flank."
+    },
+    {
+      "partfield_id": 1088,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        9,
+        13
+      ],
+      "justification": "Long tapered tail."
+    },
+    {
+      "partfield_id": 1375,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        13
+      ],
+      "justification": "Near flank of barrel."
+    },
+    {
+      "partfield_id": 1998,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        9
+      ],
+      "justification": "Other flank and belly."
+    },
+    {
+      "partfield_id": 3058,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        9,
+        13
+      ],
+      "justification": "Paw and shank beside tail."
+    },
+    {
+      "partfield_id": 3636,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        3
+      ],
+      "justification": "Narrow truncated foreleg anterior to rear paws."
+    },
+    {
+      "partfield_id": 3762,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        9
+      ],
+      "justification": "Opposite hip extends down thigh."
+    }
+  ]
+}

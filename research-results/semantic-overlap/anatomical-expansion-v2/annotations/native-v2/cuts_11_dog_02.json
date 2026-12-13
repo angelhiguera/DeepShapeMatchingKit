@@ -1,0 +1,125 @@
+{
+  "mesh": "cuts_11_dog_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:01:50.732662+00:00",
+  "ended_utc": "2026-12-13T23:01:55.806693+00:00",
+  "elapsed_seconds": 5.074,
+  "metadata_sha256": "d3a2433fcbdba7bddb19aabe522588e3d483b8a0585c666d3bf0da2bb28fafa6",
+  "packet_sha256": "fb01c8bd424835548a2d8f7618235bb53e9f014735d54cb91cf4d02ef1415dee",
+  "regions": [
+    {
+      "partfield_id": 550,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        2,
+        22
+      ],
+      "justification": "Leg of paired limbs under the neck."
+    },
+    {
+      "partfield_id": 844,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        22
+      ],
+      "justification": "Forehead stripe above snout."
+    },
+    {
+      "partfield_id": 2090,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        2,
+        22
+      ],
+      "justification": "Nose and front of muzzle."
+    },
+    {
+      "partfield_id": 3996,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        22
+      ],
+      "justification": "Cheek surrounding eye."
+    },
+    {
+      "partfield_id": 4232,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        22
+      ],
+      "justification": "External ear."
+    },
+    {
+      "partfield_id": 4373,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        2
+      ],
+      "justification": "Narrow neck surface broadens toward chest and forelimbs."
+    },
+    {
+      "partfield_id": 5039,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        21,
+        2
+      ],
+      "justification": "Opposite cheek and small adjoining neck patch."
+    },
+    {
+      "partfield_id": 5340,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        2,
+        22
+      ],
+      "justification": "Opposite leg beside the head-bearing fragment."
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_17_dog_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:03:59.974010+00:00",
+  "ended_utc": "2026-12-13T23:04:05.650595+00:00",
+  "elapsed_seconds": 5.677,
+  "metadata_sha256": "653fc24708649a052d98424ae9523c7ac452d88e47344e7af396cbd7ce849e15",
+  "packet_sha256": "f2760f28201b469aa87febaa16759b759755b728f7340ea4e55aba56041dcef3",
+  "regions": [
+    {
+      "partfield_id": 907,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        12
+      ],
+      "justification": "Side of truncated ribcage."
+    },
+    {
+      "partfield_id": 974,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        8
+      ],
+      "justification": "Other side of barrel."
+    },
+    {
+      "partfield_id": 1918,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        12
+      ],
+      "justification": "Rear leg under near hip."
+    },
+    {
+      "partfield_id": 2333,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        8,
+        12
+      ],
+      "justification": "Tapering appendage leaving rump."
+    },
+    {
+      "partfield_id": 2764,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12
+      ],
+      "justification": "Dorsal strip crosses back and croup."
+    },
+    {
+      "partfield_id": 2826,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        8,
+        12
+      ],
+      "justification": "Paw and distal hind limb."
+    },
+    {
+      "partfield_id": 3233,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        8
+      ],
+      "justification": "Upper rear thigh extending to hip."
+    },
+    {
+      "partfield_id": 4001,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        8,
+        12
+      ],
+      "justification": "Cut vertical limb at anterior trunk."
+    }
+  ]
+}

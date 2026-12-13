@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_18_dog_08",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:04:39.453393+00:00",
+  "ended_utc": "2026-12-13T23:04:49.598023+00:00",
+  "elapsed_seconds": 10.145,
+  "metadata_sha256": "f49cfc33c7c448b428988ac54584e204295d485e8ba8320406a6d3989bb5d926",
+  "packet_sha256": "fd33489d5817e8b762e16f28829b168b24a19943f35120a4d7a03a6b1ff7b237",
+  "regions": [
+    {
+      "partfield_id": 170,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        12,
+        1
+      ],
+      "justification": "Snout and bridge of nose."
+    },
+    {
+      "partfield_id": 225,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        12
+      ],
+      "justification": "Side of neck extends onto shoulder."
+    },
+    {
+      "partfield_id": 602,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        12,
+        1
+      ],
+      "justification": "Chest behind the neck at the cut."
+    },
+    {
+      "partfield_id": 969,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [],
+      "justification": "No qualifying camera."
+    },
+    {
+      "partfield_id": 1917,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        12,
+        1
+      ],
+      "justification": "Shorter foreleg below shoulder."
+    },
+    {
+      "partfield_id": 3300,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        12,
+        1
+      ],
+      "justification": "Extended foreleg and paw."
+    },
+    {
+      "partfield_id": 4519,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        12
+      ],
+      "justification": "Ear and adjacent face."
+    },
+    {
+      "partfield_id": 5479,
+      "primary": "neck",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        1
+      ],
+      "justification": "Underside of neck behind jaw."
+    }
+  ]
+}

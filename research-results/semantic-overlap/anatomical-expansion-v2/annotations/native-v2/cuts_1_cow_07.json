@@ -1,0 +1,128 @@
+{
+  "mesh": "cuts_1_cow_07",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:05:17.497651+00:00",
+  "ended_utc": "2026-12-13T23:05:23.786054+00:00",
+  "elapsed_seconds": 6.288,
+  "metadata_sha256": "c4414b7ee251c211751336439852298eb3ea17fb2e64de9823c0214e6ec036db",
+  "packet_sha256": "4d544f0671482d43e6a9acadaac8a5cb8446f6560b8e3a75f425749b948bfa01",
+  "regions": [
+    {
+      "partfield_id": 0,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        21
+      ],
+      "justification": "Broad ribcage above belly."
+    },
+    {
+      "partfield_id": 44,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        10
+      ],
+      "justification": "Rump around tail root."
+    },
+    {
+      "partfield_id": 1435,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        21
+      ],
+      "justification": "Ear and head fragment continuous with neck."
+    },
+    {
+      "partfield_id": 2170,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        10
+      ],
+      "justification": "Long tail."
+    },
+    {
+      "partfield_id": 2649,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        10,
+        21
+      ],
+      "justification": "Hind leg and hoof below rump."
+    },
+    {
+      "partfield_id": 2753,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        10,
+        21
+      ],
+      "justification": "Foreleg extends up to shoulder."
+    },
+    {
+      "partfield_id": 3341,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters",
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        21
+      ],
+      "justification": "Dorsal strip crosses back from rump to nape."
+    },
+    {
+      "partfield_id": 3480,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        10,
+        21
+      ],
+      "justification": "Side of hip and proximal rear thigh."
+    }
+  ]
+}

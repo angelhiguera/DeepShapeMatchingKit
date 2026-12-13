@@ -1,0 +1,117 @@
+{
+  "mesh": "cuts_13_dog_06",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:02:44.435839+00:00",
+  "ended_utc": "2026-12-13T23:02:48.343172+00:00",
+  "elapsed_seconds": 3.907,
+  "metadata_sha256": "53a93a9220dfab90d68aa2e25d350d029bb54d41082cc763de03e0bb4f81626d",
+  "packet_sha256": "47e1bfc1915c716669f2d1ec5bfbe379701cecca8d176315e989ce113610c3a6",
+  "regions": [
+    {
+      "partfield_id": 245,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        2
+      ],
+      "justification": "Foreleg on far side of chest."
+    },
+    {
+      "partfield_id": 1308,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        2
+      ],
+      "justification": "Opposite foreleg with paw."
+    },
+    {
+      "partfield_id": 1921,
+      "primary": "neck",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        17
+      ],
+      "justification": "Narrow segment connecting shoulder to face."
+    },
+    {
+      "partfield_id": 1935,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        2,
+        17
+      ],
+      "justification": "Chest surrounding forelimb roots."
+    },
+    {
+      "partfield_id": 2574,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21
+      ],
+      "justification": "Ear on rear of head."
+    },
+    {
+      "partfield_id": 3832,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2
+      ],
+      "justification": "Lower muzzle visible between legs in this view."
+    },
+    {
+      "partfield_id": 3871,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        17
+      ],
+      "justification": "Face, brow and cheek."
+    },
+    {
+      "partfield_id": 4372,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        17
+      ],
+      "justification": "Muzzle tip."
+    }
+  ]
+}

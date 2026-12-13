@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_19_cow_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:04:54.505655+00:00",
+  "ended_utc": "2026-12-13T23:04:59.247820+00:00",
+  "elapsed_seconds": 4.742,
+  "metadata_sha256": "24e5d6fdde28270eb3ec5aff998095b87c710909432512c66b4dc4bd288a9573",
+  "packet_sha256": "2d20ae8ebfcea39d2b3ddd8cc8e719270d1662fa9bd342f8a6fbbbc0d1ee7965",
+  "regions": [
+    {
+      "partfield_id": 165,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        20,
+        8
+      ],
+      "justification": "Barrel continues up long neck."
+    },
+    {
+      "partfield_id": 794,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17
+      ],
+      "justification": "Ear extending from crown."
+    },
+    {
+      "partfield_id": 2154,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17
+      ],
+      "justification": "Tip of muzzle."
+    },
+    {
+      "partfield_id": 2375,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        8
+      ],
+      "justification": "Chest and upper forelimb at shoulder."
+    },
+    {
+      "partfield_id": 3334,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        20,
+        8
+      ],
+      "justification": "Front leg and hoof below chest."
+    },
+    {
+      "partfield_id": 4173,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        8
+      ],
+      "justification": "Face, jaw and adjacent throat."
+    },
+    {
+      "partfield_id": 4664,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        8
+      ],
+      "justification": "Opposite foreleg."
+    },
+    {
+      "partfield_id": 4829,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        20
+      ],
+      "justification": "Other ear projecting laterally."
+    }
+  ]
+}

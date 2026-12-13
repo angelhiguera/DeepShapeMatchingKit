@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_0_fox_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:01:29.011486+00:00",
+  "ended_utc": "2026-12-13T23:01:33.867310+00:00",
+  "elapsed_seconds": 4.856,
+  "metadata_sha256": "c918408724104140662f3ad258d7eca0406669e0f6f1dcc8d4be4a74ca30597c",
+  "packet_sha256": "e5f1bac9b64226b9c98ae32ad1650c695024814df989d56673332587d3dde3fa",
+  "regions": [
+    {
+      "partfield_id": 904,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        16,
+        10
+      ],
+      "justification": "Limb under cut front of trunk."
+    },
+    {
+      "partfield_id": 1180,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        16
+      ],
+      "justification": "Thick trailing tail."
+    },
+    {
+      "partfield_id": 1451,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        16,
+        10
+      ],
+      "justification": "Truncated barrel in front of thighs."
+    },
+    {
+      "partfield_id": 1676,
+      "primary": "hindquarters",
+      "secondary": [
+        "tail"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        16
+      ],
+      "justification": "Rump patch overlaps thick tail base."
+    },
+    {
+      "partfield_id": 1928,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        10
+      ],
+      "justification": "Near hip tapers down upper rear leg."
+    },
+    {
+      "partfield_id": 2597,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "hindquarters",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        14
+      ],
+      "justification": "Small band between thigh and tail with unclear boundary."
+    },
+    {
+      "partfield_id": 3257,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        16,
+        10
+      ],
+      "justification": "Rear thigh, shank and paw."
+    },
+    {
+      "partfield_id": 3604,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        10
+      ],
+      "justification": "Other rear shank and paw."
+    }
+  ]
+}

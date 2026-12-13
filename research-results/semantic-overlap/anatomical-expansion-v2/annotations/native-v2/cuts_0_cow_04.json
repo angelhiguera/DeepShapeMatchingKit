@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_0_cow_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:01:02.899220+00:00",
+  "ended_utc": "2026-12-13T23:01:12.540054+00:00",
+  "elapsed_seconds": 9.641,
+  "metadata_sha256": "4c887376596fc25ec488a7f84a9fa89d2b12208c397e9a40193ff9509c90c0c2",
+  "packet_sha256": "9e492a3daf3fd5d03c9de8a076de1cf9517468c4c8a62565730a7eac54fae1f5",
+  "regions": [
+    {
+      "partfield_id": 17,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        14,
+        9
+      ],
+      "justification": "Broad flank ahead of the rump."
+    },
+    {
+      "partfield_id": 430,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Hoofed limb immediately below the tail-bearing rump."
+    },
+    {
+      "partfield_id": 684,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        9
+      ],
+      "justification": "Anterior cut surface of the barrel."
+    },
+    {
+      "partfield_id": 771,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Slender appendage descending from the rump."
+    },
+    {
+      "partfield_id": 918,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        14
+      ],
+      "justification": "Straight distal limb at the anterior end of the barrel."
+    },
+    {
+      "partfield_id": 1236,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Rounded rump surrounding the tail root."
+    },
+    {
+      "partfield_id": 3669,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Rear limb extending onto the adjacent haunch."
+    },
+    {
+      "partfield_id": 4441,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        9
+      ],
+      "justification": "Limb beneath the anterior barrel, opposite the tail."
+    }
+  ]
+}

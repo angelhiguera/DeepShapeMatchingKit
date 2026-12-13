@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_23_fox_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:07:49.061560+00:00",
+  "ended_utc": "2026-12-13T23:07:53.103684+00:00",
+  "elapsed_seconds": 4.042,
+  "metadata_sha256": "773831f5f5422b6f00e11bcfc61abcbea89a5cea745c5f48328ab501195d4455",
+  "packet_sha256": "a399965635a6acc54945b2f105adf761bade5d661b36adf00a6d3f509415c002",
+  "regions": [
+    {
+      "partfield_id": 379,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        11,
+        15
+      ],
+      "justification": "Neck extends along side of chest."
+    },
+    {
+      "partfield_id": 789,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11
+      ],
+      "justification": "Ear and crown."
+    },
+    {
+      "partfield_id": 1063,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        15
+      ],
+      "justification": "Lateral chest above cut."
+    },
+    {
+      "partfield_id": 1147,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        11
+      ],
+      "justification": "Nose and muzzle."
+    },
+    {
+      "partfield_id": 1223,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        11,
+        15
+      ],
+      "justification": "Throat and lower brisket span jaw to chest."
+    },
+    {
+      "partfield_id": 3821,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        15
+      ],
+      "justification": "Dorsal surface of cut trunk."
+    },
+    {
+      "partfield_id": 4610,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        15
+      ],
+      "justification": "Opposite ear and temple."
+    },
+    {
+      "partfield_id": 4886,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        11
+      ],
+      "justification": "Face around eyes and muzzle."
+    }
+  ]
+}

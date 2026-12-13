@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_14_dog_08",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:02:59.507890+00:00",
+  "ended_utc": "2026-12-13T23:03:09.273271+00:00",
+  "elapsed_seconds": 9.765,
+  "metadata_sha256": "ae10a37d4350d818ee97e79f5b45092a9777969a92c0149a21c20b553d835811",
+  "packet_sha256": "b03a224dfd8245cd2c050cf06313249cdf8131817f10bc8bf009ebab2596e388",
+  "regions": [
+    {
+      "partfield_id": 466,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        6
+      ],
+      "justification": "Rear paw and distal shank beside the thin tail."
+    },
+    {
+      "partfield_id": 525,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        6,
+        18
+      ],
+      "justification": "Broad trunk anterior to the haunch."
+    },
+    {
+      "partfield_id": 909,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        6
+      ],
+      "justification": "Flank extends onto the near hip."
+    },
+    {
+      "partfield_id": 999,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6
+      ],
+      "justification": "Distal tip of the narrow central appendage."
+    },
+    {
+      "partfield_id": 1210,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        18
+      ],
+      "justification": "Rounded rump over tail base."
+    },
+    {
+      "partfield_id": 1508,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        6
+      ],
+      "justification": "Shaft from mid-rump to narrow tail tip."
+    },
+    {
+      "partfield_id": 2763,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        6,
+        18
+      ],
+      "justification": "Rear limb continues into lateral haunch."
+    },
+    {
+      "partfield_id": 3249,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        14
+      ],
+      "justification": "Short proximal segment above near rear paw."
+    }
+  ]
+}

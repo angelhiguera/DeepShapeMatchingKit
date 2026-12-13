@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_7_dog_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:10:58.875931+00:00",
+  "ended_utc": "2026-12-13T23:11:04.501118+00:00",
+  "elapsed_seconds": 5.625,
+  "metadata_sha256": "84867e2d0a86ef95c23fedc092b826ecc905bc6cac0bc18a8da71f922257af07",
+  "packet_sha256": "1142b1cea94ba87fbc0608c0710007305a05f0cb79312480683a45cc7a6b8632",
+  "regions": [
+    {
+      "partfield_id": 264,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        14,
+        11
+      ],
+      "justification": "Cut shoulder blending into posterior neck."
+    },
+    {
+      "partfield_id": 425,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Erect ear."
+    },
+    {
+      "partfield_id": 1493,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        11
+      ],
+      "justification": "Muzzle and nose."
+    },
+    {
+      "partfield_id": 2082,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Opposite side of muzzle."
+    },
+    {
+      "partfield_id": 2095,
+      "primary": "neck",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        11
+      ],
+      "justification": "Broad neck below ear and jaw."
+    },
+    {
+      "partfield_id": 2544,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        14
+      ],
+      "justification": "Neck continues forward over cheek."
+    },
+    {
+      "partfield_id": 2989,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        11
+      ],
+      "justification": "Other ear and crown."
+    },
+    {
+      "partfield_id": 4462,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        11
+      ],
+      "justification": "Forehead above muzzle."
+    }
+  ]
+}

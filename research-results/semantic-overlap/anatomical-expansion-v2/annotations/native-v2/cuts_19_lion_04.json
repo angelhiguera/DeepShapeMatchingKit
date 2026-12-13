@@ -1,0 +1,128 @@
+{
+  "mesh": "cuts_19_lion_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:05:09.995969+00:00",
+  "ended_utc": "2026-12-13T23:05:17.492847+00:00",
+  "elapsed_seconds": 7.497,
+  "metadata_sha256": "eed19af0e7d5402b55bac7bf5e1bec9ecf10c0aaed3247ff33f9ff369e640da8",
+  "packet_sha256": "0eb6593fdf48a2e3a231950a7fe87118c97a119d575cbc7e1fafbcea660e8bf9",
+  "regions": [
+    {
+      "partfield_id": 149,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "hindquarters",
+        "torso"
+      ],
+      "confidence": "low",
+      "views": [
+        2
+      ],
+      "justification": "Small medial flank patch at pelvic junction."
+    },
+    {
+      "partfield_id": 485,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        10
+      ],
+      "justification": "Belly between limb attachments."
+    },
+    {
+      "partfield_id": 805,
+      "primary": "foreleg",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        10
+      ],
+      "justification": "Front leg continues up shoulder."
+    },
+    {
+      "partfield_id": 1066,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        10,
+        9
+      ],
+      "justification": "Slender tail with upturned tip."
+    },
+    {
+      "partfield_id": 1237,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        10
+      ],
+      "justification": "Medial thigh extends up rear flank."
+    },
+    {
+      "partfield_id": 1978,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Rear thigh and adjoining rump."
+    },
+    {
+      "partfield_id": 2780,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        10,
+        9
+      ],
+      "justification": "Opposite hind limb and paw."
+    },
+    {
+      "partfield_id": 3095,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        9
+      ],
+      "justification": "Paw below rear thigh."
+    }
+  ]
+}

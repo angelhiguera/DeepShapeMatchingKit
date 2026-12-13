@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_10_lion_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:01:41.176838+00:00",
+  "ended_utc": "2026-12-13T23:01:45.837052+00:00",
+  "elapsed_seconds": 4.66,
+  "metadata_sha256": "7a4a374ce6a172c9ff1c1bfd5424fe4c15dd22515e462418f905a214e9f27dd0",
+  "packet_sha256": "a84a27a25257e117fa38518c627b2fa9dd4d25783584764ca815718d7d7c96ab",
+  "regions": [
+    {
+      "partfield_id": 372,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        4
+      ],
+      "justification": "Forepaw and lower leg beneath head."
+    },
+    {
+      "partfield_id": 445,
+      "primary": "foreleg",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        16
+      ],
+      "justification": "Upper forelimb continues into shoulder."
+    },
+    {
+      "partfield_id": 935,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        16
+      ],
+      "justification": "Mane across neck and side of head."
+    },
+    {
+      "partfield_id": 2593,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        4
+      ],
+      "justification": "Mane from crown toward brisket."
+    },
+    {
+      "partfield_id": 4019,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        4
+      ],
+      "justification": "Lower jaw and cheek border the mouth."
+    },
+    {
+      "partfield_id": 4303,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        16
+      ],
+      "justification": "Truncated trunk behind shoulders."
+    },
+    {
+      "partfield_id": 5079,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        4,
+        16
+      ],
+      "justification": "Extended foreleg and paw."
+    },
+    {
+      "partfield_id": 5582,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Muzzle above open mouth."
+    }
+  ]
+}

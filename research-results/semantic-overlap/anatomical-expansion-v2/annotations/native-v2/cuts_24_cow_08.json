@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_24_cow_08",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:07:57.481390+00:00",
+  "ended_utc": "2026-12-13T23:08:02.744442+00:00",
+  "elapsed_seconds": 5.263,
+  "metadata_sha256": "a5d8914d5219c2d50b7f00d0dacc37af60e40695e00ec2d7c573fb40a73f1bcf",
+  "packet_sha256": "f9291775c79550c7ab2b7a1e7ec7a70cc948167b5b33ab31b5829f1950767823",
+  "regions": [
+    {
+      "partfield_id": 208,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters",
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        15,
+        22
+      ],
+      "justification": "Long dorsal patch spans withers to croup."
+    },
+    {
+      "partfield_id": 391,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        15
+      ],
+      "justification": "Throat and brisket reach front of chest."
+    },
+    {
+      "partfield_id": 565,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Slender tail dropping from rump."
+    },
+    {
+      "partfield_id": 794,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [],
+      "justification": "No qualifying camera."
+    },
+    {
+      "partfield_id": 2880,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        15
+      ],
+      "justification": "Broad flank and rear haunch."
+    },
+    {
+      "partfield_id": 2951,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        15,
+        22
+      ],
+      "justification": "Face and muzzle."
+    },
+    {
+      "partfield_id": 4146,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Cut hind leg below rump."
+    },
+    {
+      "partfield_id": 4238,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15
+      ],
+      "justification": "Lateral ear."
+    }
+  ]
+}

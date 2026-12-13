@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_14_fox_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:03:09.276876+00:00",
+  "ended_utc": "2026-12-13T23:03:22.126490+00:00",
+  "elapsed_seconds": 12.85,
+  "metadata_sha256": "44bb5a7a9754dce33f7725d34bf97616b1e76009bd1e001e3a859f7b9ffca94e",
+  "packet_sha256": "ce4eda16cd5dd280605cc34f4450794ec8b2800b5acfb3db57469c00baa430fb",
+  "regions": [
+    {
+      "partfield_id": 457,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        19
+      ],
+      "justification": "Truncated dorsal trunk ahead of rump."
+    },
+    {
+      "partfield_id": 1467,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        19
+      ],
+      "justification": "Rounded hip over central tail root."
+    },
+    {
+      "partfield_id": 2528,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "tail",
+        "hindquarters"
+      ],
+      "confidence": "low",
+      "views": [
+        11
+      ],
+      "justification": "Tiny patch by tail base and exposed cut."
+    },
+    {
+      "partfield_id": 3372,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Rear limb alongside tail."
+    },
+    {
+      "partfield_id": 3620,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15,
+        19
+      ],
+      "justification": "Opposite thigh and truncated shank."
+    },
+    {
+      "partfield_id": 4621,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15,
+        19
+      ],
+      "justification": "Crown and one ear."
+    },
+    {
+      "partfield_id": 4662,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Other ear and side of head."
+    },
+    {
+      "partfield_id": 4891,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15
+      ],
+      "justification": "Thick hanging tail between hind limbs."
+    }
+  ]
+}

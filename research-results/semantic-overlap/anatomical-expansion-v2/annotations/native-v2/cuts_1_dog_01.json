@@ -1,0 +1,116 @@
+{
+  "mesh": "cuts_1_dog_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:05:29.331728+00:00",
+  "ended_utc": "2026-12-13T23:05:33.457866+00:00",
+  "elapsed_seconds": 4.126,
+  "metadata_sha256": "a40362a1cefa02d195fe3d94a6d8913010627f94591d5f695b7031f7c769ee36",
+  "packet_sha256": "6a66a7ef635241bcbfaf9bf40bf6e4728bd9c2b4103e6e30c7224d44400458ee",
+  "regions": [
+    {
+      "partfield_id": 776,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [],
+      "justification": "No qualifying view."
+    },
+    {
+      "partfield_id": 2307,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        0,
+        20
+      ],
+      "justification": "Crown and cheeks between ears."
+    },
+    {
+      "partfield_id": 2669,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        0,
+        20
+      ],
+      "justification": "Leg beside the head-bearing chest."
+    },
+    {
+      "partfield_id": 3350,
+      "primary": "neck",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        0,
+        20
+      ],
+      "justification": "Neck wraps beneath and behind head."
+    },
+    {
+      "partfield_id": 3670,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        0,
+        20
+      ],
+      "justification": "Cut shoulder and side of neck."
+    },
+    {
+      "partfield_id": 4732,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        20
+      ],
+      "justification": "Tip of snout."
+    },
+    {
+      "partfield_id": 4742,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24
+      ],
+      "justification": "Lower jaw behind muzzle tip."
+    },
+    {
+      "partfield_id": 5023,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [],
+      "justification": "Neither camera qualifies."
+    }
+  ]
+}

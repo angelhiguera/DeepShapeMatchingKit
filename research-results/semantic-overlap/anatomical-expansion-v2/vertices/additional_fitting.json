@@ -1,0 +1,1648 @@
+{
+  "split": "additional_fitting",
+  "selection_sha256": "0bb9a8133252cb4565f4b5a78940807812948f142c98f3851c1ffb7c78654333",
+  "categories": [
+    "head",
+    "neck",
+    "torso",
+    "hindquarters",
+    "foreleg",
+    "hind leg",
+    "tail"
+  ],
+  "edges": [
+    [
+      "head",
+      "neck"
+    ],
+    [
+      "neck",
+      "torso"
+    ],
+    [
+      "torso",
+      "hindquarters"
+    ],
+    [
+      "hindquarters",
+      "tail"
+    ],
+    [
+      "torso",
+      "foreleg"
+    ],
+    [
+      "hindquarters",
+      "hind leg"
+    ]
+  ],
+  "distances": [
+    [
+      0,
+      1,
+      2,
+      3,
+      3,
+      4,
+      4
+    ],
+    [
+      1,
+      0,
+      1,
+      2,
+      2,
+      3,
+      3
+    ],
+    [
+      2,
+      1,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    [
+      3,
+      2,
+      1,
+      0,
+      2,
+      1,
+      1
+    ],
+    [
+      3,
+      2,
+      1,
+      2,
+      0,
+      3,
+      3
+    ],
+    [
+      4,
+      3,
+      2,
+      1,
+      3,
+      0,
+      2
+    ],
+    [
+      4,
+      3,
+      2,
+      1,
+      3,
+      2,
+      0
+    ]
+  ],
+  "meshes": {
+    "cuts_0_cow_04": {
+      "vertices": 2676,
+      "off_sha256": "08152713741ebbdb7669c46d2f1beb90a29516da86fdffb2c026ca646da58397",
+      "archive_sha256": "e115dee56011dded603aea4077debfe7417fd26e54ba03d8173abacde0fbb6c6",
+      "annotation_sha256": "be89d5e3a14d1383a45f5acaa473b7aa5cf273162c2b83bdc4cfb3fffe197b26"
+    },
+    "cuts_0_cow_07": {
+      "vertices": 2954,
+      "off_sha256": "9e8e540bfab77f3180c67d307c87add4f1a8222a9961364038213056b3f8e36f",
+      "archive_sha256": "2ca50d7c5bc0c180d2fea4c58082ff92aac5c995501c078389f5e95ed493f6d6",
+      "annotation_sha256": "bb2c7f8a08a99e28351787277d9817d9b0224404d992b9897b8202b9e115bcbd"
+    },
+    "cuts_0_dog_01": {
+      "vertices": 2551,
+      "off_sha256": "0e34a9394aa2a4470bb846dc6a645d318d551b4f8509879012a1bce16333a424",
+      "archive_sha256": "b7fb1742eb082dce7c70380356cb300d26ba94ae4f453659119b66ef39ab9e20",
+      "annotation_sha256": "3f0a303b1a3f385c3153a6ff271afd2b49c7f3fb60db2c63af9b5533b7067a86"
+    },
+    "cuts_0_dog_09": {
+      "vertices": 2560,
+      "off_sha256": "45edd4b20a1eae666e2efd8a7d0d815ab460d64ccf8845080ce127f6bffa3be8",
+      "archive_sha256": "5a54bbfc50f7175e7a17bfaf4e89c314cf8cb8396bcbe63e2b8562c63d7603d0",
+      "annotation_sha256": "0708fe1ecd011571684bb4e2b255ccf292fc8518dd5fd3e46354d6885da2c864"
+    },
+    "cuts_0_fox_01": {
+      "vertices": 2610,
+      "off_sha256": "011f5470fd070a658972cb98dccd4e78875480b46d102572799adce93c56743c",
+      "archive_sha256": "15d4fb66ef0e01c2d914c96a1c3489bf30dd1df289792f8937cdcee3ced623c1",
+      "annotation_sha256": "2c1fe29c7cec65b66701268b4838f4cbb9987bf3086e5e43e68bf3130ec86ad2"
+    },
+    "cuts_10_lion_01": {
+      "vertices": 2917,
+      "off_sha256": "fbc51c419a2004152ddebb5bb7cd0a17fc99b8357cbbf2a4720cfd45e5554df0",
+      "archive_sha256": "3958e2ba10c70512fa14a85a34b4c3726d3b7fdbe4958453c4e8a3377939c030",
+      "annotation_sha256": "c1b902e7dce033179ce4b15999011b55ff74022f7dc90c951d66a6b10327b9f8"
+    },
+    "cuts_10_lion_04": {
+      "vertices": 3049,
+      "off_sha256": "ccb76b65c2781803e8a2a9bae9d82fa7061c64aeb33c626eb6c0960decaf2128",
+      "archive_sha256": "3532db99e11179dbff911dae985e18d267b82cb8425e26a3d2653265e4e6e3fa",
+      "annotation_sha256": "6594a5d3cc03cd5b6c825418f4c1607b4b6a076d6261c899de1853656b377909"
+    },
+    "cuts_11_cow_04": {
+      "vertices": 3007,
+      "off_sha256": "7505b986971c970a7c186ef66e4bc6349232eb517d66685dc8ad278f1bd0a7e9",
+      "archive_sha256": "4b00f9b4dc4cd450736837cd61d6cac0c8a49b881624a6e27940c25efac7976e",
+      "annotation_sha256": "5e1a7f658becc54ea43c5ad9226a28bd8f23e82e9bca7bc26ffa36e459431e18"
+    },
+    "cuts_11_dog_02": {
+      "vertices": 2876,
+      "off_sha256": "f11709d4adcf3589dee2564eb157a98e431ee54f7840eefcf8baaaeab84cc1b7",
+      "archive_sha256": "804768ebf9e5f5a1395dc5fd320ab0119b7aff9170d8c797936f88b628cc0030",
+      "annotation_sha256": "6b5effa8af610f2a33236c145918694eb3253c773c39e5cd98b446f795fa7ae3"
+    },
+    "cuts_11_dog_09": {
+      "vertices": 2435,
+      "off_sha256": "95073ae5ffdefffbeb03b5bf223df0227d1c8322821a789ee470a38f1960657a",
+      "archive_sha256": "c25d47c5319d6517ffc9c3048a2fb6abda34f1bdadc88dbd8374f2ad5176597c",
+      "annotation_sha256": "78277c979872f1e7459dfe74b58517201e9c33a01966d68ec1236a0f50d82f61"
+    },
+    "cuts_11_lion_01": {
+      "vertices": 2596,
+      "off_sha256": "0e26659d301ef299e53ffbdd796678957718d112b79e7d9da841f4ac21ab94d4",
+      "archive_sha256": "0f2047c10399cd74c46aae163b9bfafcf5432d3ab3de91044b9f423cfd69b2c0",
+      "annotation_sha256": "f744ceec18704ad5f6a549e4afe77383ff52473e67c3a538a404441a3b99f826"
+    },
+    "cuts_11_lion_03": {
+      "vertices": 2691,
+      "off_sha256": "cbb520cf8a91f54fb6a3a6a619b165c5ca64e6703b4b14fc4ed11dcce32218ff",
+      "archive_sha256": "2b5b03ee1e5a328a1c6416bb5db3abc9fea5d56ef3be56d1cb2dd350e7bfe223",
+      "annotation_sha256": "a0425d697ca1bace8c5db262f1058cfda2e49b6aa77bd5da788b9a482721423b"
+    },
+    "cuts_12_cow_07": {
+      "vertices": 3087,
+      "off_sha256": "ed537ba7e01cc51f75fb5e91ad77a9f5283c5d8aee1af462b8c665abadb47c3c",
+      "archive_sha256": "acdaf80931a7ce6e251a03aa740291e3de9fb420bc280a8baff784041188b3c4",
+      "annotation_sha256": "17172000f1e2ff168b7f63a2ea7c6f9c641fb44c0250a3ae8c60f581dbb54d13"
+    },
+    "cuts_13_dog_06": {
+      "vertices": 2633,
+      "off_sha256": "bd42a79482c2cdfe6675d344d10b38fd7084ee77bf63e6a75e1fc5eedc644551",
+      "archive_sha256": "f0fbe054c49efb777f435393ecdd884233647645e0d776cd479fe01f58d1ccca",
+      "annotation_sha256": "c4021309c0876bfd0936156779098d6a3667d87d5b5ad00bc007c7e7c171b2d7"
+    },
+    "cuts_14_cow_04": {
+      "vertices": 2766,
+      "off_sha256": "9d7d0e06d281a60c4d29d09a7e41a6765716d52a72ec4520cf3dbc37a3f34518",
+      "archive_sha256": "b8bb0ac8e5ad29e68fa4808eb55b28703208eaeec1f6efbd8d5b10510c4e2808",
+      "annotation_sha256": "e124a8005baf615cb64d5935c75e1bda2ddb8db6b9d16f4239eb0b4cd984af87"
+    },
+    "cuts_14_dog_06": {
+      "vertices": 2385,
+      "off_sha256": "cb51d298a292ac8f47691285d354ce9c934067441a0815d32a46021fecea0e0f",
+      "archive_sha256": "5163d8c2786579cd3a1d4011c053237d161ea0d6f0c15f3a77a5117511c2b03a",
+      "annotation_sha256": "520f56fc0443fd68a451c960d40658d340f55ffeecaadc8e5369b145c06b7186"
+    },
+    "cuts_14_dog_08": {
+      "vertices": 2184,
+      "off_sha256": "6c30db6aa1a6b4e7da71354c357b74166165b10da5a19aad1f1203f5551687bc",
+      "archive_sha256": "81cc1e6c1df7305cce8cfe58c7ec5981accacf07f235a7aa9ba6b14b056d7ead",
+      "annotation_sha256": "dcefb10dce8abe1d3d5a6ca51f16a1875b1647d9ae2bc042b17026485883abe8"
+    },
+    "cuts_14_fox_01": {
+      "vertices": 2525,
+      "off_sha256": "2435ecd9d385e931ee1196368aac0d6e6e2e19c46e50d33331deeb9643a7fe40",
+      "archive_sha256": "acfe9b82b83499a328f90c7d1a41c996a26489079bf4591bf04c134d54fed561",
+      "annotation_sha256": "455e0958f89b0e7b297695d932aff23f91b34484c8cf3a866a5751404ec0ee25"
+    },
+    "cuts_14_fox_02": {
+      "vertices": 2644,
+      "off_sha256": "1f7057d549de964468bebb157caa56ca54eaa2488372f9c77ae63efc392da8a3",
+      "archive_sha256": "93e2c2e65f0b3a00238130446227c20195b83d99010801652ea428303cd7dc73",
+      "annotation_sha256": "4e1387297e6828b9c0b38e02b93c72ace6b311a95460e3a9e98737fe02fe6cab"
+    },
+    "cuts_14_lion_04": {
+      "vertices": 2685,
+      "off_sha256": "81b6956d5c24e09b9f906df579229e0b525bb885a042eea326f8d40b8c336375",
+      "archive_sha256": "c17f929f8733241f7a70b724463810803b17cd9aba798b73b6d1c6aa86ab1d5c",
+      "annotation_sha256": "05f4784022c84121698ff5a850bb8b32b5970567674be8f2f7c2fef65c94f8b2"
+    },
+    "cuts_15_dog_03": {
+      "vertices": 2777,
+      "off_sha256": "4b06bb9aab8ecb6845ae7983e1ce23d497f8720f4a03f91dc386776b46450f7d",
+      "archive_sha256": "cf84f8d51cd14c0383396289790b8459f445442a7d02b7eb0cfb4f15992f3668",
+      "annotation_sha256": "7afe26c29ca30f7886ce88e08a421be089a880ae68b4f6998db6778d425ac325"
+    },
+    "cuts_15_wolf_02": {
+      "vertices": 2207,
+      "off_sha256": "67d44d520e0ea1eae5860da67d3169ac3d3933241df6746d79d916944ffde358",
+      "archive_sha256": "4b187ae96f20806f373a181933ef95f6265a6ce5fe003667ce4d36a09452ba53",
+      "annotation_sha256": "0600b6aa6dbdc3d0007666270cfa8098910e164ef06d7f51d41afeeab7ea37f3"
+    },
+    "cuts_17_dog_02": {
+      "vertices": 2233,
+      "off_sha256": "ee621c7f07815b8702dcf6e9c3a9dff55ac5eaddcb559006e64e2ae57e0464e6",
+      "archive_sha256": "c69c605ed8290077adde0cf6abf5b0452a32bdeffa7c90a8dd3b3a1a072cf9d2",
+      "annotation_sha256": "f099ac86c5472b1b0ba3f873bec3c8d260f9f0f506b167bb3d074020fc868a05"
+    },
+    "cuts_17_dog_09": {
+      "vertices": 3115,
+      "off_sha256": "c5067f6877f25de12d9474f29c5d6b6dc950ba5c66ee901f93b50c42133eb2ab",
+      "archive_sha256": "9f16ee6c3dcfbd1d6b2c5dc300926fd8917ce8a39f677402cce2a02a63c25dc2",
+      "annotation_sha256": "6b319378792bbc23cfe50d8737456d2d093222ff48e3f3777a645114db534230"
+    },
+    "cuts_18_cow_01": {
+      "vertices": 2653,
+      "off_sha256": "4b916beec592cc6a555a2bd4ee0d95f878fa4f70a9fbf0765f26216561324325",
+      "archive_sha256": "2fda748a8ec0e97f398c32a6a1b2925f0c2d077d93101038c57f16966cc93996",
+      "annotation_sha256": "1eaaacd81ece38a5f169ef5c31fe0615c752902e24fbd1fc200f3a1f43507acb"
+    },
+    "cuts_18_cow_04": {
+      "vertices": 2087,
+      "off_sha256": "5645b34a287cbf6f428813e65fef3a3797e29b59f10f26b7409600777e887c58",
+      "archive_sha256": "1efb33c09c77f758d945320309991a59bc74c58a3fa9dc9c4d7d61afda2ab06f",
+      "annotation_sha256": "c2c09d38df180ee763714313518127f035ee161978df194064d1441775b7e3a0"
+    },
+    "cuts_18_cow_05": {
+      "vertices": 2312,
+      "off_sha256": "319d909494947f2f9ad20d05496ea9cd1374ebf5edc417d98ff4c0298ebcdd0d",
+      "archive_sha256": "2948472700f2164a352e35dca73432349a555682f44b31a6dad8c62874ff8675",
+      "annotation_sha256": "a7081d330c68720eb19b5573f9c353464a2241efd81ea63495295a86e07ebb7b"
+    },
+    "cuts_18_cow_07": {
+      "vertices": 2310,
+      "off_sha256": "0bea29de479d64826ca3128e3e3f95abab03674f32f244c8bfef535393cb2430",
+      "archive_sha256": "872aae0a51083dfaa03be72ed9553bad2ec2af6680e6702afcafcfe740cf97b9",
+      "annotation_sha256": "d7ba932efb0f66be7e67d3c9f5d634bdb265071923b70fc62141f0f34bbb0171"
+    },
+    "cuts_18_dog_05": {
+      "vertices": 2807,
+      "off_sha256": "16833c805f8a08a053ab079ad7452b220daeb36e121d98efc12ca775cdf8eacd",
+      "archive_sha256": "b77709cfba019ca957b8032928d05184acb91aa0a390af5da6b4cb01a97f12ad",
+      "annotation_sha256": "b872e28ec9f94ce89eb2742720e784f2b9d8692983bddae0f3f369d17c11c8f6"
+    },
+    "cuts_18_dog_08": {
+      "vertices": 3049,
+      "off_sha256": "7d91e3dc2eec4a9341f64a576d77700dafa28de84c873bc733e048c8bbe60b52",
+      "archive_sha256": "30083b5e6882526d30bc0881115de851de811120ca055a90b830e1e473f85662",
+      "annotation_sha256": "16078b53cd3278d235f6094447e158a2b9d6fc0ddd489a1f87515a6c66fc5189"
+    },
+    "cuts_18_fox_02": {
+      "vertices": 2393,
+      "off_sha256": "fef5046b42beed17ec6a24fb86f4791f736a0fe19203b0957696a13abdfd6e6e",
+      "archive_sha256": "f1fdde089f171d052ad6d3b15ba9610414fef3c1d4577ae4f3d2876db3e1bae4",
+      "annotation_sha256": "6819c189ece8ee796d53a75c173e2cfa04ab743deb3ca8654f59343ee7b6746b"
+    },
+    "cuts_19_cow_01": {
+      "vertices": 3311,
+      "off_sha256": "efd3fb3436af4d1039c0348a7b649fa8d25d1767049969c6873ded8cc6ff7732",
+      "archive_sha256": "1b0bf34263e59badb48870adb388946795d68f5680b1bff7ce19d2e5aeceebdf",
+      "annotation_sha256": "d722033ad99883c177a0574244d9dfd624d594bb556497c37d886cec1dbf86b1"
+    },
+    "cuts_19_dog_02": {
+      "vertices": 2346,
+      "off_sha256": "c30c66d23b3e2561027cdd5797e233ecfc337eda865cb9babc23711be3d7c883",
+      "archive_sha256": "bc189e30ce95383f8a163b5472deb5b7e1f11cf656dafade1b5cba38fe11fb20",
+      "annotation_sha256": "a8a872b3111f672faae3e6929851484c8bb8782689113615cfff1bb37744506d"
+    },
+    "cuts_19_fox_01": {
+      "vertices": 2720,
+      "off_sha256": "53c854f54bb2dd95aa04493689d26aa21fce4cc72249e4a22ccaa745b0e6e13e",
+      "archive_sha256": "4c9075d6edded61ec58074cff016d9d1da72b466130b9a6c991dad6081422d37",
+      "annotation_sha256": "dcad1c49bf319ae472e3edd6085047412caafb5d33ab06afa5951359990f9dec"
+    },
+    "cuts_19_lion_04": {
+      "vertices": 2296,
+      "off_sha256": "f01ba4fb9b4af82ed1c1725ff2228a868fb6ad8ecb349fe9314abf22ccbcd7d7",
+      "archive_sha256": "7238df31bdf21bf079f7a03372985551c5dd1f0dc574dc0ac7ed204238446cd7",
+      "annotation_sha256": "139b58b1705e9f3bf9375ea69200387a0636b9af980eb84def7e2dabafd4e876"
+    },
+    "cuts_1_cow_07": {
+      "vertices": 2151,
+      "off_sha256": "3f6f076d2eb374dfce382278db4236162ddd548ca81d20e5ecdbda8f1490e005",
+      "archive_sha256": "4cdae5687beff85994c5868b315aefdbe704ec2d41ba11a25405961eb2a1d26a",
+      "annotation_sha256": "427004824d91415602491a344a32d8178dd37d839df8d5e32b9717a03a583d22"
+    },
+    "cuts_1_cow_08": {
+      "vertices": 2211,
+      "off_sha256": "64d74e8e9de9382ec9bfa442ac45354cdbd9bb9dd6b3a2bbb3fc83cdb7766851",
+      "archive_sha256": "56bd2bbdb18a546cfeff74f75e399ca949a2ce43aab1da567df0680b296d3d11",
+      "annotation_sha256": "6def9f0e4efff890c2037e3eacb3031be30f92f667321111e2d9323d85e45f04"
+    },
+    "cuts_1_dog_01": {
+      "vertices": 2660,
+      "off_sha256": "242ff34baa2cea0e43508f31a96121238001df8e83e3af380cb55116fe03bef1",
+      "archive_sha256": "b0661c2f2f86fad35ba63eaf3d97753845c6cbd27caf31a30e28a7217fca2025",
+      "annotation_sha256": "0906b56e853f31a6b7dd664a4dbef3cd72030a19ffa2a7ae85640d35d898594c"
+    },
+    "cuts_1_dog_04": {
+      "vertices": 2228,
+      "off_sha256": "c869265a40f640c705ffb86c9959ffe3009ae66cd51e52408a3f4529faa783ae",
+      "archive_sha256": "9deba316f15c9574d75f36a10de474cb31f7dbd53caf2556306618416ae9d959",
+      "annotation_sha256": "477e40573122a9236252301f2757e8c56255b778a7ab40b942dc9ba82df7502f"
+    },
+    "cuts_1_dog_06": {
+      "vertices": 2684,
+      "off_sha256": "aaeaa624195fb1a897ceee98d1a4cba194e79a410b321733a69fb5228d6a3af4",
+      "archive_sha256": "bcd84044342e93ae84e32219222d05e18e4c774afddba5455b5a1bf91eaa7a5a",
+      "annotation_sha256": "69fdf512ae73900dee36f89e36e173a031b186c3af042dfae34b6a274cab3712"
+    },
+    "cuts_1_lion_03": {
+      "vertices": 2718,
+      "off_sha256": "1703225fa7ad3d8854e85ac9e2dfbb7da6e8b29a7ad5629c675d8fc5d8605d87",
+      "archive_sha256": "b1544c973510f9cad946751416b9ce788381ccdabed4902aa1fa2005658ae173",
+      "annotation_sha256": "1d983945e0d1ce7b11fd4a24b223439f40965cb73a0f9dfc06af7cf52f242138"
+    },
+    "cuts_20_cow_04": {
+      "vertices": 2105,
+      "off_sha256": "4c5ce883aacdf3d40eabb6cea0c81b3e400821088d1cbde0ec43e2a7bd637c47",
+      "archive_sha256": "80efdb560b06ffa67a8db5d903551d1871e2afa81ce1d3cdaeb2fd6bd8d3962f",
+      "annotation_sha256": "16cfcf0e384c662c1e7e2bab11af998929897094bff927ccec66547365f83dca"
+    },
+    "cuts_20_cow_08": {
+      "vertices": 2736,
+      "off_sha256": "ed938a85bc7e9fb9a7e92ff794105ddb87cd051b546dc05fb5e966fbbf80439f",
+      "archive_sha256": "39543e53f64a5db231365a941e311f97a1dc9bf455493ebac8c69a223d22215d",
+      "annotation_sha256": "fdc4c301ad0b06e734cbf8d853e4e1fdeef76b846c8211e89faa045fea9d5caa"
+    },
+    "cuts_20_dog_09": {
+      "vertices": 2594,
+      "off_sha256": "9b7ffbc8d291125dc6ab80b6b0ca6a9e06367ac2fda7f49f644b7744a36eb143",
+      "archive_sha256": "0c03088a952bf0c699134c9c5b03a263f2061824e70c7e7363900001733ba6c8",
+      "annotation_sha256": "567a65e6606d3d0bb301ceb166354151e3d9f74da4c00e8e17637dd4fd5c5afd"
+    },
+    "cuts_20_fox_04": {
+      "vertices": 2225,
+      "off_sha256": "6909cec6da6cdfffa3d576180c74c731333fcf8490091a7d59394bdc199ae95d",
+      "archive_sha256": "1bed61118a99bb10e057dc51acc9878f8580c2629a61987014b9f95312197786",
+      "annotation_sha256": "a0a670085162437a244d2800919773a4447b49cacc168e744a5b67f293d5583e"
+    },
+    "cuts_21_cow_01": {
+      "vertices": 2850,
+      "off_sha256": "631cd9d3710b5666adce169108d2edcfbce56b47d07a82c6bccbdf02fa84a17b",
+      "archive_sha256": "6164822fa815cfc7c360a4189202b46165827ef583511916826d339328fbc7e8",
+      "annotation_sha256": "3841eeeef9f38bd629b2ddc00b14962dc683bd7bde0b64d08c965911c1935368"
+    },
+    "cuts_21_dog_05": {
+      "vertices": 2751,
+      "off_sha256": "3729e6ed4566e755677c38f9030dae0af1aeb1c65d73f73b393f6ee1bcba73cd",
+      "archive_sha256": "473d12c85153d0ae5b2435e99d20ba261f01343c36c04c379873554a095dd9cf",
+      "annotation_sha256": "07073b987a56bc6dcc5c2544f7c9e7c1608ff55398f4f05693ca6ebffc44f03a"
+    },
+    "cuts_21_lion_01": {
+      "vertices": 1815,
+      "off_sha256": "186b4c23248047908bc5f3eb22c53933a2fc03b711999b4c36f39aaba1b18280",
+      "archive_sha256": "13f2b36beeb70432d4bffc554d1b0d2509cd8c9ccce2f90b58efb9ea918a765e",
+      "annotation_sha256": "acb9f672d820c6a8abdb63d703e983c4b7cac5d8feaa70b971114c4e42590fe8"
+    },
+    "cuts_22_fox_04": {
+      "vertices": 2905,
+      "off_sha256": "23ee7025a0ec2357397df80f215aef50d3eb35ada85fdccf4bab0569150c4b82",
+      "archive_sha256": "60de622b92e6109cded15d174e50d2b7c45bd71bb35df937bee104f864803e94",
+      "annotation_sha256": "505b1db91248677374c23c542c6db506f188e08b5e7c8c5e465f630430580803"
+    },
+    "cuts_22_lion_02": {
+      "vertices": 2481,
+      "off_sha256": "54ab57605b98e45ee9d1c2775687280830bcf1eb0ae363bab660eaaf35bb76df",
+      "archive_sha256": "9ce8ccfb01f746d7e8db3d5dbda17ed1db8c583148398d976f5acecf3d0b329d",
+      "annotation_sha256": "48c6740729d84fa4cad5ff1e65284f2909bd601b81bde567ae6cde54a1ca14f1"
+    },
+    "cuts_23_fox_01": {
+      "vertices": 2511,
+      "off_sha256": "fbdfed3ec4811cc5234f2668b562f2fc38ac121efea6d2baf47174c1382960b2",
+      "archive_sha256": "44eff228242167bb1b37444dd760000afd7973abaf268f3bfea416b1e4d3d963",
+      "annotation_sha256": "0ae2116958a42ae6624c9bc2b50770aa5c0c92cac2519926778345d813dbee2e"
+    },
+    "cuts_23_lion_02": {
+      "vertices": 2580,
+      "off_sha256": "555f1e50fcc0d4052c3fead31ea673a2858f829d9bb184c4bfb3320c688cc1c6",
+      "archive_sha256": "10d81fdeaa20b78d5da6162cda78ac5f3cafd7a8960816f0d9fcdbdd4f43d288",
+      "annotation_sha256": "b0480b635baeca7a8fbf12589bc1e79eac749612966222b19f083d03ffcfb336"
+    },
+    "cuts_24_cow_08": {
+      "vertices": 2741,
+      "off_sha256": "36c3b537dcb6ab1527bcdc05cc80b59baa8ea97a265d11f06515459371ab2491",
+      "archive_sha256": "a698c1d99e6dfc67517ceb9a27933e3c7e1c075208e879720d700b67f4f6df84",
+      "annotation_sha256": "9f9581f87cf5062c80566f8da1fd26bbe32479c420b031744883868f23d161c6"
+    },
+    "cuts_24_dog_04": {
+      "vertices": 2265,
+      "off_sha256": "6261fa90b5acda6a7283a7baaf2d64d59b777a58b09322d8346f37cf3e5d54e4",
+      "archive_sha256": "bd7582d6a52809ec10b5ff94eddb1265b77327a23b40f1e875e92eed1fe3d783",
+      "annotation_sha256": "94bd541fd70437ef33802d9b4fd727610711c5725bbbd7c2ba6c6162707ff27a"
+    },
+    "cuts_24_dog_06": {
+      "vertices": 2386,
+      "off_sha256": "0ce78dca3ed70ebdcaaaf1ae2c232953f48ce7d3781a579dfc5c36d4b7e92f11",
+      "archive_sha256": "65486f6d0068210af6ce8582375b9b94d524b75468809871714b6d52ae4078fd",
+      "annotation_sha256": "5c604bceae385db340f89d326cb55808ce1416c27125ef8ecdd8d0e1111f47a9"
+    },
+    "cuts_24_fox_01": {
+      "vertices": 2290,
+      "off_sha256": "c8fd3826762bf42c3082bfa12d94505d9dbcad72176734ee3bdf09f0c85f31f4",
+      "archive_sha256": "04d32dc071d5c6a857f1ed57ba1859fe40e2d2dbbbdc056572fd95f29092e2a9",
+      "annotation_sha256": "97df3ff5f16805809ae1a631ae807dcd89fabf4559403f5c049a08965c90de09"
+    },
+    "cuts_24_lion_02": {
+      "vertices": 2288,
+      "off_sha256": "c197ea1940b63e2914645b84fbc735f152197fe35ae668727bf09ef06e0cdfe0",
+      "archive_sha256": "a8c76a0d85432315550e282dbeb6f7aabc70f935f0f118b7791343254149ec68",
+      "annotation_sha256": "52bcdd8f6011adb3a8937c508a9e6fdcbd6ee806f2bb33e72cd9b86eb6876b19"
+    },
+    "cuts_24_wolf_02": {
+      "vertices": 3115,
+      "off_sha256": "47b6eb415612b2eeccdd437f5a3d62afd5f4d9ef4494c2a0ea0901520f991b00",
+      "archive_sha256": "8dc4d7c327f6e3f0f5994ece9ee67298429453ceef67dc9950897f182757a8f1",
+      "annotation_sha256": "8877f8d3fc8037b3e43a52bea918ab1ac98325c83d9c4939a802cb91d55ba0a6"
+    },
+    "cuts_25_cow_04": {
+      "vertices": 3082,
+      "off_sha256": "8662bc18b0e3107591c38a4776b5345a1796b280abfd6aa4990ad14eeec1a2ab",
+      "archive_sha256": "aee49784c2e3cbe5a675e52815f7a23f94d98121a9be67417eb68eb52d8b5094",
+      "annotation_sha256": "0c6f62692cc905a718861e0baefd8c25e212007ffa3fc2a35d24bd7abee0ff4d"
+    },
+    "cuts_25_cow_06": {
+      "vertices": 2136,
+      "off_sha256": "05c187208eae5dcc682bde2023051159d783a7e08e2c0e9c735d8c44fc86965c",
+      "archive_sha256": "ff424b7d0a633194cb33642f475dc54716bee95af57600c51e4ca0ca551d8f42",
+      "annotation_sha256": "e91259742736b0caac9ca69671fffc1da5fd87c4ab550a1fae6f7361d4230a98"
+    },
+    "cuts_25_lion_04": {
+      "vertices": 2341,
+      "off_sha256": "734d3b6c1acd2256a53384f0ea3bdf260684c43a0fa023616eff6d3cead6b2ee",
+      "archive_sha256": "03cdc3b6a934253838f287a88a5840dbc3b3573ed452f97b56859f80e9afcb96",
+      "annotation_sha256": "f76220156fc8e3d2d7b890c2540c5ab5a21cee54b2137e866dc66df0c696fb63"
+    },
+    "cuts_2_cow_05": {
+      "vertices": 2045,
+      "off_sha256": "72f120077eee3202a880014aaeddc1f64c4e1584c91bceee13c7b667eb1a3b17",
+      "archive_sha256": "484df7a710de46c97f015dcf516cd4eff9731555f98808a8c870570218d3fc44",
+      "annotation_sha256": "d7ebc7673cd8a81d60871bdea88d525feca20b53a17707be6e594cf2514e75ff"
+    },
+    "cuts_2_dog_03": {
+      "vertices": 2073,
+      "off_sha256": "07546b175b5eb739030239b725e71f99f25346992fc7a827d4cb4eb625a1e724",
+      "archive_sha256": "3d79814555433fe39bd2a1e961ecd7de8c76c99c66439c2a9024cf4e0376f87f",
+      "annotation_sha256": "479f19c9517057b6e02e1e91ec1e1d5c7d056db31eef97c2feef9f3c320d9423"
+    },
+    "cuts_2_fox_02": {
+      "vertices": 1540,
+      "off_sha256": "406bed8130f7df9e355c939f94bbc6a62aed9b37ac2e4a85291317c78d68be4f",
+      "archive_sha256": "af3902adabc367134db11c669a060acb72f62247f3da8cd56fc4a66454957f2c",
+      "annotation_sha256": "2710a574f3dc75fd2d5b06d634fe3bd3018b78fafe9f6d387b2426bf2895b34a"
+    },
+    "cuts_2_fox_04": {
+      "vertices": 2071,
+      "off_sha256": "423ba9fae696482e1591932316245350be8cb85b5569caf3f2e14b1a2c14983d",
+      "archive_sha256": "2b03a2bb7aa82556274128992fadaf6607dde9a1d42e97cc62288c6f06d6bb02",
+      "annotation_sha256": "865b5dd04db1b26fef54a783ef50f7419d045fe1a059bc322bddddf7fa734dda"
+    },
+    "cuts_2_lion_02": {
+      "vertices": 2323,
+      "off_sha256": "64acbddc142a634c2440c52e607b9bd9dfe92bc11a2410149cb9be68fcacdbf9",
+      "archive_sha256": "65815a0e27f84cb738b94cba97e99dad5e934323e83d5d6e2c0cf82829fa2e50",
+      "annotation_sha256": "2769ecb6c32c17b5ecc0dd5d3db1ef860f82b5607a69d58386960188e4237135"
+    },
+    "cuts_3_dog_02": {
+      "vertices": 2523,
+      "off_sha256": "8e8bc528e4aa13ff43e358f63fb7705ffd7959c8c7e5d46ed5060fa257d9f517",
+      "archive_sha256": "9f4f799d4131fd547abf27909e4fbfcba8f060ef4c2f52d7fa456ab6489b2e1f",
+      "annotation_sha256": "2a0cc6afadae5c3d7578997ba6882c5287e58db4e9f5c675f267581a317f62fc"
+    },
+    "cuts_3_dog_09": {
+      "vertices": 2844,
+      "off_sha256": "d97157ed8c4e412d4b2588bea256d8ab6d9a6f7011e49febdfab37cdf73d9464",
+      "archive_sha256": "20154386da56918193a7283903d47b550474c8db35a243e06746c649cabdb2eb",
+      "annotation_sha256": "649d95b32e847102e5af671d085f8d8b97b0da94436d7ec697ad9af741f80213"
+    },
+    "cuts_4_cow_01": {
+      "vertices": 2176,
+      "off_sha256": "0c4170d9c02a8595b4e90e3910b130e059c17d0c7b6b4b9c36c8c8acfeb90232",
+      "archive_sha256": "5719a642e8ca30c90f6e83924c987783de7a18189de7951aa6423305511a3a58",
+      "annotation_sha256": "a0dc87f50fba17b3ba8051b90f8858fab5e3c866d0236a721ebc53f9817dccf7"
+    },
+    "cuts_4_fox_02": {
+      "vertices": 2469,
+      "off_sha256": "f0d598763c883d10122cb78cedb98e24896463dcb4c4221e2d3e5ddc5c7ebcb2",
+      "archive_sha256": "d1f20deb545551928cc31f323c6f72ca9a2031783f1eee2e79f660eec9d4514c",
+      "annotation_sha256": "a8a77e4d290743ff9c58e0c7a44f1ad65f14752207f6e00e92f5e97a9000614c"
+    },
+    "cuts_4_lion_01": {
+      "vertices": 2422,
+      "off_sha256": "0eb0e32c6eb2a37cc97759f4acd9203e76813797ce92edaf31bc5a0d3756fcb3",
+      "archive_sha256": "728ea19d42c715eac24efb7208f5e7465dd4cf2bd88ff2956fcd248f6a118932",
+      "annotation_sha256": "8821a91f81bbfc723655d38b5aed175148b043722b88dab1304cf7b92c279384"
+    },
+    "cuts_4_wolf_01": {
+      "vertices": 2798,
+      "off_sha256": "d42f7cf7f071b9e4cb0a809c76210a3379967ed4071e4cea602e71f4b1c18e27",
+      "archive_sha256": "5c725e759baa22f85780b686bd37aebda92b4426b14c922ed06f3a3caa6749c5",
+      "annotation_sha256": "670ae79a6ec80495eca8acd75fb4dc7e1d4a7602922c99be437ac692f0e8cec2"
+    },
+    "cuts_5_dog_08": {
+      "vertices": 2593,
+      "off_sha256": "5b757d119f7279e7181bbc557f3d5db39a17a1f2141bf8d84b3b4caa42c5d008",
+      "archive_sha256": "5cee6873fd1190b141206c6178b8e2f1ad4f82d52647d03cc6722ed9aa719668",
+      "annotation_sha256": "c6dec89adf789c7cea66b547a9b840879d72ded1ca4623089695a504437633f1"
+    },
+    "cuts_6_cow_04": {
+      "vertices": 2346,
+      "off_sha256": "3ff7d7d4ef54b75d73ece3c785d300571484da174db04ea32184001862b1e1aa",
+      "archive_sha256": "059de393228cd377082a4136cda7b7ee3bdc0fd9f48fcea3f6b57b4f9d296e03",
+      "annotation_sha256": "b9135cbb9e83161e8714ed78f77e2eaf95b1c32c0e8bb95f5e450e30cb0942eb"
+    },
+    "cuts_6_dog_08": {
+      "vertices": 3013,
+      "off_sha256": "4c407f17c347e83ebeccf7b7e92278943c2160fa2138a3455c5e4f679be6d6f7",
+      "archive_sha256": "76dcc9848c8c54ae90c7d4f656fbf4c3c5cff7974787e0a6e191efb4e2004199",
+      "annotation_sha256": "bed723faea48eeb45a42693684008e3c007a7a9e2f4e33c6a3801130b2b86bdb"
+    },
+    "cuts_6_wolf_02": {
+      "vertices": 2466,
+      "off_sha256": "d61513e9a2a4ff3c5b53db47af8bbbc320d270025f18cd22ebebad759f694190",
+      "archive_sha256": "dd25a679e20cd0a7c5f73ce6aa1f6d10f6a702997a1b736af2ddce58d0b71fa2",
+      "annotation_sha256": "a5652816eed07c8ae300585d03d96e5006de070365f886c964127a3b1304fa2b"
+    },
+    "cuts_7_cow_02": {
+      "vertices": 2914,
+      "off_sha256": "07cf2f6f8328e8ed2331b75189d9b805574481aa01e01e7b5843e6bba0a484b8",
+      "archive_sha256": "049be21e20366287d8244651f5a97484d5fdbeebb0c33d910bf0ca0d9ec0a9cb",
+      "annotation_sha256": "0b5ddc65c24182ad82bec21f1cdd55b03232f2a1c4a02efad82dbddfd13cb82f"
+    },
+    "cuts_7_cow_04": {
+      "vertices": 2567,
+      "off_sha256": "0635a7c50364d7d264d1373b9962e33dd703f65160673deb0b9c0094fb47b022",
+      "archive_sha256": "d111129c297da3781171ecc7d143c109cf884959e3ea91aad4478dc27f3318f5",
+      "annotation_sha256": "f4753f74526f709573ba3ced1bbb8d26f13d9925fc52e43c15259cafb612755e"
+    },
+    "cuts_7_dog_01": {
+      "vertices": 2279,
+      "off_sha256": "ea1a7cb71033033b1b93a7287bc84a428249bd06a1b6059b1e74dc54b9a149ab",
+      "archive_sha256": "de3e0b21b7c85871f841424207ebc92426c110d3b6f47cd9c2dc3669a505a4d6",
+      "annotation_sha256": "638541ab02a8a909cf2675a67ff877b7d53a362c2ff04f8892a3df4a0155b508"
+    },
+    "cuts_7_lion_04": {
+      "vertices": 2256,
+      "off_sha256": "bdb21e945ccf5d1df24fb42d6944fa7c7e88bec44d0072b6b02efb5912f34d3b",
+      "archive_sha256": "80eecdad3393c724fc7c7f0f1b8ecb834c11753dc36b091d173fb61bf6646134",
+      "annotation_sha256": "15fe75ce4a630349569246624e83d409a7f0dc186eedeb9f2114947e86cffefd"
+    },
+    "cuts_8_lion_02": {
+      "vertices": 3030,
+      "off_sha256": "7bea45b8ff6e5e80255e157277b94ac4b65168e465ca419c50e9ca97ae01e1df",
+      "archive_sha256": "1c55625e1d5f78ec0f04b8d19aae019ddf2e4c06dd9651162c51b8e0268e4465",
+      "annotation_sha256": "a4a4d6786a671d4cb3088e5a83b4f9e6babc3848df1807fe90445f818f9807bd"
+    },
+    "cuts_8_wolf_01": {
+      "vertices": 2448,
+      "off_sha256": "df5b85180f94c66270655133456e23dd7da1fcb8823e27224641a0f226b8e32f",
+      "archive_sha256": "1035b6a0f0fa5ee5d3a0b1a1ceb7077e2b3b0f3a46f483e5c8284c03285aa580",
+      "annotation_sha256": "fcd37528031050fbff8367d7161eb77b5d0bf81831ec2ab3cd6e50d89a1c6565"
+    },
+    "cuts_9_cow_02": {
+      "vertices": 2132,
+      "off_sha256": "044160e08d9dfd2a67589cc54ff3ad9f9acfbdb7a0ba4c7292f536350dda197d",
+      "archive_sha256": "abf098a9d69b0f5d16fbb2050b5ffd6148488432a2a9e4b2d4c72842a59f2ece",
+      "annotation_sha256": "6e1d3c6d73c79c4907cde14f233f7d9139b8805641b3d020875d0f1a9d95c9a6"
+    },
+    "cuts_9_cow_07": {
+      "vertices": 2828,
+      "off_sha256": "a5bc708ce40519f251dfe213c5fb75f4734375c53bdb1b53c500b9821f6c573e",
+      "archive_sha256": "896ca199d9716e0fbd94a97282ac52e9f8bf63d86f994b8ab2ad5e0a96e0bba6",
+      "annotation_sha256": "df594025d5cb5fba1725bd08e1a8056b45c2d3f67a9ac3bf8ddb0926f7cb864a"
+    },
+    "cuts_9_dog_06": {
+      "vertices": 3006,
+      "off_sha256": "269189c8b50ebfcfc5d6023856e9447f3fc513fcfa4e24422e337f84ecc080a1",
+      "archive_sha256": "89224b2f47731722ae7317f81096fcdc8e76b1ffaeea9f69ad2441ec508a6a02",
+      "annotation_sha256": "1fe03acf05e5208490c3b70e82b54485303f3ccadb3c6f830d68d0ec24a2150c"
+    },
+    "cuts_9_lion_01": {
+      "vertices": 3133,
+      "off_sha256": "24a793fedfeb9444b758ad74cc58e34c125951a419121b9bcd4c0d4048731fef",
+      "archive_sha256": "bbee728dd4dcba9019e520d82fc88a314385a6b5bd89a2c8d425bff8a7b7dce1",
+      "annotation_sha256": "2d5437d22f465d90791b596a318b026f21aba27a4654349b7a6ab0e555df742d"
+    },
+    "cuts_9_lion_04": {
+      "vertices": 2917,
+      "off_sha256": "12f514a36aba5335160b148cb48a03eccdd6c5896133af43c811cb17537ee39c",
+      "archive_sha256": "4c0cdab74875adaafb0dc6b9f27afc5a2941ea35bc4a644144e23aca7269dc98",
+      "annotation_sha256": "11c12dab96e4192ddc2713f8fd2f389ccb5a0395803eaec95660a070209e932b"
+    },
+    "cuts_9_wolf_02": {
+      "vertices": 2424,
+      "off_sha256": "4541b8198399c3990b52e1e89009e38fbb688dbd0615941e46b5360804a6a26d",
+      "archive_sha256": "e4c78a3eb09415b121616c5cf024dce8f234919b296e2f0b5e7068a323d8bfd5",
+      "annotation_sha256": "0a16ac3edf39f22765ab95016c3994baf04e93b8c0f33c42dab4ae29dfb68a2e"
+    }
+  },
+  "pairs": [
+    {
+      "meshes": [
+        "cuts_0_cow_04",
+        "cuts_14_lion_04"
+      ],
+      "sample_map": "cuts_0_cow_04_cuts_14_lion_04.vts",
+      "directions": [
+        {
+          "source": "cuts_0_cow_04",
+          "target": "cuts_14_lion_04",
+          "map": "cuts_0_cow_04_cuts_14_lion_04.vts",
+          "overlap": 0.2937219730941704,
+          "sha256": "2a0f698305b4c96879bc27fff1f3d22711db9a677fd2509c453807a2d1034bbb"
+        },
+        {
+          "source": "cuts_14_lion_04",
+          "target": "cuts_0_cow_04",
+          "map": "cuts_14_lion_04_cuts_0_cow_04.vts",
+          "overlap": 0.2782122905027933,
+          "sha256": "971412737a9c473cc8f1331f7965371a33840565bd1111f11de5680f95119810"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_0_cow_07",
+        "cuts_18_dog_08"
+      ],
+      "sample_map": "cuts_0_cow_07_cuts_18_dog_08.vts",
+      "directions": [
+        {
+          "source": "cuts_0_cow_07",
+          "target": "cuts_18_dog_08",
+          "map": "cuts_0_cow_07_cuts_18_dog_08.vts",
+          "overlap": 0.7995937711577522,
+          "sha256": "bd28aba6d284d058815100b0e339572c5d7ae442e94ac9fc3c0141e686ffb114"
+        },
+        {
+          "source": "cuts_18_dog_08",
+          "target": "cuts_0_cow_07",
+          "map": "cuts_18_dog_08_cuts_0_cow_07.vts",
+          "overlap": 0.6821908822564775,
+          "sha256": "1b7c7e57f284e56096e841973127d3278515356ed8b8839b332c6b47817dea50"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_0_dog_01",
+        "cuts_9_lion_01"
+      ],
+      "sample_map": "cuts_0_dog_01_cuts_9_lion_01.vts",
+      "directions": [
+        {
+          "source": "cuts_0_dog_01",
+          "target": "cuts_9_lion_01",
+          "map": "cuts_0_dog_01_cuts_9_lion_01.vts",
+          "overlap": 0.17914543316346532,
+          "sha256": "9ffe2ce4c2d5e981fcc9ff20e217597be1134bb3ada355ef6129fdf444580444"
+        },
+        {
+          "source": "cuts_9_lion_01",
+          "target": "cuts_0_dog_01",
+          "map": "cuts_9_lion_01_cuts_0_dog_01.vts",
+          "overlap": 0.15959144589849983,
+          "sha256": "88f46fa671dd1921cc87b39effc34966b6c28b2f2e175d2702c37d11f0b9e2e8"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_0_dog_09",
+        "cuts_10_lion_04"
+      ],
+      "sample_map": "cuts_0_dog_09_cuts_10_lion_04.vts",
+      "directions": [
+        {
+          "source": "cuts_0_dog_09",
+          "target": "cuts_10_lion_04",
+          "map": "cuts_0_dog_09_cuts_10_lion_04.vts",
+          "overlap": 0.209765625,
+          "sha256": "072ffa9941c001aebcbf3ee3021531c89a3490f59a38b7314aa376984ffdcf3e"
+        },
+        {
+          "source": "cuts_10_lion_04",
+          "target": "cuts_0_dog_09",
+          "map": "cuts_10_lion_04_cuts_0_dog_09.vts",
+          "overlap": 0.19252213840603477,
+          "sha256": "dce75097ff9472c3d2ccd67b5c822c3fe8765763f67f5c4b7f2c5a75a14baff1"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_0_fox_01",
+        "cuts_9_cow_07"
+      ],
+      "sample_map": "cuts_0_fox_01_cuts_9_cow_07.vts",
+      "directions": [
+        {
+          "source": "cuts_0_fox_01",
+          "target": "cuts_9_cow_07",
+          "map": "cuts_0_fox_01_cuts_9_cow_07.vts",
+          "overlap": 0.1478927203065134,
+          "sha256": "dbe467df77ff8b445dc8923fbfc62735127474d2a44e236c0bd891624a3bb65f"
+        },
+        {
+          "source": "cuts_9_cow_07",
+          "target": "cuts_0_fox_01",
+          "map": "cuts_9_cow_07_cuts_0_fox_01.vts",
+          "overlap": 0.13826025459688826,
+          "sha256": "46c2b28d0b07e70db89f49ff3d5b55de8d7eeaa26a11a04c64931567a2856a65"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_10_lion_01",
+        "cuts_21_lion_01"
+      ],
+      "sample_map": "cuts_10_lion_01_cuts_21_lion_01.vts",
+      "directions": [
+        {
+          "source": "cuts_10_lion_01",
+          "target": "cuts_21_lion_01",
+          "map": "cuts_10_lion_01_cuts_21_lion_01.vts",
+          "overlap": 0.15255399382927665,
+          "sha256": "42e391ed9842b929379a1a22e0b77f4ff402a93da85dadc12d847ebc26f683bf"
+        },
+        {
+          "source": "cuts_21_lion_01",
+          "target": "cuts_10_lion_01",
+          "map": "cuts_21_lion_01_cuts_10_lion_01.vts",
+          "overlap": 0.24683195592286503,
+          "sha256": "79135d009a90d6d1f8303915bb907053cebf06abdf08cf5a75cbaa79fb9c6ec1"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_11_cow_04",
+        "cuts_2_cow_05"
+      ],
+      "sample_map": "cuts_11_cow_04_cuts_2_cow_05.vts",
+      "directions": [
+        {
+          "source": "cuts_11_cow_04",
+          "target": "cuts_2_cow_05",
+          "map": "cuts_11_cow_04_cuts_2_cow_05.vts",
+          "overlap": 0.36082474226804123,
+          "sha256": "92c49fb5973c2c1e70e2270433d594407243b2cf9545f2938605ab1fc622d881"
+        },
+        {
+          "source": "cuts_2_cow_05",
+          "target": "cuts_11_cow_04",
+          "map": "cuts_2_cow_05_cuts_11_cow_04.vts",
+          "overlap": 0.4953545232273839,
+          "sha256": "7b9f5fdb0b4a2c8beab1c6adf2ad036940b7dab5c852b288f3ac5603ec7817ae"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_11_dog_02",
+        "cuts_1_cow_08"
+      ],
+      "sample_map": "cuts_11_dog_02_cuts_1_cow_08.vts",
+      "directions": [
+        {
+          "source": "cuts_11_dog_02",
+          "target": "cuts_1_cow_08",
+          "map": "cuts_11_dog_02_cuts_1_cow_08.vts",
+          "overlap": 0.12760778859527122,
+          "sha256": "c9b37c73f5f3ca6738572dc6992fc557f0c4481dc6cf013988ac4cca722df00c"
+        },
+        {
+          "source": "cuts_1_cow_08",
+          "target": "cuts_11_dog_02",
+          "map": "cuts_1_cow_08_cuts_11_dog_02.vts",
+          "overlap": 0.16960651289009498,
+          "sha256": "4ec98cb229fd353af77549e39c54b2ef67c802a446af5ae0d4934b611f49ab52"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_11_dog_09",
+        "cuts_25_cow_06"
+      ],
+      "sample_map": "cuts_11_dog_09_cuts_25_cow_06.vts",
+      "directions": [
+        {
+          "source": "cuts_11_dog_09",
+          "target": "cuts_25_cow_06",
+          "map": "cuts_11_dog_09_cuts_25_cow_06.vts",
+          "overlap": 0.7367556468172485,
+          "sha256": "e4eb8a63d84a756c1a65aa9378d1009244f04cec7b1afe0bb73afba2151bb0fb"
+        },
+        {
+          "source": "cuts_25_cow_06",
+          "target": "cuts_11_dog_09",
+          "map": "cuts_25_cow_06_cuts_11_dog_09.vts",
+          "overlap": 0.7415730337078652,
+          "sha256": "99ffa3a6246b115448b97f686d34af3d0d8dd114512b4139d8964d239afbd984"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_11_lion_01",
+        "cuts_20_cow_04"
+      ],
+      "sample_map": "cuts_11_lion_01_cuts_20_cow_04.vts",
+      "directions": [
+        {
+          "source": "cuts_11_lion_01",
+          "target": "cuts_20_cow_04",
+          "map": "cuts_11_lion_01_cuts_20_cow_04.vts",
+          "overlap": 0.20955315870570107,
+          "sha256": "462496e93c8b432876b322a11f59ad8d8b2db1ab9f813176306b13ab700be97a"
+        },
+        {
+          "source": "cuts_20_cow_04",
+          "target": "cuts_11_lion_01",
+          "map": "cuts_20_cow_04_cuts_11_lion_01.vts",
+          "overlap": 0.233729216152019,
+          "sha256": "13208052667e1a33da0efce1bf2317516aa46e221cdbb0643200eeb5420e06e3"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_11_lion_03",
+        "cuts_17_dog_02"
+      ],
+      "sample_map": "cuts_11_lion_03_cuts_17_dog_02.vts",
+      "directions": [
+        {
+          "source": "cuts_11_lion_03",
+          "target": "cuts_17_dog_02",
+          "map": "cuts_11_lion_03_cuts_17_dog_02.vts",
+          "overlap": 0.11742846525455221,
+          "sha256": "6e24543bd7a7d5717daeb05075fb334bceae76feb34c28adeca3f92da687f3a0"
+        },
+        {
+          "source": "cuts_17_dog_02",
+          "target": "cuts_11_lion_03",
+          "map": "cuts_17_dog_02_cuts_11_lion_03.vts",
+          "overlap": 0.14240931482310792,
+          "sha256": "49b793c3dcdaabc91aaa49208a2179e53db014dd5b400a6ed2c28fede4fb2633"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_12_cow_07",
+        "cuts_22_lion_02"
+      ],
+      "sample_map": "cuts_12_cow_07_cuts_22_lion_02.vts",
+      "directions": [
+        {
+          "source": "cuts_12_cow_07",
+          "target": "cuts_22_lion_02",
+          "map": "cuts_12_cow_07_cuts_22_lion_02.vts",
+          "overlap": 0.14447683835438938,
+          "sha256": "6b2dac08be878d1adee51db52b3779dc83b8308adf7ec299806e3c7f68cb69f6"
+        },
+        {
+          "source": "cuts_22_lion_02",
+          "target": "cuts_12_cow_07",
+          "map": "cuts_22_lion_02_cuts_12_cow_07.vts",
+          "overlap": 0.18137847642079807,
+          "sha256": "39e27e837463dd71452e2c5be86d7fd571ab0e5a6805a5c388aa6fc09bf41c6a"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_13_dog_06",
+        "cuts_3_dog_02"
+      ],
+      "sample_map": "cuts_13_dog_06_cuts_3_dog_02.vts",
+      "directions": [
+        {
+          "source": "cuts_13_dog_06",
+          "target": "cuts_3_dog_02",
+          "map": "cuts_13_dog_06_cuts_3_dog_02.vts",
+          "overlap": 0.7481959741739461,
+          "sha256": "54e5b885ae6d063fbb366c175d45d0b482aae74d479ffce32941e78fa67ff864"
+        },
+        {
+          "source": "cuts_3_dog_02",
+          "target": "cuts_13_dog_06",
+          "map": "cuts_3_dog_02_cuts_13_dog_06.vts",
+          "overlap": 0.7752675386444708,
+          "sha256": "0f68f9c97c31bbf8f45b4df097b3528791f63f3c82cde354b45da37dac6509e3"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_14_cow_04",
+        "cuts_18_cow_07"
+      ],
+      "sample_map": "cuts_14_cow_04_cuts_18_cow_07.vts",
+      "directions": [
+        {
+          "source": "cuts_14_cow_04",
+          "target": "cuts_18_cow_07",
+          "map": "cuts_14_cow_04_cuts_18_cow_07.vts",
+          "overlap": 0.1005061460592914,
+          "sha256": "cfaa6c2f0716f1bddb3840b825ac61367cb749146917e6f1877a86df998dba17"
+        },
+        {
+          "source": "cuts_18_cow_07",
+          "target": "cuts_14_cow_04",
+          "map": "cuts_18_cow_07_cuts_14_cow_04.vts",
+          "overlap": 0.1393939393939394,
+          "sha256": "301f7d9f95e7853a7490a985c240ff68ed355905499e03717b48257809a37873"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_14_dog_06",
+        "cuts_1_cow_07"
+      ],
+      "sample_map": "cuts_14_dog_06_cuts_1_cow_07.vts",
+      "directions": [
+        {
+          "source": "cuts_14_dog_06",
+          "target": "cuts_1_cow_07",
+          "map": "cuts_14_dog_06_cuts_1_cow_07.vts",
+          "overlap": 0.24276729559748428,
+          "sha256": "4d63a08ca16e77930f69260f94399d8941c64ff41a6b2a9232629b05d7908cf2"
+        },
+        {
+          "source": "cuts_1_cow_07",
+          "target": "cuts_14_dog_06",
+          "map": "cuts_1_cow_07_cuts_14_dog_06.vts",
+          "overlap": 0.2533705253370525,
+          "sha256": "ca053ac2382d2c982b2bb5d1750344b9f043adcf8bb6253e44fb29a12d9c48cf"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_14_dog_08",
+        "cuts_24_cow_08"
+      ],
+      "sample_map": "cuts_14_dog_08_cuts_24_cow_08.vts",
+      "directions": [
+        {
+          "source": "cuts_14_dog_08",
+          "target": "cuts_24_cow_08",
+          "map": "cuts_14_dog_08_cuts_24_cow_08.vts",
+          "overlap": 0.663003663003663,
+          "sha256": "0374308a89d411033fb99f2808ffd0fc1d45cba8eab00eba78fca884f9314ee1"
+        },
+        {
+          "source": "cuts_24_cow_08",
+          "target": "cuts_14_dog_08",
+          "map": "cuts_24_cow_08_cuts_14_dog_08.vts",
+          "overlap": 0.37650492520977746,
+          "sha256": "06d8c39045910e35bbe81951948500fc58a11f27958b130219df412e68b64b2e"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_14_fox_01",
+        "cuts_3_dog_09"
+      ],
+      "sample_map": "cuts_14_fox_01_cuts_3_dog_09.vts",
+      "directions": [
+        {
+          "source": "cuts_14_fox_01",
+          "target": "cuts_3_dog_09",
+          "map": "cuts_14_fox_01_cuts_3_dog_09.vts",
+          "overlap": 0.6673267326732674,
+          "sha256": "72fa8aacffc12993cc9d0a3c7c44a7bb65ee16a58f46f00e5c222d72ee2b2b68"
+        },
+        {
+          "source": "cuts_3_dog_09",
+          "target": "cuts_14_fox_01",
+          "map": "cuts_3_dog_09_cuts_14_fox_01.vts",
+          "overlap": 0.5847398030942335,
+          "sha256": "ac5185977d59c98cc123d2b753e46c0402b06e21121a0080e9ff262671c6695c"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_14_fox_02",
+        "cuts_9_dog_06"
+      ],
+      "sample_map": "cuts_14_fox_02_cuts_9_dog_06.vts",
+      "directions": [
+        {
+          "source": "cuts_14_fox_02",
+          "target": "cuts_9_dog_06",
+          "map": "cuts_14_fox_02_cuts_9_dog_06.vts",
+          "overlap": 0.3600605143721634,
+          "sha256": "b0838dc9028ea17efd9220cc8d5264216aa805000e5c5a25821364e954e0a1f6"
+        },
+        {
+          "source": "cuts_9_dog_06",
+          "target": "cuts_14_fox_02",
+          "map": "cuts_9_dog_06_cuts_14_fox_02.vts",
+          "overlap": 0.34830339321357284,
+          "sha256": "c0a2140af6a752412448c831029344f60c377f36dc661f0886ec696a9ea8152f"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_15_dog_03",
+        "cuts_20_cow_08"
+      ],
+      "sample_map": "cuts_15_dog_03_cuts_20_cow_08.vts",
+      "directions": [
+        {
+          "source": "cuts_15_dog_03",
+          "target": "cuts_20_cow_08",
+          "map": "cuts_15_dog_03_cuts_20_cow_08.vts",
+          "overlap": 0.1321570039611091,
+          "sha256": "7f63c74d640af5129ab67eaa5a2a7b85e572620205123edef2204442889d8e4e"
+        },
+        {
+          "source": "cuts_20_cow_08",
+          "target": "cuts_15_dog_03",
+          "map": "cuts_20_cow_08_cuts_15_dog_03.vts",
+          "overlap": 0.11951754385964912,
+          "sha256": "80072bcf63d13593a533977b43f74cdce3a3caee3c51df8a927b8cc13008c1a4"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_15_wolf_02",
+        "cuts_7_cow_02"
+      ],
+      "sample_map": "cuts_15_wolf_02_cuts_7_cow_02.vts",
+      "directions": [
+        {
+          "source": "cuts_15_wolf_02",
+          "target": "cuts_7_cow_02",
+          "map": "cuts_15_wolf_02_cuts_7_cow_02.vts",
+          "overlap": 0.2723153602174898,
+          "sha256": "134b5750f2a9b978ce2ed5f35104455dc1b579f47d73c903624c1e79566183d5"
+        },
+        {
+          "source": "cuts_7_cow_02",
+          "target": "cuts_15_wolf_02",
+          "map": "cuts_7_cow_02_cuts_15_wolf_02.vts",
+          "overlap": 0.19492107069320522,
+          "sha256": "5af65da9ff82dd242651dff01b5f38ecdbc51582d182a6eb490a4ca7dac846d9"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_17_dog_09",
+        "cuts_2_dog_03"
+      ],
+      "sample_map": "cuts_17_dog_09_cuts_2_dog_03.vts",
+      "directions": [
+        {
+          "source": "cuts_17_dog_09",
+          "target": "cuts_2_dog_03",
+          "map": "cuts_17_dog_09_cuts_2_dog_03.vts",
+          "overlap": 0.2898876404494382,
+          "sha256": "0d71c3420dbaa115889463225073dea5f4493952cb775eb9582746c0600a9482"
+        },
+        {
+          "source": "cuts_2_dog_03",
+          "target": "cuts_17_dog_09",
+          "map": "cuts_2_dog_03_cuts_17_dog_09.vts",
+          "overlap": 0.47563917028461167,
+          "sha256": "67d16f21b5ec36f54bbfcf5004e4f9b657f24b448795ae5936400207153630ec"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_18_cow_01",
+        "cuts_1_dog_04"
+      ],
+      "sample_map": "cuts_18_cow_01_cuts_1_dog_04.vts",
+      "directions": [
+        {
+          "source": "cuts_18_cow_01",
+          "target": "cuts_1_dog_04",
+          "map": "cuts_18_cow_01_cuts_1_dog_04.vts",
+          "overlap": 0.33773087071240104,
+          "sha256": "ee0fe36577f0c13141990548d2271aee3944cabe36927a76d461a2eba4b9fcdd"
+        },
+        {
+          "source": "cuts_1_dog_04",
+          "target": "cuts_18_cow_01",
+          "map": "cuts_1_dog_04_cuts_18_cow_01.vts",
+          "overlap": 0.32944344703770195,
+          "sha256": "261728212209f28107f99779ba2eedce73548fbb97539393898152f3e74c3ead"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_18_cow_04",
+        "cuts_23_fox_01"
+      ],
+      "sample_map": "cuts_18_cow_04_cuts_23_fox_01.vts",
+      "directions": [
+        {
+          "source": "cuts_18_cow_04",
+          "target": "cuts_23_fox_01",
+          "map": "cuts_18_cow_04_cuts_23_fox_01.vts",
+          "overlap": 0.15333013895543843,
+          "sha256": "c9c0a88b3a04aa499d07185b05f4e5970021f5a409f71e1df69d6f4c154ccfff"
+        },
+        {
+          "source": "cuts_23_fox_01",
+          "target": "cuts_18_cow_04",
+          "map": "cuts_23_fox_01_cuts_18_cow_04.vts",
+          "overlap": 0.1258462763839108,
+          "sha256": "5f87be7a7ed3883ce65d31c21a90e410b25d1f32c48b36c80197b13253627acf"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_18_cow_05",
+        "cuts_8_lion_02"
+      ],
+      "sample_map": "cuts_18_cow_05_cuts_8_lion_02.vts",
+      "directions": [
+        {
+          "source": "cuts_18_cow_05",
+          "target": "cuts_8_lion_02",
+          "map": "cuts_18_cow_05_cuts_8_lion_02.vts",
+          "overlap": 0.26124567474048443,
+          "sha256": "effddef71755bc353dec557e1ef650ff779379c350822e00fdcc57e29ddfd96a"
+        },
+        {
+          "source": "cuts_8_lion_02",
+          "target": "cuts_18_cow_05",
+          "map": "cuts_8_lion_02_cuts_18_cow_05.vts",
+          "overlap": 0.19900990099009902,
+          "sha256": "2eeb58f089ad6bb144fb5a8510cc2031a959b9e8a52e0658fc4c749441a95efc"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_18_dog_05",
+        "cuts_24_dog_06"
+      ],
+      "sample_map": "cuts_18_dog_05_cuts_24_dog_06.vts",
+      "directions": [
+        {
+          "source": "cuts_18_dog_05",
+          "target": "cuts_24_dog_06",
+          "map": "cuts_18_dog_05_cuts_24_dog_06.vts",
+          "overlap": 0.6127538297114357,
+          "sha256": "6f50b5efc1bfed776658a980d3c93e59197c3786617d077cc11266c57191a5ae"
+        },
+        {
+          "source": "cuts_24_dog_06",
+          "target": "cuts_18_dog_05",
+          "map": "cuts_24_dog_06_cuts_18_dog_05.vts",
+          "overlap": 0.8067896060352053,
+          "sha256": "fb7ae34250fc04a9d59115fb0bcaeed82749d0ad7b3fc5a679fdbd1477c940d2"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_18_fox_02",
+        "cuts_1_dog_06"
+      ],
+      "sample_map": "cuts_18_fox_02_cuts_1_dog_06.vts",
+      "directions": [
+        {
+          "source": "cuts_18_fox_02",
+          "target": "cuts_1_dog_06",
+          "map": "cuts_18_fox_02_cuts_1_dog_06.vts",
+          "overlap": 0.6761387379857919,
+          "sha256": "a573a8d183b8fbf64e66984243b303fa2f3f95d77a828cccc27f0ce682e34cc3"
+        },
+        {
+          "source": "cuts_1_dog_06",
+          "target": "cuts_18_fox_02",
+          "map": "cuts_1_dog_06_cuts_18_fox_02.vts",
+          "overlap": 0.6039493293591655,
+          "sha256": "8d50c0f0a7f760e2e938769cd7ddb33cfca3ff8fafb4f4daf3b1dc2ca91fc3aa"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_19_cow_01",
+        "cuts_9_wolf_02"
+      ],
+      "sample_map": "cuts_19_cow_01_cuts_9_wolf_02.vts",
+      "directions": [
+        {
+          "source": "cuts_19_cow_01",
+          "target": "cuts_9_wolf_02",
+          "map": "cuts_19_cow_01_cuts_9_wolf_02.vts",
+          "overlap": 0.12896405919661733,
+          "sha256": "9e54d2e47fcc1303e7c59d79f6bb9cc886446cda9a17167c9ccb87453c0a4e53"
+        },
+        {
+          "source": "cuts_9_wolf_02",
+          "target": "cuts_19_cow_01",
+          "map": "cuts_9_wolf_02_cuts_19_cow_01.vts",
+          "overlap": 0.19265676567656767,
+          "sha256": "796664bb1faefdd8592f1790c4413d24f3da630930966fe164843758ab48478f"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_19_dog_02",
+        "cuts_20_dog_09"
+      ],
+      "sample_map": "cuts_19_dog_02_cuts_20_dog_09.vts",
+      "directions": [
+        {
+          "source": "cuts_19_dog_02",
+          "target": "cuts_20_dog_09",
+          "map": "cuts_19_dog_02_cuts_20_dog_09.vts",
+          "overlap": 0.20076726342711,
+          "sha256": "9f76de8bfdd07efa3006a3b442b7d5a5d3a44b19b9b735e7f1ae4b82fd592218"
+        },
+        {
+          "source": "cuts_20_dog_09",
+          "target": "cuts_19_dog_02",
+          "map": "cuts_20_dog_09_cuts_19_dog_02.vts",
+          "overlap": 0.21241326137239785,
+          "sha256": "ed85cc8e50b39fc8f5e0826c284da2222012f39b6bd0d4e12bc5655566833114"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_19_fox_01",
+        "cuts_2_lion_02"
+      ],
+      "sample_map": "cuts_19_fox_01_cuts_2_lion_02.vts",
+      "directions": [
+        {
+          "source": "cuts_19_fox_01",
+          "target": "cuts_2_lion_02",
+          "map": "cuts_19_fox_01_cuts_2_lion_02.vts",
+          "overlap": 0.20772058823529413,
+          "sha256": "4d64e9a5bfa2b18dc41827e548dd1ccf19828f9e8d40bb009d022c892e5a0c19"
+        },
+        {
+          "source": "cuts_2_lion_02",
+          "target": "cuts_19_fox_01",
+          "map": "cuts_2_lion_02_cuts_19_fox_01.vts",
+          "overlap": 0.2686181661644425,
+          "sha256": "1e36b8e35e0c62f84a3036693ecce8c407ca2594e38fa4c62ad28a06ed2f0191"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_19_lion_04",
+        "cuts_1_lion_03"
+      ],
+      "sample_map": "cuts_19_lion_04_cuts_1_lion_03.vts",
+      "directions": [
+        {
+          "source": "cuts_19_lion_04",
+          "target": "cuts_1_lion_03",
+          "map": "cuts_19_lion_04_cuts_1_lion_03.vts",
+          "overlap": 0.10844947735191637,
+          "sha256": "4b3984afc702835d769040d5135893c97c5cd5e06d92c2be388edbe19cd1e395"
+        },
+        {
+          "source": "cuts_1_lion_03",
+          "target": "cuts_19_lion_04",
+          "map": "cuts_1_lion_03_cuts_19_lion_04.vts",
+          "overlap": 0.09860191317144959,
+          "sha256": "0e17bccd8d2f6f8d2a72202794207d23681a402e0be24a233b55971375821915"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_1_dog_01",
+        "cuts_6_wolf_02"
+      ],
+      "sample_map": "cuts_1_dog_01_cuts_6_wolf_02.vts",
+      "directions": [
+        {
+          "source": "cuts_1_dog_01",
+          "target": "cuts_6_wolf_02",
+          "map": "cuts_1_dog_01_cuts_6_wolf_02.vts",
+          "overlap": 0.2,
+          "sha256": "87cb69c9709dd55268f1bde224284f235a7ab43ec80ea61a9052389ba25dd6cc"
+        },
+        {
+          "source": "cuts_6_wolf_02",
+          "target": "cuts_1_dog_01",
+          "map": "cuts_6_wolf_02_cuts_1_dog_01.vts",
+          "overlap": 0.19829683698296838,
+          "sha256": "7fb5fbe11f0f195c5a9451e62b5fedca9080730ee594e22159e4046bc507d833"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_20_fox_04",
+        "cuts_24_fox_01"
+      ],
+      "sample_map": "cuts_20_fox_04_cuts_24_fox_01.vts",
+      "directions": [
+        {
+          "source": "cuts_20_fox_04",
+          "target": "cuts_24_fox_01",
+          "map": "cuts_20_fox_04_cuts_24_fox_01.vts",
+          "overlap": 0.31685393258426964,
+          "sha256": "6f999887421d49eac7583191cc4d711144004c302b4655722abbab21120576a2"
+        },
+        {
+          "source": "cuts_24_fox_01",
+          "target": "cuts_20_fox_04",
+          "map": "cuts_24_fox_01_cuts_20_fox_04.vts",
+          "overlap": 0.29694323144104806,
+          "sha256": "af818feb1f576b2bf7b7bc4568b51895a91fca1d557f694a7743fe0693ed8560"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_21_cow_01",
+        "cuts_7_dog_01"
+      ],
+      "sample_map": "cuts_21_cow_01_cuts_7_dog_01.vts",
+      "directions": [
+        {
+          "source": "cuts_21_cow_01",
+          "target": "cuts_7_dog_01",
+          "map": "cuts_21_cow_01_cuts_7_dog_01.vts",
+          "overlap": 0.6933333333333334,
+          "sha256": "3283bafd1089a7592ae7da81063689bbdf0444397bf47bcd7672c86058c659cd"
+        },
+        {
+          "source": "cuts_7_dog_01",
+          "target": "cuts_21_cow_01",
+          "map": "cuts_7_dog_01_cuts_21_cow_01.vts",
+          "overlap": 0.7985958753839403,
+          "sha256": "0a71316dfcdf436bf1b3c6fda58ff7502c302de3aeced7ec6358c774aae31d01"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_21_dog_05",
+        "cuts_24_dog_04"
+      ],
+      "sample_map": "cuts_21_dog_05_cuts_24_dog_04.vts",
+      "directions": [
+        {
+          "source": "cuts_21_dog_05",
+          "target": "cuts_24_dog_04",
+          "map": "cuts_21_dog_05_cuts_24_dog_04.vts",
+          "overlap": 0.6215921483097055,
+          "sha256": "98d7773b041bd5fd84d80220a4a5ccebef47a36e97d5996596df2ecf49a351c5"
+        },
+        {
+          "source": "cuts_24_dog_04",
+          "target": "cuts_21_dog_05",
+          "map": "cuts_24_dog_04_cuts_21_dog_05.vts",
+          "overlap": 0.8278145695364238,
+          "sha256": "09b471932edaba7d5072d60fd1a8404cd5cf0c1a3fcd8d2d6208ebc400d380d8"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_22_fox_04",
+        "cuts_23_lion_02"
+      ],
+      "sample_map": "cuts_22_fox_04_cuts_23_lion_02.vts",
+      "directions": [
+        {
+          "source": "cuts_22_fox_04",
+          "target": "cuts_23_lion_02",
+          "map": "cuts_22_fox_04_cuts_23_lion_02.vts",
+          "overlap": 0.1108433734939759,
+          "sha256": "4a70c7ef7995d316c30b331fd78bcecaffc5bd52328959115125ace3b7529e4c"
+        },
+        {
+          "source": "cuts_23_lion_02",
+          "target": "cuts_22_fox_04",
+          "map": "cuts_23_lion_02_cuts_22_fox_04.vts",
+          "overlap": 0.10736434108527132,
+          "sha256": "282a04cbdbdb3246249fd5255eb5dd5dc229a70c16b6d087f892bcd1470fc38f"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_24_lion_02",
+        "cuts_25_cow_04"
+      ],
+      "sample_map": "cuts_24_lion_02_cuts_25_cow_04.vts",
+      "directions": [
+        {
+          "source": "cuts_24_lion_02",
+          "target": "cuts_25_cow_04",
+          "map": "cuts_24_lion_02_cuts_25_cow_04.vts",
+          "overlap": 0.6162587412587412,
+          "sha256": "fe2000fac940385861e83655a423ccf04d4770048253903aee9170662923da6d"
+        },
+        {
+          "source": "cuts_25_cow_04",
+          "target": "cuts_24_lion_02",
+          "map": "cuts_25_cow_04_cuts_24_lion_02.vts",
+          "overlap": 0.3465282284231019,
+          "sha256": "0d91fc1138ea8b48a43db2cbddb8795748cc0bf27d0a2395a7847d65a41251c4"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_24_wolf_02",
+        "cuts_4_lion_01"
+      ],
+      "sample_map": "cuts_24_wolf_02_cuts_4_lion_01.vts",
+      "directions": [
+        {
+          "source": "cuts_24_wolf_02",
+          "target": "cuts_4_lion_01",
+          "map": "cuts_24_wolf_02_cuts_4_lion_01.vts",
+          "overlap": 0.20674157303370785,
+          "sha256": "2798ff0ada8de629c9c9aca65b0f442adb670ebd316373f9b31bc037ffd6ab17"
+        },
+        {
+          "source": "cuts_4_lion_01",
+          "target": "cuts_24_wolf_02",
+          "map": "cuts_4_lion_01_cuts_24_wolf_02.vts",
+          "overlap": 0.2894302229562345,
+          "sha256": "99ed5f64c82639645a1f0f222b7881ed0d8210ee9f1141dfd2d757a75472a5fc"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_25_lion_04",
+        "cuts_2_fox_04"
+      ],
+      "sample_map": "cuts_25_lion_04_cuts_2_fox_04.vts",
+      "directions": [
+        {
+          "source": "cuts_25_lion_04",
+          "target": "cuts_2_fox_04",
+          "map": "cuts_25_lion_04_cuts_2_fox_04.vts",
+          "overlap": 0.39982913284920973,
+          "sha256": "2c7a6466fd90a0345335f4ce48adb305f193ea0088000060f6d4d3e97aed44ab"
+        },
+        {
+          "source": "cuts_2_fox_04",
+          "target": "cuts_25_lion_04",
+          "map": "cuts_2_fox_04_cuts_25_lion_04.vts",
+          "overlap": 0.3090294543698696,
+          "sha256": "ab36a81953a2454522975a2344494ab0e85a4e970745ac380263bae3e564a383"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_2_fox_02",
+        "cuts_8_wolf_01"
+      ],
+      "sample_map": "cuts_2_fox_02_cuts_8_wolf_01.vts",
+      "directions": [
+        {
+          "source": "cuts_2_fox_02",
+          "target": "cuts_8_wolf_01",
+          "map": "cuts_2_fox_02_cuts_8_wolf_01.vts",
+          "overlap": 0.698051948051948,
+          "sha256": "18fc505baa69f91a9a32604563e2b1d2b798c464d903b6c08dbc752fd5fa9916"
+        },
+        {
+          "source": "cuts_8_wolf_01",
+          "target": "cuts_2_fox_02",
+          "map": "cuts_8_wolf_01_cuts_2_fox_02.vts",
+          "overlap": 0.46405228758169936,
+          "sha256": "c085317af32f531111ba21ef1d35691ce3429f40ef892b400dceb16c9f06ee67"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_4_cow_01",
+        "cuts_7_lion_04"
+      ],
+      "sample_map": "cuts_4_cow_01_cuts_7_lion_04.vts",
+      "directions": [
+        {
+          "source": "cuts_4_cow_01",
+          "target": "cuts_7_lion_04",
+          "map": "cuts_4_cow_01_cuts_7_lion_04.vts",
+          "overlap": 0.109375,
+          "sha256": "8a93701b54409056fd5ae8b23f9da2d428e75b816e505f5165bf38ab5b7c2ced"
+        },
+        {
+          "source": "cuts_7_lion_04",
+          "target": "cuts_4_cow_01",
+          "map": "cuts_7_lion_04_cuts_4_cow_01.vts",
+          "overlap": 0.10505319148936171,
+          "sha256": "cb145aab6e52f2e6687ce136a86af3fa63441f2abee6dab7abe7c6ba7f11991f"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_4_fox_02",
+        "cuts_6_cow_04"
+      ],
+      "sample_map": "cuts_4_fox_02_cuts_6_cow_04.vts",
+      "directions": [
+        {
+          "source": "cuts_4_fox_02",
+          "target": "cuts_6_cow_04",
+          "map": "cuts_4_fox_02_cuts_6_cow_04.vts",
+          "overlap": 0.20575131632239774,
+          "sha256": "abeff4d9887b7eb14172488afe181b6c0575bf9717ef567360bf184ed3f1edf1"
+        },
+        {
+          "source": "cuts_6_cow_04",
+          "target": "cuts_4_fox_02",
+          "map": "cuts_6_cow_04_cuts_4_fox_02.vts",
+          "overlap": 0.21270247229326514,
+          "sha256": "f9d53252ea68fa83bca30921a45c882ecebcd460b841d16b0a4be016a471d842"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_4_wolf_01",
+        "cuts_7_cow_04"
+      ],
+      "sample_map": "cuts_4_wolf_01_cuts_7_cow_04.vts",
+      "directions": [
+        {
+          "source": "cuts_4_wolf_01",
+          "target": "cuts_7_cow_04",
+          "map": "cuts_4_wolf_01_cuts_7_cow_04.vts",
+          "overlap": 0.6308077197998571,
+          "sha256": "2630228e7539ea406f9c5172a10c248b090165561fd5ef587fe21a461e6100b5"
+        },
+        {
+          "source": "cuts_7_cow_04",
+          "target": "cuts_4_wolf_01",
+          "map": "cuts_7_cow_04_cuts_4_wolf_01.vts",
+          "overlap": 0.740942734709778,
+          "sha256": "20ac8a793a98fb98371bfc064b3a28cc06a61fccf27cbafab8435445420c5ce9"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_5_dog_08",
+        "cuts_9_cow_02"
+      ],
+      "sample_map": "cuts_5_dog_08_cuts_9_cow_02.vts",
+      "directions": [
+        {
+          "source": "cuts_5_dog_08",
+          "target": "cuts_9_cow_02",
+          "map": "cuts_5_dog_08_cuts_9_cow_02.vts",
+          "overlap": 0.2151947551099113,
+          "sha256": "3e0c4fdf942c43537f8b83f7efe33cb902daaf6f99b4c2d6f35db71886b5ae82"
+        },
+        {
+          "source": "cuts_9_cow_02",
+          "target": "cuts_5_dog_08",
+          "map": "cuts_9_cow_02_cuts_5_dog_08.vts",
+          "overlap": 0.2523452157598499,
+          "sha256": "969af7548b2b9e3989bebd6a699deb4c87218a8b8731d0bab8487296ebfd8c3d"
+        }
+      ]
+    },
+    {
+      "meshes": [
+        "cuts_6_dog_08",
+        "cuts_9_lion_04"
+      ],
+      "sample_map": "cuts_6_dog_08_cuts_9_lion_04.vts",
+      "directions": [
+        {
+          "source": "cuts_6_dog_08",
+          "target": "cuts_9_lion_04",
+          "map": "cuts_6_dog_08_cuts_9_lion_04.vts",
+          "overlap": 0.6697643544639894,
+          "sha256": "e9eb0de3c9af679b6e0b55cf0a197792ec438d51fc3269be42acd5982932da26"
+        },
+        {
+          "source": "cuts_9_lion_04",
+          "target": "cuts_6_dog_08",
+          "map": "cuts_9_lion_04_cuts_6_dog_08.vts",
+          "overlap": 0.6876928351045595,
+          "sha256": "e43315cc871ce41375d64775d1cfb42a88fdc8ece411c6d8b6ada8d913d9fe2e"
+        }
+      ]
+    }
+  ]
+}

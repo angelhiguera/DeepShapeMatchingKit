@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_14_lion_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:03:27.302027+00:00",
+  "ended_utc": "2026-12-13T23:03:33.928708+00:00",
+  "elapsed_seconds": 6.627,
+  "metadata_sha256": "42bb5a2e56c398ac9faff7a624c04e8552900b429fdfb63000f7813720f905ad",
+  "packet_sha256": "e55c06e74abb42ea9207b6f6ebc62b8753fce08961816d38443c9a79820a14ab",
+  "regions": [
+    {
+      "partfield_id": 179,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        6,
+        18
+      ],
+      "justification": "Broad flank behind shoulder."
+    },
+    {
+      "partfield_id": 928,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        18
+      ],
+      "justification": "Opposite flank at cut."
+    },
+    {
+      "partfield_id": 963,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        18
+      ],
+      "justification": "Mane along nape and side of head."
+    },
+    {
+      "partfield_id": 2761,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        6
+      ],
+      "justification": "Muzzle and upper jaw."
+    },
+    {
+      "partfield_id": 2954,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        6
+      ],
+      "justification": "Brow and side of mane."
+    },
+    {
+      "partfield_id": 3103,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        6
+      ],
+      "justification": "Mane beneath jaw and patch at forehead."
+    },
+    {
+      "partfield_id": 3875,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [],
+      "justification": "No qualifying view."
+    },
+    {
+      "partfield_id": 4442,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        6
+      ],
+      "justification": "Front paw and leg under chest."
+    }
+  ]
+}

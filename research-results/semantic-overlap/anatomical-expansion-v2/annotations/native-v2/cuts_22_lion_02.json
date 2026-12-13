@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_22_lion_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:07:44.333325+00:00",
+  "ended_utc": "2026-12-13T23:07:49.057132+00:00",
+  "elapsed_seconds": 4.724,
+  "metadata_sha256": "2bec70a8cfabf98d60051c99638fd11ccbcadfbd06efd189926e4622dd261e69",
+  "packet_sha256": "42253d3ff4ab687e09ce9ae963946d9ec5a99bee18ce79fb5284df8a10e6cb43",
+  "regions": [
+    {
+      "partfield_id": 263,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13
+      ],
+      "justification": "Patch over cut pelvis immediately beside tail root."
+    },
+    {
+      "partfield_id": 349,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        1,
+        9
+      ],
+      "justification": "Rear limb beside tail."
+    },
+    {
+      "partfield_id": 879,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        13,
+        1
+      ],
+      "justification": "Cut strip of body extending onto anterior leg."
+    },
+    {
+      "partfield_id": 1119,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        1,
+        9
+      ],
+      "justification": "Other rear limb parallel to tail."
+    },
+    {
+      "partfield_id": 1326,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        13,
+        1,
+        9
+      ],
+      "justification": "Distal paw ahead of rear limbs beneath trunk remnant."
+    },
+    {
+      "partfield_id": 2297,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        9
+      ],
+      "justification": "Long narrow tail ending in tuft."
+    },
+    {
+      "partfield_id": 4578,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13
+      ],
+      "justification": "Paw continuous with near hind leg."
+    },
+    {
+      "partfield_id": 4822,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1
+      ],
+      "justification": "Other hind paw."
+    }
+  ]
+}

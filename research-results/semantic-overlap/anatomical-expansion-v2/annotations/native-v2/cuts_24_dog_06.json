@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_24_dog_06",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:08:07.363271+00:00",
+  "ended_utc": "2026-12-13T23:08:11.265445+00:00",
+  "elapsed_seconds": 3.902,
+  "metadata_sha256": "150b6c5174c30100467a8aca594c5718cd01eeb10eb3e876546c18482bf14c34",
+  "packet_sha256": "266f697e892b5ba3848705926ffbce0be38d266c02bdcb5ddfc303d3d117787b",
+  "regions": [
+    {
+      "partfield_id": 392,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        2
+      ],
+      "justification": "Rear thigh rises onto hip."
+    },
+    {
+      "partfield_id": 478,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        2,
+        22
+      ],
+      "justification": "Ventral flank ahead of hind leg."
+    },
+    {
+      "partfield_id": 1264,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        2
+      ],
+      "justification": "Curved upward tail."
+    },
+    {
+      "partfield_id": 1854,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        2
+      ],
+      "justification": "Opposite rump and cut thigh."
+    },
+    {
+      "partfield_id": 2541,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [],
+      "justification": "Both available views fail visibility threshold."
+    },
+    {
+      "partfield_id": 3011,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "torso",
+        "neck"
+      ],
+      "confidence": "low",
+      "views": [
+        3,
+        22
+      ],
+      "justification": "Narrow anterior cut lacks clear neck landmark."
+    },
+    {
+      "partfield_id": 3331,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        2,
+        22
+      ],
+      "justification": "Broad dorsal trunk ahead of pelvis."
+    },
+    {
+      "partfield_id": 4626,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        2
+      ],
+      "justification": "Rear shank and paw."
+    }
+  ]
+}

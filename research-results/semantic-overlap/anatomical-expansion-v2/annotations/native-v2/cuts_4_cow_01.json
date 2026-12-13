@@ -1,0 +1,129 @@
+{
+  "mesh": "cuts_4_cow_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:10:04.013869+00:00",
+  "ended_utc": "2026-12-13T23:10:08.887041+00:00",
+  "elapsed_seconds": 4.873,
+  "metadata_sha256": "7ae47516d52207be64a1717cff25277ab05110e38b1764b1c7eca1fb0c1b5936",
+  "packet_sha256": "029c081aee568e5a2b954b1e8fd74f8edeca5e9c5551467b4cec8722ce20a39d",
+  "regions": [
+    {
+      "partfield_id": 149,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        11
+      ],
+      "justification": "Chest at cut extends onto shoulder and upper foreleg."
+    },
+    {
+      "partfield_id": 652,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        11,
+        9
+      ],
+      "justification": "Straight foreleg below brisket."
+    },
+    {
+      "partfield_id": 963,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        9
+      ],
+      "justification": "Opposite end shows hock and thigh extending to pelvis."
+    },
+    {
+      "partfield_id": 1007,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        11,
+        9
+      ],
+      "justification": "Other straight foreleg beneath chest."
+    },
+    {
+      "partfield_id": 1431,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        9
+      ],
+      "justification": "Brisket between forelegs."
+    },
+    {
+      "partfield_id": 1676,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        11,
+        9
+      ],
+      "justification": "Broad barrel extends to side of rump."
+    },
+    {
+      "partfield_id": 2019,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        11,
+        9
+      ],
+      "justification": "Angled rear shank with hock."
+    },
+    {
+      "partfield_id": 3940,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        11,
+        9
+      ],
+      "justification": "Other rear shank and hoof."
+    }
+  ]
+}

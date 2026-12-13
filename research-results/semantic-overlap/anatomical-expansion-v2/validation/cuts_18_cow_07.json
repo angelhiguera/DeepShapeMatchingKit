@@ -1,0 +1,11 @@
+{
+  "mesh": "cuts_18_cow_07",
+  "annotation_sha256": "d7ba932efb0f66be7e67d3c9f5d634bdb265071923b70fc62141f0f34bbb0171",
+  "packet_sha256": "6d75495141cb8df03770ddbbf6deaa9481b120baf1474644032875449fba6463",
+  "regions": 8,
+  "primary_assigned": 8,
+  "composition": 3,
+  "uncertainty": 0,
+  "unknown": 0,
+  "valid": true
+}

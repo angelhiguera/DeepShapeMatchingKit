@@ -1,0 +1,129 @@
+{
+  "mesh": "cuts_8_wolf_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:11:14.827143+00:00",
+  "ended_utc": "2026-12-13T23:11:21.735712+00:00",
+  "elapsed_seconds": 6.909,
+  "metadata_sha256": "63c2567b41b5ebfed35da7f5634960b2abb1c8b186c7f933fde3a49ba9825846",
+  "packet_sha256": "3a1e2cf6a9edef46a0dcdaeddc7f1414133b461e86b61378aef15f630876d398",
+  "regions": [
+    {
+      "partfield_id": 218,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        15,
+        11
+      ],
+      "justification": "Bent rear shank beneath tail."
+    },
+    {
+      "partfield_id": 1005,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        15,
+        11
+      ],
+      "justification": "Cut barrel in front of hips."
+    },
+    {
+      "partfield_id": 1596,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        15,
+        11
+      ],
+      "justification": "Short foreleg below anterior cut."
+    },
+    {
+      "partfield_id": 2411,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        15,
+        11
+      ],
+      "justification": "Tapering tail protrudes from rump."
+    },
+    {
+      "partfield_id": 3139,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        11
+      ],
+      "justification": "Opposite flank spanning loin and hip."
+    },
+    {
+      "partfield_id": 3329,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        15,
+        11
+      ],
+      "justification": "Rump rising above near thigh."
+    },
+    {
+      "partfield_id": 3514,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        11
+      ],
+      "justification": "Other rear thigh next to tail root."
+    },
+    {
+      "partfield_id": 3927,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        15
+      ],
+      "justification": "Shank under near thigh."
+    }
+  ]
+}

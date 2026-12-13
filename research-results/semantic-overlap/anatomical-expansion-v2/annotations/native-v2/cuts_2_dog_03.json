@@ -1,0 +1,139 @@
+{
+  "mesh": "cuts_2_dog_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:08:55.807103+00:00",
+  "ended_utc": "2026-12-13T23:09:01.110301+00:00",
+  "elapsed_seconds": 5.303,
+  "metadata_sha256": "8ba1970f93ce5b18a57f61ac3cba24571cf1bade998329bd57dd3e07769d7aee",
+  "packet_sha256": "6e1debf0e23a0ecf792b5daeba27478ca34e46788a85d8fbdfb30c47df0cbe67",
+  "regions": [
+    {
+      "partfield_id": 642,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        3,
+        14,
+        15
+      ],
+      "justification": "Lower limb under cropped belly; girdle missing."
+    },
+    {
+      "partfield_id": 1142,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        3,
+        14,
+        15
+      ],
+      "justification": "Bent limb without reliable fore or hind attachment."
+    },
+    {
+      "partfield_id": 1997,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        3,
+        14
+      ],
+      "justification": "Paw on opposite limb pair; orientation unclear."
+    },
+    {
+      "partfield_id": 2663,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        15
+      ],
+      "justification": "Ventral body patch between limb roots."
+    },
+    {
+      "partfield_id": 2681,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        15
+      ],
+      "justification": "Strip of belly joining limb roots."
+    },
+    {
+      "partfield_id": 2909,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        3,
+        14
+      ],
+      "justification": "Limb stump ending at paw; girdle cropped."
+    },
+    {
+      "partfield_id": 3491,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        3,
+        15
+      ],
+      "justification": "Paw of straight limb without clear orientation."
+    },
+    {
+      "partfield_id": 3691,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        3,
+        14,
+        15
+      ],
+      "justification": "Planted limb on opposite pair; neither tail nor head visible."
+    }
+  ]
+}

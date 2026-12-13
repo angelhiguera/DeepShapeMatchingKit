@@ -1,0 +1,128 @@
+{
+  "mesh": "cuts_1_dog_06",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:05:38.308615+00:00",
+  "ended_utc": "2026-12-13T23:06:05.321500+00:00",
+  "elapsed_seconds": 27.013,
+  "metadata_sha256": "b4b061c669c23093b96aefd128000788c57214e083553c94e66d6f682a44fdf8",
+  "packet_sha256": "a95544298ce3fb3fe1db5bb41bb023e10535e79aa24596ae584ebec205b44758",
+  "regions": [
+    {
+      "partfield_id": 1,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        15,
+        13
+      ],
+      "justification": "Belly and lateral ribcage."
+    },
+    {
+      "partfield_id": 82,
+      "primary": "torso",
+      "secondary": [
+        "neck",
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        15,
+        13
+      ],
+      "justification": "Long patch covers neck, back and dorsal rump."
+    },
+    {
+      "partfield_id": 327,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        15,
+        13
+      ],
+      "justification": "Front leg and paw under shoulder."
+    },
+    {
+      "partfield_id": 410,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        13
+      ],
+      "justification": "Crown, ear and cheek."
+    },
+    {
+      "partfield_id": 445,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        15,
+        13
+      ],
+      "justification": "Snout and jaw."
+    },
+    {
+      "partfield_id": 597,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        15
+      ],
+      "justification": "Curved projecting tail."
+    },
+    {
+      "partfield_id": 890,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        15,
+        13
+      ],
+      "justification": "Upper rear leg meets rump."
+    },
+    {
+      "partfield_id": 3907,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        13
+      ],
+      "justification": "Lower rear leg and paw."
+    }
+  ]
+}

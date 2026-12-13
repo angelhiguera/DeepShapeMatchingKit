@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_14_fox_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:03:22.130480+00:00",
+  "ended_utc": "2026-12-13T23:03:27.297908+00:00",
+  "elapsed_seconds": 5.167,
+  "metadata_sha256": "2d806f303fd9e63089ddac8ecfebb08b9bb38f9ce4e3271de57067610ed9e770",
+  "packet_sha256": "fd640160441f1dd6f03d11134d63fab523a540076ff8cf1067072a1dd5814eb9",
+  "regions": [
+    {
+      "partfield_id": 5,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        19,
+        15
+      ],
+      "justification": "Dorsal trunk ahead of pelvis."
+    },
+    {
+      "partfield_id": 412,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        19
+      ],
+      "justification": "Cut rear leg continues up the hip."
+    },
+    {
+      "partfield_id": 1247,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        19,
+        15
+      ],
+      "justification": "Snout, cheek and ear."
+    },
+    {
+      "partfield_id": 1320,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        19,
+        15
+      ],
+      "justification": "Wide curved tail ending in tapered tip."
+    },
+    {
+      "partfield_id": 1491,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Central rump over the tail root."
+    },
+    {
+      "partfield_id": 1499,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Other truncated hind limb beside tail."
+    },
+    {
+      "partfield_id": 1693,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [],
+      "justification": "No qualifying camera."
+    },
+    {
+      "partfield_id": 2356,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        19
+      ],
+      "justification": "Crown and ear on other side."
+    }
+  ]
+}

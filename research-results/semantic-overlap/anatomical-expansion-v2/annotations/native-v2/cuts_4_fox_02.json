@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_4_fox_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:10:08.891638+00:00",
+  "ended_utc": "2026-12-13T23:10:15.389471+00:00",
+  "elapsed_seconds": 6.498,
+  "metadata_sha256": "6702a4f7255a91caf07dace20b5d0f43fe40ac9711cfc909afc10ee84517c471",
+  "packet_sha256": "baddb04340d252c437db89e3a78f5ff815bfd9982044a9b54cc98e840433fbf0",
+  "regions": [
+    {
+      "partfield_id": 766,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        20,
+        18,
+        0
+      ],
+      "justification": "Forepaw beside the retained head."
+    },
+    {
+      "partfield_id": 1058,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        20,
+        18,
+        0
+      ],
+      "justification": "Other foreleg and paw."
+    },
+    {
+      "partfield_id": 1643,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        20,
+        18,
+        0
+      ],
+      "justification": "Cut chest and throat behind muzzle."
+    },
+    {
+      "partfield_id": 2327,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        20,
+        18,
+        0
+      ],
+      "justification": "Straight foreleg above paw."
+    },
+    {
+      "partfield_id": 2581,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18
+      ],
+      "justification": "Upper face near eye."
+    },
+    {
+      "partfield_id": 2971,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        20,
+        18
+      ],
+      "justification": "Rear cheek meets truncated neck."
+    },
+    {
+      "partfield_id": 4309,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        20,
+        0
+      ],
+      "justification": "Tip of snout."
+    },
+    {
+      "partfield_id": 4670,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        20
+      ],
+      "justification": "Narrow side of cheek and muzzle."
+    }
+  ]
+}

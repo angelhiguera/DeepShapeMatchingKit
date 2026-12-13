@@ -1,0 +1,115 @@
+{
+  "mesh": "cuts_0_cow_07",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "native-v2",
+  "started_utc": "2026-12-13T23:01:12.544688+00:00",
+  "ended_utc": "2026-12-13T23:01:17.920159+00:00",
+  "elapsed_seconds": 5.375,
+  "metadata_sha256": "38f9d4c710ac8f0dae89e5054cf87c139d37f9afd9177cc51f2710dc4ba0f447",
+  "packet_sha256": "99a2a9ec23e3bab59cbbbaa470f75af4cbc462b6225f907df5ba122d8dc6978e",
+  "regions": [
+    {
+      "partfield_id": 201,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15
+      ],
+      "justification": "Face and muzzle ahead of the chest."
+    },
+    {
+      "partfield_id": 230,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Distal limb below the rear thigh."
+    },
+    {
+      "partfield_id": 275,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15
+      ],
+      "justification": "Lower limb descends from the chest."
+    },
+    {
+      "partfield_id": 451,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15
+      ],
+      "justification": "Shoulder and brisket continue into the base of the neck."
+    },
+    {
+      "partfield_id": 583,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        10
+      ],
+      "justification": "Ear on the crown."
+    },
+    {
+      "partfield_id": 658,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15
+      ],
+      "justification": "Broad ribcage between limbs."
+    },
+    {
+      "partfield_id": 3901,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15
+      ],
+      "justification": "Rear thigh merges with the rump."
+    },
+    {
+      "partfield_id": 5030,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        2
+      ],
+      "justification": "Small lateral patch on the face."
+    }
+  ]
+}
