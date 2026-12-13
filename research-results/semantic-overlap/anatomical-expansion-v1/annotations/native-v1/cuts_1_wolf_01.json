@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_1_wolf_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:13:04.841839+00:00",
+  "ended_utc": "2026-12-13T12:13:09.560255+00:00",
+  "elapsed_seconds": 4.718,
+  "metadata_sha256": "a0051b675e27afafa1a02bc32c07b60cfe903c0cdff24f6346ceb022b453da97",
+  "packet_sha256": "38ea360c279c1f1df6cb9fdd5b4f03369f3a4da74f50793c5fa554ca95c294b2",
+  "regions": [
+    {
+      "partfield_id": 2,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        1,
+        15
+      ],
+      "justification": "Truncated ribcage includes a strip down the shoulder attachment."
+    },
+    {
+      "partfield_id": 203,
+      "primary": "neck",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        15
+      ],
+      "justification": "Throat runs back from jaw toward the chest."
+    },
+    {
+      "partfield_id": 235,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        15
+      ],
+      "justification": "Patch surrounds the lower muzzle."
+    },
+    {
+      "partfield_id": 730,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        10
+      ],
+      "justification": "Erect pinna and adjoining crown."
+    },
+    {
+      "partfield_id": 2509,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        10,
+        15
+      ],
+      "justification": "Foreface extends from brow to nose."
+    },
+    {
+      "partfield_id": 3123,
+      "primary": "neck",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        15
+      ],
+      "justification": "Broad nape bridges skull and shoulder."
+    },
+    {
+      "partfield_id": 4347,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Opposite pointed ear."
+    },
+    {
+      "partfield_id": 4689,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        10,
+        15
+      ],
+      "justification": "Intact lower leg and paw directly below the shoulder."
+    }
+  ]
+}

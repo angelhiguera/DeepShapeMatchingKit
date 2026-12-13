@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_18_cow_06",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:12:58.559493+00:00",
+  "ended_utc": "2026-12-13T12:13:04.837761+00:00",
+  "elapsed_seconds": 6.278,
+  "metadata_sha256": "acda6a75f3e132535ed8c5f53a91950fba585fbe1b551506f9d77ff1810b5a15",
+  "packet_sha256": "07492257acb8462d64cc705117a4b06539370f3a154bdb0c92207661d36fbf90",
+  "regions": [
+    {
+      "partfield_id": 1152,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11
+      ],
+      "justification": "Side of abdomen extends up to the dorsal midline."
+    },
+    {
+      "partfield_id": 1316,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        15
+      ],
+      "justification": "Rump lateral to the hanging tail continues down the upper thigh."
+    },
+    {
+      "partfield_id": 2373,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        11
+      ],
+      "justification": "Narrow midline appendage hangs from the rump."
+    },
+    {
+      "partfield_id": 3053,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        15
+      ],
+      "justification": "Lower rear leg and hoof align beneath the tail-side thigh."
+    },
+    {
+      "partfield_id": 3084,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        11
+      ],
+      "justification": "Opposite hip extends onto proximal hind limb."
+    },
+    {
+      "partfield_id": 3465,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15
+      ],
+      "justification": "Broad abdominal wall arcs between front cut and hip."
+    },
+    {
+      "partfield_id": 3689,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11
+      ],
+      "justification": "Hock and hoof sit immediately forward of hanging tail."
+    },
+    {
+      "partfield_id": 4551,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Leg at the cranial cut descends well forward of the pelvic limbs."
+    }
+  ]
+}

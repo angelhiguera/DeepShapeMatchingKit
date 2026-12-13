@@ -1,0 +1,5544 @@
+{
+  "fitting": [
+    {
+      "meshes": [
+        "cuts_0_cow_02",
+        "cuts_22_dog_05"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_0_cow_02",
+          "target": "cuts_22_dog_05",
+          "target_categories": {
+            "hindquarters": 501,
+            "hind leg": 717,
+            "tail": 360
+          },
+          "eligible_anchors": 1767,
+          "counts": {
+            "informative": 1767,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              1,
+              2
+            ],
+            "hindquarters": [
+              0,
+              1
+            ],
+            "hind leg": [
+              0,
+              1,
+              2
+            ],
+            "head": [
+              3,
+              4
+            ],
+            "foreleg": [
+              2,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.6294976843605272,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_22_dog_05",
+          "target": "cuts_0_cow_02",
+          "target_categories": {
+            "torso": 275,
+            "hindquarters": 398,
+            "hind leg": 571,
+            "head": 236,
+            "foreleg": 287
+          },
+          "eligible_anchors": 1578,
+          "counts": {
+            "informative": 1578,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "hindquarters": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "hind leg": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "tail": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5896860986547086,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_10_cow_08",
+        "cuts_15_cow_05"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_10_cow_08",
+          "target": "cuts_15_cow_05",
+          "target_categories": {
+            "head": 1986
+          },
+          "eligible_anchors": 2303,
+          "counts": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 2303,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "neck": [
+              1
+            ],
+            "head": [
+              0
+            ],
+            "foreleg": [
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 1.0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0.8377591851582393,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_15_cow_05",
+          "target": "cuts_10_cow_08",
+          "target_categories": {
+            "neck": 118,
+            "head": 1873,
+            "foreleg": 312
+          },
+          "eligible_anchors": 1986,
+          "counts": {
+            "informative": 1986,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "head": [
+              0,
+              1,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.7776037588097102,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_10_fox_02",
+        "cuts_12_lion_01"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_10_fox_02",
+          "target": "cuts_12_lion_01",
+          "target_categories": {
+            "torso": 256,
+            "foreleg": 335,
+            "head": 1793
+          },
+          "eligible_anchors": 2092,
+          "counts": {
+            "informative": 2092,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "foreleg": [
+              0,
+              1,
+              3
+            ],
+            "head": [
+              0,
+              2,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.8249211356466877,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_12_lion_01",
+          "target": "cuts_10_fox_02",
+          "target_categories": {
+            "torso": 55,
+            "foreleg": 357,
+            "head": 1680
+          },
+          "eligible_anchors": 2384,
+          "counts": {
+            "informative": 2384,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "foreleg": [
+              0,
+              1,
+              3
+            ],
+            "head": [
+              0,
+              2,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.7732727862471619,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_10_wolf_01",
+        "cuts_18_fox_04"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_10_wolf_01",
+          "target": "cuts_18_fox_04",
+          "target_categories": {
+            "torso": 137,
+            "foreleg": 973,
+            "head": 273
+          },
+          "eligible_anchors": 1266,
+          "counts": {
+            "informative": 1266,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "hindquarters": [
+              1,
+              2,
+              3
+            ],
+            "hind leg": [
+              2,
+              3,
+              4
+            ],
+            "tail": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5218466611706513,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_18_fox_04",
+          "target": "cuts_10_wolf_01",
+          "target_categories": {
+            "hindquarters": 239,
+            "hind leg": 680,
+            "tail": 347
+          },
+          "eligible_anchors": 1383,
+          "counts": {
+            "informative": 1383,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              1,
+              2
+            ],
+            "foreleg": [
+              2,
+              3
+            ],
+            "head": [
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5686677631578947,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_11_cow_05",
+        "cuts_9_wolf_01"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_11_cow_05",
+          "target": "cuts_9_wolf_01",
+          "target_categories": {
+            "torso": 498,
+            "foreleg": 230,
+            "hind leg": 600,
+            "tail": 343
+          },
+          "eligible_anchors": 2670,
+          "counts": {
+            "informative": 2670,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "foreleg": [
+              0,
+              1,
+              3
+            ],
+            "head": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.8751229105211407,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_9_wolf_01",
+          "target": "cuts_11_cow_05",
+          "target_categories": {
+            "foreleg": 677,
+            "head": 1993
+          },
+          "eligible_anchors": 1671,
+          "counts": {
+            "informative": 1671,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              1,
+              2
+            ],
+            "foreleg": [
+              0,
+              3
+            ],
+            "hind leg": [
+              3,
+              4
+            ],
+            "tail": [
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.7131882202304738,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_11_dog_01",
+        "cuts_13_fox_01"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_11_dog_01",
+          "target": "cuts_13_fox_01",
+          "target_categories": {
+            "foreleg": 380,
+            "hind leg": 333,
+            "head": 1395
+          },
+          "eligible_anchors": 2081,
+          "counts": {
+            "informative": 2081,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              1,
+              2
+            ],
+            "hindquarters": [
+              1,
+              2,
+              3
+            ],
+            "foreleg": [
+              0,
+              3
+            ],
+            "hind leg": [
+              0,
+              3,
+              4
+            ],
+            "tail": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.762550384756321,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_13_fox_01",
+          "target": "cuts_11_dog_01",
+          "target_categories": {
+            "torso": 324,
+            "hindquarters": 212,
+            "foreleg": 725,
+            "hind leg": 450,
+            "tail": 370
+          },
+          "eligible_anchors": 2108,
+          "counts": {
+            "informative": 2108,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "foreleg": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "hind leg": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "head": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.8534412955465587,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_11_dog_01",
+        "cuts_1_lion_04"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_11_dog_01",
+          "target": "cuts_1_lion_04",
+          "target_categories": {
+            "foreleg": 751,
+            "head": 809
+          },
+          "eligible_anchors": 2081,
+          "counts": {
+            "informative": 2081,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              1,
+              2
+            ],
+            "hindquarters": [
+              2,
+              3
+            ],
+            "foreleg": [
+              0,
+              3
+            ],
+            "hind leg": [
+              3,
+              4
+            ],
+            "tail": [
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.762550384756321,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_1_lion_04",
+          "target": "cuts_11_dog_01",
+          "target_categories": {
+            "torso": 324,
+            "hindquarters": 212,
+            "foreleg": 725,
+            "hind leg": 450,
+            "tail": 370
+          },
+          "eligible_anchors": 1560,
+          "counts": {
+            "informative": 1560,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "foreleg": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "head": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5342465753424658,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_11_dog_01",
+        "cuts_8_cow_05"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_11_dog_01",
+          "target": "cuts_8_cow_05",
+          "target_categories": {
+            "head": 1953,
+            "foreleg": 227
+          },
+          "eligible_anchors": 2081,
+          "counts": {
+            "informative": 2081,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              1,
+              2
+            ],
+            "hindquarters": [
+              2,
+              3
+            ],
+            "foreleg": [
+              0,
+              3
+            ],
+            "hind leg": [
+              3,
+              4
+            ],
+            "tail": [
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.762550384756321,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_8_cow_05",
+          "target": "cuts_11_dog_01",
+          "target_categories": {
+            "torso": 324,
+            "hindquarters": 212,
+            "foreleg": 725,
+            "hind leg": 450,
+            "tail": 370
+          },
+          "eligible_anchors": 2180,
+          "counts": {
+            "informative": 2180,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "head": [
+              2,
+              3,
+              4
+            ],
+            "foreleg": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.768688293370945,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_11_dog_04",
+        "cuts_5_wolf_02"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_11_dog_04",
+          "target": "cuts_5_wolf_02",
+          "target_categories": {
+            "torso": 178,
+            "neck": 337,
+            "head": 1149
+          },
+          "eligible_anchors": 2451,
+          "counts": {
+            "informative": 2451,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "foreleg": [
+              1,
+              2,
+              3
+            ],
+            "head": [
+              0,
+              1,
+              2
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.7916666666666666,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_5_wolf_02",
+          "target": "cuts_11_dog_04",
+          "target_categories": {
+            "torso": 136,
+            "foreleg": 613,
+            "head": 1702
+          },
+          "eligible_anchors": 1664,
+          "counts": {
+            "informative": 1664,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "neck": [
+              1,
+              2
+            ],
+            "head": [
+              0,
+              2,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5909090909090909,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_11_lion_04",
+        "cuts_18_cow_06"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_11_lion_04",
+          "target": "cuts_18_cow_06",
+          "target_categories": {
+            "torso": 400,
+            "foreleg": 306,
+            "hind leg": 754,
+            "tail": 326
+          },
+          "eligible_anchors": 1459,
+          "counts": {
+            "informative": 1459,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "foreleg": [
+              0,
+              1,
+              3
+            ],
+            "head": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5051939058171745,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_18_cow_06",
+          "target": "cuts_11_lion_04",
+          "target_categories": {
+            "torso": 210,
+            "foreleg": 421,
+            "head": 828
+          },
+          "eligible_anchors": 1786,
+          "counts": {
+            "informative": 1786,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "foreleg": [
+              0,
+              1,
+              3
+            ],
+            "hind leg": [
+              2,
+              3,
+              4
+            ],
+            "tail": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.7708243418213206,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_11_lion_04",
+        "cuts_8_fox_02"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_11_lion_04",
+          "target": "cuts_8_fox_02",
+          "target_categories": {
+            "hind leg": 364,
+            "tail": 376
+          },
+          "eligible_anchors": 1459,
+          "counts": {
+            "informative": 0,
+            "tie_only": 1459,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              2
+            ],
+            "foreleg": [
+              3
+            ],
+            "head": [
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 0.0,
+            "tie_only": 1.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.5051939058171745,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_8_fox_02",
+          "target": "cuts_11_lion_04",
+          "target_categories": {
+            "torso": 210,
+            "foreleg": 421,
+            "head": 828
+          },
+          "eligible_anchors": 740,
+          "counts": {
+            "informative": 740,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "hind leg": [
+              2,
+              3,
+              4
+            ],
+            "tail": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.3400735294117647,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_11_wolf_02",
+        "cuts_15_lion_03"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_11_wolf_02",
+          "target": "cuts_15_lion_03",
+          "target_categories": {
+            "neck": 291,
+            "head": 1326
+          },
+          "eligible_anchors": 1069,
+          "counts": {
+            "informative": 1069,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "hindquarters": [
+              2,
+              3
+            ],
+            "hind leg": [
+              3,
+              4
+            ],
+            "tail": [
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.57877639415268,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_15_lion_03",
+          "target": "cuts_11_wolf_02",
+          "target_categories": {
+            "hindquarters": 175,
+            "hind leg": 415,
+            "tail": 479
+          },
+          "eligible_anchors": 1617,
+          "counts": {
+            "informative": 1617,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "neck": [
+              2,
+              3
+            ],
+            "head": [
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5209407216494846,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_11_wolf_02",
+        "cuts_25_lion_02"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_11_wolf_02",
+          "target": "cuts_25_lion_02",
+          "target_categories": {
+            "torso": 328,
+            "head": 867,
+            "tail": 321
+          },
+          "eligible_anchors": 1069,
+          "counts": {
+            "informative": 1069,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "hindquarters": [
+              1,
+              3
+            ],
+            "hind leg": [
+              2,
+              4
+            ],
+            "tail": [
+              0,
+              2,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.57877639415268,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_25_lion_02",
+          "target": "cuts_11_wolf_02",
+          "target_categories": {
+            "hindquarters": 175,
+            "hind leg": 415,
+            "tail": 479
+          },
+          "eligible_anchors": 1516,
+          "counts": {
+            "informative": 1516,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              1,
+              2
+            ],
+            "head": [
+              3,
+              4
+            ],
+            "tail": [
+              0,
+              1,
+              2
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5056704469646431,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_12_cow_04",
+        "cuts_7_dog_05"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_12_cow_04",
+          "target": "cuts_7_dog_05",
+          "target_categories": {
+            "head": 2089
+          },
+          "eligible_anchors": 1162,
+          "counts": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 1162,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "hind leg": [
+              4
+            ],
+            "foreleg": [
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 1.0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0.5842131724484666,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_7_dog_05",
+          "target": "cuts_12_cow_04",
+          "target_categories": {
+            "hind leg": 454,
+            "foreleg": 708
+          },
+          "eligible_anchors": 2089,
+          "counts": {
+            "informative": 2089,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "head": [
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.6153166421207659,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_12_cow_08",
+        "cuts_24_dog_01"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_12_cow_08",
+          "target": "cuts_24_dog_01",
+          "target_categories": {
+            "torso": 258,
+            "hindquarters": 369,
+            "hind leg": 342,
+            "head": 405,
+            "tail": 385
+          },
+          "eligible_anchors": 2532,
+          "counts": {
+            "informative": 2532,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "foreleg": [
+              1,
+              2,
+              3
+            ],
+            "head": [
+              0,
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.7717159402621152,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_24_dog_01",
+          "target": "cuts_12_cow_08",
+          "target_categories": {
+            "foreleg": 675,
+            "head": 1857
+          },
+          "eligible_anchors": 1759,
+          "counts": {
+            "informative": 1759,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              1,
+              2
+            ],
+            "hindquarters": [
+              2,
+              3
+            ],
+            "hind leg": [
+              3,
+              4
+            ],
+            "head": [
+              0,
+              3
+            ],
+            "tail": [
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.7084172372130487,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_12_dog_02",
+        "cuts_3_fox_02"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_12_dog_02",
+          "target": "cuts_3_fox_02",
+          "target_categories": {
+            "torso": 282,
+            "hind leg": 686,
+            "hindquarters": 172,
+            "tail": 462
+          },
+          "eligible_anchors": 2909,
+          "counts": {
+            "informative": 2909,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "foreleg": [
+              1,
+              2,
+              3
+            ],
+            "head": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.9674093781177253,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_3_fox_02",
+          "target": "cuts_12_dog_02",
+          "target_categories": {
+            "foreleg": 722,
+            "head": 2187
+          },
+          "eligible_anchors": 1602,
+          "counts": {
+            "informative": 1602,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              1,
+              2
+            ],
+            "hind leg": [
+              3,
+              4
+            ],
+            "hindquarters": [
+              2,
+              3
+            ],
+            "tail": [
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5452688904016337,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_12_dog_02",
+        "cuts_9_dog_08"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_12_dog_02",
+          "target": "cuts_9_dog_08",
+          "target_categories": {
+            "torso": 421,
+            "foreleg": 441,
+            "hind leg": 344,
+            "tail": 468
+          },
+          "eligible_anchors": 2909,
+          "counts": {
+            "informative": 2909,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "foreleg": [
+              0,
+              1,
+              3
+            ],
+            "head": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.9674093781177253,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_9_dog_08",
+          "target": "cuts_12_dog_02",
+          "target_categories": {
+            "foreleg": 722,
+            "head": 2187
+          },
+          "eligible_anchors": 1674,
+          "counts": {
+            "informative": 1674,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              1,
+              2
+            ],
+            "foreleg": [
+              0,
+              3
+            ],
+            "hind leg": [
+              3,
+              4
+            ],
+            "tail": [
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.6326530612244898,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_12_fox_02",
+        "cuts_7_dog_06"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_12_fox_02",
+          "target": "cuts_7_dog_06",
+          "target_categories": {
+            "head": 1501
+          },
+          "eligible_anchors": 2430,
+          "counts": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 2430,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              2
+            ],
+            "hind leg": [
+              4
+            ],
+            "hindquarters": [
+              3
+            ],
+            "foreleg": [
+              3
+            ],
+            "tail": [
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 1.0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0.8598726114649682,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_7_dog_06",
+          "target": "cuts_12_fox_02",
+          "target_categories": {
+            "torso": 188,
+            "hind leg": 782,
+            "hindquarters": 193,
+            "foreleg": 812,
+            "tail": 455
+          },
+          "eligible_anchors": 1501,
+          "counts": {
+            "informative": 1501,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "head": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5672713529856387,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_12_fox_04",
+        "cuts_25_lion_02"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_12_fox_04",
+          "target": "cuts_25_lion_02",
+          "target_categories": {
+            "torso": 328,
+            "head": 867,
+            "tail": 321
+          },
+          "eligible_anchors": 2222,
+          "counts": {
+            "informative": 2222,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "hind leg": [
+              2,
+              4
+            ],
+            "foreleg": [
+              1,
+              3
+            ],
+            "tail": [
+              0,
+              2,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.7606983909619993,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_25_lion_02",
+          "target": "cuts_12_fox_04",
+          "target_categories": {
+            "hind leg": 813,
+            "foreleg": 907,
+            "tail": 502
+          },
+          "eligible_anchors": 1516,
+          "counts": {
+            "informative": 1516,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              1,
+              2
+            ],
+            "head": [
+              3,
+              4
+            ],
+            "tail": [
+              0,
+              2,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5056704469646431,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_13_cow_07",
+        "cuts_21_dog_09"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_13_cow_07",
+          "target": "cuts_21_dog_09",
+          "target_categories": {
+            "torso": 187,
+            "hindquarters": 255,
+            "hind leg": 764,
+            "tail": 699
+          },
+          "eligible_anchors": 1053,
+          "counts": {
+            "informative": 1053,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "foreleg": [
+              1,
+              2,
+              3
+            ],
+            "head": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.36524453694068676,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_21_dog_09",
+          "target": "cuts_13_cow_07",
+          "target_categories": {
+            "foreleg": 276,
+            "head": 777
+          },
+          "eligible_anchors": 1905,
+          "counts": {
+            "informative": 1905,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              1,
+              2
+            ],
+            "hindquarters": [
+              2,
+              3
+            ],
+            "hind leg": [
+              3,
+              4
+            ],
+            "tail": [
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.811328790459966,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_14_dog_01",
+        "cuts_20_dog_06"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_14_dog_01",
+          "target": "cuts_20_dog_06",
+          "target_categories": {
+            "torso": 328,
+            "hindquarters": 153,
+            "hind leg": 1098,
+            "foreleg": 742,
+            "tail": 496
+          },
+          "eligible_anchors": 1313,
+          "counts": {
+            "informative": 1313,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "head": [
+              2,
+              3,
+              4
+            ],
+            "tail": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.4479699761173661,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_20_dog_06",
+          "target": "cuts_14_dog_01",
+          "target_categories": {
+            "head": 768,
+            "tail": 545
+          },
+          "eligible_anchors": 2817,
+          "counts": {
+            "informative": 1747,
+            "tie_only": 1070,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              2
+            ],
+            "hindquarters": [
+              1,
+              3
+            ],
+            "hind leg": [
+              2,
+              4
+            ],
+            "foreleg": [
+              3
+            ],
+            "tail": [
+              0,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 0.6201632942847001,
+            "tie_only": 0.3798367057153,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.6201632942847001,
+            "tie_only": 0.3798367057153,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_14_dog_03",
+        "cuts_5_wolf_01"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_14_dog_03",
+          "target": "cuts_5_wolf_01",
+          "target_categories": {
+            "torso": 367,
+            "head": 880,
+            "tail": 340
+          },
+          "eligible_anchors": 1640,
+          "counts": {
+            "informative": 1640,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "head": [
+              0,
+              2,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.6626262626262627,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_5_wolf_01",
+          "target": "cuts_14_dog_03",
+          "target_categories": {
+            "head": 1640
+          },
+          "eligible_anchors": 1587,
+          "counts": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 1587,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              2
+            ],
+            "head": [
+              0
+            ],
+            "tail": [
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 1.0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0.6549731737515476,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_14_lion_02",
+        "cuts_21_cow_04"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_14_lion_02",
+          "target": "cuts_21_cow_04",
+          "target_categories": {
+            "torso": 328,
+            "hind leg": 789,
+            "foreleg": 626
+          },
+          "eligible_anchors": 975,
+          "counts": {
+            "informative": 975,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "foreleg": [
+              0,
+              1,
+              3
+            ],
+            "head": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.39909946786737616,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_21_cow_04",
+          "target": "cuts_14_lion_02",
+          "target_categories": {
+            "foreleg": 132,
+            "head": 843
+          },
+          "eligible_anchors": 1743,
+          "counts": {
+            "informative": 1743,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              1,
+              2
+            ],
+            "hind leg": [
+              3,
+              4
+            ],
+            "foreleg": [
+              0,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.6709006928406467,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_15_cow_01",
+        "cuts_16_dog_01"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_15_cow_01",
+          "target": "cuts_16_dog_01",
+          "target_categories": {
+            "torso": 182,
+            "neck": 94,
+            "head": 1052
+          },
+          "eligible_anchors": 881,
+          "counts": {
+            "informative": 881,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "hind leg": [
+              2,
+              3,
+              4
+            ],
+            "tail": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.4759589411129119,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_16_dog_01",
+          "target": "cuts_15_cow_01",
+          "target_categories": {
+            "torso": 324,
+            "hind leg": 352,
+            "tail": 205
+          },
+          "eligible_anchors": 1328,
+          "counts": {
+            "informative": 1328,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              2
+            ],
+            "neck": [
+              1,
+              3
+            ],
+            "head": [
+              2,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5398373983739837,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_15_lion_01",
+        "cuts_5_fox_01"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_15_lion_01",
+          "target": "cuts_5_fox_01",
+          "target_categories": {
+            "torso": 175,
+            "hindquarters": 299,
+            "head": 1938
+          },
+          "eligible_anchors": 1346,
+          "counts": {
+            "informative": 1346,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "foreleg": [
+              1,
+              2,
+              3
+            ],
+            "head": [
+              0,
+              2,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5176923076923077,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_5_fox_01",
+          "target": "cuts_15_lion_01",
+          "target_categories": {
+            "foreleg": 154,
+            "head": 1192
+          },
+          "eligible_anchors": 2412,
+          "counts": {
+            "informative": 2412,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              1,
+              2
+            ],
+            "hindquarters": [
+              2,
+              3
+            ],
+            "head": [
+              0,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.78515625,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_15_wolf_01",
+        "cuts_16_fox_04"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_15_wolf_01",
+          "target": "cuts_16_fox_04",
+          "target_categories": {
+            "hindquarters": 157,
+            "head": 1799,
+            "tail": 491
+          },
+          "eligible_anchors": 1343,
+          "counts": {
+            "informative": 1343,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              1,
+              2
+            ],
+            "hind leg": [
+              1,
+              2,
+              4
+            ],
+            "tail": [
+              0,
+              1,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.6087941976427924,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_16_fox_04",
+          "target": "cuts_15_wolf_01",
+          "target_categories": {
+            "torso": 293,
+            "hind leg": 710,
+            "tail": 340
+          },
+          "eligible_anchors": 2447,
+          "counts": {
+            "informative": 2290,
+            "tie_only": 157,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "hindquarters": [
+              1
+            ],
+            "head": [
+              2,
+              4
+            ],
+            "tail": [
+              0,
+              2
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 0.9358398038414385,
+            "tie_only": 0.0641601961585615,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.7520525451559934,
+            "tie_only": 0.05155993431855501,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_15_wolf_01",
+        "cuts_24_dog_01"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_15_wolf_01",
+          "target": "cuts_24_dog_01",
+          "target_categories": {
+            "torso": 258,
+            "hindquarters": 369,
+            "hind leg": 342,
+            "head": 405,
+            "tail": 385
+          },
+          "eligible_anchors": 1343,
+          "counts": {
+            "informative": 1343,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "hind leg": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "tail": [
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.6087941976427924,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_24_dog_01",
+          "target": "cuts_15_wolf_01",
+          "target_categories": {
+            "torso": 293,
+            "hind leg": 710,
+            "tail": 340
+          },
+          "eligible_anchors": 1759,
+          "counts": {
+            "informative": 1390,
+            "tie_only": 369,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              2
+            ],
+            "hindquarters": [
+              1
+            ],
+            "hind leg": [
+              0,
+              2
+            ],
+            "head": [
+              2,
+              4
+            ],
+            "tail": [
+              0,
+              2
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 0.7902217168845935,
+            "tie_only": 0.20977828311540647,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5598066854611358,
+            "tie_only": 0.148610551751913,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_16_dog_01",
+        "cuts_8_wolf_02"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_16_dog_01",
+          "target": "cuts_8_wolf_02",
+          "target_categories": {
+            "torso": 354,
+            "hindquarters": 123,
+            "tail": 643,
+            "hind leg": 421
+          },
+          "eligible_anchors": 1328,
+          "counts": {
+            "informative": 1328,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "neck": [
+              1,
+              2,
+              3
+            ],
+            "head": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5398373983739837,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_8_wolf_02",
+          "target": "cuts_16_dog_01",
+          "target_categories": {
+            "torso": 182,
+            "neck": 94,
+            "head": 1052
+          },
+          "eligible_anchors": 1541,
+          "counts": {
+            "informative": 1541,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "hindquarters": [
+              1,
+              2,
+              3
+            ],
+            "tail": [
+              2,
+              3,
+              4
+            ],
+            "hind leg": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.7854230377166157,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_16_dog_02",
+        "cuts_3_cow_02"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_16_dog_02",
+          "target": "cuts_3_cow_02",
+          "target_categories": {
+            "torso": 214
+          },
+          "eligible_anchors": 2225,
+          "counts": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 2225,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "foreleg": [
+              1
+            ],
+            "head": [
+              2
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 1.0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0.7632933104631218,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_3_cow_02",
+          "target": "cuts_16_dog_02",
+          "target_categories": {
+            "foreleg": 300,
+            "head": 1925
+          },
+          "eligible_anchors": 214,
+          "counts": {
+            "informative": 214,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              1,
+              2
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.1015180265654649,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_16_lion_01",
+        "cuts_19_fox_02"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_16_lion_01",
+          "target": "cuts_19_fox_02",
+          "target_categories": {
+            "foreleg": 859,
+            "head": 1790
+          },
+          "eligible_anchors": 1415,
+          "counts": {
+            "informative": 1415,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "head": [
+              0,
+              3
+            ],
+            "tail": [
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.46317512274959083,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_19_fox_02",
+          "target": "cuts_16_lion_01",
+          "target_categories": {
+            "head": 1171,
+            "tail": 244
+          },
+          "eligible_anchors": 2649,
+          "counts": {
+            "informative": 1790,
+            "tie_only": 859,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "foreleg": [
+              3
+            ],
+            "head": [
+              0,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 0.6757266893167233,
+            "tie_only": 0.3242733106832767,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5882352941176471,
+            "tie_only": 0.2822872165626027,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_16_lion_03",
+        "cuts_21_dog_01"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_16_lion_03",
+          "target": "cuts_21_dog_01",
+          "target_categories": {
+            "torso": 441,
+            "foreleg": 767,
+            "hind leg": 745,
+            "tail": 351
+          },
+          "eligible_anchors": 1712,
+          "counts": {
+            "informative": 1712,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "head": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5934142114384748,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_21_dog_01",
+          "target": "cuts_16_lion_03",
+          "target_categories": {
+            "torso": 479,
+            "head": 1233
+          },
+          "eligible_anchors": 2304,
+          "counts": {
+            "informative": 2304,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              2
+            ],
+            "foreleg": [
+              1,
+              3
+            ],
+            "hind leg": [
+              2,
+              4
+            ],
+            "tail": [
+              2,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.8375136314067612,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_16_lion_03",
+        "cuts_22_cow_07"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_16_lion_03",
+          "target": "cuts_22_cow_07",
+          "target_categories": {
+            "torso": 480,
+            "foreleg": 650,
+            "hind leg": 1007,
+            "tail": 251
+          },
+          "eligible_anchors": 1712,
+          "counts": {
+            "informative": 1712,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "head": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5934142114384748,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_22_cow_07",
+          "target": "cuts_16_lion_03",
+          "target_categories": {
+            "torso": 479,
+            "head": 1233
+          },
+          "eligible_anchors": 2388,
+          "counts": {
+            "informative": 2388,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              2
+            ],
+            "foreleg": [
+              1,
+              3
+            ],
+            "hind leg": [
+              2,
+              4
+            ],
+            "tail": [
+              2,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.8847721378288255,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_17_fox_02",
+        "cuts_5_fox_01"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_17_fox_02",
+          "target": "cuts_5_fox_01",
+          "target_categories": {
+            "torso": 175,
+            "hindquarters": 299,
+            "head": 1938
+          },
+          "eligible_anchors": 1730,
+          "counts": {
+            "informative": 1730,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "head": [
+              0,
+              2,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.568517909957279,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_5_fox_01",
+          "target": "cuts_17_fox_02",
+          "target_categories": {
+            "head": 1730
+          },
+          "eligible_anchors": 2412,
+          "counts": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 2412,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              2
+            ],
+            "hindquarters": [
+              3
+            ],
+            "head": [
+              0
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 1.0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0.78515625,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_17_lion_01",
+        "cuts_18_fox_04"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_17_lion_01",
+          "target": "cuts_18_fox_04",
+          "target_categories": {
+            "torso": 137,
+            "foreleg": 973,
+            "head": 273
+          },
+          "eligible_anchors": 2120,
+          "counts": {
+            "informative": 2120,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "hind leg": [
+              2,
+              3,
+              4
+            ],
+            "hindquarters": [
+              1,
+              2,
+              3
+            ],
+            "tail": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.9306409130816505,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_18_fox_04",
+          "target": "cuts_17_lion_01",
+          "target_categories": {
+            "torso": 418,
+            "hind leg": 1062,
+            "hindquarters": 202,
+            "tail": 438
+          },
+          "eligible_anchors": 1383,
+          "counts": {
+            "informative": 1383,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "foreleg": [
+              1,
+              2,
+              3
+            ],
+            "head": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5686677631578947,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_19_cow_04",
+        "cuts_9_dog_01"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_19_cow_04",
+          "target": "cuts_9_dog_01",
+          "target_categories": {
+            "torso": 331,
+            "hindquarters": 109,
+            "hind leg": 556,
+            "tail": 419
+          },
+          "eligible_anchors": 857,
+          "counts": {
+            "informative": 857,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "hind leg": [
+              0,
+              1,
+              2
+            ],
+            "foreleg": [
+              1,
+              2,
+              3
+            ],
+            "tail": [
+              0,
+              1,
+              2
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5694352159468439,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_9_dog_01",
+          "target": "cuts_19_cow_04",
+          "target_categories": {
+            "torso": 176,
+            "hind leg": 313,
+            "foreleg": 112,
+            "tail": 256
+          },
+          "eligible_anchors": 1415,
+          "counts": {
+            "informative": 1415,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "hindquarters": [
+              1,
+              2
+            ],
+            "hind leg": [
+              0,
+              2,
+              3
+            ],
+            "tail": [
+              0,
+              2,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.6696639848556555,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_19_dog_03",
+        "cuts_7_dog_06"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_19_dog_03",
+          "target": "cuts_7_dog_06",
+          "target_categories": {
+            "head": 1501
+          },
+          "eligible_anchors": 1281,
+          "counts": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 1281,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              2
+            ],
+            "hind leg": [
+              4
+            ],
+            "tail": [
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 1.0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0.6792152704135737,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_7_dog_06",
+          "target": "cuts_19_dog_03",
+          "target_categories": {
+            "torso": 194,
+            "hind leg": 680,
+            "tail": 407
+          },
+          "eligible_anchors": 1501,
+          "counts": {
+            "informative": 1501,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "head": [
+              2,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5672713529856387,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_19_fox_02",
+        "cuts_2_dog_01"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_19_fox_02",
+          "target": "cuts_2_dog_01",
+          "target_categories": {},
+          "eligible_anchors": 2649,
+          "counts": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 2649
+          },
+          "distance_levels_by_category": {
+            "foreleg": [],
+            "head": []
+          },
+          "fractions_of_eligible": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 1.0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0.8705225106802498
+          }
+        },
+        {
+          "source": "cuts_2_dog_01",
+          "target": "cuts_19_fox_02",
+          "target_categories": {
+            "foreleg": 859,
+            "head": 1790
+          },
+          "eligible_anchors": 0,
+          "counts": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {},
+          "fractions_of_eligible": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": false
+    },
+    {
+      "meshes": [
+        "cuts_1_dog_02",
+        "cuts_9_wolf_01"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_1_dog_02",
+          "target": "cuts_9_wolf_01",
+          "target_categories": {
+            "torso": 498,
+            "foreleg": 230,
+            "hind leg": 600,
+            "tail": 343
+          },
+          "eligible_anchors": 1696,
+          "counts": {
+            "informative": 1696,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "foreleg": [
+              0,
+              1,
+              3
+            ],
+            "hind leg": [
+              0,
+              2,
+              3
+            ],
+            "tail": [
+              0,
+              2,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.6970817920263049,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_9_wolf_01",
+          "target": "cuts_1_dog_02",
+          "target_categories": {
+            "torso": 114,
+            "foreleg": 358,
+            "hind leg": 808,
+            "tail": 416
+          },
+          "eligible_anchors": 1671,
+          "counts": {
+            "informative": 1671,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "foreleg": [
+              0,
+              1,
+              3
+            ],
+            "hind leg": [
+              0,
+              2,
+              3
+            ],
+            "tail": [
+              0,
+              2,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.7131882202304738,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_1_wolf_01",
+        "cuts_21_fox_01"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_1_wolf_01",
+          "target": "cuts_21_fox_01",
+          "target_categories": {},
+          "eligible_anchors": 2586,
+          "counts": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 2586
+          },
+          "distance_levels_by_category": {
+            "neck": [],
+            "foreleg": [],
+            "head": []
+          },
+          "fractions_of_eligible": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 1.0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0.8822927328556807
+          }
+        },
+        {
+          "source": "cuts_21_fox_01",
+          "target": "cuts_1_wolf_01",
+          "target_categories": {
+            "neck": 349,
+            "foreleg": 354,
+            "head": 1883
+          },
+          "eligible_anchors": 0,
+          "counts": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {},
+          "fractions_of_eligible": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": false
+    },
+    {
+      "meshes": [
+        "cuts_20_dog_04",
+        "cuts_7_dog_05"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_20_dog_04",
+          "target": "cuts_7_dog_05",
+          "target_categories": {
+            "head": 2089
+          },
+          "eligible_anchors": 1883,
+          "counts": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 1883,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              2
+            ],
+            "foreleg": [
+              3
+            ],
+            "hind leg": [
+              4
+            ],
+            "tail": [
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 1.0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0.7988969028425965,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_7_dog_05",
+          "target": "cuts_20_dog_04",
+          "target_categories": {
+            "torso": 305,
+            "foreleg": 344,
+            "hind leg": 803,
+            "tail": 431
+          },
+          "eligible_anchors": 2089,
+          "counts": {
+            "informative": 2089,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "head": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.6153166421207659,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_20_dog_06",
+        "cuts_5_cow_02"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_20_dog_06",
+          "target": "cuts_5_cow_02",
+          "target_categories": {
+            "torso": 199,
+            "head": 2035
+          },
+          "eligible_anchors": 2817,
+          "counts": {
+            "informative": 2817,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              2
+            ],
+            "hindquarters": [
+              1,
+              3
+            ],
+            "hind leg": [
+              2,
+              4
+            ],
+            "foreleg": [
+              1,
+              3
+            ],
+            "tail": [
+              2,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_5_cow_02",
+          "target": "cuts_20_dog_06",
+          "target_categories": {
+            "torso": 328,
+            "hindquarters": 153,
+            "hind leg": 1098,
+            "foreleg": 742,
+            "tail": 496
+          },
+          "eligible_anchors": 2234,
+          "counts": {
+            "informative": 2234,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "head": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.7706105553639186,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_20_fox_02",
+        "cuts_4_dog_05"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_20_fox_02",
+          "target": "cuts_4_dog_05",
+          "target_categories": {
+            "torso": 257,
+            "foreleg": 768,
+            "hind leg": 676,
+            "tail": 364
+          },
+          "eligible_anchors": 1800,
+          "counts": {
+            "informative": 1800,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "foreleg": [
+              0,
+              1,
+              3
+            ],
+            "head": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.8144796380090498,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_4_dog_05",
+          "target": "cuts_20_fox_02",
+          "target_categories": {
+            "foreleg": 845,
+            "head": 955
+          },
+          "eligible_anchors": 2065,
+          "counts": {
+            "informative": 2065,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              1,
+              2
+            ],
+            "foreleg": [
+              0,
+              3
+            ],
+            "hind leg": [
+              3,
+              4
+            ],
+            "tail": [
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.8360323886639676,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_23_cow_08",
+        "cuts_3_wolf_02"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_23_cow_08",
+          "target": "cuts_3_wolf_02",
+          "target_categories": {
+            "torso": 142
+          },
+          "eligible_anchors": 1341,
+          "counts": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 1341,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0
+            ],
+            "hindquarters": [
+              1
+            ],
+            "hind leg": [
+              2
+            ],
+            "tail": [
+              2
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 1.0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0.6269284712482468,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_3_wolf_02",
+          "target": "cuts_23_cow_08",
+          "target_categories": {
+            "torso": 415,
+            "hindquarters": 162,
+            "hind leg": 437,
+            "tail": 327
+          },
+          "eligible_anchors": 142,
+          "counts": {
+            "informative": 142,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.06729857819905213,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_23_cow_08",
+        "cuts_4_cow_07"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_23_cow_08",
+          "target": "cuts_4_cow_07",
+          "target_categories": {
+            "torso": 200,
+            "hindquarters": 177
+          },
+          "eligible_anchors": 1341,
+          "counts": {
+            "informative": 1341,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1
+            ],
+            "hindquarters": [
+              0,
+              1
+            ],
+            "hind leg": [
+              1,
+              2
+            ],
+            "tail": [
+              1,
+              2
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.6269284712482468,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_4_cow_07",
+          "target": "cuts_23_cow_08",
+          "target_categories": {
+            "torso": 415,
+            "hindquarters": 162,
+            "hind leg": 437,
+            "tail": 327
+          },
+          "eligible_anchors": 377,
+          "counts": {
+            "informative": 377,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "hindquarters": [
+              0,
+              1
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.17616822429906542,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_2_dog_01",
+        "cuts_4_lion_02"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_2_dog_01",
+          "target": "cuts_4_lion_02",
+          "target_categories": {
+            "torso": 86,
+            "foreleg": 761,
+            "head": 1158
+          },
+          "eligible_anchors": 0,
+          "counts": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {},
+          "fractions_of_eligible": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_4_lion_02",
+          "target": "cuts_2_dog_01",
+          "target_categories": {},
+          "eligible_anchors": 2005,
+          "counts": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 2005
+          },
+          "distance_levels_by_category": {
+            "torso": [],
+            "foreleg": [],
+            "head": []
+          },
+          "fractions_of_eligible": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 1.0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0.8517417162276976
+          }
+        }
+      ],
+      "informative": false
+    },
+    {
+      "meshes": [
+        "cuts_2_lion_03",
+        "cuts_9_cow_05"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_2_lion_03",
+          "target": "cuts_9_cow_05",
+          "target_categories": {
+            "head": 1986
+          },
+          "eligible_anchors": 1472,
+          "counts": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 1472,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "hindquarters": [
+              3
+            ],
+            "foreleg": [
+              3
+            ],
+            "head": [
+              0
+            ],
+            "tail": [
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 1.0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0.460431654676259,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_9_cow_05",
+          "target": "cuts_2_lion_03",
+          "target_categories": {
+            "hindquarters": 368,
+            "foreleg": 395,
+            "head": 438,
+            "tail": 271
+          },
+          "eligible_anchors": 1986,
+          "counts": {
+            "informative": 1986,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "head": [
+              0,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.7280058651026393,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_3_cow_02",
+        "cuts_6_cow_02"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_3_cow_02",
+          "target": "cuts_6_cow_02",
+          "target_categories": {
+            "torso": 134,
+            "head": 1829,
+            "tail": 246
+          },
+          "eligible_anchors": 214,
+          "counts": {
+            "informative": 214,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              2
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.1015180265654649,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_6_cow_02",
+          "target": "cuts_3_cow_02",
+          "target_categories": {
+            "torso": 214
+          },
+          "eligible_anchors": 2209,
+          "counts": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 2209,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0
+            ],
+            "head": [
+              2
+            ],
+            "tail": [
+              2
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 1.0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0.7321842890288366,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_4_dog_05",
+        "cuts_8_cow_05"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_4_dog_05",
+          "target": "cuts_8_cow_05",
+          "target_categories": {
+            "head": 1953,
+            "foreleg": 227
+          },
+          "eligible_anchors": 2065,
+          "counts": {
+            "informative": 2065,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              1,
+              2
+            ],
+            "foreleg": [
+              0,
+              3
+            ],
+            "hind leg": [
+              3,
+              4
+            ],
+            "tail": [
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.8360323886639676,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_8_cow_05",
+          "target": "cuts_4_dog_05",
+          "target_categories": {
+            "torso": 257,
+            "foreleg": 768,
+            "hind leg": 676,
+            "tail": 364
+          },
+          "eligible_anchors": 2180,
+          "counts": {
+            "informative": 2180,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "head": [
+              2,
+              3,
+              4
+            ],
+            "foreleg": [
+              0,
+              1,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.768688293370945,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_5_cow_08",
+        "cuts_8_cow_08"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_5_cow_08",
+          "target": "cuts_8_cow_08",
+          "target_categories": {
+            "foreleg": 548,
+            "head": 2068
+          },
+          "eligible_anchors": 1994,
+          "counts": {
+            "informative": 1994,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "neck": [
+              1,
+              2
+            ],
+            "head": [
+              0,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.722463768115942,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_8_cow_08",
+          "target": "cuts_5_cow_08",
+          "target_categories": {
+            "neck": 113,
+            "head": 1881
+          },
+          "eligible_anchors": 2616,
+          "counts": {
+            "informative": 2616,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "foreleg": [
+              2,
+              3
+            ],
+            "head": [
+              0,
+              1
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.8294229549778059,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_5_wolf_01",
+        "cuts_7_fox_01"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_5_wolf_01",
+          "target": "cuts_7_fox_01",
+          "target_categories": {
+            "head": 1761
+          },
+          "eligible_anchors": 1587,
+          "counts": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 1587,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              2
+            ],
+            "head": [
+              0
+            ],
+            "tail": [
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 1.0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0.6549731737515476,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_7_fox_01",
+          "target": "cuts_5_wolf_01",
+          "target_categories": {
+            "torso": 367,
+            "head": 880,
+            "tail": 340
+          },
+          "eligible_anchors": 1761,
+          "counts": {
+            "informative": 1761,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "head": [
+              0,
+              2,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.7673202614379085,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    }
+  ],
+  "validation": [
+    {
+      "meshes": [
+        "cuts_10_fox_03",
+        "cuts_14_dog_07"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_10_fox_03",
+          "target": "cuts_14_dog_07",
+          "target_categories": {
+            "torso": 208,
+            "tail": 597,
+            "hind leg": 636
+          },
+          "eligible_anchors": 2029,
+          "counts": {
+            "informative": 2029,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "foreleg": [
+              1,
+              3
+            ],
+            "head": [
+              2,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.6630718954248366,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_14_dog_07",
+          "target": "cuts_10_fox_03",
+          "target_categories": {
+            "foreleg": 1006,
+            "head": 1023
+          },
+          "eligible_anchors": 1441,
+          "counts": {
+            "informative": 1441,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              1,
+              2
+            ],
+            "tail": [
+              3,
+              4
+            ],
+            "hind leg": [
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.6311870346035917,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_12_fox_03",
+        "cuts_23_cow_03"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_12_fox_03",
+          "target": "cuts_23_cow_03",
+          "target_categories": {
+            "torso": 469,
+            "hindquarters": 298,
+            "hind leg": 772,
+            "tail": 274
+          },
+          "eligible_anchors": 308,
+          "counts": {
+            "informative": 308,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.1414141414141414,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_23_cow_03",
+          "target": "cuts_12_fox_03",
+          "target_categories": {
+            "torso": 308
+          },
+          "eligible_anchors": 1813,
+          "counts": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 1813,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0
+            ],
+            "hindquarters": [
+              1
+            ],
+            "hind leg": [
+              2
+            ],
+            "tail": [
+              2
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 1.0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0.8900343642611683,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_12_wolf_03",
+        "cuts_6_cow_03"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_12_wolf_03",
+          "target": "cuts_6_cow_03",
+          "target_categories": {
+            "neck": 212,
+            "head": 1667
+          },
+          "eligible_anchors": 1681,
+          "counts": {
+            "informative": 1681,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "hindquarters": [
+              2,
+              3
+            ],
+            "tail": [
+              3,
+              4
+            ],
+            "foreleg": [
+              2,
+              3
+            ],
+            "hind leg": [
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.6155254485536433,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_6_cow_03",
+          "target": "cuts_12_wolf_03",
+          "target_categories": {
+            "hindquarters": 255,
+            "tail": 347,
+            "foreleg": 706,
+            "hind leg": 373
+          },
+          "eligible_anchors": 1879,
+          "counts": {
+            "informative": 1879,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "neck": [
+              2,
+              3
+            ],
+            "head": [
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.6184990125082291,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_13_dog_07",
+        "cuts_9_lion_05"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_13_dog_07",
+          "target": "cuts_9_lion_05",
+          "target_categories": {
+            "torso": 214,
+            "foreleg": 453,
+            "head": 404,
+            "hind leg": 130
+          },
+          "eligible_anchors": 2361,
+          "counts": {
+            "informative": 2361,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "hindquarters": [
+              1,
+              2,
+              3
+            ],
+            "foreleg": [
+              0,
+              1,
+              3
+            ],
+            "hind leg": [
+              0,
+              2,
+              3,
+              4
+            ],
+            "tail": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.859796067006555,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_9_lion_05",
+          "target": "cuts_13_dog_07",
+          "target_categories": {
+            "torso": 402,
+            "hindquarters": 409,
+            "foreleg": 612,
+            "hind leg": 684,
+            "tail": 254
+          },
+          "eligible_anchors": 1201,
+          "counts": {
+            "informative": 1201,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "foreleg": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "head": [
+              2,
+              3,
+              4
+            ],
+            "hind leg": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.4674970805760997,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_14_lion_05",
+        "cuts_22_dog_07"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_14_lion_05",
+          "target": "cuts_22_dog_07",
+          "target_categories": {
+            "foreleg": 367,
+            "neck": 112,
+            "head": 1363
+          },
+          "eligible_anchors": 1126,
+          "counts": {
+            "informative": 1126,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "neck": [
+              0,
+              1,
+              2
+            ],
+            "head": [
+              0,
+              1,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.4765129073212019,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_22_dog_07",
+          "target": "cuts_14_lion_05",
+          "target_categories": {
+            "neck": 169,
+            "head": 957
+          },
+          "eligible_anchors": 1842,
+          "counts": {
+            "informative": 1842,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "foreleg": [
+              2,
+              3
+            ],
+            "neck": [
+              0,
+              1
+            ],
+            "head": [
+              0,
+              1
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.9378818737270875,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_18_wolf_03",
+        "cuts_20_cow_03"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_18_wolf_03",
+          "target": "cuts_20_cow_03",
+          "target_categories": {
+            "torso": 425,
+            "hindquarters": 289,
+            "hind leg": 745,
+            "foreleg": 626,
+            "tail": 263
+          },
+          "eligible_anchors": 2527,
+          "counts": {
+            "informative": 2527,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "foreleg": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "head": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.8022222222222222,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_20_cow_03",
+          "target": "cuts_18_wolf_03",
+          "target_categories": {
+            "foreleg": 483,
+            "head": 2044
+          },
+          "eligible_anchors": 2348,
+          "counts": {
+            "informative": 2348,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              1,
+              2
+            ],
+            "hindquarters": [
+              2,
+              3
+            ],
+            "hind leg": [
+              3,
+              4
+            ],
+            "foreleg": [
+              0,
+              3
+            ],
+            "tail": [
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.8728624535315985,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_24_cow_03",
+        "cuts_3_wolf_03"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_24_cow_03",
+          "target": "cuts_3_wolf_03",
+          "target_categories": {
+            "torso": 297,
+            "foreleg": 720,
+            "hind leg": 436
+          },
+          "eligible_anchors": 1391,
+          "counts": {
+            "informative": 1391,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "hindquarters": [
+              1,
+              2
+            ],
+            "hind leg": [
+              0,
+              2,
+              3
+            ],
+            "tail": [
+              2,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.7576252723311547,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_3_wolf_03",
+          "target": "cuts_24_cow_03",
+          "target_categories": {
+            "torso": 355,
+            "hindquarters": 175,
+            "hind leg": 594,
+            "tail": 267
+          },
+          "eligible_anchors": 1453,
+          "counts": {
+            "informative": 1453,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "foreleg": [
+              1,
+              2,
+              3
+            ],
+            "hind leg": [
+              0,
+              1,
+              2
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.8423188405797102,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_25_dog_07",
+        "cuts_9_dog_07"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_25_dog_07",
+          "target": "cuts_9_dog_07",
+          "target_categories": {
+            "torso": 293,
+            "foreleg": 337,
+            "hind leg": 675,
+            "tail": 490
+          },
+          "eligible_anchors": 1862,
+          "counts": {
+            "informative": 1862,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "head": [
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.7920034028073161,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_9_dog_07",
+          "target": "cuts_25_dog_07",
+          "target_categories": {
+            "head": 1862
+          },
+          "eligible_anchors": 1795,
+          "counts": {
+            "informative": 0,
+            "tie_only": 0,
+            "single_target": 1795,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              2
+            ],
+            "foreleg": [
+              3
+            ],
+            "hind leg": [
+              4
+            ],
+            "tail": [
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 1.0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.0,
+            "tie_only": 0.0,
+            "single_target": 0.674812030075188,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    },
+    {
+      "meshes": [
+        "cuts_4_wolf_03",
+        "cuts_7_cow_03"
+      ],
+      "status": "validated",
+      "directions": [
+        {
+          "source": "cuts_4_wolf_03",
+          "target": "cuts_7_cow_03",
+          "target_categories": {
+            "torso": 332,
+            "hindquarters": 368,
+            "neck": 239,
+            "head": 1183,
+            "tail": 138
+          },
+          "eligible_anchors": 1505,
+          "counts": {
+            "informative": 1505,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "foreleg": [
+              1,
+              2,
+              3
+            ],
+            "hindquarters": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "tail": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.5679245283018868,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        },
+        {
+          "source": "cuts_7_cow_03",
+          "target": "cuts_4_wolf_03",
+          "target_categories": {
+            "torso": 291,
+            "foreleg": 727,
+            "hindquarters": 139,
+            "tail": 348
+          },
+          "eligible_anchors": 2260,
+          "counts": {
+            "informative": 2260,
+            "tie_only": 0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "distance_levels_by_category": {
+            "torso": [
+              0,
+              1,
+              2
+            ],
+            "hindquarters": [
+              0,
+              1,
+              2
+            ],
+            "neck": [
+              1,
+              2,
+              3
+            ],
+            "head": [
+              2,
+              3,
+              4
+            ],
+            "tail": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "fractions_of_eligible": {
+            "informative": 1.0,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          },
+          "fractions_of_all_vertices": {
+            "informative": 0.8473940757405324,
+            "tie_only": 0.0,
+            "single_target": 0,
+            "no_target": 0
+          }
+        }
+      ],
+      "informative": true
+    }
+  ]
+}

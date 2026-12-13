@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_12_fox_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:20:08.471565+00:00",
+  "ended_utc": "2026-12-13T12:20:14.998327+00:00",
+  "elapsed_seconds": 6.527,
+  "metadata_sha256": "d50120f44092e5b87bf1e295ee0383e94aecc559f27a80b3ffbe3ed6627cf8d2",
+  "packet_sha256": "39732a472fd033109429718b0b8d36648b34c2389b2d6c44c9a72437a977b422",
+  "regions": [
+    {
+      "partfield_id": 301,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        12
+      ],
+      "justification": "Belly bridges the forward and rear limb roots."
+    },
+    {
+      "partfield_id": 337,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        12
+      ],
+      "justification": "Broad central flank."
+    },
+    {
+      "partfield_id": 1024,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "neck",
+        "torso"
+      ],
+      "confidence": "low",
+      "views": [
+        10,
+        12
+      ],
+      "justification": "Jagged anterior stump could include neck or upper chest."
+    },
+    {
+      "partfield_id": 1038,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        10,
+        12
+      ],
+      "justification": "Muscular upper leg above flexed hock at rear of belly."
+    },
+    {
+      "partfield_id": 1128,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        2,
+        12
+      ],
+      "justification": "Bent paw-bearing limb under the anterior chest remnant."
+    },
+    {
+      "partfield_id": 1618,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        10,
+        2,
+        12
+      ],
+      "justification": "Slivers at jagged edge are too small to identify."
+    },
+    {
+      "partfield_id": 2260,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        2,
+        12
+      ],
+      "justification": "Flexed hock and paw beneath broad rear thigh."
+    },
+    {
+      "partfield_id": 3655,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        2,
+        12
+      ],
+      "justification": "Extended limb and paw originate from same anterior end as shorter limb."
+    }
+  ]
+}

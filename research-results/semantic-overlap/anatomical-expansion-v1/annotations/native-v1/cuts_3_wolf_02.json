@@ -1,0 +1,126 @@
+{
+  "mesh": "cuts_3_wolf_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:16:43.292492+00:00",
+  "ended_utc": "2026-12-13T12:16:52.108905+00:00",
+  "elapsed_seconds": 8.816,
+  "metadata_sha256": "abfed272a908c01c8e731134be24b4e8d242484b390f900da317c7b5288818c9",
+  "packet_sha256": "93140f4f7906a59c0109e07e7e26b327492af222ae0fc110f8d5b114f797cb8d",
+  "regions": [
+    {
+      "partfield_id": 0,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15,
+        20
+      ],
+      "justification": "Belly wall clearly spans the two pairs of legs."
+    },
+    {
+      "partfield_id": 338,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        20
+      ],
+      "justification": "Lower limb below broad caudal haunch, with flexed profile from above."
+    },
+    {
+      "partfield_id": 492,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        20
+      ],
+      "justification": "Narrow chest remnant wraps around the forward limb roots."
+    },
+    {
+      "partfield_id": 1628,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Rear limb surface extends up across one side of the apparent hip."
+    },
+    {
+      "partfield_id": 1904,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "hindquarters",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        15,
+        20
+      ],
+      "justification": "Cut rounded patch could be pelvis or upper thigh."
+    },
+    {
+      "partfield_id": 2233,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        20
+      ],
+      "justification": "Long relatively straight limb under the narrow chest end."
+    },
+    {
+      "partfield_id": 2518,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        20
+      ],
+      "justification": "Bulging thigh above the bent caudal lower limb."
+    },
+    {
+      "partfield_id": 3493,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Second straight shaft at the opposite end from the haunches."
+    }
+  ]
+}

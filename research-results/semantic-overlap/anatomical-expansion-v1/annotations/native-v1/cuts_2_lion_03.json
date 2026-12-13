@@ -1,0 +1,126 @@
+{
+  "mesh": "cuts_2_lion_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:15:53.103378+00:00",
+  "ended_utc": "2026-12-13T12:15:58.659414+00:00",
+  "elapsed_seconds": 5.556,
+  "metadata_sha256": "a4c55f036d89fe05655b3becce6f3844d21fd72697f4e45f0decad997dd6de9a",
+  "packet_sha256": "43a2dbc44f97f7b403c5debca59ce62164ab93f7f8be2b03c05e319b87236ef0",
+  "regions": [
+    {
+      "partfield_id": 313,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        17,
+        22
+      ],
+      "justification": "Facial strip continues behind jaw down the neck."
+    },
+    {
+      "partfield_id": 438,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        22
+      ],
+      "justification": "Most of the abdomen and a narrow strip reaching rump."
+    },
+    {
+      "partfield_id": 1285,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        17
+      ],
+      "justification": "Thin long tail curves away from pelvic end."
+    },
+    {
+      "partfield_id": 3208,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        22
+      ],
+      "justification": "Limb projects from shoulder below head."
+    },
+    {
+      "partfield_id": 3307,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        22
+      ],
+      "justification": "Pelvic patch surrounds tail base and proximal thigh."
+    },
+    {
+      "partfield_id": 3819,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        22
+      ],
+      "justification": "Rear leg and patch on adjacent hip."
+    },
+    {
+      "partfield_id": 5046,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        22
+      ],
+      "justification": "Mane and chest form the broad area behind skull."
+    },
+    {
+      "partfield_id": 5776,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        17
+      ],
+      "justification": "Small terminal patch follows muzzle profile."
+    }
+  ]
+}

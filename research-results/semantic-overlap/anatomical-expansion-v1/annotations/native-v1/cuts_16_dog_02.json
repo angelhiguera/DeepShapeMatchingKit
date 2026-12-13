@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_16_dog_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:17:06.097062+00:00",
+  "ended_utc": "2026-12-13T12:17:11.661193+00:00",
+  "elapsed_seconds": 5.564,
+  "metadata_sha256": "db655b12d71125faa6fbeb172f066f03f4b37d71e726d6c5a2fcacc36ff9af5d",
+  "packet_sha256": "6223deef078cf22aeeed1613311656bb580e8f6ed83262a5735dc4bee05b5af3",
+  "regions": [
+    {
+      "partfield_id": 417,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        15,
+        19
+      ],
+      "justification": "Bent limb directly below cranial chest."
+    },
+    {
+      "partfield_id": 539,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        19
+      ],
+      "justification": "Narrow dorsal neck strip continues into cut flank."
+    },
+    {
+      "partfield_id": 886,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        15
+      ],
+      "justification": "One ear, brow and cheek."
+    },
+    {
+      "partfield_id": 1241,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        15
+      ],
+      "justification": "Nose and protruding muzzle."
+    },
+    {
+      "partfield_id": 3573,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        19
+      ],
+      "justification": "Broad dorsal trunk narrows into nape between ears."
+    },
+    {
+      "partfield_id": 3740,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        14,
+        15
+      ],
+      "justification": "Chest underside extends onto the surviving proximal forelimb."
+    },
+    {
+      "partfield_id": 3904,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Opposite ear and its base."
+    },
+    {
+      "partfield_id": 5705,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        15
+      ],
+      "justification": "Face surface surrounds the muzzle and forehead."
+    }
+  ]
+}

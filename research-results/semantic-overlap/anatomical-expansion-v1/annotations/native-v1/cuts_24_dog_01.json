@@ -1,0 +1,125 @@
+{
+  "mesh": "cuts_24_dog_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:14:55.130476+00:00",
+  "ended_utc": "2026-12-13T12:15:00.495350+00:00",
+  "elapsed_seconds": 5.365,
+  "metadata_sha256": "ac7a71639cf1e58a82fdbbac61e47309e9d3cf583d1f0bcad8239f94c4c6184e",
+  "packet_sha256": "8f2d7f7646adabce32d5b85dc3c05595ffb579cbd439eae2442c44902a7007f4",
+  "regions": [
+    {
+      "partfield_id": 327,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        8
+      ],
+      "justification": "Dome of pelvis wraps around the tail attachment."
+    },
+    {
+      "partfield_id": 394,
+      "primary": "neck",
+      "secondary": [
+        "foreleg",
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        7,
+        8
+      ],
+      "justification": "Long anterior strip runs from below ear through shoulder onto cut upper forelimb."
+    },
+    {
+      "partfield_id": 611,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        20
+      ],
+      "justification": "Dorsal surface bridges lumbar trunk and nape."
+    },
+    {
+      "partfield_id": 1119,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        7,
+        8,
+        20
+      ],
+      "justification": "Ear-sized patch has no qualifying image."
+    },
+    {
+      "partfield_id": 1539,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        8
+      ],
+      "justification": "Rib and abdominal side wall between the limbs."
+    },
+    {
+      "partfield_id": 2681,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        8,
+        20
+      ],
+      "justification": "Free tapered projection arises above the rear leg."
+    },
+    {
+      "partfield_id": 3212,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        20
+      ],
+      "justification": "Face, crown and visible ear form the cranial end."
+    },
+    {
+      "partfield_id": 3612,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        8
+      ],
+      "justification": "Truncated thigh descends from the tail-bearing rump."
+    }
+  ]
+}

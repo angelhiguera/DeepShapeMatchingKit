@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_3_fox_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:14:18.417968+00:00",
+  "ended_utc": "2026-12-13T12:14:44.908690+00:00",
+  "elapsed_seconds": 26.491,
+  "metadata_sha256": "83788068139ae7ccf962b2841bcfa48fb08de861c95867153bfc42e5de605256",
+  "packet_sha256": "4ade41eb06fabc35caf2c859e122d926337399adb42f52ca57eec1fe1d07b17d",
+  "regions": [
+    {
+      "partfield_id": 375,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        15
+      ],
+      "justification": "Rounded haunch next to tail root tapers onto the rear leg."
+    },
+    {
+      "partfield_id": 1082,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6
+      ],
+      "justification": "Curved lower leg and paw beneath that haunch."
+    },
+    {
+      "partfield_id": 1625,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        6
+      ],
+      "justification": "Broad belly surface spans the space between limb pairs."
+    },
+    {
+      "partfield_id": 2497,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        15
+      ],
+      "justification": "Hind leg descends directly beside the tail."
+    },
+    {
+      "partfield_id": 2951,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Rounded rump over tail base and proximal hind legs."
+    },
+    {
+      "partfield_id": 3105,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        15
+      ],
+      "justification": "Thick midline tail hangs to the ground and sweeps sideways."
+    },
+    {
+      "partfield_id": 3619,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        6
+      ],
+      "justification": "Paw and shaft on the end of the body opposite the tail."
+    },
+    {
+      "partfield_id": 3696,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        6
+      ],
+      "justification": "Other limb of the forward pair extends from the cut chest."
+    }
+  ]
+}

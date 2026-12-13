@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_7_fox_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:17:46.619156+00:00",
+  "ended_utc": "2026-12-13T12:17:52.728496+00:00",
+  "elapsed_seconds": 6.109,
+  "metadata_sha256": "b377c8aec5b1c7f4909f2c5b8cd62346dfc2d0e680658a801786f042d20a2d4c",
+  "packet_sha256": "22d35533299f7fdb2db8204856b3b5171888a637de031d891ad2373eaa2269e4",
+  "regions": [
+    {
+      "partfield_id": 35,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        11
+      ],
+      "justification": "Broad neck-to-chest wall behind the face."
+    },
+    {
+      "partfield_id": 469,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15
+      ],
+      "justification": "Outer ear projects from one side of crown."
+    },
+    {
+      "partfield_id": 601,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        11
+      ],
+      "justification": "Contralateral ear and its base."
+    },
+    {
+      "partfield_id": 1601,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        15
+      ],
+      "justification": "Long cut trunk surface continues to the neck below head."
+    },
+    {
+      "partfield_id": 1889,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        11
+      ],
+      "justification": "Forehead patch above nose."
+    },
+    {
+      "partfield_id": 2297,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12
+      ],
+      "justification": "Temple and cheek at ear base."
+    },
+    {
+      "partfield_id": 2688,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        12,
+        15
+      ],
+      "justification": "Rear and lower jaw meet the skull-to-neck junction."
+    },
+    {
+      "partfield_id": 3705,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        11
+      ],
+      "justification": "Broad muzzle and nose."
+    }
+  ]
+}

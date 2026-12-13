@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_8_wolf_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:15:21.197243+00:00",
+  "ended_utc": "2026-12-13T12:15:27.044220+00:00",
+  "elapsed_seconds": 5.847,
+  "metadata_sha256": "17223931e3701f9069c0e508b8bcd2c40a8c22c7907988effe177e7e7ceda29d",
+  "packet_sha256": "60d4c2332a925122e7ec3b6a58153a809f9118622cc1e17fa6d41c5a4441b244",
+  "regions": [
+    {
+      "partfield_id": 498,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        25
+      ],
+      "justification": "Broad longitudinal back extends from cut edge toward rump."
+    },
+    {
+      "partfield_id": 638,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        6
+      ],
+      "justification": "Proximal central tail lies over the hind limbs."
+    },
+    {
+      "partfield_id": 722,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        6
+      ],
+      "justification": "Far rear leg ends in a paw lateral to the tail."
+    },
+    {
+      "partfield_id": 796,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        6
+      ],
+      "justification": "Large cut flank anterior to the haunches."
+    },
+    {
+      "partfield_id": 924,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        6
+      ],
+      "justification": "End of unpaired central tail curls laterally above the feet."
+    },
+    {
+      "partfield_id": 1131,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        25
+      ],
+      "justification": "Rounded hip surface between trunk and hind leg."
+    },
+    {
+      "partfield_id": 1699,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        6
+      ],
+      "justification": "Opposite thigh and upper haunch continue down to ankle."
+    },
+    {
+      "partfield_id": 2548,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        6
+      ],
+      "justification": "Paw on the leg descending from the near hip."
+    }
+  ]
+}

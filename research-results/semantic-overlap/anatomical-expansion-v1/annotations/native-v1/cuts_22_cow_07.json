@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_22_cow_07",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:15:41.842035+00:00",
+  "ended_utc": "2026-12-13T12:15:48.113250+00:00",
+  "elapsed_seconds": 6.271,
+  "metadata_sha256": "46ee259a73c7e838ae4ccc55eaedb5434574c79c16c7e593230adaa67d5a2ca7",
+  "packet_sha256": "fb47d5dfa710b66146c72158f63255172e456bac727a88526c7e0c24bfc91ada",
+  "regions": [
+    {
+      "partfield_id": 222,
+      "primary": "hindquarters",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        11,
+        9
+      ],
+      "justification": "Pelvic cap and lumbar flank wrap around the tail-bearing rump."
+    },
+    {
+      "partfield_id": 1367,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        9
+      ],
+      "justification": "Ventral belly strip behind the front legs."
+    },
+    {
+      "partfield_id": 1576,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        11,
+        9
+      ],
+      "justification": "Cranial lower leg forward of rear haunches."
+    },
+    {
+      "partfield_id": 1925,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        9
+      ],
+      "justification": "Bent hind leg and hoof below tail-bearing hip."
+    },
+    {
+      "partfield_id": 2136,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        9
+      ],
+      "justification": "Other hind leg includes medial thigh and hoof."
+    },
+    {
+      "partfield_id": 2540,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        9
+      ],
+      "justification": "Long narrow tail descends behind legs."
+    },
+    {
+      "partfield_id": 3325,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        9
+      ],
+      "justification": "Extended foreleg under the truncated anterior body."
+    },
+    {
+      "partfield_id": 3581,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        17,
+        11
+      ],
+      "justification": "Ribcage occupies middle of trunk between hips and shoulders."
+    }
+  ]
+}

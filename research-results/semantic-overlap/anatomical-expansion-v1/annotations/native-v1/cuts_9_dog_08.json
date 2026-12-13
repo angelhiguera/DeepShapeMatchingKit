@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_9_dog_08",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:14:44.912795+00:00",
+  "ended_utc": "2026-12-13T12:14:49.897492+00:00",
+  "elapsed_seconds": 4.985,
+  "metadata_sha256": "0c4fe18f8aa7338d817dc75ac3443f4a4dc7b5184b0f8ee42646ba981fd1eb57",
+  "packet_sha256": "081388814452e5f6d54db4347315527cd40178e18b47cb63cbfa258677975210",
+  "regions": [
+    {
+      "partfield_id": 991,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        13
+      ],
+      "justification": "Straight limb at forward cut stands ahead of the haunch."
+    },
+    {
+      "partfield_id": 1248,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        13
+      ],
+      "justification": "Tapered hanging tip between the hind limbs has no paw."
+    },
+    {
+      "partfield_id": 1567,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        9
+      ],
+      "justification": "Flank and underside anterior to the hips."
+    },
+    {
+      "partfield_id": 1646,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13
+      ],
+      "justification": "Upper extended hind leg meets the lateral hip."
+    },
+    {
+      "partfield_id": 2794,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9
+      ],
+      "justification": "Narrow tail root drops from the rump."
+    },
+    {
+      "partfield_id": 3561,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        13
+      ],
+      "justification": "Extended rear limb ends in a lifted paw."
+    },
+    {
+      "partfield_id": 4238,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        13
+      ],
+      "justification": "Broad opposite flank above the belly."
+    },
+    {
+      "partfield_id": 4482,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        9
+      ],
+      "justification": "Bent weight-bearing hind limb includes the rounded hip."
+    }
+  ]
+}

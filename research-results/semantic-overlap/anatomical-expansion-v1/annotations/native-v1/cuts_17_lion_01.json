@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_17_lion_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:12:53.738966+00:00",
+  "ended_utc": "2026-12-13T12:12:58.555151+00:00",
+  "elapsed_seconds": 4.816,
+  "metadata_sha256": "a689ec6874431bf490fcf13cbf09fb74432f65655525273cff23a7318e6cc22c",
+  "packet_sha256": "d92b527d556014b93740276f170fcbf161063ccedb87e4752fa5ed1a848cb3d2",
+  "regions": [
+    {
+      "partfield_id": 253,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        12
+      ],
+      "justification": "Broad flank extends forward from the hip toward the cut."
+    },
+    {
+      "partfield_id": 554,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        12,
+        8
+      ],
+      "justification": "Ventral strip follows the belly."
+    },
+    {
+      "partfield_id": 655,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        15,
+        8
+      ],
+      "justification": "Truncated downward limb is anterior to the belly and tail-bearing hip."
+    },
+    {
+      "partfield_id": 961,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        8
+      ],
+      "justification": "Opposite flank spans the ribcage and abdomen."
+    },
+    {
+      "partfield_id": 1096,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        12
+      ],
+      "justification": "Thin hanging central appendage ends in a tuft behind the legs."
+    },
+    {
+      "partfield_id": 1578,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        8
+      ],
+      "justification": "Rounded upper rump surrounds the tail root."
+    },
+    {
+      "partfield_id": 2027,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        8
+      ],
+      "justification": "Rear thigh descends to a paw beside the tail."
+    },
+    {
+      "partfield_id": 3185,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        12
+      ],
+      "justification": "Contralateral weight-bearing leg joins the tail-side hip."
+    }
+  ]
+}

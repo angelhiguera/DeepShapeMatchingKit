@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_4_cow_07",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:16:52.115133+00:00",
+  "ended_utc": "2026-12-13T12:16:58.338567+00:00",
+  "elapsed_seconds": 6.223,
+  "metadata_sha256": "6e4b91b50301aa0cf5a13f25820440cf238b16a94e53807d7828cb558dafec24",
+  "packet_sha256": "c39601e08f958b468ff397dbf07184ea52f2b14c8773a8717aaff042bd7f7f8f",
+  "regions": [
+    {
+      "partfield_id": 109,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        10
+      ],
+      "justification": "Angulated lower leg beneath the rounded haunch."
+    },
+    {
+      "partfield_id": 172,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        10
+      ],
+      "justification": "Rounded muscular pelvic cap behind the abdomen."
+    },
+    {
+      "partfield_id": 304,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        10
+      ],
+      "justification": "Band across transition from hip to thigh."
+    },
+    {
+      "partfield_id": 431,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        14
+      ],
+      "justification": "Broad flank and belly between limb pairs."
+    },
+    {
+      "partfield_id": 2132,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        14
+      ],
+      "justification": "Opposite chest surface extends onto the near shoulder."
+    },
+    {
+      "partfield_id": 3395,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        14
+      ],
+      "justification": "Lower leg below cut anterior chest, opposite the haunch."
+    },
+    {
+      "partfield_id": 3488,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        14
+      ],
+      "justification": "Second straight forelimb at the chest end."
+    },
+    {
+      "partfield_id": 3939,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        10
+      ],
+      "justification": "Opposite rear shaft beneath rounded thigh."
+    }
+  ]
+}

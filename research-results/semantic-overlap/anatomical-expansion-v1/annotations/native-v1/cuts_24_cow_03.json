@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_24_cow_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:21:03.215046+00:00",
+  "ended_utc": "2026-12-13T12:21:09.206453+00:00",
+  "elapsed_seconds": 5.991,
+  "metadata_sha256": "ac5e833cebef350e5d1526b9ce1e72aecd167ab3a8ae6a267c5a67c91a3122a2",
+  "packet_sha256": "0fe834b595046e9dcbcd5e7054b46cc821413024f9b0c814293f14a0c7705112",
+  "regions": [
+    {
+      "partfield_id": 454,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        21
+      ],
+      "justification": "Belly and lower flank anterior to the hips."
+    },
+    {
+      "partfield_id": 606,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        21
+      ],
+      "justification": "Dorsal rump cap wraps around tail attachment."
+    },
+    {
+      "partfield_id": 772,
+      "primary": "hindquarters",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        21
+      ],
+      "justification": "Opposite haunch and adjacent ventral abdominal strip."
+    },
+    {
+      "partfield_id": 1854,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        21
+      ],
+      "justification": "Cut rear leg beside tail."
+    },
+    {
+      "partfield_id": 2068,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        9
+      ],
+      "justification": "Narrow hanging midline tail."
+    },
+    {
+      "partfield_id": 2140,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        21
+      ],
+      "justification": "Extensive lateral and dorsal trunk wall."
+    },
+    {
+      "partfield_id": 3030,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        9
+      ],
+      "justification": "Lateral hip extends onto proximal bent thigh."
+    },
+    {
+      "partfield_id": 3276,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        9
+      ],
+      "justification": "Hind leg and hoof below that thigh."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_12_dog_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:14:10.919048+00:00",
+  "ended_utc": "2026-12-13T12:14:18.412193+00:00",
+  "elapsed_seconds": 7.493,
+  "metadata_sha256": "bc76db8df867ed17cc96b442b35bc163a0c24046f1fa2462c6354a658c6bdcb5",
+  "packet_sha256": "5102016f992af277d0f8611b1cbb3bae11caaf8dfbd4492571fb039e347b7489",
+  "regions": [
+    {
+      "partfield_id": 466,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        23,
+        2
+      ],
+      "justification": "Long forelimb and paw immediately beside the lowered head."
+    },
+    {
+      "partfield_id": 1020,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        2
+      ],
+      "justification": "Contralateral foreleg descends from the short chest remnant."
+    },
+    {
+      "partfield_id": 1128,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        23
+      ],
+      "justification": "Forehead and bridge between ears and nose."
+    },
+    {
+      "partfield_id": 1581,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        14,
+        23
+      ],
+      "justification": "Chest bridge above the forelegs meets the base of the throat."
+    },
+    {
+      "partfield_id": 1716,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        2
+      ],
+      "justification": "Side and underside of jaw above muzzle tip."
+    },
+    {
+      "partfield_id": 2424,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        23,
+        2
+      ],
+      "justification": "Blunt nasal end of the snout."
+    },
+    {
+      "partfield_id": 3719,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        23
+      ],
+      "justification": "Highlight follows one projecting ear."
+    },
+    {
+      "partfield_id": 4396,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        23
+      ],
+      "justification": "Other ear and upper cheek."
+    }
+  ]
+}

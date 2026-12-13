@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_4_dog_05",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:16:17.672078+00:00",
+  "ended_utc": "2026-12-13T12:16:22.315706+00:00",
+  "elapsed_seconds": 4.644,
+  "metadata_sha256": "c0822e2f1c48c84d15cb088a8628032bd54d8ac6d5d2be206feb5b20636f9dce",
+  "packet_sha256": "7f1b1e42a5c07c5e6fd656584e1628bd4c1e26169e4b57dd9a894915cae791fc",
+  "regions": [
+    {
+      "partfield_id": 46,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Straight anterior leg beneath cut trunk, opposite tail-bearing hips."
+    },
+    {
+      "partfield_id": 468,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        19
+      ],
+      "justification": "Rear leg crosses inward below large haunch."
+    },
+    {
+      "partfield_id": 1119,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Upper hind thigh meets rump alongside tail."
+    },
+    {
+      "partfield_id": 2003,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Cut belly spans forward pair of limb roots."
+    },
+    {
+      "partfield_id": 2340,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        19
+      ],
+      "justification": "Unpaired cylindrical appendage projects from mid-rump."
+    },
+    {
+      "partfield_id": 3157,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Opposite hip runs down into thigh."
+    },
+    {
+      "partfield_id": 3424,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Hind limb beneath tail-side hip ends in paw."
+    },
+    {
+      "partfield_id": 3851,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Second forward limb crosses the other below cut chest."
+    }
+  ]
+}

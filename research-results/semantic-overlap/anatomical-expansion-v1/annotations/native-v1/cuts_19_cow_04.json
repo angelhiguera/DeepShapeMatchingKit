@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_19_cow_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:19:29.678251+00:00",
+  "ended_utc": "2026-12-13T12:19:35.234838+00:00",
+  "elapsed_seconds": 5.557,
+  "metadata_sha256": "a6930b7fce4bba27ff95905ecf33d4a670d8e1b409b20fc55bf35e3d6ebe7ce0",
+  "packet_sha256": "5b632fb264ce7b6507d43a33bad17aa346df721f74688dc1a6c23a852b559280",
+  "regions": [
+    {
+      "partfield_id": 63,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        12
+      ],
+      "justification": "Rear hoof and shaft beside tail."
+    },
+    {
+      "partfield_id": 367,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        25
+      ],
+      "justification": "Dorsal strip runs along back to pelvic cap."
+    },
+    {
+      "partfield_id": 532,
+      "primary": "hindquarters",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        12
+      ],
+      "justification": "Upper haunch and narrow abdominal strip extending forward."
+    },
+    {
+      "partfield_id": 888,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        12
+      ],
+      "justification": "Broad flank and chest wall ahead of hip."
+    },
+    {
+      "partfield_id": 1528,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        25
+      ],
+      "justification": "Long thin tail hanging behind hind legs."
+    },
+    {
+      "partfield_id": 1698,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        10
+      ],
+      "justification": "Rounded pelvic patch medial to hind thigh."
+    },
+    {
+      "partfield_id": 2399,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        12
+      ],
+      "justification": "Cut opposite hind leg reaches up to outer rump."
+    },
+    {
+      "partfield_id": 2516,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        12
+      ],
+      "justification": "Front hoof and lower leg beneath cut chest."
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "mesh": "cuts_1_lion_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:13:15.316581+00:00",
+  "ended_utc": "2026-12-13T12:13:22.692789+00:00",
+  "elapsed_seconds": 7.376,
+  "metadata_sha256": "c2a0225eb376b70798e1a69f75eb1d94c70a43f8bd4306488cdc14a85aac8e03",
+  "packet_sha256": "8e5c2e6a12f69425137b26b399603b3f8b9098520b21ac6650b73049beff90b4",
+  "regions": [
+    {
+      "partfield_id": 149,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        19
+      ],
+      "justification": "Shoulder and chest broaden into trunk behind the neck."
+    },
+    {
+      "partfield_id": 240,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        8,
+        14,
+        19
+      ],
+      "justification": "Very small lower-mouth projection has only context views."
+    },
+    {
+      "partfield_id": 704,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        14,
+        19
+      ],
+      "justification": "Forepaw and lower leg beneath the chest."
+    },
+    {
+      "partfield_id": 1037,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        19
+      ],
+      "justification": "Other forelimb extends forward below the head."
+    },
+    {
+      "partfield_id": 2279,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        8,
+        14
+      ],
+      "justification": "Lower jaw border continues under the throat."
+    },
+    {
+      "partfield_id": 3239,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        8,
+        19
+      ],
+      "justification": "Mane-like upper neck strip reaches the cheek."
+    },
+    {
+      "partfield_id": 4144,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Rounded muzzle tip is clear from the front."
+    },
+    {
+      "partfield_id": 4376,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        14
+      ],
+      "justification": "Skull and face surround the muzzle."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_20_dog_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:13:09.564032+00:00",
+  "ended_utc": "2026-12-13T12:13:15.312361+00:00",
+  "elapsed_seconds": 5.748,
+  "metadata_sha256": "75cc7d2273180b1861c9d5d626840467224d4558b65e75ee21e454cc4001398b",
+  "packet_sha256": "c179c2fa0f00e4c550abb47dfa043fa899dc8989c1086fd7bc82aa3e1d6f205f",
+  "regions": [
+    {
+      "partfield_id": 35,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Tail base and hip spread down the outside of the thigh."
+    },
+    {
+      "partfield_id": 351,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13
+      ],
+      "justification": "Broad opposite haunch tapers down toward the hock."
+    },
+    {
+      "partfield_id": 960,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        9
+      ],
+      "justification": "Barrel-shaped trunk ahead of both haunches."
+    },
+    {
+      "partfield_id": 1724,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        9
+      ],
+      "justification": "Isolated leg attaches at the forward edge of the remaining body."
+    },
+    {
+      "partfield_id": 1807,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Inner thigh continues down the far rear limb."
+    },
+    {
+      "partfield_id": 2285,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Curved appendage projects from mid-rump."
+    },
+    {
+      "partfield_id": 2857,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        13
+      ],
+      "justification": "Lower hind limb below the broad haunch includes the paw."
+    },
+    {
+      "partfield_id": 4356,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Paw caps the extended far hind limb."
+    }
+  ]
+}

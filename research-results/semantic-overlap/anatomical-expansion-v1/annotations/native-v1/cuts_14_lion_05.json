@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_14_lion_05",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:20:31.840256+00:00",
+  "ended_utc": "2026-12-13T12:20:37.778407+00:00",
+  "elapsed_seconds": 5.938,
+  "metadata_sha256": "6a97c606356da65da5292dda21cc6f36835f177e670be3ac9046f6c730ff4f87",
+  "packet_sha256": "d8256b7c951ed812afb372b55bd118d196a4ee91a79ee554ec070e9750651b58",
+  "regions": [
+    {
+      "partfield_id": 453,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        16,
+        8
+      ],
+      "justification": "Cut shoulder and chest wall extend under the neck."
+    },
+    {
+      "partfield_id": 616,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        13,
+        16
+      ],
+      "justification": "Ear-side strip continues laterally down the mane."
+    },
+    {
+      "partfield_id": 1397,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        13,
+        16,
+        8
+      ],
+      "justification": "Small projection in the open mouth lacks qualifying views."
+    },
+    {
+      "partfield_id": 1653,
+      "primary": "neck",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13
+      ],
+      "justification": "Mane and throat frame the lower face."
+    },
+    {
+      "partfield_id": 1732,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        16,
+        8
+      ],
+      "justification": "Dorsal neck continues backward to cut trunk."
+    },
+    {
+      "partfield_id": 2040,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        16,
+        8
+      ],
+      "justification": "Side of mane reaches ear base and cheek."
+    },
+    {
+      "partfield_id": 3387,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13
+      ],
+      "justification": "Frontal face surrounding open mouth."
+    },
+    {
+      "partfield_id": 4503,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13
+      ],
+      "justification": "Upper mouth and muzzle tip."
+    }
+  ]
+}

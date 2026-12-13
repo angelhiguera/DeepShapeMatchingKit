@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_25_lion_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:13:39.975049+00:00",
+  "ended_utc": "2026-12-13T12:13:56.627283+00:00",
+  "elapsed_seconds": 16.652,
+  "metadata_sha256": "20eba1b981d37baabbd8264c1a067d3d707953e90f33bea830abffc3a52e332f",
+  "packet_sha256": "0752b1f37e3591fe06774a84232f63029127f7a803b96315cff5b2cf1bf6bbe3",
+  "regions": [
+    {
+      "partfield_id": 399,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13
+      ],
+      "justification": "Lower jaw tip sits below the open mouth."
+    },
+    {
+      "partfield_id": 773,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        13,
+        9,
+        21
+      ],
+      "justification": "Crown and ears continue into dorsal mane."
+    },
+    {
+      "partfield_id": 2503,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        21
+      ],
+      "justification": "Dorsal trunk extends to the rounded rump."
+    },
+    {
+      "partfield_id": 2595,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9
+      ],
+      "justification": "Thin separate shaft descends from the mid-rump."
+    },
+    {
+      "partfield_id": 3024,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        21
+      ],
+      "justification": "Upper muzzle above the mouth cleft."
+    },
+    {
+      "partfield_id": 3736,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        9
+      ],
+      "justification": "Outer hip extends down the truncated thigh beside the tail."
+    },
+    {
+      "partfield_id": 4297,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        21
+      ],
+      "justification": "Lateral neck continues up the cheek beside the muzzle."
+    },
+    {
+      "partfield_id": 4895,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9
+      ],
+      "justification": "Broad side wall behind the neck and ahead of the tail."
+    }
+  ]
+}

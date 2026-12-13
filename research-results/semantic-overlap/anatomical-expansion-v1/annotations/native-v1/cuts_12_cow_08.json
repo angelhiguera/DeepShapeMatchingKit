@@ -1,0 +1,125 @@
+{
+  "mesh": "cuts_12_cow_08",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:15:00.501912+00:00",
+  "ended_utc": "2026-12-13T12:15:05.626093+00:00",
+  "elapsed_seconds": 5.124,
+  "metadata_sha256": "694b03d197b922e2c84c916c1f9e1eba854fdc2276065b06d2ef3157dc9cefca",
+  "packet_sha256": "9e4e96557fccb2576d7074702a47e8108da567a49dd25a5dee3d56024edc96f4",
+  "regions": [
+    {
+      "partfield_id": 79,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        23
+      ],
+      "justification": "Triangular chest surface behind jaw reaches neck and shoulders."
+    },
+    {
+      "partfield_id": 356,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        22,
+        23
+      ],
+      "justification": "Short weight-bearing leg and hoof under the front chest."
+    },
+    {
+      "partfield_id": 856,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        2,
+        22,
+        23
+      ],
+      "justification": "Thin ear surface is visible only in context views."
+    },
+    {
+      "partfield_id": 979,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        23
+      ],
+      "justification": "Opposite foreleg and hoof descend beside the head."
+    },
+    {
+      "partfield_id": 1406,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        2,
+        22
+      ],
+      "justification": "Chest wall continues into the top of the far foreleg."
+    },
+    {
+      "partfield_id": 2344,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22,
+        23
+      ],
+      "justification": "Forehead and upper bridge of the nose."
+    },
+    {
+      "partfield_id": 2882,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        23
+      ],
+      "justification": "Long projecting ear attached to skull."
+    },
+    {
+      "partfield_id": 3691,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        22,
+        23
+      ],
+      "justification": "Lower face and broad muzzle."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_4_wolf_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:21:21.394115+00:00",
+  "ended_utc": "2026-12-13T12:21:26.867238+00:00",
+  "elapsed_seconds": 5.473,
+  "metadata_sha256": "fb7a443c1ff0fff4056960fc4c4094c4a4953805211bcff415990c5e9d90b28f",
+  "packet_sha256": "daa113d412399013c61d3c5aa1ac0c48179a1d2b2ddfcfb4eb45cd30aad009c9",
+  "regions": [
+    {
+      "partfield_id": 422,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        12
+      ],
+      "justification": "Straight foreleg at cut chest opposite tail."
+    },
+    {
+      "partfield_id": 743,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "hindquarters",
+        "tail"
+      ],
+      "confidence": "low",
+      "views": [
+        9
+      ],
+      "justification": "Small midline patch on interrupted tail attachment lacks a clear boundary."
+    },
+    {
+      "partfield_id": 968,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        14
+      ],
+      "justification": "Rear limb extends up over outer haunch."
+    },
+    {
+      "partfield_id": 1870,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        14
+      ],
+      "justification": "Rump strip immediately lateral to tail root."
+    },
+    {
+      "partfield_id": 2939,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        12
+      ],
+      "justification": "Thick tapering tail hangs beside hind limbs."
+    },
+    {
+      "partfield_id": 3699,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        12
+      ],
+      "justification": "Other hind leg includes a broad patch on hip."
+    },
+    {
+      "partfield_id": 3983,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        12
+      ],
+      "justification": "Central abdomen between limb pairs."
+    },
+    {
+      "partfield_id": 4496,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        14
+      ],
+      "justification": "Other foreleg and paw beneath anterior cut."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_4_lion_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:15:58.661897+00:00",
+  "ended_utc": "2026-12-13T12:16:06.185558+00:00",
+  "elapsed_seconds": 7.524,
+  "metadata_sha256": "5f823ffce016b759dd9230fdb816499bb6962bd3a3620b8e01a0273537e63d41",
+  "packet_sha256": "df9270a2b487312a13716d7fd46b218e61af44d2a8c6d8dba7ced9b825528389",
+  "regions": [
+    {
+      "partfield_id": 30,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        1
+      ],
+      "justification": "Bent forelimb shaft just below the chest."
+    },
+    {
+      "partfield_id": 331,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        2
+      ],
+      "justification": "Lower jaw below the protruding muzzle."
+    },
+    {
+      "partfield_id": 1048,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        2,
+        1
+      ],
+      "justification": "Other forelimb and broad paw at front of body."
+    },
+    {
+      "partfield_id": 1671,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        1
+      ],
+      "justification": "Lateral neck continues into chest between limb roots."
+    },
+    {
+      "partfield_id": 1760,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        1
+      ],
+      "justification": "Broad cut body remnant behind the shoulders."
+    },
+    {
+      "partfield_id": 2559,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        2
+      ],
+      "justification": "Side of face extends back from nose over cheek."
+    },
+    {
+      "partfield_id": 3274,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21
+      ],
+      "justification": "Rounded muzzle at front of skull."
+    },
+    {
+      "partfield_id": 4364,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        1
+      ],
+      "justification": "Paw continuous with the bent forelimb shaft."
+    }
+  ]
+}

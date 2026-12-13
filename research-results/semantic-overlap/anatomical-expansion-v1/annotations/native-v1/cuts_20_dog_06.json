@@ -1,0 +1,117 @@
+{
+  "mesh": "cuts_20_dog_06",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:15:48.119122+00:00",
+  "ended_utc": "2026-12-13T12:15:53.099474+00:00",
+  "elapsed_seconds": 4.98,
+  "metadata_sha256": "f49db8fba40d9d86e22eb52aabfe159a974b59226517bf95d596c57d2658517b",
+  "packet_sha256": "b9952411797d79d5c2fb940e7feed601f6f71699d768dbf87833316dcd8597ae",
+  "regions": [
+    {
+      "partfield_id": 1094,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        7
+      ],
+      "justification": "Abdominal wall in front of tail-bearing pelvis."
+    },
+    {
+      "partfield_id": 1197,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        7
+      ],
+      "justification": "Paw and shaft on one side of the anterior cut."
+    },
+    {
+      "partfield_id": 1594,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        7
+      ],
+      "justification": "Other cranial leg extends away from trunk."
+    },
+    {
+      "partfield_id": 1650,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        10
+      ],
+      "justification": "Rear thigh and paw immediately beside tail."
+    },
+    {
+      "partfield_id": 1734,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3
+      ],
+      "justification": "Broad flank extends along the middle of the body."
+    },
+    {
+      "partfield_id": 1872,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        10
+      ],
+      "justification": "Midline rear appendage curves away from the haunches."
+    },
+    {
+      "partfield_id": 3133,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Cap of rump spans the tail root."
+    },
+    {
+      "partfield_id": 3288,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        10,
+        7
+      ],
+      "justification": "Bent opposite hind leg under tail-side hip."
+    }
+  ]
+}

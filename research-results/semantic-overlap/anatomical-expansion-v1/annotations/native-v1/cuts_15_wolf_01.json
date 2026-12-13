@@ -1,0 +1,125 @@
+{
+  "mesh": "cuts_15_wolf_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:14:49.901598+00:00",
+  "ended_utc": "2026-12-13T12:14:55.125951+00:00",
+  "elapsed_seconds": 5.224,
+  "metadata_sha256": "fac1d6317cfcfcb3b7f81517a802a0822d917186229537dd5de0e7f1c6dcb76d",
+  "packet_sha256": "8bfc96e189061dc938a60df0fccc600264d4f9112a787f93bb440dd084867986",
+  "regions": [
+    {
+      "partfield_id": 556,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        11
+      ],
+      "justification": "Large abdominal barrel cut off in front."
+    },
+    {
+      "partfield_id": 577,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "torso",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        6,
+        11
+      ],
+      "justification": "Small ventral projection merges into belly and inner thigh without a clear distal joint."
+    },
+    {
+      "partfield_id": 1399,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        15
+      ],
+      "justification": "Rounded hip below tail base continues onto the upper leg."
+    },
+    {
+      "partfield_id": 1525,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        15,
+        11
+      ],
+      "justification": "Free tapered tail curves away from rump."
+    },
+    {
+      "partfield_id": 1795,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        15
+      ],
+      "justification": "Inner thigh under tail narrows toward hock."
+    },
+    {
+      "partfield_id": 2025,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        11
+      ],
+      "justification": "Bent rear hock and paw."
+    },
+    {
+      "partfield_id": 2857,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        11
+      ],
+      "justification": "Lower leg and paw under opposite haunch."
+    },
+    {
+      "partfield_id": 3547,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11
+      ],
+      "justification": "Lateral rump joins rear thigh immediately below tail."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "mesh": "cuts_7_cow_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:21:33.747079+00:00",
+  "ended_utc": "2026-12-13T12:21:38.773465+00:00",
+  "elapsed_seconds": 5.026,
+  "metadata_sha256": "8b59d8926202b6d191fc522dffbb95f64a19f8d69cc9ee094c4ad42ecfd61ca0",
+  "packet_sha256": "0deb1b11b4ac411595634b4eb682323cab37d00051319f3f94918b7fff34f454",
+  "regions": [
+    {
+      "partfield_id": 14,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        23
+      ],
+      "justification": "Broad back and flank between rump and neck."
+    },
+    {
+      "partfield_id": 494,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        23
+      ],
+      "justification": "Forehead, face and muzzle."
+    },
+    {
+      "partfield_id": 759,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        14,
+        10,
+        23
+      ],
+      "justification": "Small ear lacks qualifying views."
+    },
+    {
+      "partfield_id": 2191,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "torso",
+        "foreleg"
+      ],
+      "confidence": "low",
+      "views": [
+        14
+      ],
+      "justification": "Oblique cut side below shoulder lacks a visible limb joint."
+    },
+    {
+      "partfield_id": 2445,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Distinct narrow tail shaft down rump."
+    },
+    {
+      "partfield_id": 2804,
+      "primary": "neck",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        23
+      ],
+      "justification": "Surface directly behind head extends down throat."
+    },
+    {
+      "partfield_id": 2829,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Rounded pelvic surface on both sides of tail."
+    },
+    {
+      "partfield_id": 4367,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Opposite ear projecting beside face."
+    }
+  ]
+}

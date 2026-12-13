@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_5_cow_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:16:33.220823+00:00",
+  "ended_utc": "2026-12-13T12:16:38.525102+00:00",
+  "elapsed_seconds": 5.304,
+  "metadata_sha256": "0c052b3a22af65c6facda55ae0f5b6a61051843482e46aa82939a23d8b0ea79f",
+  "packet_sha256": "468a7b78829dcaa1b5945a94dc37ba5dc06be1234e8cd494347e55c506802692",
+  "regions": [
+    {
+      "partfield_id": 83,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        14
+      ],
+      "justification": "Throat and neck base spread into cranial chest."
+    },
+    {
+      "partfield_id": 647,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        14
+      ],
+      "justification": "Long lateral ear."
+    },
+    {
+      "partfield_id": 908,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        19
+      ],
+      "justification": "Broad side of trunk between neck and rear dome."
+    },
+    {
+      "partfield_id": 985,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        19
+      ],
+      "justification": "Forehead and crown between ears."
+    },
+    {
+      "partfield_id": 1215,
+      "primary": "hindquarters",
+      "secondary": [
+        "tail"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        19
+      ],
+      "justification": "Rounded rump includes the visibly descending central tail shaft."
+    },
+    {
+      "partfield_id": 1377,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "One side of nose and upper muzzle."
+    },
+    {
+      "partfield_id": 2394,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        14
+      ],
+      "justification": "Opposite lateral ear."
+    },
+    {
+      "partfield_id": 2724,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Lower snout and jaw tip."
+    }
+  ]
+}

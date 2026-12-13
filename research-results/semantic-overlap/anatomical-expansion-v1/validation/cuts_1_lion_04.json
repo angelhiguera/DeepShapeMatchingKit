@@ -1,0 +1,11 @@
+{
+  "mesh": "cuts_1_lion_04",
+  "annotation_sha256": "63f47e7de8cebe07c779d4d6ff081305d61d7d0519a13272c2b63911fd8fcafc",
+  "packet_sha256": "8e5c2e6a12f69425137b26b399603b3f8b9098520b21ac6650b73049beff90b4",
+  "regions": 8,
+  "primary_assigned": 7,
+  "composition": 3,
+  "uncertainty": 0,
+  "unknown": 1,
+  "valid": true
+}

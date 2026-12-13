@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_12_fox_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:13:56.631054+00:00",
+  "ended_utc": "2026-12-13T12:14:03.501674+00:00",
+  "elapsed_seconds": 6.871,
+  "metadata_sha256": "78f08566ba061f35a72b3b85c02f0db57a42d06826aef738601e7d9e9b1315cd",
+  "packet_sha256": "884fe08aff5cbb9f77fa441a95c9ff9a2bad51daf6acc9a30358d3e43b816e36",
+  "regions": [
+    {
+      "partfield_id": 160,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        13
+      ],
+      "justification": "Bulging haunch at tail root extends onto proximal rear thigh."
+    },
+    {
+      "partfield_id": 578,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        9
+      ],
+      "justification": "Lateral abdomen tapers rearward into the hip beside the tail."
+    },
+    {
+      "partfield_id": 1047,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        13
+      ],
+      "justification": "Forward paw and lower leg stand ahead of tail-bearing pelvis."
+    },
+    {
+      "partfield_id": 1925,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Other cranial lower leg extends down from the cut belly."
+    },
+    {
+      "partfield_id": 3140,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        9
+      ],
+      "justification": "Thick bushy appendage hangs behind the hind legs without a paw."
+    },
+    {
+      "partfield_id": 3501,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Thigh and lower leg descend immediately alongside the tail."
+    },
+    {
+      "partfield_id": 4031,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "tail",
+        "hindquarters"
+      ],
+      "confidence": "low",
+      "views": [
+        10
+      ],
+      "justification": "Small inward-facing patch at tail attachment is difficult to localize."
+    },
+    {
+      "partfield_id": 5487,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        9
+      ],
+      "justification": "Bent hock and paw beneath the rounded haunch."
+    }
+  ]
+}

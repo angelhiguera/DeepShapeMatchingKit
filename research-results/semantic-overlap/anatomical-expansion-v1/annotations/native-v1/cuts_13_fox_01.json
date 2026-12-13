@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_13_fox_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:16:22.321816+00:00",
+  "ended_utc": "2026-12-13T12:16:28.292651+00:00",
+  "elapsed_seconds": 5.971,
+  "metadata_sha256": "f4ef89b528cd417b5fa342674aebe665d3cacd2460912374e15178036d9c8ee5",
+  "packet_sha256": "92d2f2d2fdda6c36f0f95381385ffbae401cbf9745d5cfe471ef396cbca094f8",
+  "regions": [
+    {
+      "partfield_id": 91,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        8
+      ],
+      "justification": "Cut flank runs into chest and throat below head."
+    },
+    {
+      "partfield_id": 374,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        11
+      ],
+      "justification": "Forepaw at end of straight leg below head."
+    },
+    {
+      "partfield_id": 493,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        8
+      ],
+      "justification": "Tall ear and attached skull surface."
+    },
+    {
+      "partfield_id": 1065,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        8
+      ],
+      "justification": "Rear leg and paw under truncated haunch."
+    },
+    {
+      "partfield_id": 1717,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        8
+      ],
+      "justification": "Straight limb shaft beneath shoulder."
+    },
+    {
+      "partfield_id": 3056,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        8
+      ],
+      "justification": "Small patch on underside of muzzle."
+    },
+    {
+      "partfield_id": 3321,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        8
+      ],
+      "justification": "Cut hip surface continues down upper hind thigh."
+    },
+    {
+      "partfield_id": 4696,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11
+      ],
+      "justification": "Face and nose below ear."
+    }
+  ]
+}

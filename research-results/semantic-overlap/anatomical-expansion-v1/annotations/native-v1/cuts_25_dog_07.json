@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_25_dog_07",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:21:09.211386+00:00",
+  "ended_utc": "2026-12-13T12:21:14.816892+00:00",
+  "elapsed_seconds": 5.606,
+  "metadata_sha256": "34f3a07da894853fd27d665b20d231879d129afb995d9f15aa0a0c9acef2c448",
+  "packet_sha256": "85fb9174211c22937a156543e2ffb30ba162f2b9b02e70aa7ff86e07666979ec",
+  "regions": [
+    {
+      "partfield_id": 754,
+      "primary": "torso",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        9,
+        14
+      ],
+      "justification": "Trunk remnant and a separate strip on brow share this region."
+    },
+    {
+      "partfield_id": 1851,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9
+      ],
+      "justification": "Lower jaw follows the mouth line."
+    },
+    {
+      "partfield_id": 2199,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        13,
+        14
+      ],
+      "justification": "Projecting snout and upper nose."
+    },
+    {
+      "partfield_id": 2315,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13
+      ],
+      "justification": "One pointed ear and lateral base."
+    },
+    {
+      "partfield_id": 2459,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9
+      ],
+      "justification": "Opposite ear and temple."
+    },
+    {
+      "partfield_id": 2503,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13
+      ],
+      "justification": "Cheek between ear and jaw."
+    },
+    {
+      "partfield_id": 2577,
+      "primary": "neck",
+      "secondary": [
+        "torso",
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        13,
+        14
+      ],
+      "justification": "Throat and neck extend onto chest with a narrow strip at the brow."
+    },
+    {
+      "partfield_id": 4572,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9
+      ],
+      "justification": "Face above cheek and muzzle."
+    }
+  ]
+}

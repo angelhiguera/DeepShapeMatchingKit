@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_17_fox_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:17:28.021795+00:00",
+  "ended_utc": "2026-12-13T12:17:35.977490+00:00",
+  "elapsed_seconds": 7.956,
+  "metadata_sha256": "27c313cea3692174aec503bdb07602d3a0961e34395ca43c99b02a099da92e5b",
+  "packet_sha256": "b0b941a81e09e1b60aabc0ff69cc7ffd01a043eac58c08f9182b1c62edd01aa1",
+  "regions": [
+    {
+      "partfield_id": 206,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        19,
+        14,
+        1
+      ],
+      "justification": "Large chest and cut trunk narrowing to neck just behind jaw."
+    },
+    {
+      "partfield_id": 1566,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        19,
+        14
+      ],
+      "justification": "Nose and distal muzzle."
+    },
+    {
+      "partfield_id": 2447,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        19
+      ],
+      "justification": "Near ear and surrounding temple."
+    },
+    {
+      "partfield_id": 2976,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        19
+      ],
+      "justification": "Opposite ear and crown."
+    },
+    {
+      "partfield_id": 3162,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        19,
+        1
+      ],
+      "justification": "Paw-bearing limb beneath cranial trunk, opposite the jagged rear cut."
+    },
+    {
+      "partfield_id": 3391,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        14
+      ],
+      "justification": "Strip immediately behind cheek extends into throat."
+    },
+    {
+      "partfield_id": 4431,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        19,
+        14
+      ],
+      "justification": "Brow and cheek run forward to muzzle."
+    },
+    {
+      "partfield_id": 4792,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        19,
+        1
+      ],
+      "justification": "Other short leg and paw under the same shoulder region."
+    }
+  ]
+}

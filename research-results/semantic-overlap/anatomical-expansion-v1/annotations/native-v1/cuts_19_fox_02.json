@@ -1,0 +1,118 @@
+{
+  "mesh": "cuts_19_fox_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:12:41.207235+00:00",
+  "ended_utc": "2026-12-13T12:12:47.209211+00:00",
+  "elapsed_seconds": 6.002,
+  "metadata_sha256": "bb903a6475be3741fb060976b48c8cc4f123e911875e29fcf0a7294f4ad80d8c",
+  "packet_sha256": "4020291b0b7abc777d57a0fb6c6f29b6ec407c8494fbc25be63f0fce8cbd3128",
+  "regions": [
+    {
+      "partfield_id": 109,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        20,
+        1
+      ],
+      "justification": "Long limb beside the face descends from the shoulder to the wrist."
+    },
+    {
+      "partfield_id": 625,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        1
+      ],
+      "justification": "Opposite bent forelimb ends in a paw below the cranial trunk."
+    },
+    {
+      "partfield_id": 1145,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        20
+      ],
+      "justification": "Facial surface extends between the ears and muzzle."
+    },
+    {
+      "partfield_id": 2768,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24
+      ],
+      "justification": "Underside of the snout has a pointed nose profile."
+    },
+    {
+      "partfield_id": 2896,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        20
+      ],
+      "justification": "Triangular ear joins the lateral skull."
+    },
+    {
+      "partfield_id": 4409,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        20,
+        1
+      ],
+      "justification": "Patch follows the opposite ear."
+    },
+    {
+      "partfield_id": 4687,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        20,
+        24,
+        1
+      ],
+      "justification": "Broad ribcage narrows behind the skull."
+    },
+    {
+      "partfield_id": 4772,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        20,
+        1
+      ],
+      "justification": "Distal paw is continuous with the long shoulder-side limb."
+    }
+  ]
+}

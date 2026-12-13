@@ -1,0 +1,126 @@
+{
+  "mesh": "cuts_21_cow_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:19:19.902874+00:00",
+  "ended_utc": "2026-12-13T12:19:29.668572+00:00",
+  "elapsed_seconds": 9.766,
+  "metadata_sha256": "86485cfbf893bb7bba0e67c18403de86e689e149361e0e32c92573d9c811e5a2",
+  "packet_sha256": "47ada62cdf8293d30e0a3d68cef68c624d6bb565a86cd32b65d5664b87133e35",
+  "regions": [
+    {
+      "partfield_id": 504,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        20
+      ],
+      "justification": "Cranial lower leg under chest far from tail."
+    },
+    {
+      "partfield_id": 1720,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        20,
+        9
+      ],
+      "justification": "Broad flank and abdominal barrel."
+    },
+    {
+      "partfield_id": 1935,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Lower hind leg and hoof below tail-bearing pelvis."
+    },
+    {
+      "partfield_id": 2174,
+      "primary": "tail",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Hanging tail includes a patch on adjacent rump."
+    },
+    {
+      "partfield_id": 2776,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        20,
+        9
+      ],
+      "justification": "Opposite rear leg from lower thigh to hoof."
+    },
+    {
+      "partfield_id": 3101,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        20
+      ],
+      "justification": "Pelvic wall beside tail extends onto upper thigh."
+    },
+    {
+      "partfield_id": 3394,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        20
+      ],
+      "justification": "Cut chest and upper foreleg attachments."
+    },
+    {
+      "partfield_id": 4799,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Other cranial lower leg and hoof."
+    }
+  ]
+}

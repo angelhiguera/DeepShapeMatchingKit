@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_14_dog_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:17:40.716880+00:00",
+  "ended_utc": "2026-12-13T12:17:46.614383+00:00",
+  "elapsed_seconds": 5.898,
+  "metadata_sha256": "280179a9485be38c0fa56934fb030874554383fa72d6cb0048e59104363b5d1a",
+  "packet_sha256": "7b07c4866bf5a1934c40e9582fa5ba7eb1f006d98201c6e417ebbd5d5c6368d6",
+  "regions": [
+    {
+      "partfield_id": 734,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        6,
+        11,
+        21
+      ],
+      "justification": "Small upper ear fragment lacks a qualifying view."
+    },
+    {
+      "partfield_id": 1031,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        11,
+        21
+      ],
+      "justification": "Opposite small pinna is visible only in context."
+    },
+    {
+      "partfield_id": 1348,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        11,
+        21
+      ],
+      "justification": "Cut chest and shoulder extend forward under throat."
+    },
+    {
+      "partfield_id": 2494,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        11
+      ],
+      "justification": "Nape strip behind skull continues to dorsal trunk remnant."
+    },
+    {
+      "partfield_id": 3085,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        11,
+        21
+      ],
+      "justification": "Crown, brow and cheek surround base of muzzle."
+    },
+    {
+      "partfield_id": 3305,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11
+      ],
+      "justification": "Lateral face below ear and behind muzzle."
+    },
+    {
+      "partfield_id": 3545,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6
+      ],
+      "justification": "Lower jaw follows the mouth line."
+    },
+    {
+      "partfield_id": 3777,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        11,
+        21
+      ],
+      "justification": "Upper snout and nose project forward."
+    }
+  ]
+}

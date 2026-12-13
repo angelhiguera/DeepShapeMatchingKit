@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_11_dog_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:19:00.310128+00:00",
+  "ended_utc": "2026-12-13T12:19:06.472169+00:00",
+  "elapsed_seconds": 6.162,
+  "metadata_sha256": "66c01a8ecd3ba698d0af3e7058a29c8d85332614a62612dff334f661790b9b7b",
+  "packet_sha256": "84fcf05b67354f750fee3a3647b905973e51ac45aee00a5f787846c1a9c2fff4",
+  "regions": [
+    {
+      "partfield_id": 306,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        3,
+        5
+      ],
+      "justification": "Long limb emerging immediately under neck and chest."
+    },
+    {
+      "partfield_id": 577,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        21,
+        3,
+        5
+      ],
+      "justification": "Paw-bearing limb at cut end lacks an intact proximal joint identifying its position."
+    },
+    {
+      "partfield_id": 894,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21
+      ],
+      "justification": "Ear base beside forehead."
+    },
+    {
+      "partfield_id": 1931,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        5
+      ],
+      "justification": "Long lateral strip connects throat to cut shoulder and chest."
+    },
+    {
+      "partfield_id": 4233,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        5
+      ],
+      "justification": "Residual ribcage behind the neck and between limb bases."
+    },
+    {
+      "partfield_id": 4901,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3
+      ],
+      "justification": "Distal paw on the long limb under cranial chest."
+    },
+    {
+      "partfield_id": 5417,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        5
+      ],
+      "justification": "Lower jaw and muzzle."
+    },
+    {
+      "partfield_id": 6131,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21
+      ],
+      "justification": "Forehead and nasal bridge."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_6_cow_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:21:26.872238+00:00",
+  "ended_utc": "2026-12-13T12:21:33.742344+00:00",
+  "elapsed_seconds": 6.87,
+  "metadata_sha256": "976a52db69c07f7b7fb71d081c858757b7ce722fb36680148705b6ece439866a",
+  "packet_sha256": "0a6f5193ac38289647393a0dd0be81a7ed62dedf2ee2a0368f8ca2f2da276ee8",
+  "regions": [
+    {
+      "partfield_id": 279,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        23
+      ],
+      "justification": "Broad back narrows into nape behind ears."
+    },
+    {
+      "partfield_id": 1872,
+      "primary": "torso",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        10,
+        23
+      ],
+      "justification": "Ventral flank extends into truncated rear limb beneath rump."
+    },
+    {
+      "partfield_id": 2377,
+      "primary": "hindquarters",
+      "secondary": [
+        "tail"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Rear dome includes the visible central tail shaft."
+    },
+    {
+      "partfield_id": 2611,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        14,
+        10,
+        23
+      ],
+      "justification": "Small outer ear lacks any qualifying view."
+    },
+    {
+      "partfield_id": 2638,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        23
+      ],
+      "justification": "Crown and nasal bridge down to muzzle."
+    },
+    {
+      "partfield_id": 3853,
+      "primary": "neck",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        23
+      ],
+      "justification": "Neck directly behind skull encircles ear base and throat."
+    },
+    {
+      "partfield_id": 4018,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Opposite ear projecting laterally."
+    },
+    {
+      "partfield_id": 5130,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Cheek and jaw below forehead."
+    }
+  ]
+}

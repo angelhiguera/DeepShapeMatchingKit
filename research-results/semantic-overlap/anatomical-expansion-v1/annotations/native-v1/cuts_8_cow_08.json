@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_8_cow_08",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:19:50.513680+00:00",
+  "ended_utc": "2026-12-13T12:19:55.508945+00:00",
+  "elapsed_seconds": 4.995,
+  "metadata_sha256": "0470d5c2705b6cecea8f1d1325460a6cd5d076cb373810a6ae9f79c2b0cc911f",
+  "packet_sha256": "ce9c8cdab9ae41c842b183a4a3c63f6c0ed11e126e5969a000541a8e6334083a",
+  "regions": [
+    {
+      "partfield_id": 1305,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22,
+        24,
+        2
+      ],
+      "justification": "Face and cranial vault anterior to ears."
+    },
+    {
+      "partfield_id": 1334,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22,
+        24
+      ],
+      "justification": "Lower jaw and muzzle tip."
+    },
+    {
+      "partfield_id": 2786,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22,
+        24
+      ],
+      "justification": "One laterally projecting ear."
+    },
+    {
+      "partfield_id": 2880,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        2
+      ],
+      "justification": "Opposite ear and attachment."
+    },
+    {
+      "partfield_id": 3436,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22,
+        24,
+        2
+      ],
+      "justification": "Chest and shoulders extend forward into throat."
+    },
+    {
+      "partfield_id": 3976,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22
+      ],
+      "justification": "Upper muzzle cap."
+    },
+    {
+      "partfield_id": 4841,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22,
+        2
+      ],
+      "justification": "Foreleg and hoof beneath near shoulder."
+    },
+    {
+      "partfield_id": 5870,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22,
+        2
+      ],
+      "justification": "Opposite foreleg and hoof beneath head."
+    }
+  ]
+}

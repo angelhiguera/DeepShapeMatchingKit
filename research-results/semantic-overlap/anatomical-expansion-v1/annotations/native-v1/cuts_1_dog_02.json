@@ -1,0 +1,125 @@
+{
+  "mesh": "cuts_1_dog_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:18:19.814440+00:00",
+  "ended_utc": "2026-12-13T12:18:25.115570+00:00",
+  "elapsed_seconds": 5.301,
+  "metadata_sha256": "25afd004513c17ec4f59a40138fd232b25c9aeaa38e3944e2e8be1ac55796d98",
+  "packet_sha256": "6270b4309b1792dd28321832868a8fdff3d156f416566f05ccc7f0d5afaaa668",
+  "regions": [
+    {
+      "partfield_id": 105,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        11,
+        23
+      ],
+      "justification": "Hind leg beside free tail."
+    },
+    {
+      "partfield_id": 296,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        11
+      ],
+      "justification": "Opposite rear lower limb and paw."
+    },
+    {
+      "partfield_id": 484,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        23
+      ],
+      "justification": "Ventral belly strip anterior to hips."
+    },
+    {
+      "partfield_id": 1267,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        11
+      ],
+      "justification": "Tail tapers freely behind the rump."
+    },
+    {
+      "partfield_id": 1489,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        11
+      ],
+      "justification": "Broad haunch extends onto proximal rear thigh."
+    },
+    {
+      "partfield_id": 2153,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        1,
+        11
+      ],
+      "justification": "Cut anterior chest runs forward toward neck remnant."
+    },
+    {
+      "partfield_id": 2291,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        23
+      ],
+      "justification": "Dorsal strip links back to rump above tail."
+    },
+    {
+      "partfield_id": 4482,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        1,
+        11
+      ],
+      "justification": "Anterior limb and paw descend from the cut chest."
+    }
+  ]
+}

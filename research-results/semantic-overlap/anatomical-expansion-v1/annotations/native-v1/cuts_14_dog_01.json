@@ -1,0 +1,128 @@
+{
+  "mesh": "cuts_14_dog_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:16:28.296148+00:00",
+  "ended_utc": "2026-12-13T12:16:33.216466+00:00",
+  "elapsed_seconds": 4.92,
+  "metadata_sha256": "763c6cfa3b83e1c11217a453c00eb960f9b3a507c9fd06953b1a882a9a775748",
+  "packet_sha256": "81142cd63b74fefe967702b2fe963877bf0c29c4026177a9337adf2be813be4a",
+  "regions": [
+    {
+      "partfield_id": 298,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        0,
+        15
+      ],
+      "justification": "Long cut hind leg widens into hip beside tail."
+    },
+    {
+      "partfield_id": 547,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        0,
+        15
+      ],
+      "justification": "Opposite haunch with a strip down the truncated leg."
+    },
+    {
+      "partfield_id": 709,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        0,
+        15,
+        19
+      ],
+      "justification": "Free tail curves upward from rump."
+    },
+    {
+      "partfield_id": 1062,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        0,
+        19
+      ],
+      "justification": "Forehead and long muzzle between the ears."
+    },
+    {
+      "partfield_id": 1221,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        0,
+        19
+      ],
+      "justification": "Back extends into pelvic cap above tail."
+    },
+    {
+      "partfield_id": 3514,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        0,
+        15
+      ],
+      "justification": "Ear, cheek and side of nose."
+    },
+    {
+      "partfield_id": 4291,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        19
+      ],
+      "justification": "Nape bridges shoulder and the far ear."
+    },
+    {
+      "partfield_id": 5602,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        0,
+        15,
+        19
+      ],
+      "justification": "Narrow muzzle edge is below visibility threshold."
+    }
+  ]
+}

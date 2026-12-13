@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_23_cow_08",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:16:38.529014+00:00",
+  "ended_utc": "2026-12-13T12:16:43.288139+00:00",
+  "elapsed_seconds": 4.759,
+  "metadata_sha256": "d69028bfbd7c569accd0baa628988e128b2e44b8a05094843716ade7e908caaf",
+  "packet_sha256": "b311b2242a5984ea9f4f07d7ae5072c39b55f4afae1934dda73503167341379d",
+  "regions": [
+    {
+      "partfield_id": 1264,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        23
+      ],
+      "justification": "Mid-body flank anterior to tail-bearing rear."
+    },
+    {
+      "partfield_id": 1503,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        23,
+        2
+      ],
+      "justification": "Large opposite abdominal wall."
+    },
+    {
+      "partfield_id": 1718,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        2
+      ],
+      "justification": "Rounded haunch continues to the cut hind foot."
+    },
+    {
+      "partfield_id": 2778,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        2
+      ],
+      "justification": "Opposite short hind limb with hoof beneath tail."
+    },
+    {
+      "partfield_id": 2916,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        3,
+        23
+      ],
+      "justification": "Thin ear-like cranial projection joins the truncated poll."
+    },
+    {
+      "partfield_id": 3050,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        23,
+        2
+      ],
+      "justification": "Broad pelvic cap above tail and hind legs."
+    },
+    {
+      "partfield_id": 3724,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        23
+      ],
+      "justification": "Lateral ear-like projection at the end opposite the tail."
+    },
+    {
+      "partfield_id": 4064,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        2
+      ],
+      "justification": "Unpaired narrow shaft descends down centre of rear."
+    }
+  ]
+}

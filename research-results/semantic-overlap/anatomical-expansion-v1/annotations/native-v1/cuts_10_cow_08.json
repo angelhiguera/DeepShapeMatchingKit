@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_10_cow_08",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:18:25.120055+00:00",
+  "ended_utc": "2026-12-13T12:18:42.869512+00:00",
+  "elapsed_seconds": 17.749,
+  "metadata_sha256": "2b4886e66dce1dc895330a5c548c72bb1d5366ad2850c10a0703300783c4c290",
+  "packet_sha256": "3cdc195e5b35279465350869d6b5e8fa4037d647ebcc3001cb90ba8f0edf987d",
+  "regions": [
+    {
+      "partfield_id": 139,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        22,
+        8
+      ],
+      "justification": "Cut abdomen extends back into the hip and truncated rear appendage."
+    },
+    {
+      "partfield_id": 1116,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        8
+      ],
+      "justification": "Lower lip and jaw beneath snout."
+    },
+    {
+      "partfield_id": 1848,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22,
+        8
+      ],
+      "justification": "Neck base broadens into the chest above the foreleg."
+    },
+    {
+      "partfield_id": 1931,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        22
+      ],
+      "justification": "Long ear projects laterally."
+    },
+    {
+      "partfield_id": 3000,
+      "primary": "neck",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        8
+      ],
+      "justification": "Narrow throat strip under jaw down to chest."
+    },
+    {
+      "partfield_id": 3331,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22,
+        8
+      ],
+      "justification": "Skull and upper cheek behind muzzle."
+    },
+    {
+      "partfield_id": 4275,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22,
+        8
+      ],
+      "justification": "Foreleg under shoulder beside lowered head."
+    },
+    {
+      "partfield_id": 5177,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22,
+        8
+      ],
+      "justification": "Upper muzzle and nose."
+    }
+  ]
+}

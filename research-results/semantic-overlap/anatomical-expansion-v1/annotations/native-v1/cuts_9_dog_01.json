@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_9_dog_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:19:35.239763+00:00",
+  "ended_utc": "2026-12-13T12:19:44.196069+00:00",
+  "elapsed_seconds": 8.956,
+  "metadata_sha256": "3b20b8991803eecde6a5aae86032f4ca1e62ed83b35ed9832759885bc906424f",
+  "packet_sha256": "591c1d81fd424929a86a4739dd0984d3d66e6cf45965d123f2bf49e0adb0236f",
+  "regions": [
+    {
+      "partfield_id": 388,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        7
+      ],
+      "justification": "Rear lower leg and paw beneath tail-bearing hip."
+    },
+    {
+      "partfield_id": 811,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        19
+      ],
+      "justification": "Truncated lower abdomen ahead of tail and thighs."
+    },
+    {
+      "partfield_id": 1999,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        7
+      ],
+      "justification": "Outer upper leg continues onto haunch."
+    },
+    {
+      "partfield_id": 2188,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        7
+      ],
+      "justification": "Small central pelvic surface under tail between thigh roots."
+    },
+    {
+      "partfield_id": 2359,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        7,
+        19
+      ],
+      "justification": "Free tapered tail projects above rump."
+    },
+    {
+      "partfield_id": 2794,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        7
+      ],
+      "justification": "Opposite rear paw and shaft."
+    },
+    {
+      "partfield_id": 3026,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        7
+      ],
+      "justification": "Tail-side hip continues onto other upper thigh."
+    },
+    {
+      "partfield_id": 3595,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        19
+      ],
+      "justification": "Rounded dorsal rump cap beside tail base."
+    }
+  ]
+}

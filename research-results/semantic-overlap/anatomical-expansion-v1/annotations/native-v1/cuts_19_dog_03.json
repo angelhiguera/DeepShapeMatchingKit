@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_19_dog_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:18:04.085320+00:00",
+  "ended_utc": "2026-12-13T12:18:08.796326+00:00",
+  "elapsed_seconds": 4.711,
+  "metadata_sha256": "fc3f825d8484801d31dadf05e6f3244329c3aa955a32ee53a14d8eb4ef978314",
+  "packet_sha256": "93d7814c1a82aea20d33e6e095579e9b0df6c4240f1a94abfe7a84b63491123d",
+  "regions": [
+    {
+      "partfield_id": 320,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        12
+      ],
+      "justification": "Hock and paw beneath tail-side hind thigh."
+    },
+    {
+      "partfield_id": 418,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        8
+      ],
+      "justification": "Dorsal flank extends back over pelvic cap."
+    },
+    {
+      "partfield_id": 680,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        12
+      ],
+      "justification": "Anterior cut abdominal wall."
+    },
+    {
+      "partfield_id": 916,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        12
+      ],
+      "justification": "Rounded hip continuous with large thigh."
+    },
+    {
+      "partfield_id": 1036,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        8
+      ],
+      "justification": "Other rear thigh rises to rump."
+    },
+    {
+      "partfield_id": 1217,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        12
+      ],
+      "justification": "Unpaired curved tail between rear legs."
+    },
+    {
+      "partfield_id": 1450,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        12
+      ],
+      "justification": "Inner surface of extended hind thigh."
+    },
+    {
+      "partfield_id": 2348,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        12
+      ],
+      "justification": "Other hind hock and paw."
+    }
+  ]
+}

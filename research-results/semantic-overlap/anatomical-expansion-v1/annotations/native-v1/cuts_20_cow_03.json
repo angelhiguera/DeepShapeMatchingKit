@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_20_cow_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:20:42.721798+00:00",
+  "ended_utc": "2026-12-13T12:20:51.517706+00:00",
+  "elapsed_seconds": 8.796,
+  "metadata_sha256": "64f4de29e9ce88c5a983f17078208c4bb47dbb872181e6b197b3099ce307a0e2",
+  "packet_sha256": "ba176f6f9889475cd94821a87a842dd25558a573108cafec80e36aca0344887a",
+  "regions": [
+    {
+      "partfield_id": 217,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        10
+      ],
+      "justification": "Rounded rear surface flanking tail."
+    },
+    {
+      "partfield_id": 726,
+      "primary": "hindquarters",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        13
+      ],
+      "justification": "Other hip cap and adjacent dorsal abdomen."
+    },
+    {
+      "partfield_id": 756,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        10
+      ],
+      "justification": "Distinct narrow tail shaft down the rump."
+    },
+    {
+      "partfield_id": 887,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        10
+      ],
+      "justification": "Rear leg and hoof below tail-bearing thigh."
+    },
+    {
+      "partfield_id": 999,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        13
+      ],
+      "justification": "Truncated front leg and hoof under cut anterior chest."
+    },
+    {
+      "partfield_id": 2655,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        10
+      ],
+      "justification": "Contralateral hind leg below pelvic cap."
+    },
+    {
+      "partfield_id": 2965,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        13
+      ],
+      "justification": "Broad abdominal wall and chest above front limbs."
+    },
+    {
+      "partfield_id": 4591,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        9,
+        13
+      ],
+      "justification": "Other foreleg from cut chest to hoof."
+    }
+  ]
+}

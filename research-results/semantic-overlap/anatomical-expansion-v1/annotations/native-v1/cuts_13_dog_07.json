@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_13_dog_07",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:20:21.353810+00:00",
+  "ended_utc": "2026-12-13T12:20:26.122945+00:00",
+  "elapsed_seconds": 4.769,
+  "metadata_sha256": "5b1127cb019ca95b78a5bdc8d3577207af7299c5745317ef9d162c961d49d0e3",
+  "packet_sha256": "99a3d77b3bb832e62638c908b464df57ff7bca4bb554b26329ced23095b5cc69",
+  "regions": [
+    {
+      "partfield_id": 380,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        21
+      ],
+      "justification": "Lower rear leg under haunch beside tail."
+    },
+    {
+      "partfield_id": 673,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        10
+      ],
+      "justification": "Forepaw and lower leg at cranial cut opposite tail."
+    },
+    {
+      "partfield_id": 834,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        10,
+        21
+      ],
+      "justification": "Free tail curves away from rump."
+    },
+    {
+      "partfield_id": 2842,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        21
+      ],
+      "justification": "Central pelvic surface around tail attachment."
+    },
+    {
+      "partfield_id": 3399,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        10
+      ],
+      "justification": "Opposite rear leg from upper thigh to paw."
+    },
+    {
+      "partfield_id": 3904,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        21
+      ],
+      "justification": "Rump and upper thigh above rear paw."
+    },
+    {
+      "partfield_id": 4054,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        21
+      ],
+      "justification": "Truncated trunk surface extends forward from hips."
+    },
+    {
+      "partfield_id": 4673,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        10
+      ],
+      "justification": "Obliquely cut forward leg reaches past other forepaw."
+    }
+  ]
+}

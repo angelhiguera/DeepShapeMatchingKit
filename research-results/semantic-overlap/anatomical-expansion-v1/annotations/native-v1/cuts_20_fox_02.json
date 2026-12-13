@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_20_fox_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:13:22.696893+00:00",
+  "ended_utc": "2026-12-13T12:13:32.920706+00:00",
+  "elapsed_seconds": 10.224,
+  "metadata_sha256": "849b452db6b399dedfa66a5df54e882fa9afa83edefd08e5ce9129023ac2ab1c",
+  "packet_sha256": "e3beeac181841159c22e070f4b660fd0942a267c49cbd236e6cb3b8e9049b701",
+  "regions": [
+    {
+      "partfield_id": 1000,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        7
+      ],
+      "justification": "Narrow muzzle tip with a distinct mouth line."
+    },
+    {
+      "partfield_id": 1297,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        19
+      ],
+      "justification": "Leg and paw emerge below the truncated chest behind the jaw."
+    },
+    {
+      "partfield_id": 1819,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        19
+      ],
+      "justification": "Narrow tooth-bearing margin of the cut jaw."
+    },
+    {
+      "partfield_id": 2201,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7
+      ],
+      "justification": "Opposite forelimb shaft runs beside the muzzle toward the paw."
+    },
+    {
+      "partfield_id": 2244,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        7,
+        19
+      ],
+      "justification": "Broad cut chest surface between the two forelimb roots."
+    },
+    {
+      "partfield_id": 2310,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        19
+      ],
+      "justification": "Distal paw is continuous with the projecting forelimb."
+    },
+    {
+      "partfield_id": 2398,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        4,
+        19
+      ],
+      "justification": "Ventral throat surface narrows into the back of the lower jaw."
+    },
+    {
+      "partfield_id": 2402,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        19
+      ],
+      "justification": "Lateral chest surface tapers forward toward the throat."
+    }
+  ]
+}

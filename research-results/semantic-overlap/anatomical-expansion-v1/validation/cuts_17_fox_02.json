@@ -1,0 +1,11 @@
+{
+  "mesh": "cuts_17_fox_02",
+  "annotation_sha256": "dbe17a21b431aea07706d85efb893269e28bede47950b937d8ea392152719fbd",
+  "packet_sha256": "b0b941a81e09e1b60aabc0ff69cc7ffd01a043eac58c08f9182b1c62edd01aa1",
+  "regions": 8,
+  "primary_assigned": 8,
+  "composition": 2,
+  "uncertainty": 0,
+  "unknown": 0,
+  "valid": true
+}

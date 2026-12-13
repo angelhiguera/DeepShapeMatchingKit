@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_10_fox_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:18:49.206373+00:00",
+  "ended_utc": "2026-12-13T12:18:54.755933+00:00",
+  "elapsed_seconds": 5.55,
+  "metadata_sha256": "0a103e15be873b36433557aa162aef49de7c4972d92f2f6e0875cb2f85e724b8",
+  "packet_sha256": "eed9507e29c274979d6f29244b9fd511961208d6d9ee2787248bbf702eacc910",
+  "regions": [
+    {
+      "partfield_id": 273,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        20,
+        14
+      ],
+      "justification": "Surviving strip of ribcage bridges head end and hindquarters."
+    },
+    {
+      "partfield_id": 661,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        20,
+        15
+      ],
+      "justification": "Both projecting ear tips and crown."
+    },
+    {
+      "partfield_id": 1345,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        20,
+        14
+      ],
+      "justification": "Broad rear haunch extends into tapering leg and small paw."
+    },
+    {
+      "partfield_id": 2652,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        20,
+        14
+      ],
+      "justification": "Neck under ear widens onto anterior shoulder."
+    },
+    {
+      "partfield_id": 3125,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        14
+      ],
+      "justification": "Thin temple patch just forward of ear."
+    },
+    {
+      "partfield_id": 3945,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        20,
+        15,
+        14
+      ],
+      "justification": "Front shaft and paw under shoulder below neck."
+    },
+    {
+      "partfield_id": 4268,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        20
+      ],
+      "justification": "Frontal face and snout."
+    },
+    {
+      "partfield_id": 4432,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        14
+      ],
+      "justification": "Lateral muzzle and jaw anterior to ear."
+    }
+  ]
+}

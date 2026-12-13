@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_9_wolf_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:18:08.801132+00:00",
+  "ended_utc": "2026-12-13T12:18:14.013945+00:00",
+  "elapsed_seconds": 5.213,
+  "metadata_sha256": "d945aad8f2ec8af1782a581b317255fcecc5d698e0177442003cff6ead527d02",
+  "packet_sha256": "38364c06af271fcf53c59c96f79746efd0d229fa5b28487413fff1dd1c0e86bb",
+  "regions": [
+    {
+      "partfield_id": 708,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5,
+        21
+      ],
+      "justification": "Cut anterior leg well ahead of the tail-bearing rump."
+    },
+    {
+      "partfield_id": 1236,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5,
+        21
+      ],
+      "justification": "Lower abdominal wall immediately ahead of hind leg."
+    },
+    {
+      "partfield_id": 1807,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5,
+        15
+      ],
+      "justification": "Opposite flank from cut body edge back to hip."
+    },
+    {
+      "partfield_id": 1839,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5,
+        15
+      ],
+      "justification": "Upper haunch below tail and thigh down to hock."
+    },
+    {
+      "partfield_id": 1940,
+      "primary": "hindquarters",
+      "secondary": [
+        "torso",
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5,
+        21
+      ],
+      "justification": "Dorsal rump spans lumbar flank and upper opposite thigh."
+    },
+    {
+      "partfield_id": 2620,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5,
+        15,
+        21
+      ],
+      "justification": "Long free tail tapers away from pelvis."
+    },
+    {
+      "partfield_id": 3988,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5,
+        15
+      ],
+      "justification": "Distal paw and hock on lifted rear leg."
+    },
+    {
+      "partfield_id": 4382,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        21
+      ],
+      "justification": "Other bent hind leg and paw."
+    }
+  ]
+}

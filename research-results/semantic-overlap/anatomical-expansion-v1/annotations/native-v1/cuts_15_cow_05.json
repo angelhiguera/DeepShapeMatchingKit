@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_15_cow_05",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:18:42.876379+00:00",
+  "ended_utc": "2026-12-13T12:18:49.201599+00:00",
+  "elapsed_seconds": 6.325,
+  "metadata_sha256": "f7d0b9b46009f65540ef7aa752627466126969ab41334bbe363c6a41d371fb12",
+  "packet_sha256": "196e21b8be252d5ff0788dcd3d1827f3d149661c141a6fdff42a87c72f3526fe",
+  "regions": [
+    {
+      "partfield_id": 265,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        10,
+        14
+      ],
+      "justification": "Face and cheek around eye and nasal bridge."
+    },
+    {
+      "partfield_id": 490,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        10
+      ],
+      "justification": "Throat descends into cut breast and a strip of upper back."
+    },
+    {
+      "partfield_id": 571,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        14
+      ],
+      "justification": "Near projecting ear."
+    },
+    {
+      "partfield_id": 691,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Opposite ear and its base."
+    },
+    {
+      "partfield_id": 1025,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Narrow facial strip meets inner mouth border."
+    },
+    {
+      "partfield_id": 1169,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6
+      ],
+      "justification": "Lower jaw tip below upper nose."
+    },
+    {
+      "partfield_id": 1579,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6,
+        14
+      ],
+      "justification": "Upper muzzle opens above the lower jaw."
+    },
+    {
+      "partfield_id": 2908,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        14
+      ],
+      "justification": "Thick neck behind ears widens over cut shoulder."
+    }
+  ]
+}

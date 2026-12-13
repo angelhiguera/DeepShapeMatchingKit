@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_5_wolf_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:17:35.981814+00:00",
+  "ended_utc": "2026-12-13T12:17:40.712185+00:00",
+  "elapsed_seconds": 4.73,
+  "metadata_sha256": "9d6e78af1093f1050a1bef049fc171e005384e65f4b5bd927afc44bc9559d340",
+  "packet_sha256": "961d984e8fdeb3b4ec5a6f2139e99b6b51d20978d5cff6411f9d635db3f4feed",
+  "regions": [
+    {
+      "partfield_id": 486,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        10
+      ],
+      "justification": "Dorsal and lateral trunk reaches forward to nape."
+    },
+    {
+      "partfield_id": 859,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        10
+      ],
+      "justification": "One ear projects above the cut face."
+    },
+    {
+      "partfield_id": 1950,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        7,
+        10
+      ],
+      "justification": "Haunch beside tail root extends to cut upper thigh."
+    },
+    {
+      "partfield_id": 2056,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        11
+      ],
+      "justification": "Broad flank and ribcage behind head."
+    },
+    {
+      "partfield_id": 2686,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        11
+      ],
+      "justification": "Free tail curves down from rear."
+    },
+    {
+      "partfield_id": 3104,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        10
+      ],
+      "justification": "Frontal skull remnant between ears."
+    },
+    {
+      "partfield_id": 3357,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        10
+      ],
+      "justification": "Contralateral ear and crown."
+    },
+    {
+      "partfield_id": 3421,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        11
+      ],
+      "justification": "Rear haunch narrows down truncated thigh beside tail."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_21_dog_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:15:36.946533+00:00",
+  "ended_utc": "2026-12-13T12:15:41.837837+00:00",
+  "elapsed_seconds": 4.891,
+  "metadata_sha256": "ddb255922625f454b13fdbd5566ddad9b7e8317f3a810b260b9ae5a8b43a6160",
+  "packet_sha256": "e2e0eb04c07115bf47b01d78de2e49a2914100eb9e231e989970ec54eb821381",
+  "regions": [
+    {
+      "partfield_id": 942,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        12
+      ],
+      "justification": "Forward leg beneath cut chest, separated from tail-bearing limbs."
+    },
+    {
+      "partfield_id": 1078,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        12
+      ],
+      "justification": "Broad central belly and chest."
+    },
+    {
+      "partfield_id": 1334,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        15
+      ],
+      "justification": "Thick tail curves across rear silhouette."
+    },
+    {
+      "partfield_id": 3127,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        8,
+        15,
+        12
+      ],
+      "justification": "Narrow sliver beside tail root lacks qualifying coverage."
+    },
+    {
+      "partfield_id": 3722,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        12
+      ],
+      "justification": "Rear leg with visible paw directly beneath tail attachment."
+    },
+    {
+      "partfield_id": 3751,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        15
+      ],
+      "justification": "Upper hip continues down to proximal hind limb."
+    },
+    {
+      "partfield_id": 3973,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        12
+      ],
+      "justification": "Opposite front leg beneath anterior cut."
+    },
+    {
+      "partfield_id": 4451,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        15
+      ],
+      "justification": "Other rear leg descends from the broad hip beside tail."
+    }
+  ]
+}

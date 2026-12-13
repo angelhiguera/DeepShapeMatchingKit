@@ -1,0 +1,127 @@
+{
+  "mesh": "cuts_14_dog_07",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:20:26.127860+00:00",
+  "ended_utc": "2026-12-13T12:20:31.835190+00:00",
+  "elapsed_seconds": 5.707,
+  "metadata_sha256": "8002e53005fca1826e47b8ff48cc32455781f02ab42c1e102b45f965be0bdb92",
+  "packet_sha256": "d579fea4abd4ee4b36d5e480a1d95ea54e4183adace172ecb876466073bc29ee",
+  "regions": [
+    {
+      "partfield_id": 343,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        2,
+        20
+      ],
+      "justification": "Long dorsal and lateral body strip tapers toward the cut front."
+    },
+    {
+      "partfield_id": 828,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "neck",
+        "torso"
+      ],
+      "confidence": "low",
+      "views": [
+        2,
+        20
+      ],
+      "justification": "Jagged anterior stump has little evidence for neck versus chest."
+    },
+    {
+      "partfield_id": 1828,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        13,
+        20
+      ],
+      "justification": "Broad flank ahead of tail-bearing pelvis."
+    },
+    {
+      "partfield_id": 2601,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        13,
+        20
+      ],
+      "justification": "Free tail curves away from rump."
+    },
+    {
+      "partfield_id": 3067,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        13
+      ],
+      "justification": "Rear leg and paw under lateral haunch."
+    },
+    {
+      "partfield_id": 3607,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        13
+      ],
+      "justification": "Pelvic cap extends down outer thigh."
+    },
+    {
+      "partfield_id": 3889,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        20
+      ],
+      "justification": "Other hip and upper thigh beside tail root."
+    },
+    {
+      "partfield_id": 4084,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        20
+      ],
+      "justification": "Lower rear limb and paw continuous with opposite thigh."
+    }
+  ]
+}

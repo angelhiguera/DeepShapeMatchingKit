@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_3_wolf_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:21:14.830801+00:00",
+  "ended_utc": "2026-12-13T12:21:21.389418+00:00",
+  "elapsed_seconds": 6.559,
+  "metadata_sha256": "020a72c59a91e35b02fe71cbdffbedbce0d2a3dc918e70a241c1e48bdf9f13a0",
+  "packet_sha256": "f76f26e925805b05aa07fc2b63ae269377dcb3c62d3f4ce72ee8db2a0e60274b",
+  "regions": [
+    {
+      "partfield_id": 175,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        9
+      ],
+      "justification": "Breast and pectoral surface between the straight anterior limbs."
+    },
+    {
+      "partfield_id": 473,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        5,
+        9
+      ],
+      "justification": "Front shaft extends down beneath chest to paw."
+    },
+    {
+      "partfield_id": 704,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        11,
+        9
+      ],
+      "justification": "Tiny projection at the cut has no qualifying view."
+    },
+    {
+      "partfield_id": 739,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        5
+      ],
+      "justification": "Belly strip bridges chest and rear thigh."
+    },
+    {
+      "partfield_id": 1341,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        5,
+        9
+      ],
+      "justification": "Angled rear limb with hock and paw well behind anterior pair."
+    },
+    {
+      "partfield_id": 1993,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        9
+      ],
+      "justification": "Upper cranial chest extends toward a cut neck stump."
+    },
+    {
+      "partfield_id": 2831,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5
+      ],
+      "justification": "Paw on the straight limb below chest."
+    },
+    {
+      "partfield_id": 3058,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        5,
+        9
+      ],
+      "justification": "Other front leg descends directly from shoulder."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_12_lion_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:18:54.760498+00:00",
+  "ended_utc": "2026-12-13T12:19:00.305420+00:00",
+  "elapsed_seconds": 5.545,
+  "metadata_sha256": "8a89d1ab025696ce99ad64674fc39e9e0c5a118906bdb146f8016ef78fbe7793",
+  "packet_sha256": "571ed889e08d7a245dfb00551c1d5979057a31ea9292199f56272a71577a6b16",
+  "regions": [
+    {
+      "partfield_id": 484,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        24
+      ],
+      "justification": "Chest remnant broadens behind mane and surrounds leg roots."
+    },
+    {
+      "partfield_id": 646,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        23,
+        24
+      ],
+      "justification": "Paw-bearing leg on far side of the chest."
+    },
+    {
+      "partfield_id": 2424,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        23
+      ],
+      "justification": "Frontal face immediately above muzzle."
+    },
+    {
+      "partfield_id": 2688,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        23
+      ],
+      "justification": "Crown and brow above eyes."
+    },
+    {
+      "partfield_id": 2746,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        23,
+        2
+      ],
+      "justification": "Rounded lateral ear at edge of skull."
+    },
+    {
+      "partfield_id": 3246,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        24
+      ],
+      "justification": "Mane encircles neck and spreads onto upper chest."
+    },
+    {
+      "partfield_id": 3503,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        23,
+        2,
+        24
+      ],
+      "justification": "Leg and paw directly under mane and shoulder."
+    },
+    {
+      "partfield_id": 4316,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        23,
+        24
+      ],
+      "justification": "Rounded muzzle and lower face."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_22_dog_07",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:20:51.523371+00:00",
+  "ended_utc": "2026-12-13T12:20:57.367236+00:00",
+  "elapsed_seconds": 5.844,
+  "metadata_sha256": "c5a46b7415b252921fcdd04df824e4bb0a84b41921674cbc3ea95991db00b93b",
+  "packet_sha256": "0c4414b1edfcecbb327c473c3b01944f458a1a74de5820996ffe84553e518042",
+  "regions": [
+    {
+      "partfield_id": 4,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        7,
+        13
+      ],
+      "justification": "Thin chest remnant covers shoulder and proximal forelimb."
+    },
+    {
+      "partfield_id": 163,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7
+      ],
+      "justification": "Lower jaw tip distinct below upper muzzle."
+    },
+    {
+      "partfield_id": 378,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        13,
+        22
+      ],
+      "justification": "Single long limb with paw descends from shoulder behind head."
+    },
+    {
+      "partfield_id": 406,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13
+      ],
+      "justification": "Surviving pointed ear and base."
+    },
+    {
+      "partfield_id": 777,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        22
+      ],
+      "justification": "Side and underside of jaw just behind muzzle tip."
+    },
+    {
+      "partfield_id": 1168,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        22
+      ],
+      "justification": "Upper and lateral skull anterior to ear."
+    },
+    {
+      "partfield_id": 1327,
+      "primary": "neck",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        22
+      ],
+      "justification": "Narrow throat bridge joins jaw to cut chest."
+    },
+    {
+      "partfield_id": 1597,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        22
+      ],
+      "justification": "Nasal bridge and muzzle."
+    }
+  ]
+}

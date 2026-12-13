@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_5_fox_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:17:16.790330+00:00",
+  "ended_utc": "2026-12-13T12:17:22.765036+00:00",
+  "elapsed_seconds": 5.975,
+  "metadata_sha256": "197b05c6b17231c08ce70a72a2f488561e1cfa76dbba3bcdf123a1ac23a3c1b2",
+  "packet_sha256": "75e6dd03bc2b88c283f5a7ca812a6f1a1d0c03d3052e7019bdf5e8eb19f1f617",
+  "regions": [
+    {
+      "partfield_id": 347,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4
+      ],
+      "justification": "Long central back strip behind neck."
+    },
+    {
+      "partfield_id": 594,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        4,
+        15
+      ],
+      "justification": "Separate broad hanging appendage projects centrally behind rump."
+    },
+    {
+      "partfield_id": 1278,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        11
+      ],
+      "justification": "Nape continues from behind skull down cranial back."
+    },
+    {
+      "partfield_id": 1428,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        11
+      ],
+      "justification": "Snout and mouth along jagged anterior cut."
+    },
+    {
+      "partfield_id": 2032,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        15
+      ],
+      "justification": "Rounded rear surface flanking tail."
+    },
+    {
+      "partfield_id": 4170,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        11
+      ],
+      "justification": "Cheek and forehead surround the muzzle."
+    },
+    {
+      "partfield_id": 5664,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11
+      ],
+      "justification": "Erect rounded-triangular ear."
+    },
+    {
+      "partfield_id": 5979,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        11,
+        15
+      ],
+      "justification": "Other ear and side of face."
+    }
+  ]
+}

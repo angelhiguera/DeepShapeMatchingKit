@@ -1,0 +1,137 @@
+{
+  "mesh": "cuts_2_dog_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:12:47.213090+00:00",
+  "ended_utc": "2026-12-13T12:12:53.734229+00:00",
+  "elapsed_seconds": 6.521,
+  "metadata_sha256": "15aa095a718222ac414577a797f1119679cd644a7beaba2151e43ed7ced4874e",
+  "packet_sha256": "3cb63fae34bd3317b638cb5d2ee3009e2436504fb3bfe51b889be291a1f42376",
+  "regions": [
+    {
+      "partfield_id": 273,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        15,
+        11
+      ],
+      "justification": "Straight shaft reaches a paw, but the proximal body is cut away."
+    },
+    {
+      "partfield_id": 373,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        15,
+        11
+      ],
+      "justification": "Slender leg behind the nearer pair lacks a diagnostic attachment."
+    },
+    {
+      "partfield_id": 675,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        11,
+        20
+      ],
+      "justification": "Long lower limb has no visible head or hip landmark."
+    },
+    {
+      "partfield_id": 857,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        15,
+        20
+      ],
+      "justification": "Broad central underside spans the limb bases."
+    },
+    {
+      "partfield_id": 2445,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        15,
+        20
+      ],
+      "justification": "Tapered leg and paw are clear, but its position along the body is ambiguous."
+    },
+    {
+      "partfield_id": 2759,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "torso",
+        "hindquarters"
+      ],
+      "confidence": "low",
+      "views": [
+        11,
+        20
+      ],
+      "justification": "Wide transverse strip above the legs could be belly or pelvic surface."
+    },
+    {
+      "partfield_id": 2869,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        15,
+        11
+      ],
+      "justification": "Isolated paw cap cannot establish which pair it belongs to."
+    },
+    {
+      "partfield_id": 3236,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        15,
+        11,
+        20
+      ],
+      "justification": "Toe patch is small in every view and none meets the visibility threshold."
+    }
+  ]
+}

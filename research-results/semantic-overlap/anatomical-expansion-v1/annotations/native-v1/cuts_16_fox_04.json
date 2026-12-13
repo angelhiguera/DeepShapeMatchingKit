@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_16_fox_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:15:05.632656+00:00",
+  "ended_utc": "2026-12-13T12:15:11.151121+00:00",
+  "elapsed_seconds": 5.518,
+  "metadata_sha256": "37ce6676aa7325678b721e903330cd0c0a97a89c804b828df44ba550a2001c73",
+  "packet_sha256": "c16f29b3deb776c290cd9e5f5738a877d6df86598a62121b3c8cbbc176e3ed25",
+  "regions": [
+    {
+      "partfield_id": 293,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        18
+      ],
+      "justification": "Projecting nose and jaw at far end from tail."
+    },
+    {
+      "partfield_id": 335,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        14
+      ],
+      "justification": "Rump curves over both sides of the tail attachment."
+    },
+    {
+      "partfield_id": 426,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        10,
+        14
+      ],
+      "justification": "Long bridge from behind ears across residual upper body."
+    },
+    {
+      "partfield_id": 576,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        14
+      ],
+      "justification": "Thick free tail sweeps around behind the cut rump."
+    },
+    {
+      "partfield_id": 677,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Ear and lateral cheek directly behind muzzle."
+    },
+    {
+      "partfield_id": 708,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        18
+      ],
+      "justification": "Other ear and upper skull."
+    },
+    {
+      "partfield_id": 1902,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "tail",
+        "hindquarters"
+      ],
+      "confidence": "low",
+      "views": [
+        10
+      ],
+      "justification": "Small surface at the interrupted root could be tail or underlying rump."
+    },
+    {
+      "partfield_id": 4865,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "hindquarters",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        10,
+        14
+      ],
+      "justification": "Truncated surface beside the tail lacks a distal leg landmark."
+    }
+  ]
+}

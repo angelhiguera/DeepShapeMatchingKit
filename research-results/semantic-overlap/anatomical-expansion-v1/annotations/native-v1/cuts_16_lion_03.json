@@ -1,0 +1,126 @@
+{
+  "mesh": "cuts_16_lion_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:15:27.048471+00:00",
+  "ended_utc": "2026-12-13T12:15:36.942345+00:00",
+  "elapsed_seconds": 9.894,
+  "metadata_sha256": "10de301bcd2bf71235ebe9c3bf80f99e391ac4e1c043dbc7ff209896d7f0706c",
+  "packet_sha256": "6c78ccc8bc6d83dd256476e3b67618c2385c0c0dd881e243595313189cda0516",
+  "regions": [
+    {
+      "partfield_id": 115,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        15
+      ],
+      "justification": "Large uninterrupted side wall from behind head to cut edge."
+    },
+    {
+      "partfield_id": 146,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        4,
+        3
+      ],
+      "justification": "Throat patch touches the open lower jaw and neck base."
+    },
+    {
+      "partfield_id": 595,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        4,
+        3
+      ],
+      "justification": "Bent paw-bearing limb has its body attachment truncated."
+    },
+    {
+      "partfield_id": 941,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        15
+      ],
+      "justification": "Ear and lateral skull at back of face."
+    },
+    {
+      "partfield_id": 999,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        3,
+        15
+      ],
+      "justification": "Crown, cheek and opposite ear surround the muzzle."
+    },
+    {
+      "partfield_id": 3314,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        3
+      ],
+      "justification": "Wide central trunk between head end and cut limb roots."
+    },
+    {
+      "partfield_id": 4117,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4
+      ],
+      "justification": "Highlight covers the projecting muzzle."
+    },
+    {
+      "partfield_id": 4560,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        4,
+        3
+      ],
+      "justification": "Bent opposite limb lacks a clear shoulder or pelvic landmark."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_5_wolf_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:19:06.476821+00:00",
+  "ended_utc": "2026-12-13T12:19:13.994280+00:00",
+  "elapsed_seconds": 7.517,
+  "metadata_sha256": "05c6fdc15e72a6388a0af9388acb9bf77f454419b7bbe795e93b7c82d29c591e",
+  "packet_sha256": "afbdbde154723ed13c6b2d469a05bd361a74f195acb990d03939bec1a05f96d5",
+  "regions": [
+    {
+      "partfield_id": 388,
+      "primary": "hindquarters",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Broad back surface reaches the lateral rump behind the mid-flank."
+    },
+    {
+      "partfield_id": 456,
+      "primary": "neck",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        11
+      ],
+      "justification": "Nape behind ears broadens toward shoulders."
+    },
+    {
+      "partfield_id": 1435,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        11
+      ],
+      "justification": "Forehead and one ear down to side of muzzle."
+    },
+    {
+      "partfield_id": 1648,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        11
+      ],
+      "justification": "Mid-body flank immediately behind the neck."
+    },
+    {
+      "partfield_id": 1750,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2
+      ],
+      "justification": "Side of skull in front of nape."
+    },
+    {
+      "partfield_id": 2874,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        2,
+        15
+      ],
+      "justification": "Rounded rear surface with central groove at caudal end."
+    },
+    {
+      "partfield_id": 3261,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11
+      ],
+      "justification": "Opposite erect ear and its base."
+    },
+    {
+      "partfield_id": 4545,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        15
+      ],
+      "justification": "Long dorsal and lateral trunk reaches forward toward neck."
+    }
+  ]
+}

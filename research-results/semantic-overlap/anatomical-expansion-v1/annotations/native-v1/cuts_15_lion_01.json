@@ -1,0 +1,129 @@
+{
+  "mesh": "cuts_15_lion_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:17:22.769659+00:00",
+  "ended_utc": "2026-12-13T12:17:28.016391+00:00",
+  "elapsed_seconds": 5.247,
+  "metadata_sha256": "a8a869b5e89744fb97647cb9676d731795fb7872892f60a9fd6243f3cda78838",
+  "packet_sha256": "51a496e1c3d5b18dedf5f51f06512e88e8c6c2468203766cf62b50a8f4b8a772",
+  "regions": [
+    {
+      "partfield_id": 266,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        0
+      ],
+      "justification": "From behind ear the broad neck surface continues over withers."
+    },
+    {
+      "partfield_id": 831,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        15,
+        22
+      ],
+      "justification": "Cheek-side mane joins lateral throat."
+    },
+    {
+      "partfield_id": 1324,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        22,
+        0
+      ],
+      "justification": "Single leg and paw extend beneath anterior chest."
+    },
+    {
+      "partfield_id": 1492,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        22
+      ],
+      "justification": "Crown and ear strip above face."
+    },
+    {
+      "partfield_id": 1606,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        15,
+        22,
+        0
+      ],
+      "justification": "Small lower mouth fragment lacks qualifying views."
+    },
+    {
+      "partfield_id": 3186,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        0
+      ],
+      "justification": "Pectoral surface between foreleg roots rises toward throat."
+    },
+    {
+      "partfield_id": 3280,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        22
+      ],
+      "justification": "Broad opposite shoulder and back meet the upper mane."
+    },
+    {
+      "partfield_id": 3710,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        22,
+        0
+      ],
+      "justification": "Face and nasal projection in profile."
+    }
+  ]
+}

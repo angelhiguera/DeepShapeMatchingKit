@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_15_lion_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:14:03.505993+00:00",
+  "ended_utc": "2026-12-13T12:14:10.912911+00:00",
+  "elapsed_seconds": 7.407,
+  "metadata_sha256": "6cac9707c17799014df897c0d4dcf85a300965ecc711d0e94ee57af2b8589e65",
+  "packet_sha256": "714c455e0667855aba61319d3c678a1726f8f7c36638efaaea7356e60c5b2841",
+  "regions": [
+    {
+      "partfield_id": 181,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        13,
+        18
+      ],
+      "justification": "Broad surface behind skull extends over shoulder and cut chest."
+    },
+    {
+      "partfield_id": 190,
+      "primary": "neck",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        6
+      ],
+      "justification": "Thick mane-covered side of neck immediately behind cheek."
+    },
+    {
+      "partfield_id": 1396,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "torso",
+        "foreleg"
+      ],
+      "confidence": "low",
+      "views": [
+        6,
+        18
+      ],
+      "justification": "Long cut lateral surface merges continuously with limb attachment."
+    },
+    {
+      "partfield_id": 3104,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        6
+      ],
+      "justification": "Rounded ear and adjacent side of skull."
+    },
+    {
+      "partfield_id": 4190,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        18
+      ],
+      "justification": "Crown and ear-side facial surface."
+    },
+    {
+      "partfield_id": 4555,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        13,
+        6,
+        18
+      ],
+      "justification": "Small facial strip lacks a qualifying view."
+    },
+    {
+      "partfield_id": 4568,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        13,
+        6
+      ],
+      "justification": "Rounded projecting muzzle visible in profile."
+    },
+    {
+      "partfield_id": 4947,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        13,
+        18
+      ],
+      "justification": "Long tapering limb with terminal foot emerges from the shoulder-side remnant."
+    }
+  ]
+}

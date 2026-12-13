@@ -1,0 +1,127 @@
+{
+  "mesh": "cuts_14_lion_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:19:13.998867+00:00",
+  "ended_utc": "2026-12-13T12:19:19.897995+00:00",
+  "elapsed_seconds": 5.899,
+  "metadata_sha256": "41ddec9127098cbfd5270e0cd90cd0c5c63b50e21cfc15e0fb97c8d48540a91f",
+  "packet_sha256": "7d708806a33f4b927b4ff518176c9bdf04c4f4f0befc5decfdd6cab6efe5b8f1",
+  "regions": [
+    {
+      "partfield_id": 246,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        14
+      ],
+      "justification": "Mane-covered lateral neck spreads onto upper chest."
+    },
+    {
+      "partfield_id": 721,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        4,
+        18
+      ],
+      "justification": "Mane meets ear base and cheek at cranial end."
+    },
+    {
+      "partfield_id": 915,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        14
+      ],
+      "justification": "Face borders the open mouth and upper muzzle."
+    },
+    {
+      "partfield_id": 1570,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        4,
+        14,
+        18
+      ],
+      "justification": "Small projection inside the open mouth lacks qualifying coverage."
+    },
+    {
+      "partfield_id": 2370,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        4,
+        14
+      ],
+      "justification": "Chest strip incorporates proximal forelimb roots."
+    },
+    {
+      "partfield_id": 2589,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        14
+      ],
+      "justification": "Truncated limb descends beneath shoulder."
+    },
+    {
+      "partfield_id": 3794,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        18
+      ],
+      "justification": "Broad opposite trunk remnant continues into nape."
+    },
+    {
+      "partfield_id": 4327,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        14
+      ],
+      "justification": "Protruding upper muzzle."
+    }
+  ]
+}

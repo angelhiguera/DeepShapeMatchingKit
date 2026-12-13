@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_6_cow_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:17:11.665001+00:00",
+  "ended_utc": "2026-12-13T12:17:16.783323+00:00",
+  "elapsed_seconds": 5.118,
+  "metadata_sha256": "b62b3744b179a66255a8c6d716bd96f83ea8875cb86846c3bc641603458f2d20",
+  "packet_sha256": "4bd9daa0bd5251d6a99cdec904c473c498fcb4c3bd8fbfbef17ac327965a227a",
+  "regions": [
+    {
+      "partfield_id": 504,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        9
+      ],
+      "justification": "Dorsal back spans the flank and top of the rump."
+    },
+    {
+      "partfield_id": 1084,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        14
+      ],
+      "justification": "Ear extends sideways from temple."
+    },
+    {
+      "partfield_id": 1629,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Broad lateral ribcage behind neck."
+    },
+    {
+      "partfield_id": 2068,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Nose, muzzle and lower face."
+    },
+    {
+      "partfield_id": 2450,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Distinct narrow tail descending over rump."
+    },
+    {
+      "partfield_id": 2829,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Forehead patch and throat behind the jaw."
+    },
+    {
+      "partfield_id": 4494,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        14,
+        9
+      ],
+      "justification": "Rump wraps beside tail onto the truncated upper rear limbs."
+    },
+    {
+      "partfield_id": 4646,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Opposite ear projecting beside skull."
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "mesh": "cuts_3_cow_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:16:58.343249+00:00",
+  "ended_utc": "2026-12-13T12:17:06.092748+00:00",
+  "elapsed_seconds": 7.749,
+  "metadata_sha256": "dc675671bc05311bc67830286f262e19bec398fcd81e311344766b61d2642400",
+  "packet_sha256": "90a8d5184645a0abc9eb4452286b738e00e27fb10122480083b85a37b9bf8161",
+  "regions": [
+    {
+      "partfield_id": 20,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "torso",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        10
+      ],
+      "justification": "Small band across limb root and underside, with little attachment context."
+    },
+    {
+      "partfield_id": 204,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "hindquarters",
+        "torso"
+      ],
+      "confidence": "low",
+      "views": [
+        11,
+        14
+      ],
+      "justification": "Large rounded end-cap may be hip or remaining chest wall."
+    },
+    {
+      "partfield_id": 951,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        10,
+        11,
+        14
+      ],
+      "justification": "Weight-bearing leg is clear but head and tail landmarks are absent."
+    },
+    {
+      "partfield_id": 1163,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        11
+      ],
+      "justification": "Central abdominal wall between limb pairs."
+    },
+    {
+      "partfield_id": 1452,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        11,
+        14
+      ],
+      "justification": "Cut shaft and hoof have an ambiguous proximal attachment."
+    },
+    {
+      "partfield_id": 2055,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "torso",
+        "hindquarters"
+      ],
+      "confidence": "low",
+      "views": [
+        10,
+        11
+      ],
+      "justification": "Narrow end of trunk above a limb lacks diagnostic pelvic landmarks."
+    },
+    {
+      "partfield_id": 3275,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        10,
+        11
+      ],
+      "justification": "Slim lower limb isolated by the oblique body cut."
+    },
+    {
+      "partfield_id": 3583,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        11,
+        14
+      ],
+      "justification": "Opposite leg and hoof lack an identifiable shoulder or tail root."
+    }
+  ]
+}

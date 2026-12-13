@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_7_dog_06",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:17:52.732807+00:00",
+  "ended_utc": "2026-12-13T12:17:58.762498+00:00",
+  "elapsed_seconds": 6.03,
+  "metadata_sha256": "e59cbe2a2f4d5f5f325114ab242cae9c5754a3d8c375f34bf7afed5168ddd0e8",
+  "packet_sha256": "c5ec7d3e8a4d0e7342e4ede89a048e953ad9c8a16042f502c630f0e37abad64c",
+  "regions": [
+    {
+      "partfield_id": 205,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Ventral throat extends onto a long cut chest strip."
+    },
+    {
+      "partfield_id": 411,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        14,
+        19
+      ],
+      "justification": "Thin lower lip is below threshold in both views."
+    },
+    {
+      "partfield_id": 810,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        10
+      ],
+      "justification": "One ear outlined beside crown."
+    },
+    {
+      "partfield_id": 906,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        19
+      ],
+      "justification": "Face surrounds projecting snout."
+    },
+    {
+      "partfield_id": 2823,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "torso",
+        "hindquarters"
+      ],
+      "confidence": "low",
+      "views": [
+        10,
+        19
+      ],
+      "justification": "Posterior body fragment lacks tail or limb attachments to distinguish flank from hip."
+    },
+    {
+      "partfield_id": 3030,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        10
+      ],
+      "justification": "Opposite ear and narrow adjoining crown."
+    },
+    {
+      "partfield_id": 3310,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        19
+      ],
+      "justification": "Dorsal surface extends from behind ears across trunk."
+    },
+    {
+      "partfield_id": 4723,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        19
+      ],
+      "justification": "Muzzle tip projects from front of face."
+    }
+  ]
+}

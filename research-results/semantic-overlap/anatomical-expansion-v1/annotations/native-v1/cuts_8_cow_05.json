@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_8_cow_05",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:16:11.789777+00:00",
+  "ended_utc": "2026-12-13T12:16:17.662682+00:00",
+  "elapsed_seconds": 5.873,
+  "metadata_sha256": "68366cbe3f0f5a08ace70b679dc12b3522e2c81b5877ee2ae04e221c81901b7f",
+  "packet_sha256": "744fa6b7e7cc10d433705583c3eec119d6c592382f3eadcae663ada9aa334013",
+  "regions": [
+    {
+      "partfield_id": 474,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        25,
+        16
+      ],
+      "justification": "Dorsal neck extends from behind ears across withers."
+    },
+    {
+      "partfield_id": 586,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        25,
+        16
+      ],
+      "justification": "One elongated ear and its attachment."
+    },
+    {
+      "partfield_id": 1628,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        16
+      ],
+      "justification": "Lower lip and jawline below muzzle."
+    },
+    {
+      "partfield_id": 2110,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        25,
+        16
+      ],
+      "justification": "Forehead and upper bridge of the face."
+    },
+    {
+      "partfield_id": 2444,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        25,
+        16
+      ],
+      "justification": "Blunt nasal end of muzzle."
+    },
+    {
+      "partfield_id": 2813,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        16
+      ],
+      "justification": "Lower foreleg beneath the surviving shoulder."
+    },
+    {
+      "partfield_id": 2842,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        25
+      ],
+      "justification": "Opposite ear protrudes from skull."
+    },
+    {
+      "partfield_id": 3486,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        16
+      ],
+      "justification": "Throat broadens into lateral chest above the foreleg."
+    }
+  ]
+}

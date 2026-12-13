@@ -1,0 +1,43 @@
+{
+  "fitting": {
+    "selected_pairs": 50,
+    "annotated_pairs": 50,
+    "informative_pairs": 47,
+    "ordinal_in_both_directions": 34,
+    "directional_anchor_counts": {
+      "informative": 138139,
+      "tie_only": 3914,
+      "single_target": 21892,
+      "no_target": 7240
+    },
+    "coverage": {
+      "unassigned": 0,
+      "high_single": 132019,
+      "composition": 45625,
+      "unknown_with_qualifying_view": 344,
+      "other_single": 10360,
+      "uncertainty": 8715,
+      "insufficient_visibility": 3723
+    }
+  },
+  "validation": {
+    "selected_pairs": 9,
+    "annotated_pairs": 9,
+    "informative_pairs": 9,
+    "ordinal_in_both_directions": 7,
+    "directional_anchor_counts": {
+      "informative": 27214,
+      "tie_only": 0,
+      "single_target": 3608,
+      "no_target": 0
+    },
+    "coverage": {
+      "unassigned": 0,
+      "high_single": 30822,
+      "composition": 9665,
+      "insufficient_visibility": 1762,
+      "uncertainty": 744,
+      "other_single": 1705
+    }
+  }
+}

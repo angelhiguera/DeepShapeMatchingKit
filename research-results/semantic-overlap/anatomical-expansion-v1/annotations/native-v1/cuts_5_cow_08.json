@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_5_cow_08",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:19:44.200649+00:00",
+  "ended_utc": "2026-12-13T12:19:50.508830+00:00",
+  "elapsed_seconds": 6.308,
+  "metadata_sha256": "0bdb6aa0c7f8f15b579a946a36a74411f367facc73c4cd2e6b31f8fc78da2307",
+  "packet_sha256": "4d2c497a384865e75e0a47d409f36458543c7d0e2d666b5cc73d34a34aebb8f1",
+  "regions": [
+    {
+      "partfield_id": 473,
+      "primary": "hindquarters",
+      "secondary": [
+        "tail"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11
+      ],
+      "justification": "Rear dome includes short central segment of hanging tail."
+    },
+    {
+      "partfield_id": 678,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        22
+      ],
+      "justification": "One lateral ear beside the poll."
+    },
+    {
+      "partfield_id": 1687,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        15,
+        11,
+        22
+      ],
+      "justification": "Thin lower lip is below the visibility threshold."
+    },
+    {
+      "partfield_id": 1826,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        11,
+        22
+      ],
+      "justification": "Skull, cheek and forehead around muzzle."
+    },
+    {
+      "partfield_id": 2594,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        22
+      ],
+      "justification": "Upper muzzle and nostril surface."
+    },
+    {
+      "partfield_id": 2668,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        22
+      ],
+      "justification": "Broad back and flank reach forward to nape."
+    },
+    {
+      "partfield_id": 3636,
+      "primary": "neck",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15
+      ],
+      "justification": "Throat under jaw extends down to chest."
+    },
+    {
+      "partfield_id": 4254,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        11
+      ],
+      "justification": "Opposite lateral ear."
+    }
+  ]
+}

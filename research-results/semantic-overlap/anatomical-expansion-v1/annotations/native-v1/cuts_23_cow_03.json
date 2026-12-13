@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_23_cow_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:20:57.372408+00:00",
+  "ended_utc": "2026-12-13T12:21:03.207484+00:00",
+  "elapsed_seconds": 5.835,
+  "metadata_sha256": "1e62246d13f73adf88b1d1c7a35ed11bab2a50d2349858bcca4b2d49b05d8036",
+  "packet_sha256": "b7668247d35775019858e76ec73b4e6639e19a8f0cf74f7578d003adc558724b",
+  "regions": [
+    {
+      "partfield_id": 236,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        9
+      ],
+      "justification": "Lateral pelvic surface continues onto bent upper thigh."
+    },
+    {
+      "partfield_id": 809,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        9
+      ],
+      "justification": "Rear leg and hoof below opposite haunch."
+    },
+    {
+      "partfield_id": 1229,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        9
+      ],
+      "justification": "Opposite rump immediately beside hanging tail."
+    },
+    {
+      "partfield_id": 1348,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22,
+        9
+      ],
+      "justification": "Dorsal pelvic cap above tail base."
+    },
+    {
+      "partfield_id": 1927,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22,
+        9
+      ],
+      "justification": "Back and flank anterior to the hip."
+    },
+    {
+      "partfield_id": 2159,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        9
+      ],
+      "justification": "Slender hanging tail separate from limbs."
+    },
+    {
+      "partfield_id": 2972,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        9
+      ],
+      "justification": "Other rear lower leg and hoof."
+    },
+    {
+      "partfield_id": 3284,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        2,
+        9
+      ],
+      "justification": "Ventral belly extends forward to cut edge."
+    }
+  ]
+}

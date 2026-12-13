@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_15_cow_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:15:16.130678+00:00",
+  "ended_utc": "2026-12-13T12:15:21.193110+00:00",
+  "elapsed_seconds": 5.062,
+  "metadata_sha256": "0f70d18a0c9b10e08c67c78d840ed342a4d1ba42b4714ed3f2728cd1fdf71b17",
+  "packet_sha256": "6484147f9eaff158d6fb7a5ce39557ea39daab61470622eebf897baf2533f872",
+  "regions": [
+    {
+      "partfield_id": 22,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        19,
+        13
+      ],
+      "justification": "Broad belly and flank ahead of the hind legs."
+    },
+    {
+      "partfield_id": 624,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        13
+      ],
+      "justification": "Long narrow shaft hangs down the middle of the rump."
+    },
+    {
+      "partfield_id": 919,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        7,
+        13
+      ],
+      "justification": "Small tail-tip surface never reaches qualifying visibility."
+    },
+    {
+      "partfield_id": 1269,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        19
+      ],
+      "justification": "Other abdominal wall extends forward to cut edge."
+    },
+    {
+      "partfield_id": 1489,
+      "primary": "hindquarters",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        19,
+        13
+      ],
+      "justification": "Rump cap runs forward along dorsal abdomen."
+    },
+    {
+      "partfield_id": 1590,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        13
+      ],
+      "justification": "Hind leg including upper haunch beside tail."
+    },
+    {
+      "partfield_id": 2114,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        7,
+        13
+      ],
+      "justification": "Pelvic strip lies immediately lateral to the hanging tail."
+    },
+    {
+      "partfield_id": 3166,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        13
+      ],
+      "justification": "Opposite hind leg from thigh to hoof."
+    }
+  ]
+}

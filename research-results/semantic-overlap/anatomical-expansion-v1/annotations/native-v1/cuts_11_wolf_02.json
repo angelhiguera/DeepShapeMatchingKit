@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_11_wolf_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:13:32.924181+00:00",
+  "ended_utc": "2026-12-13T12:13:39.970973+00:00",
+  "elapsed_seconds": 7.047,
+  "metadata_sha256": "d17639ec1ede89919ec62a7922f85ea8e6f5058a46d195394a48ad56275381d5",
+  "packet_sha256": "2eca2568b34fd9e3798dd0f44a8e141964b9309e20cd3ffc5daf2d402eaf0f3f",
+  "regions": [
+    {
+      "partfield_id": 88,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        18
+      ],
+      "justification": "Midline strip between the two haunches below the tail attachment."
+    },
+    {
+      "partfield_id": 511,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        6
+      ],
+      "justification": "Root of curved central appendage overlying the two hind limbs."
+    },
+    {
+      "partfield_id": 638,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        6
+      ],
+      "justification": "Paw at the end of the bent outer hind leg."
+    },
+    {
+      "partfield_id": 667,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        18,
+        6
+      ],
+      "justification": "Broad cut body wall extends forward from the hips."
+    },
+    {
+      "partfield_id": 1365,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        18
+      ],
+      "justification": "Upper haunch flanks the tail root."
+    },
+    {
+      "partfield_id": 2273,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        6
+      ],
+      "justification": "Distal portion of central tail curls laterally above the feet."
+    },
+    {
+      "partfield_id": 2383,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        6
+      ],
+      "justification": "Far hind limb projects from the opposite haunch and ends in a paw."
+    },
+    {
+      "partfield_id": 2962,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        7,
+        6
+      ],
+      "justification": "Hind leg extends up across the rounded hip."
+    }
+  ]
+}

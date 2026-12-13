@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_12_wolf_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:20:15.003370+00:00",
+  "ended_utc": "2026-12-13T12:20:21.348883+00:00",
+  "elapsed_seconds": 6.346,
+  "metadata_sha256": "c85c96de7c555ce4a49feb7e80cade2de253bcd5b8d8b6373edaec4493f6a1c2",
+  "packet_sha256": "f3e68db540305d971b14b10f6610725c3855fea64d4f4500fec1dc4e72fc27b1",
+  "regions": [
+    {
+      "partfield_id": 92,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Foreleg at cranial cut opposite hanging tail."
+    },
+    {
+      "partfield_id": 608,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        14
+      ],
+      "justification": "Dorsal and lateral trunk reaches rump cap."
+    },
+    {
+      "partfield_id": 1770,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        13
+      ],
+      "justification": "Other anterior leg in front of hind limbs."
+    },
+    {
+      "partfield_id": 2821,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        21,
+        14,
+        13
+      ],
+      "justification": "Thin strip below tail base has no qualifying view."
+    },
+    {
+      "partfield_id": 3031,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        21,
+        13
+      ],
+      "justification": "Pelvic strip beside tail attachment."
+    },
+    {
+      "partfield_id": 4327,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        13
+      ],
+      "justification": "Hind leg and thigh broaden onto lateral hip."
+    },
+    {
+      "partfield_id": 5018,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        13
+      ],
+      "justification": "Other hind leg descends alongside tail."
+    },
+    {
+      "partfield_id": 5277,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        13
+      ],
+      "justification": "Broad hanging tail tapers to free tip."
+    }
+  ]
+}

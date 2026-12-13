@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_16_dog_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:15:11.155104+00:00",
+  "ended_utc": "2026-12-13T12:15:16.126693+00:00",
+  "elapsed_seconds": 4.972,
+  "metadata_sha256": "628e6dcab259fbf95718c9b259ec3b8a241720b2859300420964763e81f56fb7",
+  "packet_sha256": "37da039efbdd0632d16bff60c392ed7faba02cbe6a424314dbf3c8c36e32a275",
+  "regions": [
+    {
+      "partfield_id": 12,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        12,
+        16
+      ],
+      "justification": "Rear arch at the end of the back extends down the truncated side."
+    },
+    {
+      "partfield_id": 669,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        16,
+        11
+      ],
+      "justification": "Erect ear joins a narrow band of crown."
+    },
+    {
+      "partfield_id": 827,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        16
+      ],
+      "justification": "Opposite ear and temple."
+    },
+    {
+      "partfield_id": 869,
+      "primary": "neck",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        16
+      ],
+      "justification": "Dorsal neck extends caudally from the ears."
+    },
+    {
+      "partfield_id": 1346,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        16
+      ],
+      "justification": "Broad flank between neck base and curved rear end."
+    },
+    {
+      "partfield_id": 1707,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        12
+      ],
+      "justification": "Patch follows the lower jaw edge into the throat."
+    },
+    {
+      "partfield_id": 3944,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        11
+      ],
+      "justification": "Face, nose and upper muzzle occupy the cranial prominence."
+    },
+    {
+      "partfield_id": 4370,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        11
+      ],
+      "justification": "Throat under ear continues onto the underside of jaw."
+    }
+  ]
+}

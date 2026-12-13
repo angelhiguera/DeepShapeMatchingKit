@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_11_dog_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:16:06.191404+00:00",
+  "ended_utc": "2026-12-13T12:16:11.785477+00:00",
+  "elapsed_seconds": 5.594,
+  "metadata_sha256": "d95502f564672309b570a5ab44e6528d6dc5cf3c8d1b17b747de0f35e00e2197",
+  "packet_sha256": "8dc902f6cfb6211a06c1d1e568229ce161bba445fcd178e629a7bc6bb8d679af",
+  "regions": [
+    {
+      "partfield_id": 297,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        16
+      ],
+      "justification": "Rounded hip rises lateral to tail attachment."
+    },
+    {
+      "partfield_id": 483,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15,
+        16
+      ],
+      "justification": "Front straight leg and paw ahead of the tail-bearing pair."
+    },
+    {
+      "partfield_id": 755,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Narrow dorsal pelvic strip meeting the tail root."
+    },
+    {
+      "partfield_id": 981,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        16
+      ],
+      "justification": "Other cranial limb descends from cut chest."
+    },
+    {
+      "partfield_id": 1098,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        16
+      ],
+      "justification": "Broad belly and cut ribcage extend anterior to hips."
+    },
+    {
+      "partfield_id": 2933,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Thick free tail curls across the rear."
+    },
+    {
+      "partfield_id": 3932,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        16
+      ],
+      "justification": "Rear leg below hip alongside tail."
+    },
+    {
+      "partfield_id": 4311,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Opposite hind leg includes surface of proximal haunch."
+    }
+  ]
+}

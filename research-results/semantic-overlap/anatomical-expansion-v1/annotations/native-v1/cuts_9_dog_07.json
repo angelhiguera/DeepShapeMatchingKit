@@ -1,0 +1,128 @@
+{
+  "mesh": "cuts_9_dog_07",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:21:38.778630+00:00",
+  "ended_utc": "2026-12-13T12:21:45.318424+00:00",
+  "elapsed_seconds": 6.54,
+  "metadata_sha256": "592552408bc50ea00ad48b499e619ba1c94318b584a9f3b7394b6ec1947a70f5",
+  "packet_sha256": "0e4857588144ddcd458f85d67501327d38eddd0b413c54b39a5e957bcffa389e",
+  "regions": [
+    {
+      "partfield_id": 415,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        14
+      ],
+      "justification": "Haunch beside tail extends onto other upper hind leg."
+    },
+    {
+      "partfield_id": 693,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        12,
+        14
+      ],
+      "justification": "Mid-abdominal band between chest and pelvis."
+    },
+    {
+      "partfield_id": 1388,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        10,
+        12
+      ],
+      "justification": "Cut anterior ribcage includes proximal forelimb root."
+    },
+    {
+      "partfield_id": 1563,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        12
+      ],
+      "justification": "Opposite hip and upper thigh beside tail."
+    },
+    {
+      "partfield_id": 1760,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        12,
+        14
+      ],
+      "justification": "Leg forward of the rear pair beneath cut chest."
+    },
+    {
+      "partfield_id": 1873,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        12,
+        14
+      ],
+      "justification": "Free tail curves away from rump."
+    },
+    {
+      "partfield_id": 2431,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        14
+      ],
+      "justification": "Paw-bearing rear leg below the broad far haunch."
+    },
+    {
+      "partfield_id": 4552,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        10,
+        12,
+        14
+      ],
+      "justification": "Opposite hind hock and paw."
+    }
+  ]
+}

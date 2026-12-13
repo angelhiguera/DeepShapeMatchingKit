@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_9_lion_05",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:21:45.323344+00:00",
+  "ended_utc": "2026-12-13T12:21:50.958886+00:00",
+  "elapsed_seconds": 5.636,
+  "metadata_sha256": "7cc415e55541aa9290daf6e46691b4540e8e16541104f827f14be19f90911460",
+  "packet_sha256": "228ba2068b0dfba64326aa5b62b7db9681f8fe2034cb844500a05102f89e673c",
+  "regions": [
+    {
+      "partfield_id": 919,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8
+      ],
+      "justification": "Broad central abdominal wall between limb pairs."
+    },
+    {
+      "partfield_id": 1332,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5,
+        8
+      ],
+      "justification": "Hind limb rises up to rounded lateral hip."
+    },
+    {
+      "partfield_id": 2983,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8
+      ],
+      "justification": "Shoulder and back meet dorsal neck behind face."
+    },
+    {
+      "partfield_id": 3204,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        8,
+        13
+      ],
+      "justification": "Mane encircles lateral face and throat."
+    },
+    {
+      "partfield_id": 3589,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        5,
+        8,
+        13
+      ],
+      "justification": "Tiny mouth projection never meets the visibility threshold."
+    },
+    {
+      "partfield_id": 4343,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        8,
+        13
+      ],
+      "justification": "Straight limb and paw beneath shoulder immediately behind head."
+    },
+    {
+      "partfield_id": 4363,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5,
+        13
+      ],
+      "justification": "Paw at distal end of angled hind limb."
+    },
+    {
+      "partfield_id": 4915,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5,
+        13
+      ],
+      "justification": "Surviving muzzle tip projects from front of skull."
+    }
+  ]
+}

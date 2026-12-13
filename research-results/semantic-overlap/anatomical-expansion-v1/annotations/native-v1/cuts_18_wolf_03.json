@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_18_wolf_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:20:37.783221+00:00",
+  "ended_utc": "2026-12-13T12:20:42.717075+00:00",
+  "elapsed_seconds": 4.934,
+  "metadata_sha256": "4877047e173e6da898626e4ae6927d30bc2a6ce0e1f574c624c0327e802f103e",
+  "packet_sha256": "49094ad8ec868d36e158d0050d2549e33791f8946ccc7be9821d94eb31b7dc35",
+  "regions": [
+    {
+      "partfield_id": 241,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        25
+      ],
+      "justification": "Ear and adjacent side of skull."
+    },
+    {
+      "partfield_id": 280,
+      "primary": "foreleg",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        6
+      ],
+      "justification": "Leg shaft and shoulder continue onto cut chest surface."
+    },
+    {
+      "partfield_id": 812,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        25,
+        6
+      ],
+      "justification": "Opposite ear projecting above face."
+    },
+    {
+      "partfield_id": 1257,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        25
+      ],
+      "justification": "Throat behind jaw spreads onto cut ribcage."
+    },
+    {
+      "partfield_id": 3125,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        25
+      ],
+      "justification": "Face surface surrounds the snout and brow."
+    },
+    {
+      "partfield_id": 3403,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        6
+      ],
+      "justification": "Foreleg and paw beneath cranial chest."
+    },
+    {
+      "partfield_id": 5220,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        6
+      ],
+      "justification": "Other forepaw continuous with front leg."
+    },
+    {
+      "partfield_id": 5653,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        25
+      ],
+      "justification": "Blunt protruding muzzle."
+    }
+  ]
+}

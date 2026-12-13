@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_10_fox_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:19:55.513634+00:00",
+  "ended_utc": "2026-12-13T12:20:08.467239+00:00",
+  "elapsed_seconds": 12.954,
+  "metadata_sha256": "f81eb274ac66fa12f235e1adc43dd24833e357e5635a75999198fdfdb2a78442",
+  "packet_sha256": "1cdb9ffc1746ef489010e2baea90db66c297a6a1763fc784e452c07c3481833a",
+  "regions": [
+    {
+      "partfield_id": 417,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        25
+      ],
+      "justification": "Bent paw and limb flank one side of head and throat."
+    },
+    {
+      "partfield_id": 1193,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        16,
+        25
+      ],
+      "justification": "One pinna projects from cranial surface."
+    },
+    {
+      "partfield_id": 2216,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        16,
+        24
+      ],
+      "justification": "Short cut chest between limb roots merges with throat."
+    },
+    {
+      "partfield_id": 3123,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24,
+        25
+      ],
+      "justification": "Broad cranial surface around ears continues down back of neck."
+    },
+    {
+      "partfield_id": 3285,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        16,
+        24
+      ],
+      "justification": "Other foreleg and curved paw alongside open mouth."
+    },
+    {
+      "partfield_id": 3868,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        24,
+        25
+      ],
+      "justification": "Narrow muzzle rim has no qualifying view."
+    },
+    {
+      "partfield_id": 4236,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        16,
+        25
+      ],
+      "justification": "Opposite ear and its base."
+    },
+    {
+      "partfield_id": 5261,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24
+      ],
+      "justification": "Inner muzzle and oral surface visible from below."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_11_cow_05",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "Codex (GPT-6 family), native image understanding",
+  "configuration": "Exact serving snapshot, reasoning level and sampling parameters not exposed.",
+  "version": "native-v1",
+  "started_utc": "2026-12-13T12:18:14.018544+00:00",
+  "ended_utc": "2026-12-13T12:18:19.809512+00:00",
+  "elapsed_seconds": 5.791,
+  "metadata_sha256": "2748dd44ab80129dbca4a8fa86ff9eb7e7265421e8fe78ab5c7b1059f1111f85",
+  "packet_sha256": "f08c8f7ce24eae210a6cc48eb34746a0bbf257fbebbe998ee0254b92c7afed6c",
+  "regions": [
+    {
+      "partfield_id": 133,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        23
+      ],
+      "justification": "Forehead and upper bridge between ears."
+    },
+    {
+      "partfield_id": 279,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        23,
+        2
+      ],
+      "justification": "Hoof-bearing limb descends beside the head from chest remnant."
+    },
+    {
+      "partfield_id": 704,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        23,
+        2
+      ],
+      "justification": "One ear attached to the side of skull."
+    },
+    {
+      "partfield_id": 770,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        23
+      ],
+      "justification": "Other projecting ear."
+    },
+    {
+      "partfield_id": 2182,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        23
+      ],
+      "justification": "Upper muzzle and nose."
+    },
+    {
+      "partfield_id": 2763,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        23,
+        2
+      ],
+      "justification": "Cut body strip behind skull joins throat and forelimb roots."
+    },
+    {
+      "partfield_id": 4645,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        23,
+        2
+      ],
+      "justification": "Opposite flexed foreleg and hoof alongside muzzle."
+    },
+    {
+      "partfield_id": 5222,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        3,
+        2
+      ],
+      "justification": "Lower jaw and muzzle end."
+    }
+  ]
+}
