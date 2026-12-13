@@ -20,7 +20,6 @@ from losses.groupwise_rnc import anatomical_rnc_loss, groupwise_rnc_loss
 from models import build_model
 from models.semantic_overlap_model import binary_overlap_metrics, overlap_target
 from scripts.semantic_overlap.anatomical_diagnostic import gradient_vector, network_digest, strict_rank_counts
-from scripts.semantic_overlap import e4_inputs
 from utils.collate_utils import custom_collate_fn
 from utils.misc import set_random_seed
 from utils.tensor_util import to_device
@@ -164,6 +163,7 @@ def run(arm, out, train, seed=SEED, save_selected=False):
     opt = yaml.safe_load(Path("options/semantic_overlap/train/anatomical_e1.yaml").read_text())
     fine_names = arm in ("E4","smoke-E4")
     if fine_names:
+        from scripts.semantic_overlap import e4_inputs
         e4_inputs.verify()
         opt["train"]["rnc_type"] = "fine_names"
         opt["train"]["rnc_options"]["allow_empty"] = True

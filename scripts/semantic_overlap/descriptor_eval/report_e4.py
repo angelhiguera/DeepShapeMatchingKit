@@ -102,7 +102,9 @@ def main():
         ax.plot(FRACTIONS,m,color=color,marker="o",label=arm);ax.fill_between(FRACTIONS,m-sd,m+sd,color=color,alpha=.15)
     ax.set_xscale("log");ax.set_xticks(FRACTIONS,labels=[str(p) for p in FRACTIONS]);ax.set(xlabel="Target vertices retained (%)",ylabel="Ground-truth recall (%)")
     ax.grid(alpha=.22);ax.legend();fig.tight_layout();fig.savefig(OUT/"recall.png",dpi=150);plt.close(fig)
-    sections=["# Fine-grained Semantic RnC","## Primary endpoint",
+    sections=["# Fine-grained Semantic RnC",
+        "E3 had the highest mean overlap IoU and the lowest mean direct geodesic error across the three seeds. E4 beat E3 on both measures for seed 42. E3 retained the true vertex more often within the top 10% of targets at all three seeds. At the smallest 1% budget the mean recalls were nearly identical.",
+        "## Primary endpoint",
         "Seed-matched comparisons at 15,200 optimizer updates. All dispersions are sample standard deviations across seeds.",
         table(["Seed","E2 IoU","E3 IoU","E4 IoU","E4 − E3"],[[s,*(f'{records["iou"][s,a]:.4f}' for a in ARMS),f'{records["iou"][s,"E4"]-records["iou"][s,"E3"]:+.4f}'] for s in SEEDS]),
         metric_table(METRICS),"![Validation learning curves](overlap-curves.png)",
@@ -112,7 +114,7 @@ def main():
         " · ".join(f"[Seed {s} heatmaps](heatmaps-{s}.png)" for s in SEEDS),
         "## Validation-selected checkpoints",table(["Seed","Arm","Criterion","Update","IoU","BCE"],[[r["seed"],r["arm"],r["criterion"],r["step"],f'{r["iou"]:.4f}',f'{r["bce"]:.4f}'] for r in selected]),
         "Checkpoint selection and its measurement share the same validation pairs. Historical seed-1234 extrema are recorded even when the corresponding weights were never saved. [Selection receipts](validation-selected.csv)",
-        "## Eligibility and limitations","Vertex eligibility matched E3 exactly on all 95 meshes. The fitting set has 379 eligible original regions pooled into 363 within-mesh groups. Validation has 95 regions pooled into 92 groups. Two fitting meshes have no eligible vertices. Across splits the frozen vocabulary contains 138 distinct canonical names. [Per-seed effective auxiliary exposures](exposures.csv)",
+        "## Eligibility and limitations","Vertex eligibility matched E3 exactly on all 95 meshes. The fitting set has 379 eligible original regions pooled into 363 within-mesh groups. Validation has 95 regions pooled into 92 groups. Two fitting meshes have no eligible vertices. Each seed received 15,200 BCE updates, 8,086 annotated pair exposures and 7,601 positive E4 auxiliary losses (50.01% of updates). Across splits the frozen vocabulary contains 138 distinct canonical names. [Per-seed effective auxiliary exposures](exposures.csv)",
         "These results measure seed variation on the same nine pairs and five validation identities. The fine names were derived from the existing descriptions, with no independent verification of their anatomical accuracy. This experiment uses the original frozen refinement throughout.",
         "[Protocol and reproduction commands](protocol.md) · [Endpoint statistics](endpoint-summary.csv) · [Paired per-seed results](paired-endpoints.csv)"]
     (OUT/"README.md").write_text("\n\n".join(sections)+"\n")

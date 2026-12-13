@@ -1,0 +1,17 @@
+[
+  {
+    "seed": 1234,
+    "verified_checkpoints": 9,
+    "endpoint": 15200
+  },
+  {
+    "seed": 42,
+    "verified_checkpoints": 9,
+    "endpoint": 15200
+  },
+  {
+    "seed": 2027,
+    "verified_checkpoints": 9,
+    "endpoint": 15200
+  }
+]

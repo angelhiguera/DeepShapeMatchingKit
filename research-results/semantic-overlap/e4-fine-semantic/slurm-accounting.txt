@@ -1,0 +1,5 @@
+JobID|JobName|State|ExitCode|Elapsed|AllocCPUS|ReqMem|AllocTRES|NodeList
+29611683|e4-smoke|COMPLETED|0:0|00:01:52|4|12G|billing=32,cpu=4,gres/gpu:a40=1,gres/gpu=1,mem=12G,node=1|mlgpu003
+29611723|E4-1234|COMPLETED|0:0|00:16:43|4|12G|billing=32,cpu=4,gres/gpu:a40=1,gres/gpu=1,mem=12G,node=1|mlgpu003
+29611724|E4-42|COMPLETED|0:0|00:16:30|4|12G|billing=32,cpu=4,gres/gpu:a40=1,gres/gpu=1,mem=12G,node=1|mlgpu007
+29611725|E4-2027|COMPLETED|0:0|00:16:41|4|12G|billing=32,cpu=4,gres/gpu:a40=1,gres/gpu=1,mem=12G,node=1|mlgpu011
