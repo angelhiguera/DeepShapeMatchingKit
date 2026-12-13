@@ -30,8 +30,10 @@ for e in entries:
  parts=[]
  for r in ann['regions']:
   img=packet/f'region_{r["partfield_id"]}.png'
-  parts.append(f'<section><h2>Region {r["partfield_id"]}: {esc(r["relation"])}</h2><p>Primary: {esc(r["primary"])}; secondary: {esc(r["secondary"])}; alternatives: {esc(r["alternatives"])}; confidence: {esc(r["confidence"])}; cameras: {esc(r["views"])}</p><p>{esc(r["justification"])}</p><img src="{link(img)}" alt="Highlighted region"></section>')
+  evidence=next(x for x in meta['selection']['regions'] if x['partfield_id']==r['partfield_id'])
+  flag='<p><b>Review flag:</b> This preserved unknown record has qualifying views; its visibility justification conflicts with the metadata.</p>' if r['relation']=='unknown' and any(v['qualified'] for v in evidence['images']) else ''
+  parts.append(f'<section><h2>Region {r["partfield_id"]}: {esc(r["relation"])}</h2><p>Primary: {esc(r["primary"])}; secondary: {esc(r["secondary"])}; alternatives: {esc(r["alternatives"])}; confidence: {esc(r["confidence"])}; cameras: {esc(r["views"])}</p><p>{esc(r["justification"])}</p>{flag}<img src="{link(img)}" alt="Highlighted region"></section>')
  legend=' '.join(f'<span style="color:rgb{c}">■</span> {esc(k or "unknown")}' for k,c in COLORS.items())
  page=f'<meta charset="utf-8"><style>body{{font:16px system-ui;max-width:1450px;margin:auto}}img{{max-width:100%}}section{{border-top:1px solid #aaa}}</style><a href="index.html">All meshes</a><h1>{esc(name)}</h1><p>{legend}</p><p>Diagonal dark stripes identify compositions, uncertainty and unknown regions; see individual records for details. Colors indicate the primary category, gray indicates no primary.</p><h2>Original global views</h2><img src="{link(packet/"global.png")}"><h2>Anatomical categories</h2><img src="{link(path)}">'+''.join(parts)
  (review/f'{name}.html').write_text(page); index.append(f'<li><a href="{esc(name)}.html">{esc(name)}</a></li>')
-(review/'index.html').write_text('<meta charset="utf-8"><h1>Anatomical model: partial results</h1><p>Only completed meshes are listed. Images require the local packets and renders.</p><ul>'+''.join(index)+'</ul>')
+(review/'index.html').write_text('<meta charset="utf-8"><h1>Anatomical model: visual review</h1><p>Thirteen independently classified partial meshes. Images require the local packets and renders.</p><ul>'+''.join(index)+'</ul>')

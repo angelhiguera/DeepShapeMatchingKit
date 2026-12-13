@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_22_dog_05",
+  "metadata_sha256": "c5c39c791a2eb7e301dfa42c845058982d914215fef53d1b2edb058e02bbf34c",
+  "packet_sha256": "89cf5518dbb8286be56f208ed5594f1090925a182ee098960d12ec9621458746",
+  "method": "Independent visual classification of partial-only packet",
+  "regions": [
+    {
+      "partfield_id": 294,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15,
+        19
+      ],
+      "justification": "Oblique limb emerges directly from beneath the tail-side rump."
+    },
+    {
+      "partfield_id": 1155,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        19
+      ],
+      "justification": "Narrow rear projection arising from the rump."
+    },
+    {
+      "partfield_id": 2274,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Leg and paw arise on the forward side of the partial trunk."
+    },
+    {
+      "partfield_id": 2831,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15,
+        19
+      ],
+      "justification": "Large rump surface surrounds the tail base."
+    },
+    {
+      "partfield_id": 2974,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15,
+        19
+      ],
+      "justification": "Leg and paw descend from the rump next to the tail."
+    },
+    {
+      "partfield_id": 3424,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        15,
+        19
+      ],
+      "justification": "Strip at the underside and side of the rump."
+    },
+    {
+      "partfield_id": 3869,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        15,
+        19
+      ],
+      "justification": "Body strip extends forward from the rump into the truncated trunk."
+    },
+    {
+      "partfield_id": 4530,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        15
+      ],
+      "justification": "Limb and paw extend from the forward side of the trunk."
+    }
+  ]
+}

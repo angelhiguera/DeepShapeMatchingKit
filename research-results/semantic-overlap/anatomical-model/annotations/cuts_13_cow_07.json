@@ -1,0 +1,125 @@
+{
+  "mesh": "cuts_13_cow_07",
+  "metadata_sha256": "f7b05f3e54b56bf78b78720f66cdf292cb67538ba70849737e0fc3666745686d",
+  "packet_sha256": "ef24ff8decb36739549885ef19fd50f8586d9a7982feec42a73fb6bc21aff17f",
+  "method": "Independent visual classification of partial-only packet",
+  "regions": [
+    {
+      "partfield_id": 72,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        19,
+        9,
+        13
+      ],
+      "justification": "Broad back and trunk extend forward into the neck."
+    },
+    {
+      "partfield_id": 351,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        19,
+        9
+      ],
+      "justification": "Face and jaw on one side of the head."
+    },
+    {
+      "partfield_id": 844,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        19,
+        9,
+        13
+      ],
+      "justification": "Head surrounds the ear and reaches back into the neck."
+    },
+    {
+      "partfield_id": 1738,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        19,
+        9,
+        13
+      ],
+      "justification": "Muzzle fragment has no qualifying selected camera."
+    },
+    {
+      "partfield_id": 1819,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        19,
+        9,
+        13
+      ],
+      "justification": "Long underside connection from head to chest extends into the shoulder."
+    },
+    {
+      "partfield_id": 3810,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        19,
+        9,
+        13
+      ],
+      "justification": "Leg and hoof under the front shoulder."
+    },
+    {
+      "partfield_id": 3968,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        19
+      ],
+      "justification": "Ear projects laterally from the head."
+    },
+    {
+      "partfield_id": 4144,
+      "primary": "foreleg",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        19,
+        9,
+        13
+      ],
+      "justification": "Forelimb and hoof with a small patch at the shoulder."
+    }
+  ]
+}

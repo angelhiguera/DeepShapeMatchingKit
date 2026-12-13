@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_18_fox_04",
+  "metadata_sha256": "31fd30068e39511a21d8884e69a64f576187d6dacccad21bfc6e168251018c2f",
+  "packet_sha256": "876f35a350a5cba7d64e0685df8a3037e5a13649f164a2ffe120a7fea483ae42",
+  "method": "Independent visual classification of partial-only packet",
+  "regions": [
+    {
+      "partfield_id": 193,
+      "primary": "torso",
+      "secondary": [
+        "neck",
+        "head"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        12,
+        18
+      ],
+      "justification": "Back strip runs from trunk into neck and head."
+    },
+    {
+      "partfield_id": 324,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        12,
+        18,
+        7
+      ],
+      "justification": "Rear rump and attached hind leg form one highlighted region."
+    },
+    {
+      "partfield_id": 417,
+      "primary": "torso",
+      "secondary": [
+        "neck",
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        12,
+        18,
+        7
+      ],
+      "justification": "Large ventral trunk patch extends toward the neck and hip."
+    },
+    {
+      "partfield_id": 750,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        7
+      ],
+      "justification": "Front leg and paw under the chest."
+    },
+    {
+      "partfield_id": 756,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        18,
+        7
+      ],
+      "justification": "Other front leg and paw under the chest."
+    },
+    {
+      "partfield_id": 1063,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12,
+        18
+      ],
+      "justification": "Ear and adjacent head surface."
+    },
+    {
+      "partfield_id": 1847,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        12
+      ],
+      "justification": "Lateral abdomen behind the chest."
+    },
+    {
+      "partfield_id": 3302,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        12
+      ],
+      "justification": "Chest below the head extends toward the neck."
+    }
+  ]
+}

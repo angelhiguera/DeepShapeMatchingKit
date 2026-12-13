@@ -1,0 +1,272 @@
+{
+  "definition": "Each vertex assigned to an original PartField region by area-weighted incident-face vote. Eligibility: high-confidence single-category regions only. Shared counts include only categories present on both meshes; no correspondence maps are read.",
+  "totals": {
+    "high_single": 17803,
+    "composition": 10223,
+    "unassigned": 0,
+    "unknown_with_qualifying_view": 344,
+    "uncertainty": 2402,
+    "insufficient_visibility": 777,
+    "other_single": 2389
+  },
+  "total_vertices": 33938,
+  "meshes": {
+    "cuts_0_cow_02": {
+      "vertices": 2807,
+      "coverage": {
+        "high_single": 1767,
+        "composition": 1040,
+        "unassigned": 0
+      },
+      "eligible_categories": {
+        "foreleg": 287,
+        "head": 236,
+        "hind leg": 571,
+        "hindquarters": 398,
+        "torso": 275
+      }
+    },
+    "cuts_10_wolf_01": {
+      "vertices": 2426,
+      "coverage": {
+        "composition": 816,
+        "high_single": 1266,
+        "unknown_with_qualifying_view": 344,
+        "unassigned": 0
+      },
+      "eligible_categories": {
+        "hind leg": 680,
+        "hindquarters": 239,
+        "tail": 347
+      }
+    },
+    "cuts_11_lion_04": {
+      "vertices": 2888,
+      "coverage": {
+        "high_single": 1459,
+        "composition": 1047,
+        "uncertainty": 382,
+        "unassigned": 0
+      },
+      "eligible_categories": {
+        "foreleg": 421,
+        "head": 828,
+        "torso": 210
+      }
+    },
+    "cuts_12_cow_04": {
+      "vertices": 1989,
+      "coverage": {
+        "high_single": 1162,
+        "insufficient_visibility": 141,
+        "composition": 686,
+        "unassigned": 0
+      },
+      "eligible_categories": {
+        "foreleg": 708,
+        "hind leg": 454
+      }
+    },
+    "cuts_13_cow_07": {
+      "vertices": 2883,
+      "coverage": {
+        "composition": 1378,
+        "high_single": 1053,
+        "insufficient_visibility": 452,
+        "unassigned": 0
+      },
+      "eligible_categories": {
+        "foreleg": 276,
+        "head": 777
+      }
+    },
+    "cuts_18_fox_04": {
+      "vertices": 2432,
+      "coverage": {
+        "composition": 1049,
+        "high_single": 1383,
+        "unassigned": 0
+      },
+      "eligible_categories": {
+        "foreleg": 973,
+        "head": 273,
+        "torso": 137
+      }
+    },
+    "cuts_21_dog_09": {
+      "vertices": 2348,
+      "coverage": {
+        "high_single": 1905,
+        "other_single": 443,
+        "unassigned": 0
+      },
+      "eligible_categories": {
+        "hind leg": 764,
+        "hindquarters": 255,
+        "tail": 699,
+        "torso": 187
+      }
+    },
+    "cuts_22_dog_05": {
+      "vertices": 2676,
+      "coverage": {
+        "high_single": 1578,
+        "other_single": 801,
+        "composition": 297,
+        "unassigned": 0
+      },
+      "eligible_categories": {
+        "hind leg": 717,
+        "hindquarters": 501,
+        "tail": 360
+      }
+    },
+    "cuts_7_dog_05": {
+      "vertices": 3395,
+      "coverage": {
+        "composition": 654,
+        "high_single": 2089,
+        "other_single": 652,
+        "unassigned": 0
+      },
+      "eligible_categories": {
+        "head": 2089
+      }
+    },
+    "cuts_8_fox_02": {
+      "vertices": 2176,
+      "coverage": {
+        "other_single": 195,
+        "composition": 1241,
+        "high_single": 740,
+        "unassigned": 0
+      },
+      "eligible_categories": {
+        "hind leg": 364,
+        "tail": 376
+      }
+    },
+    "cuts_16_lion_01": {
+      "vertices": 3055,
+      "coverage": {
+        "composition": 1456,
+        "high_single": 1415,
+        "insufficient_visibility": 184,
+        "unassigned": 0
+      },
+      "eligible_categories": {
+        "head": 1171,
+        "tail": 244
+      }
+    },
+    "cuts_9_cow_05": {
+      "vertices": 2728,
+      "coverage": {
+        "composition": 559,
+        "high_single": 1986,
+        "other_single": 183,
+        "unassigned": 0
+      },
+      "eligible_categories": {
+        "head": 1986
+      }
+    },
+    "cuts_21_fox_01": {
+      "vertices": 2135,
+      "coverage": {
+        "uncertainty": 2020,
+        "other_single": 115,
+        "unassigned": 0
+      },
+      "eligible_categories": {}
+    }
+  },
+  "pairs": [
+    {
+      "a": "cuts_0_cow_02",
+      "b": "cuts_22_dog_05",
+      "a_eligible": {
+        "foreleg": 287,
+        "head": 236,
+        "hind leg": 571,
+        "hindquarters": 398,
+        "torso": 275
+      },
+      "b_eligible": {
+        "hind leg": 717,
+        "hindquarters": 501,
+        "tail": 360
+      },
+      "shared_categories": [
+        "hind leg",
+        "hindquarters"
+      ],
+      "a_shared_vertices": 969,
+      "b_shared_vertices": 1218
+    },
+    {
+      "a": "cuts_10_wolf_01",
+      "b": "cuts_18_fox_04",
+      "a_eligible": {
+        "hind leg": 680,
+        "hindquarters": 239,
+        "tail": 347
+      },
+      "b_eligible": {
+        "foreleg": 973,
+        "head": 273,
+        "torso": 137
+      },
+      "shared_categories": [],
+      "a_shared_vertices": 0,
+      "b_shared_vertices": 0
+    },
+    {
+      "a": "cuts_11_lion_04",
+      "b": "cuts_8_fox_02",
+      "a_eligible": {
+        "foreleg": 421,
+        "head": 828,
+        "torso": 210
+      },
+      "b_eligible": {
+        "hind leg": 364,
+        "tail": 376
+      },
+      "shared_categories": [],
+      "a_shared_vertices": 0,
+      "b_shared_vertices": 0
+    },
+    {
+      "a": "cuts_12_cow_04",
+      "b": "cuts_7_dog_05",
+      "a_eligible": {
+        "foreleg": 708,
+        "hind leg": 454
+      },
+      "b_eligible": {
+        "head": 2089
+      },
+      "shared_categories": [],
+      "a_shared_vertices": 0,
+      "b_shared_vertices": 0
+    },
+    {
+      "a": "cuts_13_cow_07",
+      "b": "cuts_21_dog_09",
+      "a_eligible": {
+        "foreleg": 276,
+        "head": 777
+      },
+      "b_eligible": {
+        "hind leg": 764,
+        "hindquarters": 255,
+        "tail": 699,
+        "torso": 187
+      },
+      "shared_categories": [],
+      "a_shared_vertices": 0,
+      "b_shared_vertices": 0
+    }
+  ]
+}

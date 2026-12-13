@@ -1,0 +1,133 @@
+{
+  "mesh": "cuts_21_fox_01",
+  "metadata_sha256": "b54f705420042be4cf11e80275383df9923a18dbcbd4a81407e71d42e75c35fa",
+  "packet_sha256": "0fba7cd41b96d7729d6fb57ee394bc1556c26e669dc8b93d608aa6db41bdc8f9",
+  "method": "Independent visual classification of partial-only packet",
+  "regions": [
+    {
+      "partfield_id": 631,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        7,
+        8,
+        11
+      ],
+      "justification": "Limb shaft and attachment are visible, but neither head nor tail establishes which end is anterior."
+    },
+    {
+      "partfield_id": 690,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        7,
+        11
+      ],
+      "justification": "Opposite limb shaft is visible but front versus rear identity is unresolved."
+    },
+    {
+      "partfield_id": 1406,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "torso",
+        "hindquarters"
+      ],
+      "confidence": "low",
+      "views": [
+        7,
+        8,
+        11
+      ],
+      "justification": "Broad body segment cannot be reliably placed as torso or rump without either end."
+    },
+    {
+      "partfield_id": 1558,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        7
+      ],
+      "justification": "Ventral middle body patch between the two limb pairs."
+    },
+    {
+      "partfield_id": 2152,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        7,
+        8,
+        11
+      ],
+      "justification": "Large upper limb and paw, but the missing head and tail leave its front or rear identity uncertain."
+    },
+    {
+      "partfield_id": 3837,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        7,
+        8
+      ],
+      "justification": "Leg and paw at the opposite end of the body with no reliable orientation cue."
+    },
+    {
+      "partfield_id": 4005,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        7
+      ],
+      "justification": "Paw on an unidentified limb; front or rear cannot be resolved."
+    },
+    {
+      "partfield_id": 4007,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        7
+      ],
+      "justification": "Other paw on an unidentified limb; front or rear cannot be resolved."
+    }
+  ]
+}

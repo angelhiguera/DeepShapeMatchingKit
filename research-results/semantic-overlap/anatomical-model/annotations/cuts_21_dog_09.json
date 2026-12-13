@@ -1,0 +1,115 @@
+{
+  "mesh": "cuts_21_dog_09",
+  "metadata_sha256": "f51e0bd1d452e76b0990c87784646098ac4b11ebbc42e6d13b85e25d6b94d8b1",
+  "packet_sha256": "96d3361c6ca4a6862094a88a51cb1d0e1aff76705cff85562ef1acf0e435d9b5",
+  "method": "Independent visual classification of partial-only packet",
+  "regions": [
+    {
+      "partfield_id": 737,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        24,
+        10
+      ],
+      "justification": "Leg and paw descend from the rear near the tail."
+    },
+    {
+      "partfield_id": 791,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        24,
+        10
+      ],
+      "justification": "Middle trunk connects the distant limb to the rear body."
+    },
+    {
+      "partfield_id": 826,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        24
+      ],
+      "justification": "Paw at the end of the leg beneath the rump."
+    },
+    {
+      "partfield_id": 1018,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        24
+      ],
+      "justification": "Narrow projection at the rear of the body."
+    },
+    {
+      "partfield_id": 1096,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        18,
+        24,
+        10
+      ],
+      "justification": "Limb and paw at the opposite end from the tail."
+    },
+    {
+      "partfield_id": 2450,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        10
+      ],
+      "justification": "Leg shaft beneath the rump near the tail."
+    },
+    {
+      "partfield_id": 2914,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        10
+      ],
+      "justification": "Upper rump strip adjacent to the tail base."
+    },
+    {
+      "partfield_id": 3113,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        18,
+        24,
+        10
+      ],
+      "justification": "Broad rear body above the hind limbs and tail base."
+    }
+  ]
+}

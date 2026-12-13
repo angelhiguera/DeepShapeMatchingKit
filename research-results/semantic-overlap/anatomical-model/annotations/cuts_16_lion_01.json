@@ -1,0 +1,125 @@
+{
+  "mesh": "cuts_16_lion_01",
+  "metadata_sha256": "aaa2464acdae5a47b8e536e48668ff7dc8e11578b5e100382ef2da3b74c1b208",
+  "packet_sha256": "52cad938779859e3bf55ceb669d7df2dd80a86d758d2110a33ba6914b0a8c810",
+  "method": "Independent visual classification of partial-only packet",
+  "regions": [
+    {
+      "partfield_id": 472,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        15,
+        12,
+        16
+      ],
+      "justification": "Large flank and shoulder reach toward the head connection."
+    },
+    {
+      "partfield_id": 808,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        16
+      ],
+      "justification": "Ear and adjacent head."
+    },
+    {
+      "partfield_id": 961,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        15,
+        12
+      ],
+      "justification": "Head-side strip extends back along neck."
+    },
+    {
+      "partfield_id": 1397,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        15,
+        12,
+        16
+      ],
+      "justification": "Small lower mouth fragment has no qualifying view."
+    },
+    {
+      "partfield_id": 2689,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        12,
+        16
+      ],
+      "justification": "Slender rear appendage at the rump."
+    },
+    {
+      "partfield_id": 3029,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        16
+      ],
+      "justification": "Face and muzzle."
+    },
+    {
+      "partfield_id": 3477,
+      "primary": "torso",
+      "secondary": [
+        "neck",
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        15,
+        12,
+        16
+      ],
+      "justification": "Dorsal strip runs along back from neck to rump."
+    },
+    {
+      "partfield_id": 4913,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        15,
+        12
+      ],
+      "justification": "Rear hip continues into the truncated hind limb."
+    }
+  ]
+}

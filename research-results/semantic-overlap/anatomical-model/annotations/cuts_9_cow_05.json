@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_9_cow_05",
+  "metadata_sha256": "0f29e562d364bed205b6a1f3293357a49b7b40c47d936b270a0f8cac5aca1f7e",
+  "packet_sha256": "332a6c1d62f75fcd2a6a56403ff37b21bf36eead04fa289a399f6c7429354c8c",
+  "method": "Independent visual classification of partial-only packet",
+  "regions": [
+    {
+      "partfield_id": 183,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        5,
+        23
+      ],
+      "justification": "Broad side behind the head extends toward the shoulder."
+    },
+    {
+      "partfield_id": 331,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5,
+        1
+      ],
+      "justification": "Lower jaw and muzzle."
+    },
+    {
+      "partfield_id": 631,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        23
+      ],
+      "justification": "Ear protrudes from side of head."
+    },
+    {
+      "partfield_id": 839,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5,
+        23,
+        1
+      ],
+      "justification": "Forehead and cheek."
+    },
+    {
+      "partfield_id": 2050,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5,
+        23,
+        1
+      ],
+      "justification": "Upper muzzle."
+    },
+    {
+      "partfield_id": 2543,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        5
+      ],
+      "justification": "Ear on the head."
+    },
+    {
+      "partfield_id": 3863,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        5,
+        23,
+        1
+      ],
+      "justification": "Foot and partial leg underneath the front body."
+    },
+    {
+      "partfield_id": 4058,
+      "primary": "torso",
+      "secondary": [
+        "neck",
+        "foreleg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        5,
+        23,
+        1
+      ],
+      "justification": "Broad shoulder and trunk reach forward into neck and down onto upper limb."
+    }
+  ]
+}

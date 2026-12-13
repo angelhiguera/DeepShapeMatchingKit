@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_7_dog_05",
+  "metadata_sha256": "59203886297df15470a01c50d25db3807103db6561ea240a8d985a7fbfab33bb",
+  "packet_sha256": "2ddbe149b01a97932b968ba64abb9abff5196fb2a8719257529071c24dff7a61",
+  "method": "Independent visual classification of partial-only packet",
+  "regions": [
+    {
+      "partfield_id": 100,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        14,
+        10,
+        15
+      ],
+      "justification": "Shoulder and back extend forward to the neck."
+    },
+    {
+      "partfield_id": 921,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        10
+      ],
+      "justification": "Ear and adjacent head."
+    },
+    {
+      "partfield_id": 4325,
+      "primary": "hindquarters",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        14,
+        10,
+        15
+      ],
+      "justification": "Broad posterior flank extends from rump into trunk."
+    },
+    {
+      "partfield_id": 4427,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        14,
+        10,
+        15
+      ],
+      "justification": "Truncated leg below the rear body."
+    },
+    {
+      "partfield_id": 5729,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        15
+      ],
+      "justification": "Face and muzzle."
+    },
+    {
+      "partfield_id": 6123,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Cheek and jaw at the face."
+    },
+    {
+      "partfield_id": 6291,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        10,
+        15
+      ],
+      "justification": "Ear and adjacent side of head."
+    },
+    {
+      "partfield_id": 6531,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        14,
+        10
+      ],
+      "justification": "Bent limb projecting from the rear flank."
+    }
+  ]
+}

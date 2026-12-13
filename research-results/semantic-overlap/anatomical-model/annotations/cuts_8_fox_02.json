@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_8_fox_02",
+  "metadata_sha256": "2ea3e2dd452d2e702efa37d3fe2d0408bded17754cda75a8dd282399217f70b6",
+  "packet_sha256": "adb2ba0bc92b70d33558eb26fbd1374d9ef936d96ada2f42abd3e5cce6b4702e",
+  "method": "Independent visual classification of partial-only packet",
+  "regions": [
+    {
+      "partfield_id": 41,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        14,
+        6
+      ],
+      "justification": "Leg extends from the forward side of the partial body opposite the tail."
+    },
+    {
+      "partfield_id": 343,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        14,
+        6
+      ],
+      "justification": "Hip wraps down into the upper bent rear leg."
+    },
+    {
+      "partfield_id": 538,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11
+      ],
+      "justification": "Small patches occur near the tail base and down the adjacent leg."
+    },
+    {
+      "partfield_id": 1494,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        14,
+        6
+      ],
+      "justification": "Broad trunk reaches back across the rump."
+    },
+    {
+      "partfield_id": 1937,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        14,
+        6
+      ],
+      "justification": "Paw and lower bent leg beneath the rump."
+    },
+    {
+      "partfield_id": 2388,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        14,
+        6
+      ],
+      "justification": "Large tapering appendage projects from the rump."
+    },
+    {
+      "partfield_id": 3747,
+      "primary": "hind leg",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        11,
+        6
+      ],
+      "justification": "Rear limb extends up into the rump beneath the tail."
+    },
+    {
+      "partfield_id": 4019,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        11,
+        6
+      ],
+      "justification": "Paw at the end of the rear limb."
+    }
+  ]
+}
