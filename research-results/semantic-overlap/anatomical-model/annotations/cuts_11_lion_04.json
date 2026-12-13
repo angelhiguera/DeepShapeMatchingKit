@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_11_lion_04",
+  "metadata_sha256": "e7632d77c0481a587218af8f0a0a9c5b1679bd4671fbe080ccdc3ebd6a87f31d",
+  "packet_sha256": "1a3f148eb8e8c493635da6b85204142e869824fc53828fb4eaba498c0c1cc60c",
+  "method": "Independent visual classification of partial-only packet",
+  "regions": [
+    {
+      "partfield_id": 109,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        12
+      ],
+      "justification": "Upper face and skull behind the muzzle."
+    },
+    {
+      "partfield_id": 2070,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        14,
+        12
+      ],
+      "justification": "Broad chest and shoulder surface continues upward toward the neck."
+    },
+    {
+      "partfield_id": 2090,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        0
+      ],
+      "justification": "Broad lateral body and shoulder surrounding the forelimb."
+    },
+    {
+      "partfield_id": 2725,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        14,
+        0
+      ],
+      "justification": "Head surface extends back into the neck behind the jaw."
+    },
+    {
+      "partfield_id": 2900,
+      "primary": null,
+      "secondary": [],
+      "relation": "uncertainty",
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "confidence": "low",
+      "views": [
+        14,
+        12,
+        0
+      ],
+      "justification": "Leg and paw are visible, but the truncated body and pose make front versus rear attachment uncertain."
+    },
+    {
+      "partfield_id": 3778,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        14,
+        12,
+        0
+      ],
+      "justification": "Jaw and cheek extend backward into the throat."
+    },
+    {
+      "partfield_id": 4080,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        12
+      ],
+      "justification": "Prominent muzzle on the front of the face."
+    },
+    {
+      "partfield_id": 4874,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        12,
+        0
+      ],
+      "justification": "Extended limb and paw arise directly beneath the shoulder near the head."
+    }
+  ]
+}

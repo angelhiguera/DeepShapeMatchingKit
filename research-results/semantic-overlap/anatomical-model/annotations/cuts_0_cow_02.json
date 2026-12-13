@@ -1,0 +1,114 @@
+{
+  "mesh": "cuts_0_cow_02",
+  "metadata_sha256": "eefcb0e7b530173d2d871d2644fb970f97078671bddf71054213bbe97a40e41d",
+  "packet_sha256": "2ce0976f5d9ffc6c0c53d87dac6de5206f22f135c93bac4935dd61fd2255e7ef",
+  "method": "Independent visual classification of partial-only packet",
+  "regions": [
+    {
+      "partfield_id": 369,
+      "primary": "torso",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        22
+      ],
+      "justification": "Broad central trunk between the shoulder and rump."
+    },
+    {
+      "partfield_id": 1562,
+      "primary": "tail",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        15,
+        14
+      ],
+      "justification": "Long hanging tail dominates; the highlight also reaches a patch at the rump."
+    },
+    {
+      "partfield_id": 2567,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        15
+      ],
+      "justification": "Muzzle and jaw dominate, with a narrow highlighted connection toward the trunk."
+    },
+    {
+      "partfield_id": 3555,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        14
+      ],
+      "justification": "Broad rear body around the tail base and upper rear limb."
+    },
+    {
+      "partfield_id": 3586,
+      "primary": "head",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        22
+      ],
+      "justification": "Ear-shaped projection at the top of the head."
+    },
+    {
+      "partfield_id": 4002,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        14
+      ],
+      "justification": "Lower limb and hoof beneath the rump."
+    },
+    {
+      "partfield_id": 4335,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        14
+      ],
+      "justification": "Lower limb and hoof beneath the front of the trunk."
+    },
+    {
+      "partfield_id": 5074,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        15,
+        22
+      ],
+      "justification": "Rear lower limb and hoof beside the tail."
+    }
+  ]
+}

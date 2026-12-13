@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_10_wolf_01",
+  "metadata_sha256": "7e39fc288da83b440fafb2350adc217b6b63f3344b6f461be638af4a7afe9aeb",
+  "packet_sha256": "46105ba1eb0eb7a1b11d9e858cbaf76f28f86f509f7d2267e77c581c1d9365f3",
+  "method": "Independent visual classification of partial-only packet",
+  "regions": [
+    {
+      "partfield_id": 63,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        14,
+        11
+      ],
+      "justification": "Patch along the lower trunk continues toward the rear hip."
+    },
+    {
+      "partfield_id": 266,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        15,
+        11
+      ],
+      "justification": "Bent leg and paw directly below the rump and tail."
+    },
+    {
+      "partfield_id": 776,
+      "primary": "tail",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        15,
+        11
+      ],
+      "justification": "Elongated projection emerging from the top of the rump."
+    },
+    {
+      "partfield_id": 860,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        14,
+        15,
+        11
+      ],
+      "justification": "A lower limb is visible but all selected views are context only under the visibility rule."
+    },
+    {
+      "partfield_id": 1372,
+      "primary": "hindquarters",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        14,
+        11
+      ],
+      "justification": "Broad rear flank wraps around the rump and extends toward the truncated trunk."
+    },
+    {
+      "partfield_id": 1438,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        15
+      ],
+      "justification": "Lower leg and paw emerging beneath the rear flank."
+    },
+    {
+      "partfield_id": 1630,
+      "primary": "hindquarters",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        14,
+        15
+      ],
+      "justification": "Rear body near the tail base with a separate patch toward the trunk."
+    },
+    {
+      "partfield_id": 1646,
+      "primary": "hindquarters",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        14,
+        15
+      ],
+      "justification": "Broad side of the rump around the upper rear limb."
+    }
+  ]
+}

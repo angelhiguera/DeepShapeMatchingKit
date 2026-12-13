@@ -1,0 +1,125 @@
+{
+  "mesh": "cuts_12_cow_04",
+  "metadata_sha256": "941fd1acd07d8fe2ef08064ed0c90040985f3d669823c94a90cbff726ac94663",
+  "packet_sha256": "4db5d5b825d9f5cf5742f62a15f061cf45971bccae7867ff6bde68b63a74de73",
+  "method": "Independent visual classification of partial-only packet",
+  "regions": [
+    {
+      "partfield_id": 217,
+      "primary": "hind leg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        14,
+        13
+      ],
+      "justification": "Rear limb and hoof extend from the back of the visible trunk."
+    },
+    {
+      "partfield_id": 614,
+      "primary": null,
+      "secondary": [],
+      "relation": "unknown",
+      "alternatives": [],
+      "confidence": "low",
+      "views": [
+        4,
+        14,
+        13
+      ],
+      "justification": "Small isolated projection at the front; no selected image meets the visibility threshold."
+    },
+    {
+      "partfield_id": 781,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        14,
+        13
+      ],
+      "justification": "Limb and hoof descend beneath the front body."
+    },
+    {
+      "partfield_id": 854,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        4,
+        14,
+        13
+      ],
+      "justification": "Surface connects the front head fragment to the shoulder and upper trunk."
+    },
+    {
+      "partfield_id": 1044,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        4,
+        13
+      ],
+      "justification": "Patch lies on the chest and extends to the upper forelimb."
+    },
+    {
+      "partfield_id": 1134,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        4,
+        13
+      ],
+      "justification": "Ventral chest patch reaches forward toward the neck."
+    },
+    {
+      "partfield_id": 1627,
+      "primary": "foreleg",
+      "secondary": [],
+      "relation": "single_category",
+      "alternatives": [],
+      "confidence": "high",
+      "views": [
+        4,
+        14,
+        13
+      ],
+      "justification": "Lower limb and hoof below the anterior chest."
+    },
+    {
+      "partfield_id": 2511,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "relation": "composition",
+      "alternatives": [],
+      "confidence": "medium",
+      "views": [
+        4,
+        14
+      ],
+      "justification": "Broad midbody extends rearward toward the hip."
+    }
+  ]
+}
