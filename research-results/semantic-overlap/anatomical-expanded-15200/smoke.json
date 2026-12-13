@@ -1,0 +1,73 @@
+{
+  "job": "29604232",
+  "annotated": 50,
+  "extra": 44,
+  "validation": 9,
+  "records": [
+    {
+      "kind": "informative",
+      "pair": [
+        "cuts_0_cow_02",
+        "cuts_22_dog_05"
+      ],
+      "bce_loss": 0.6711524724960327,
+      "rnc_loss_weighted": 0.08034473657608032,
+      "bce_extractor_grad_norm": 0.09486385434865952,
+      "rnc_extractor_grad_norm": 3.2302298545837402,
+      "weighted_rnc_extractor_grad_norm": 0.3230229914188385
+    },
+    {
+      "kind": "no_eligible_target",
+      "pair": [
+        "cuts_19_fox_02",
+        "cuts_2_dog_01"
+      ],
+      "bce_loss": 0.7399995923042297,
+      "rnc_loss_weighted": 0.0,
+      "bce_extractor_grad_norm": 0.11772359907627106,
+      "rnc_extractor_grad_norm": 0.0,
+      "weighted_rnc_extractor_grad_norm": 0.0
+    },
+    {
+      "kind": "unannotated",
+      "pair": [
+        "cuts_0_cow_04",
+        "cuts_14_lion_04"
+      ],
+      "bce_loss": 0.7444018125534058,
+      "bce_extractor_grad_norm": 0.12475259602069855
+    }
+  ],
+  "inference_input_check": true,
+  "fitting": {
+    "bce": 0.7106152975559235,
+    "iou": 0.4052922499835681,
+    "balanced_accuracy": 0.5,
+    "precision": 0.4052922499835681,
+    "recall": 1.0,
+    "auroc": 0.5463707307447866,
+    "average_precision": 0.5182578165980852,
+    "predicted_positive_fraction": 1.0,
+    "anatomical_rnc": 0.7463088104128838,
+    "strict_correct": 185305,
+    "strict_comparisons": 461774,
+    "strict_agreement": 0.4012893753221273
+  },
+  "validation_metrics": {
+    "bce": 0.7246801687611474,
+    "iou": 0.3139320105568761,
+    "balanced_accuracy": 0.5,
+    "precision": 0.3139320105568761,
+    "recall": 1.0,
+    "auroc": 0.4828746534139913,
+    "average_precision": 0.3649712555256055,
+    "predicted_positive_fraction": 1.0,
+    "anatomical_rnc": 0.8766836590237088,
+    "strict_correct": 43463,
+    "strict_comparisons": 111802,
+    "strict_agreement": 0.3887497540294449,
+    "bce_grad_norm": 0.09392257779836655,
+    "weighted_rnc_grad_norm": 0.0029251507949084044,
+    "grad_cosine": 0.13724008202552795
+  }
+}

@@ -1,0 +1,249 @@
+"""Fixed-update, identity-separated PartialSMAL experiment. Run in the Marvin environment."""
+import argparse
+from collections import Counter
+import csv
+import hashlib
+import json
+import os
+from pathlib import Path
+from unittest.mock import patch
+
+import numpy as np
+from sklearn.metrics import average_precision_score, roc_auc_score
+import torch
+import torch.nn.functional as F
+import yaml
+
+from datasets.anatomical_partialsmal_dataset import AnatomicalPartialSMALDataset, check_file
+from datasets.data_sampler import EnlargedSampler
+from losses.groupwise_rnc import anatomical_rnc_loss
+from models import build_model
+from models.semantic_overlap_model import binary_overlap_metrics, overlap_target
+from scripts.semantic_overlap.anatomical_diagnostic import gradient_vector, network_digest, strict_rank_counts
+from utils.collate_utils import custom_collate_fn
+from utils.misc import set_random_seed
+from utils.tensor_util import to_device
+
+EXPANSION = Path("research-results/semantic-overlap/anatomical-expansion-v1")
+PILOT = Path("docs/research-protocols/manifests/partialsmal-pilot.json")
+BUDGET = 15200
+SEED = 1234
+NET = "semantic_overlap_net"
+
+
+def read(path):
+    return json.loads(path.read_text())
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def write(path, obj):
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(obj, indent=2, allow_nan=False) + "\n")
+    tmp.replace(path)
+
+
+def extra_manifest(train):
+    selection = read(EXPANSION / "manifest.json")
+    check_file(PILOT, selection["source_sha256"])
+    pilot = read(PILOT)
+    fit = set(selection["fitting_identities"])
+    reserved = set(selection["validation_identities"])
+    assert fit.isdisjoint(reserved)
+    directions = {(d["source"], d["target"]): d for d in pilot["directions"]}
+    assert {d["map"] for d in directions.values()} == {p.name for p in (train / "maps").glob("*.vts")}
+    annotated = {tuple(p["meshes"]) for p in selection["pairs"]["fitting"]}
+    allowed = {e for e in directions if e[0] < e[1] and all(n.split("_", 2)[2] in fit for n in e)}
+    assert annotated <= allowed and len(annotated) == 50 and len(allowed) == 94
+    pairs = [dict(meshes=e, sample_map=directions[e]["map"], directions=[directions[e], directions[e[::-1]]])
+             for e in sorted(allowed - annotated)]
+    return dict(categories=read(EXPANSION / "vertices/fitting.json")["categories"],
+                meshes={n: pilot["meshes"][n] for n in sorted({n for p in pairs for n in p["meshes"]})},
+                pairs=pairs)
+
+
+def load_pairs(opt, subset, anatomy, device):
+    ds = AnatomicalPartialSMALDataset(**opt, subset_manifest=subset, load_anatomy=anatomy)
+    batches = {}
+    for i, p in enumerate(read(subset)["pairs"]):
+        data = custom_collate_fn([ds[i]])
+        assert all(s["verts"].shape[1] == s["partiality_mask"].numel() for s in data.values())
+        assert all(("anatomical_ids" in s) == anatomy for s in data.values())
+        key = tuple(p["meshes"])
+        assert tuple(sorted(s["name"][0] for s in data.values())) == key
+        batches[key] = to_device(data, device)
+    return batches
+
+
+def evaluate(model, pairs, gradients):
+    model.eval()
+    rows = []
+    bsum = asum = 0
+    params = tuple(model.networks[NET].feature_extractor.parameters())
+    with torch.set_grad_enabled(gradients):
+        for key, data in pairs.items():
+            x, y, fx, fy, lx, ly = model._forward_pair(data)
+            ix, iy = x["anatomical_ids"][0], y["anatomical_ids"][0]
+            aux = anatomical_rnc_loss(fx[0], fy[0], ix, iy, **model.rnc_options)
+            bces = []
+            for shape, logits, a, b, ia, ib in ((x, lx, fx, fy, ix, iy), (y, ly, fy, fx, iy, ix)):
+                target = overlap_target(shape, logits)
+                bce = F.binary_cross_entropy_with_logits(logits, target)
+                bces.append(bce)
+                score = logits.detach().cpu().numpy().ravel()
+                gt = target.detach().cpu().numpy().ravel()
+                assert np.unique(gt).size == 2, key
+                hits, comps = strict_rank_counts(a[0], b[0], ia, ib, 0.1, 256)
+                rows.append(dict(pair="|".join(key), source=shape["name"][0], bce=bce.item(),
+                                 **binary_overlap_metrics(logits.detach(), target), auroc=roc_auc_score(gt, score),
+                                 average_precision=average_precision_score(gt, score),
+                                 predicted_positive_fraction=(score > 0).mean(), anatomical_rnc=aux.item(),
+                                 strict_correct=hits, strict_comparisons=comps))
+            if gradients:
+                bsum += gradient_vector(sum(bces) / 2, params, retain_graph=True)
+                asum += gradient_vector(aux * 0.1, params, retain_graph=False)
+    summary = {k:float(np.mean([r[k] for r in rows])) for k in rows[0]
+               if k not in ("pair","source","strict_correct","strict_comparisons")}
+    correct, total = [sum(r[k] for r in rows) for k in ("strict_correct","strict_comparisons")]
+    summary.update(strict_correct=correct, strict_comparisons=total, strict_agreement=correct/total)
+    if gradients:
+        bg, ag = bsum / len(pairs), asum / len(pairs)
+        summary.update(bce_grad_norm=bg.norm().item(), weighted_rnc_grad_norm=ag.norm().item(),
+                       grad_cosine=F.cosine_similarity(bg, ag, dim=0).item() if bg.norm() and ag.norm() else None)
+    model.train()
+    return summary, rows
+
+
+def smoke(model, fitting, extra, validation, out):
+    model.measure_gradients = True
+    stats = read(EXPANSION / "pair-supervision.json")["fitting"]
+    informative = next(tuple(p["meshes"]) for p in stats if p["informative"])
+    empty = next(tuple(p["meshes"]) for p in stats if not p["informative"])
+    records = []
+    for kind, key, data, weight in (("informative", informative, fitting[informative], .1),
+                                     ("no_eligible_target", empty, fitting[empty], .1),
+                                     ("unannotated", next(iter(extra)), next(iter(extra.values())), 0.)):
+        model.rnc_weight = weight
+        model.feed_data(data)
+        metrics = {k:float(v) for k,v in model.get_loss_metrics().items()}
+        assert metrics["bce_loss"] > 0 and metrics["bce_extractor_grad_norm"] > 0
+        if kind == "informative":
+            assert metrics["weighted_rnc_extractor_grad_norm"] > 0 and metrics["rnc_loss_weighted"] > 0
+        elif kind == "no_eligible_target":
+            assert metrics["weighted_rnc_extractor_grad_norm"] == metrics["rnc_loss_weighted"] == 0
+        else:
+            assert "rnc_loss_weighted" not in metrics
+        model.optimize_parameters()
+        records.append(dict(kind=kind, pair=key, **metrics))
+    model.eval()
+    net = model.networks[NET]
+    with torch.no_grad():
+        x,y = fitting[informative]["first"], fitting[informative]["second"]
+        clean = [{k:v for k,v in s.items() if k not in ("anatomical_ids","corr","partiality_mask")} for s in (x,y)]
+        for actual, expected in zip(net(*clean), net(x,y)):
+            torch.testing.assert_close(actual, expected)
+    # Exercise the complete monitoring path before allocating full jobs.
+    fv,_ = evaluate(model, fitting, False)
+    vv,_ = evaluate(model, validation, True)
+    write(out / "smoke.json", dict(job=os.environ["SLURM_JOB_ID"], annotated=len(fitting), extra=len(extra),
+          validation=len(validation), records=records, inference_input_check=True, fitting=fv, validation_metrics=vv))
+
+
+def run(arm, out, train):
+    out.mkdir(parents=True, exist_ok=False)
+    opt = yaml.safe_load(Path("options/semantic_overlap/train/anatomical_e1.yaml").read_text())
+    dsopt = dict(opt["datasets"]["train_dataset"])
+    for k in ("name","type","subset_manifest","load_anatomy"):
+        dsopt.pop(k)
+    dsopt["data_root"] = str(train)
+    opt["datasets"] = dict(common=dsopt, annotated="vertices/fitting.json", validation="vertices/validation.json",
+                           additional="additional.json" if arm in ("E2","E3","smoke") else None)
+    opt.update(is_train=True, dist=False, world_size=1, rank=0)
+    opt["path"]["models"] = str(out)
+    opt["train"].pop("total_epochs")
+    opt["train"].update(total_updates=BUDGET, measure_extractor_gradients=False,
+                        rnc_weight=.1 if arm in ("E1","E3","smoke") else 0.)
+    opt["train"]["schedulers"][NET].update(step_size=BUDGET//2)
+    write(out / "config.json", opt)
+    write(out / "additional.json", extra_manifest(train))
+    set_random_seed(SEED)
+    model = build_model(opt)
+    with patch("utils.geometry_util.compute_operators", side_effect=RuntimeError("operator cache miss")), \
+         patch("utils.dino_util.compute_shape_dino_features", side_effect=RuntimeError("DINO cache miss")):
+        fit = load_pairs(dsopt, EXPANSION / "vertices/fitting.json", True, model.device)
+        val = load_pairs(dsopt, EXPANSION / "vertices/validation.json", True, model.device)
+        extra = load_pairs(dsopt, out / "additional.json", False, model.device) if arm in ("E2","E3","smoke") else {}
+    if arm == "smoke":
+        return smoke(model, fit, extra, val, out)
+    training = {**fit, **extra}
+    keys = sorted(training)
+    sampler = EnlargedSampler(keys, 1, 0)
+    initial = network_digest(model.networks[NET])
+    optimizer = model.optimizers[NET]
+    auxiliary_enabled = arm in ("E1","E3")
+    order = hashlib.sha256()
+    exposures = Counter()
+    freq = Counter()
+    checkpoints = {}
+    curve = []
+    def record(step):
+        with torch.random.fork_rng(devices=[torch.cuda.current_device()]):
+            for split, pairs in (("annotated_fitting",fit),("validation",val)):
+                summary, rows = evaluate(model, pairs, step in (0,7500,BUDGET))
+                curve.append(dict(step=step, split=split, **summary))
+                if split=="validation" or step==BUDGET:
+                    write(out / f"{split}-{step}.json", rows)
+        write(out / "curve.json", curve)
+        print(arm, step, "validation IoU", curve[-1]["iou"], flush=True)
+        if step and (step % 2500 == 0 or step==BUDGET):
+            name = f"step-{step}.pth"
+            model.save_model(save_filename=name)
+            checkpoints[name] = sha(out / name)
+            write(out / "checkpoint-hashes.json", checkpoints)
+    record(0)
+    step = 0
+    epoch = 0
+    while step < BUDGET:
+        epoch += 1
+        sampler.set_epoch(epoch)
+        for index in sampler:
+            key = keys[index]
+            step += 1
+            model.curr_epoch, model.curr_iter = epoch, step
+            active = auxiliary_enabled and key in fit
+            model.rnc_weight = .1 if active else 0.
+            assert optimizer.param_groups[0]["lr"] == (.001 if step <= 7600 else .0005)
+            model.feed_data(training[key])
+            for loss in model.loss_metrics.values():
+                if not loss.isfinite().item():
+                    raise FloatingPointError((arm, step, key))
+            freq["bce"] += 1
+            freq["annotated_pair"] += int(key in fit)
+            freq["aux_enabled"] += int(active)
+            if active:
+                freq["nonzero_aux"] += int(model.loss_metrics["rnc_loss_weighted"].item() > 0)
+            model.optimize_parameters()
+            model.schedulers[NET].step()
+            order.update(("|".join(key)+"\n").encode())
+            exposures["|".join(key)] += 1
+            if step % 500 == 0 or step == BUDGET:
+                record(step)
+            if step == BUDGET:
+                break
+    assert {int(state["step"]) for state in optimizer.state.values()} == {BUDGET}
+    write(out / "run.json", dict(arm=arm, job=os.environ["SLURM_JOB_ID"], gpu=torch.cuda.get_device_name(),
+          torch=str(torch.__version__), seed=SEED, initial_sha256=initial, sample_order_sha256=order.hexdigest(),
+          pairs=len(keys), updates=step, counts=freq, exposures=exposures, checkpoints=checkpoints,
+          output=str(out.resolve()), fitting_manifest_sha256=sha(EXPANSION/"vertices/fitting.json"),
+          validation_manifest_sha256=sha(EXPANSION/"vertices/validation.json"), additional_sha256=sha(out/"additional.json")))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("arm", choices=("smoke","E0","E1","E2","E3"))
+    parser.add_argument("out", type=Path)
+    parser.add_argument("--train", type=Path, required=True)
+    args = parser.parse_args()
+    run(args.arm, args.out, args.train)
