@@ -11,6 +11,7 @@ module load Python/3.10.8-GCCcore-12.2.0
 source "$HOME/.venvs/deepshapematchingkit/bin/activate"
 set -u
 arm=${1:?arm}
+shift
 work="$SLURM_SUBMIT_DIR/$arm-$SLURM_JOB_ID"
 mkdir "$work"
 mkdir -p "$work/tmp" "$work/cache" "$work/train"
@@ -21,4 +22,4 @@ official=/lustre/scratch/data/s23ahigu_hpc-echomatch/gc-ppsm/PARTIALSMAL/train
 ln -s "$official/maps" "$official/shapes" "$work/train/"
 cp -as "$official/dino" "$official/diffusion" "$work/train/"
 cd "$SLURM_SUBMIT_DIR/code"
-exec python -u -m scripts.semantic_overlap.expanded_rnc "$arm" "$work/results" --train "$work/train"
+exec python -u -m scripts.semantic_overlap.expanded_rnc "$arm" "$work/results" --train "$work/train" "$@"

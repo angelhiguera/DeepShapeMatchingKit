@@ -1,0 +1,71 @@
+{
+  "backend": "dp",
+  "type": "SemanticOverlapModel",
+  "num_gpu": 1,
+  "manual_seed": 2027,
+  "path": {
+    "resume": false,
+    "models": "/lustre/scratch/data/s23ahigu_hpc-echomatch/semantic-pilot-v1/rnc-repeat-mBF4TO/E2-29609378/results"
+  },
+  "datasets": {
+    "common": {
+      "data_root": "/lustre/scratch/data/s23ahigu_hpc-echomatch/semantic-pilot-v1/rnc-repeat-mBF4TO/E2-29609378/train",
+      "return_evecs": true,
+      "return_faces": true,
+      "num_evecs": 50,
+      "return_corr": true,
+      "return_dist": false,
+      "return_dino": true
+    },
+    "annotated": "vertices/fitting.json",
+    "validation": "vertices/validation.json",
+    "additional": "additional.json"
+  },
+  "networks": {
+    "semantic_overlap_net": {
+      "type": "SemanticOverlapNet",
+      "feature_dim": 128,
+      "num_heads": 4
+    }
+  },
+  "train": {
+    "measure_extractor_gradients": false,
+    "rnc_type": "anatomical",
+    "rnc_weight": 0.0,
+    "rnc_options": {
+      "temperature": 0.1,
+      "chunk_size": 256,
+      "symmetric": true
+    },
+    "optims": {
+      "semantic_overlap_net": {
+        "type": "AdamW",
+        "lr": 0.001,
+        "weight_decay": 0.01,
+        "betas": [
+          0.9,
+          0.99
+        ]
+      }
+    },
+    "schedulers": {
+      "semantic_overlap_net": {
+        "type": "StepLR",
+        "step_size": 7600,
+        "gamma": 0.5
+      }
+    },
+    "total_updates": 15200
+  },
+  "val": {
+    "val_freq": 100000
+  },
+  "logger": {
+    "print_freq": 1,
+    "save_checkpoint_freq": 3040
+  },
+  "is_train": true,
+  "dist": false,
+  "world_size": 1,
+  "rank": 0
+}

@@ -1,0 +1,5 @@
+JobID|JobName|State|ExitCode|Elapsed|AllocCPUS|ReqMem|AllocTRES|NodeList
+29609376|E2-42|COMPLETED|0:0|00:15:59|4|12G|billing=32,cpu=4,gres/gpu:a40=1,gres/gpu=1,mem=12G,node=1|mlgpu002
+29609377|E3-42|COMPLETED|0:0|00:18:26|4|12G|billing=32,cpu=4,gres/gpu:a40=1,gres/gpu=1,mem=12G,node=1|mlgpu007
+29609378|E2-2027|COMPLETED|0:0|00:16:08|4|12G|billing=32,cpu=4,gres/gpu:a40=1,gres/gpu=1,mem=12G,node=1|mlgpu011
+29609379|E3-2027|COMPLETED|0:0|00:15:05|4|12G|billing=32,cpu=4,gres/gpu:a40=1,gres/gpu=1,mem=12G,node=1|mlgpu011

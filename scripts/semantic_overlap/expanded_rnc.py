@@ -151,7 +151,7 @@ def smoke(model, fitting, extra, validation, out):
           validation=len(validation), records=records, inference_input_check=True, fitting=fv, validation_metrics=vv))
 
 
-def run(arm, out, train):
+def run(arm, out, train, seed=SEED, save_selected=False):
     out.mkdir(parents=True, exist_ok=False)
     opt = yaml.safe_load(Path("options/semantic_overlap/train/anatomical_e1.yaml").read_text())
     dsopt = dict(opt["datasets"]["train_dataset"])
@@ -160,7 +160,7 @@ def run(arm, out, train):
     dsopt["data_root"] = str(train)
     opt["datasets"] = dict(common=dsopt, annotated="vertices/fitting.json", validation="vertices/validation.json",
                            additional="additional.json" if arm in ("E2","E3","smoke") else None)
-    opt.update(is_train=True, dist=False, world_size=1, rank=0)
+    opt.update(manual_seed=seed, is_train=True, dist=False, world_size=1, rank=0)
     opt["path"]["models"] = str(out)
     opt["train"].pop("total_epochs")
     opt["train"].update(total_updates=BUDGET, measure_extractor_gradients=False,
@@ -168,7 +168,7 @@ def run(arm, out, train):
     opt["train"]["schedulers"][NET].update(step_size=BUDGET//2)
     write(out / "config.json", opt)
     write(out / "additional.json", extra_manifest(train))
-    set_random_seed(SEED)
+    set_random_seed(seed)
     model = build_model(opt)
     with patch("utils.geometry_util.compute_operators", side_effect=RuntimeError("operator cache miss")), \
          patch("utils.dino_util.compute_shape_dino_features", side_effect=RuntimeError("DINO cache miss")):
@@ -188,6 +188,7 @@ def run(arm, out, train):
     freq = Counter()
     checkpoints = {}
     curve = []
+    selected = {}
     def record(step):
         with torch.random.fork_rng(devices=[torch.cuda.current_device()]):
             for split, pairs in (("annotated_fitting",fit),("validation",val)):
@@ -197,6 +198,15 @@ def run(arm, out, train):
                     write(out / f"{split}-{step}.json", rows)
         write(out / "curve.json", curve)
         print(arm, step, "validation IoU", curve[-1]["iou"], flush=True)
+        if save_selected:
+            for metric, better in (("iou", max), ("bce", min)):
+                current = curve[-1][metric]
+                previous = selected.get(metric)
+                if previous is None or (current != previous["value"] and better(current, previous["value"]) == current):
+                    name = f"best-{metric}.pth"
+                    model.save_model(save_filename=name)
+                    selected[metric] = dict(step=step, value=current, file=name, sha256=sha(out / name))
+            write(out / "selected.json", selected)
         if step and (step % 2500 == 0 or step==BUDGET):
             name = f"step-{step}.pth"
             model.save_model(save_filename=name)
@@ -234,7 +244,7 @@ def run(arm, out, train):
                 break
     assert {int(state["step"]) for state in optimizer.state.values()} == {BUDGET}
     write(out / "run.json", dict(arm=arm, job=os.environ["SLURM_JOB_ID"], gpu=torch.cuda.get_device_name(),
-          torch=str(torch.__version__), seed=SEED, initial_sha256=initial, sample_order_sha256=order.hexdigest(),
+          torch=str(torch.__version__), seed=seed, initial_sha256=initial, sample_order_sha256=order.hexdigest(),
           pairs=len(keys), updates=step, counts=freq, exposures=exposures, checkpoints=checkpoints,
           output=str(out.resolve()), fitting_manifest_sha256=sha(EXPANSION/"vertices/fitting.json"),
           validation_manifest_sha256=sha(EXPANSION/"vertices/validation.json"), additional_sha256=sha(out/"additional.json")))
@@ -245,5 +255,7 @@ if __name__ == "__main__":
     parser.add_argument("arm", choices=("smoke","E0","E1","E2","E3"))
     parser.add_argument("out", type=Path)
     parser.add_argument("--train", type=Path, required=True)
+    parser.add_argument("--seed", type=int, default=SEED)
+    parser.add_argument("--save-selected", action="store_true")
     args = parser.parse_args()
-    run(args.arm, args.out, args.train)
+    run(args.arm, args.out, args.train, args.seed, args.save_selected)

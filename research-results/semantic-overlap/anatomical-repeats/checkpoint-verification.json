@@ -1,0 +1,30 @@
+[
+  {
+    "seed": 42,
+    "arm": "E2",
+    "job": "29609376",
+    "verified_checkpoints": 9,
+    "endpoint": 15200
+  },
+  {
+    "seed": 42,
+    "arm": "E3",
+    "job": "29609377",
+    "verified_checkpoints": 9,
+    "endpoint": 15200
+  },
+  {
+    "seed": 2027,
+    "arm": "E2",
+    "job": "29609378",
+    "verified_checkpoints": 9,
+    "endpoint": 15200
+  },
+  {
+    "seed": 2027,
+    "arm": "E3",
+    "job": "29609379",
+    "verified_checkpoints": 9,
+    "endpoint": 15200
+  }
+]
