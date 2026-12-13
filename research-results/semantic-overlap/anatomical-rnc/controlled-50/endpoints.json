@@ -1,0 +1,84 @@
+{
+  "training_code_commit": "03c77dd38495a85a17df216ae34bd2def927b6e5",
+  "seed": 1234,
+  "threshold": "logit > 0",
+  "metric_reduction": "macro mean over directional mask instances",
+  "targets": {
+    "train": {
+      "mask_instances": 10,
+      "unique_directional_maps": 10,
+      "vertex_instances": 26020,
+      "positive_vertex_instances": 11427,
+      "mixed_class_masks": 10
+    },
+    "test": {
+      "mask_instances": 200,
+      "unique_directional_maps": 100,
+      "vertex_instances": 507864,
+      "positive_vertex_instances": 241862,
+      "mixed_class_masks": 200
+    }
+  },
+  "arms": {
+    "E0": {
+      "job": 29602614,
+      "checkpoint": "/lustre/scratch/data/s23ahigu_hpc-echomatch/semantic-pilot-v1/anatomical-rnc-dquvPU/run-29602614/code/experiments/semantic_overlap/anatomical_e0/models/final.pth",
+      "checkpoint_sha256": "61c112c99f12478f3d7ce9edf40e72492a23239aab4d1fb6e87be95987b729f0",
+      "train_configuration_sha256": "a7330203cd1620a196dc5f766247f3b60e75cbf1b9d4f45facd1e5b140576281",
+      "test_configuration_sha256": "f1aa3ba9597bd8b361cd3a32ff85733e0e37ae12605f03467a5a1806c8287f0d",
+      "subset_manifest_sha256": "8f9b851b1e59b626a43a039e4339b8ed9d34b8a871e0c7e54bbff57850c72bb7",
+      "train": {
+        "directional_masks": 10,
+        "iou": 0.0,
+        "balanced_accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "bce": 0.6829198598861694
+      },
+      "test": {
+        "directional_masks": 200,
+        "iou": 0.0,
+        "balanced_accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "bce": 0.6937834280729294
+      },
+      "slurm_state": "COMPLETED",
+      "slurm_exit_code": "0:0",
+      "slurm_elapsed_seconds": 70,
+      "updates": 50
+    },
+    "E1": {
+      "job": 29602615,
+      "checkpoint": "/lustre/scratch/data/s23ahigu_hpc-echomatch/semantic-pilot-v1/anatomical-rnc-dquvPU/run-29602615/code/experiments/semantic_overlap/anatomical_e1/models/final.pth",
+      "checkpoint_sha256": "37627306b38c25e68c081f17cc75cd92ebf0cf667abc0a14325b8229aee60cf5",
+      "train_configuration_sha256": "777af2a0d4e375fa90a67d2bf6b933dd4c48ab1aa3ce75f4aff5c828f368a7cc",
+      "test_configuration_sha256": "34f1b78bd1be1845c1a08caf78d53f3d349a70b9324ff6a7b0d380306accd6e6",
+      "subset_manifest_sha256": "8f9b851b1e59b626a43a039e4339b8ed9d34b8a871e0c7e54bbff57850c72bb7",
+      "train": {
+        "directional_masks": 10,
+        "iou": 0.0,
+        "balanced_accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "bce": 0.6855954527854919
+      },
+      "test": {
+        "directional_masks": 200,
+        "iou": 0.0,
+        "balanced_accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "bce": 0.6933487647771835
+      },
+      "slurm_state": "COMPLETED",
+      "slurm_exit_code": "0:0",
+      "slurm_elapsed_seconds": 70,
+      "updates": 50,
+      "gradient_summary": {
+        "median_per_step_weighted_rnc_over_bce_norm": 1.0320523142711493,
+        "steps_weighted_rnc_norm_exceeds_bce_norm": 26
+      }
+    }
+  }
+}

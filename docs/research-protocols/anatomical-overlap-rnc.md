@@ -63,9 +63,9 @@ Marvin SLURM job `29602609` completed one disposable E1 optimizer update on an N
 
 Both losses reached the extractor. The weighted auxiliary norm was 5.07 times the BCE norm on this pair before combined-gradient clipping. The ratio measures magnitudes at initialization and gives no information about their alignment or eventual overlap accuracy. The combined backward pass produced finite gradients, AdamW changed extractor parameters, and removing anatomical IDs, correspondences and masks in evaluation mode reproduced the same descriptors and overlap logits.
 
-The smoke job used four CPU slots and a 24 GiB host-memory request. For each controlled arm, request one A40, four CPU slots, 24 GiB host memory and a 20-minute allocation including final train and held-out evaluation. Extrapolating the one instrumented step gives roughly 34 seconds for 50 E1 optimizer steps alone. Dataset I/O, other mesh sizes, evaluation and queue time are outside that estimate. The two allocations would reserve up to 40 GPU-minutes in total. Controlled training and held-out scores remain pending approval.
+The smoke job used four CPU slots and a 24 GiB host-memory request. For each controlled arm, request one A40, four CPU slots, 24 GiB host memory and a 20-minute allocation including final train and held-out evaluation. Extrapolating the one instrumented step gives roughly 34 seconds for 50 E1 optimizer steps alone. Dataset I/O, other mesh sizes, evaluation and queue time are outside that estimate. The two allocations would reserve up to 40 GPU-minutes in total.
 
-## Proposed controlled comparison
+## Controlled comparison
 
 | Setting | E0 | E1 |
 |---|---|---|
@@ -79,6 +79,21 @@ The smoke job used four CPU slots and a 24 GiB host-memory request. For each con
 The earlier schedule visited 304 directed samples for 50 epochs (15,200 steps). Ten exposures per unique pair permit an early learning curve while limiting repeated exposure. The existing StepLR settings (25 epochs, factor 0.5) give a constant learning rate during this shorter pilot. Every step logs BCE and its pre-clipping extractor gradient norm. E1 also logs weighted auxiliary loss and raw and weighted auxiliary gradient norms on the same forward pass. These measurements do not contribute additional terms to the optimizer objective.
 
 Use the fixed endpoint. Report the final five-pair training diagnostic separately from the official held-out test summary. Use the existing macro-average over directional masks for positive-class IoU, balanced accuracy, precision, recall and BCE at probability threshold >0.5. Both arms use the existing official test loader and its direction weighting. The test set remains reserved for evaluating the two fixed endpoints. The earlier full-data BCE IoU of approximately 0.6822 gives historical context. E0 provides the controlled baseline. A single seed and five training pairs limit generalization claims.
+
+## Fixed-endpoint results
+
+Both Marvin A40 jobs completed 50 optimizer steps and evaluated the resulting checkpoint. Each allocation took 70 seconds, including startup, training and evaluation. E0 was job `29602614` and E1 was job `29602615`. The two arms produced identical first-step BCE (0.67115247) and BCE extractor gradient norm (0.09486385) before updating their weights. The configuration and subset hashes matched the committed inputs. [Final metrics, checkpoint locations and SHA-256 digests](../../research-results/semantic-overlap/anatomical-rnc/controlled-50/endpoints.json)
+
+| Evaluation split | Arm | IoU | Balanced accuracy | Precision | Recall | BCE |
+|---|---|---:|---:|---:|---:|---:|
+| Five training pairs | E0 | 0 | 0.5000 | 0 | 0 | 0.682920 |
+| Five training pairs | E1 | 0 | 0.5000 | 0 | 0 | 0.685595 |
+| Official held-out test | E0 | 0 | 0.5000 | 0 | 0 | 0.693783 |
+| Official held-out test | E1 | 0 | 0.5000 | 0 | 0 | 0.693349 |
+
+Both endpoints classified every vertex as outside the overlap at the fixed 0.5 threshold. Every evaluated mask contained both classes. With exactly zero macro recall, every mask had zero true positives. Macro balanced accuracy of exactly 0.5 then requires specificity of one on every mask. Training contained 11,427 positive vertices among 26,020. The official loader evaluated 200 directional mask instances from 100 unique directed maps, counting 241,862 positive vertex instances among 507,864. These repeated masks share geometry.
+
+E1 reduced held-out BCE by 0.000435 and increased training BCE by 0.002676 relative to E0. Neither difference changed a thresholded decision. E1's mean unweighted anatomical loss fell from 0.7530 over the five updates of epoch 1 to 0.5129 in epoch 10. Its weighted auxiliary extractor gradient norm exceeded the BCE norm on 26 of 50 updates. The median of the 50 per-step ratios was 1.032. Thus the auxiliary objective received a measurable optimization signal, while both models failed to recover any overlap at this budget. This single-seed run leaves the effect on overlap under longer or larger-scale training unresolved. [Per-update losses and pre-clipping extractor gradients](../../research-results/semantic-overlap/anatomical-rnc/controlled-50/steps.csv)
 
 ## Reproduction
 
@@ -107,7 +122,7 @@ rsync -arR --ignore-existing --exclude=__pycache__ --exclude=.DS_Store \
 $RSYNC_RSH marvin "cd '$scratch' && sbatch --parsable code/scripts/semantic_overlap/anatomical_pilot.sbatch smoke"
 ```
 
-After approval for controlled fitting, the two commands below submit independent fixed-budget jobs. Each evaluates its own final checkpoint after fitting. Training metrics are in the training log, and test metrics are in the job's `code/results/semantic_overlap/*/overlap_metrics.json`.
+The two commands below reproduce the approved fixed-budget jobs. Each evaluates its own final checkpoint after fitting. Training metrics are in the training log, and test metrics are in the job's `code/results/semantic_overlap/*/overlap_metrics.json`.
 
 ```bash
 $RSYNC_RSH marvin "cd '$scratch' && sbatch --parsable code/scripts/semantic_overlap/anatomical_pilot.sbatch anatomical_e0"
