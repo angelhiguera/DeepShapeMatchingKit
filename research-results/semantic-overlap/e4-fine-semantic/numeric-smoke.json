@@ -1,0 +1,11 @@
+{
+  "actual": 2.56754207611084,
+  "reference": 2.56754207611084,
+  "pooled_regions": [
+    8,
+    14
+  ],
+  "inclusive_ties": true,
+  "finite_gradients": true,
+  "empty_and_singleton_checks": true
+}

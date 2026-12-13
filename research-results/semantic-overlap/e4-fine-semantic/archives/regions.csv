@@ -1,0 +1,761 @@
+mesh,split,partfield_id,coarse,relation,confidence,original_description,derived_name,canonical_name,eligible_vertices,source_annotation_sha256
+cuts_0_cow_02,fitting,369,torso,single_category,high,Broad central trunk between the shoulder and rump.,trunk,trunk,275,d1cbdb9f891b97b4afa90bda03d542bceb50776fbe44025f096474775899ecb9
+cuts_0_cow_02,fitting,1562,tail,composition,medium,Long hanging tail dominates; the highlight also reaches a patch at the rump.,,,0,d1cbdb9f891b97b4afa90bda03d542bceb50776fbe44025f096474775899ecb9
+cuts_0_cow_02,fitting,2567,head,composition,medium,"Muzzle and jaw dominate, with a narrow highlighted connection toward the trunk.",,,0,d1cbdb9f891b97b4afa90bda03d542bceb50776fbe44025f096474775899ecb9
+cuts_0_cow_02,fitting,3555,hindquarters,single_category,high,Broad rear body around the tail base and upper rear limb.,rump and upper haunch,rump and upper haunch,398,d1cbdb9f891b97b4afa90bda03d542bceb50776fbe44025f096474775899ecb9
+cuts_0_cow_02,fitting,3586,head,single_category,high,Ear-shaped projection at the top of the head.,ear,ear,236,d1cbdb9f891b97b4afa90bda03d542bceb50776fbe44025f096474775899ecb9
+cuts_0_cow_02,fitting,4002,hind leg,single_category,high,Lower limb and hoof beneath the rump.,lower hind leg and hoof,lower hind leg and hoof,376,d1cbdb9f891b97b4afa90bda03d542bceb50776fbe44025f096474775899ecb9
+cuts_0_cow_02,fitting,4335,foreleg,single_category,high,Lower limb and hoof beneath the front of the trunk.,lower foreleg and hoof,lower foreleg and hoof,287,d1cbdb9f891b97b4afa90bda03d542bceb50776fbe44025f096474775899ecb9
+cuts_0_cow_02,fitting,5074,hind leg,single_category,high,Rear lower limb and hoof beside the tail.,lower hind leg and hoof,lower hind leg and hoof,195,d1cbdb9f891b97b4afa90bda03d542bceb50776fbe44025f096474775899ecb9
+cuts_10_cow_08,fitting,139,torso,composition,medium,Cut abdomen extends back into the hip and truncated rear appendage.,,,0,7caf73782d09dc23f0972a2ad0e05ae89691a6b80d90799cdcceadb193fe73ab
+cuts_10_cow_08,fitting,1116,head,single_category,high,Lower lip and jaw beneath snout.,lower lip and jaw,lower lip and jaw,239,7caf73782d09dc23f0972a2ad0e05ae89691a6b80d90799cdcceadb193fe73ab
+cuts_10_cow_08,fitting,1848,neck,composition,high,Neck base broadens into the chest above the foreleg.,,,0,7caf73782d09dc23f0972a2ad0e05ae89691a6b80d90799cdcceadb193fe73ab
+cuts_10_cow_08,fitting,1931,head,single_category,high,Long ear projects laterally.,ear,ear,226,7caf73782d09dc23f0972a2ad0e05ae89691a6b80d90799cdcceadb193fe73ab
+cuts_10_cow_08,fitting,3000,neck,single_category,high,Narrow throat strip under jaw down to chest.,throat,throat,118,7caf73782d09dc23f0972a2ad0e05ae89691a6b80d90799cdcceadb193fe73ab
+cuts_10_cow_08,fitting,3331,head,single_category,high,Skull and upper cheek behind muzzle.,skull and cheek,skull and cheek,553,7caf73782d09dc23f0972a2ad0e05ae89691a6b80d90799cdcceadb193fe73ab
+cuts_10_cow_08,fitting,4275,foreleg,single_category,high,Foreleg under shoulder beside lowered head.,foreleg,foreleg,312,7caf73782d09dc23f0972a2ad0e05ae89691a6b80d90799cdcceadb193fe73ab
+cuts_10_cow_08,fitting,5177,head,single_category,high,Upper muzzle and nose.,muzzle and nose,muzzle and nose,855,7caf73782d09dc23f0972a2ad0e05ae89691a6b80d90799cdcceadb193fe73ab
+cuts_10_fox_02,fitting,273,torso,single_category,high,Surviving strip of ribcage bridges head end and hindquarters.,ribcage,ribcage,55,69722d7604d003151c62ef1ce24790db6bab7b6799e734083227dea8658d3f0a
+cuts_10_fox_02,fitting,661,head,single_category,high,Both projecting ear tips and crown.,ear tips and crown,ear tips and crown,328,69722d7604d003151c62ef1ce24790db6bab7b6799e734083227dea8658d3f0a
+cuts_10_fox_02,fitting,1345,hindquarters,composition,high,Broad rear haunch extends into tapering leg and small paw.,,,0,69722d7604d003151c62ef1ce24790db6bab7b6799e734083227dea8658d3f0a
+cuts_10_fox_02,fitting,2652,neck,composition,high,Neck under ear widens onto anterior shoulder.,,,0,69722d7604d003151c62ef1ce24790db6bab7b6799e734083227dea8658d3f0a
+cuts_10_fox_02,fitting,3125,head,single_category,high,Thin temple patch just forward of ear.,temple,temple,172,69722d7604d003151c62ef1ce24790db6bab7b6799e734083227dea8658d3f0a
+cuts_10_fox_02,fitting,3945,foreleg,single_category,high,Front shaft and paw under shoulder below neck.,lower foreleg and paw,lower foreleg and paw,357,69722d7604d003151c62ef1ce24790db6bab7b6799e734083227dea8658d3f0a
+cuts_10_fox_02,fitting,4268,head,single_category,high,Frontal face and snout.,face and snout,face and snout,492,69722d7604d003151c62ef1ce24790db6bab7b6799e734083227dea8658d3f0a
+cuts_10_fox_02,fitting,4432,head,single_category,high,Lateral muzzle and jaw anterior to ear.,muzzle and jaw,muzzle and jaw,688,69722d7604d003151c62ef1ce24790db6bab7b6799e734083227dea8658d3f0a
+cuts_10_fox_03,validation,417,foreleg,single_category,high,Bent paw and limb flank one side of head and throat.,foreleg and paw,foreleg and paw,526,fecc9ea95c66dfb47d64c9c4d6dae89f42170672adcab09545a9c9afc0709b92
+cuts_10_fox_03,validation,1193,head,single_category,high,One pinna projects from cranial surface.,ear,ear,184,fecc9ea95c66dfb47d64c9c4d6dae89f42170672adcab09545a9c9afc0709b92
+cuts_10_fox_03,validation,2216,torso,composition,high,Short cut chest between limb roots merges with throat.,,,0,fecc9ea95c66dfb47d64c9c4d6dae89f42170672adcab09545a9c9afc0709b92
+cuts_10_fox_03,validation,3123,head,composition,high,Broad cranial surface around ears continues down back of neck.,,,0,fecc9ea95c66dfb47d64c9c4d6dae89f42170672adcab09545a9c9afc0709b92
+cuts_10_fox_03,validation,3285,foreleg,single_category,high,Other foreleg and curved paw alongside open mouth.,foreleg and paw,foreleg and paw,480,fecc9ea95c66dfb47d64c9c4d6dae89f42170672adcab09545a9c9afc0709b92
+cuts_10_fox_03,validation,3868,,unknown,low,Narrow muzzle rim has no qualifying view.,,,0,fecc9ea95c66dfb47d64c9c4d6dae89f42170672adcab09545a9c9afc0709b92
+cuts_10_fox_03,validation,4236,head,single_category,high,Opposite ear and its base.,ear and base,ear and base,253,fecc9ea95c66dfb47d64c9c4d6dae89f42170672adcab09545a9c9afc0709b92
+cuts_10_fox_03,validation,5261,head,single_category,high,Inner muzzle and oral surface visible from below.,inner muzzle and mouth,inner muzzle and mouth,586,fecc9ea95c66dfb47d64c9c4d6dae89f42170672adcab09545a9c9afc0709b92
+cuts_10_wolf_01,fitting,63,torso,composition,medium,Patch along the lower trunk continues toward the rear hip.,,,0,357d9451a897a0c5e3da6b70875444d8eed50ca65ce498295e44bbd4ed5118f9
+cuts_10_wolf_01,fitting,266,hind leg,single_category,high,Bent leg and paw directly below the rump and tail.,hind leg and paw,hind leg and paw,385,357d9451a897a0c5e3da6b70875444d8eed50ca65ce498295e44bbd4ed5118f9
+cuts_10_wolf_01,fitting,776,tail,single_category,high,Elongated projection emerging from the top of the rump.,tail,tail,347,357d9451a897a0c5e3da6b70875444d8eed50ca65ce498295e44bbd4ed5118f9
+cuts_10_wolf_01,fitting,860,,unknown,low,A lower limb is visible but all selected views are context only under the visibility rule.,,,0,357d9451a897a0c5e3da6b70875444d8eed50ca65ce498295e44bbd4ed5118f9
+cuts_10_wolf_01,fitting,1372,hindquarters,composition,medium,Broad rear flank wraps around the rump and extends toward the truncated trunk.,,,0,357d9451a897a0c5e3da6b70875444d8eed50ca65ce498295e44bbd4ed5118f9
+cuts_10_wolf_01,fitting,1438,hind leg,single_category,high,Lower leg and paw emerging beneath the rear flank.,lower hind leg and paw,lower hind leg and paw,295,357d9451a897a0c5e3da6b70875444d8eed50ca65ce498295e44bbd4ed5118f9
+cuts_10_wolf_01,fitting,1630,hindquarters,composition,medium,Rear body near the tail base with a separate patch toward the trunk.,,,0,357d9451a897a0c5e3da6b70875444d8eed50ca65ce498295e44bbd4ed5118f9
+cuts_10_wolf_01,fitting,1646,hindquarters,single_category,high,Broad side of the rump around the upper rear limb.,haunch,haunch,239,357d9451a897a0c5e3da6b70875444d8eed50ca65ce498295e44bbd4ed5118f9
+cuts_11_cow_05,fitting,133,head,single_category,high,Forehead and upper bridge between ears.,forehead and nasal bridge,forehead and nasal bridge,463,14018369b371ce3c9cf8dd66e0e33cfcda39cd76a8a352e00db6be574db0e7c7
+cuts_11_cow_05,fitting,279,foreleg,single_category,high,Hoof-bearing limb descends beside the head from chest remnant.,foreleg and hoof,foreleg and hoof,289,14018369b371ce3c9cf8dd66e0e33cfcda39cd76a8a352e00db6be574db0e7c7
+cuts_11_cow_05,fitting,704,head,single_category,high,One ear attached to the side of skull.,ear,ear,186,14018369b371ce3c9cf8dd66e0e33cfcda39cd76a8a352e00db6be574db0e7c7
+cuts_11_cow_05,fitting,770,head,single_category,high,Other projecting ear.,ear,ear,180,14018369b371ce3c9cf8dd66e0e33cfcda39cd76a8a352e00db6be574db0e7c7
+cuts_11_cow_05,fitting,2182,head,single_category,high,Upper muzzle and nose.,muzzle and nose,muzzle and nose,620,14018369b371ce3c9cf8dd66e0e33cfcda39cd76a8a352e00db6be574db0e7c7
+cuts_11_cow_05,fitting,2763,neck,composition,medium,Cut body strip behind skull joins throat and forelimb roots.,,,0,14018369b371ce3c9cf8dd66e0e33cfcda39cd76a8a352e00db6be574db0e7c7
+cuts_11_cow_05,fitting,4645,foreleg,single_category,high,Opposite flexed foreleg and hoof alongside muzzle.,foreleg and hoof,foreleg and hoof,388,14018369b371ce3c9cf8dd66e0e33cfcda39cd76a8a352e00db6be574db0e7c7
+cuts_11_cow_05,fitting,5222,head,single_category,high,Lower jaw and muzzle end.,lower jaw and muzzle,lower jaw and muzzle,544,14018369b371ce3c9cf8dd66e0e33cfcda39cd76a8a352e00db6be574db0e7c7
+cuts_11_dog_01,fitting,297,hindquarters,single_category,high,Rounded hip rises lateral to tail attachment.,hip,hip,212,af0c31d298fc5277bc0778f3c5d57403caa142db940277c52a90cc28b9aad3f4
+cuts_11_dog_01,fitting,483,foreleg,single_category,high,Front straight leg and paw ahead of the tail-bearing pair.,foreleg and paw,foreleg and paw,393,af0c31d298fc5277bc0778f3c5d57403caa142db940277c52a90cc28b9aad3f4
+cuts_11_dog_01,fitting,755,hindquarters,single_category,medium,Narrow dorsal pelvic strip meeting the tail root.,,,0,af0c31d298fc5277bc0778f3c5d57403caa142db940277c52a90cc28b9aad3f4
+cuts_11_dog_01,fitting,981,foreleg,single_category,high,Other cranial limb descends from cut chest.,foreleg,foreleg,332,af0c31d298fc5277bc0778f3c5d57403caa142db940277c52a90cc28b9aad3f4
+cuts_11_dog_01,fitting,1098,torso,single_category,high,Broad belly and cut ribcage extend anterior to hips.,belly and ribcage,belly and ribcage,324,af0c31d298fc5277bc0778f3c5d57403caa142db940277c52a90cc28b9aad3f4
+cuts_11_dog_01,fitting,2933,tail,single_category,high,Thick free tail curls across the rear.,tail,tail,370,af0c31d298fc5277bc0778f3c5d57403caa142db940277c52a90cc28b9aad3f4
+cuts_11_dog_01,fitting,3932,hind leg,single_category,high,Rear leg below hip alongside tail.,hind leg,hind leg,450,af0c31d298fc5277bc0778f3c5d57403caa142db940277c52a90cc28b9aad3f4
+cuts_11_dog_01,fitting,4311,hind leg,composition,high,Opposite hind leg includes surface of proximal haunch.,,,0,af0c31d298fc5277bc0778f3c5d57403caa142db940277c52a90cc28b9aad3f4
+cuts_11_dog_04,fitting,306,foreleg,single_category,high,Long limb emerging immediately under neck and chest.,foreleg,foreleg,412,de19ca8cf7327c39656b4c3a726f1f9633ae35930b6560750ebcf166a0f2ca90
+cuts_11_dog_04,fitting,577,,uncertainty,low,Paw-bearing limb at cut end lacks an intact proximal joint identifying its position.,,,0,de19ca8cf7327c39656b4c3a726f1f9633ae35930b6560750ebcf166a0f2ca90
+cuts_11_dog_04,fitting,894,head,single_category,high,Ear base beside forehead.,ear base,ear base,191,de19ca8cf7327c39656b4c3a726f1f9633ae35930b6560750ebcf166a0f2ca90
+cuts_11_dog_04,fitting,1931,neck,composition,high,Long lateral strip connects throat to cut shoulder and chest.,,,0,de19ca8cf7327c39656b4c3a726f1f9633ae35930b6560750ebcf166a0f2ca90
+cuts_11_dog_04,fitting,4233,torso,single_category,high,Residual ribcage behind the neck and between limb bases.,ribcage,ribcage,136,de19ca8cf7327c39656b4c3a726f1f9633ae35930b6560750ebcf166a0f2ca90
+cuts_11_dog_04,fitting,4901,foreleg,single_category,high,Distal paw on the long limb under cranial chest.,front paw,front paw,201,de19ca8cf7327c39656b4c3a726f1f9633ae35930b6560750ebcf166a0f2ca90
+cuts_11_dog_04,fitting,5417,head,single_category,high,Lower jaw and muzzle.,lower jaw and muzzle,lower jaw and muzzle,988,de19ca8cf7327c39656b4c3a726f1f9633ae35930b6560750ebcf166a0f2ca90
+cuts_11_dog_04,fitting,6131,head,single_category,high,Forehead and nasal bridge.,forehead and nasal bridge,forehead and nasal bridge,523,de19ca8cf7327c39656b4c3a726f1f9633ae35930b6560750ebcf166a0f2ca90
+cuts_11_lion_04,fitting,109,head,single_category,high,Upper face and skull behind the muzzle.,upper face and skull,upper face and skull,374,9c07589a78dcc4aa3c1d6e2845bd9bebc02f2d6b5f259ab22847a9a096061117
+cuts_11_lion_04,fitting,2070,torso,composition,medium,Broad chest and shoulder surface continues upward toward the neck.,,,0,9c07589a78dcc4aa3c1d6e2845bd9bebc02f2d6b5f259ab22847a9a096061117
+cuts_11_lion_04,fitting,2090,torso,single_category,high,Broad lateral body and shoulder surrounding the forelimb.,flank and shoulder,flank and shoulder,210,9c07589a78dcc4aa3c1d6e2845bd9bebc02f2d6b5f259ab22847a9a096061117
+cuts_11_lion_04,fitting,2725,head,composition,medium,Head surface extends back into the neck behind the jaw.,,,0,9c07589a78dcc4aa3c1d6e2845bd9bebc02f2d6b5f259ab22847a9a096061117
+cuts_11_lion_04,fitting,2900,,uncertainty,low,"Leg and paw are visible, but the truncated body and pose make front versus rear attachment uncertain.",,,0,9c07589a78dcc4aa3c1d6e2845bd9bebc02f2d6b5f259ab22847a9a096061117
+cuts_11_lion_04,fitting,3778,head,composition,medium,Jaw and cheek extend backward into the throat.,,,0,9c07589a78dcc4aa3c1d6e2845bd9bebc02f2d6b5f259ab22847a9a096061117
+cuts_11_lion_04,fitting,4080,head,single_category,high,Prominent muzzle on the front of the face.,muzzle,muzzle,454,9c07589a78dcc4aa3c1d6e2845bd9bebc02f2d6b5f259ab22847a9a096061117
+cuts_11_lion_04,fitting,4874,foreleg,single_category,high,Extended limb and paw arise directly beneath the shoulder near the head.,foreleg and paw,foreleg and paw,421,9c07589a78dcc4aa3c1d6e2845bd9bebc02f2d6b5f259ab22847a9a096061117
+cuts_11_wolf_02,fitting,88,hindquarters,single_category,medium,Midline strip between the two haunches below the tail attachment.,,,0,3684a68820e0d5f625afc9b87c99a08edba7df2514ca462dda025dc14f73e43e
+cuts_11_wolf_02,fitting,511,tail,single_category,high,Root of curved central appendage overlying the two hind limbs.,tail root,tail root,174,3684a68820e0d5f625afc9b87c99a08edba7df2514ca462dda025dc14f73e43e
+cuts_11_wolf_02,fitting,638,hind leg,single_category,high,Paw at the end of the bent outer hind leg.,hind paw,hind paw,110,3684a68820e0d5f625afc9b87c99a08edba7df2514ca462dda025dc14f73e43e
+cuts_11_wolf_02,fitting,667,torso,single_category,medium,Broad cut body wall extends forward from the hips.,,,0,3684a68820e0d5f625afc9b87c99a08edba7df2514ca462dda025dc14f73e43e
+cuts_11_wolf_02,fitting,1365,hindquarters,single_category,high,Upper haunch flanks the tail root.,upper haunch,upper haunch,175,3684a68820e0d5f625afc9b87c99a08edba7df2514ca462dda025dc14f73e43e
+cuts_11_wolf_02,fitting,2273,tail,single_category,high,Distal portion of central tail curls laterally above the feet.,distal tail,distal tail,305,3684a68820e0d5f625afc9b87c99a08edba7df2514ca462dda025dc14f73e43e
+cuts_11_wolf_02,fitting,2383,hind leg,single_category,high,Far hind limb projects from the opposite haunch and ends in a paw.,hind leg and paw,hind leg and paw,305,3684a68820e0d5f625afc9b87c99a08edba7df2514ca462dda025dc14f73e43e
+cuts_11_wolf_02,fitting,2962,hind leg,composition,high,Hind leg extends up across the rounded hip.,,,0,3684a68820e0d5f625afc9b87c99a08edba7df2514ca462dda025dc14f73e43e
+cuts_12_cow_04,fitting,217,hind leg,single_category,high,Rear limb and hoof extend from the back of the visible trunk.,hind leg and hoof,hind leg and hoof,454,96e4559ded95d62e0d61457451bad25cd6e7ce1a91e187583c8e64f294584931
+cuts_12_cow_04,fitting,614,,unknown,low,Small isolated projection at the front; no selected image meets the visibility threshold.,,,0,96e4559ded95d62e0d61457451bad25cd6e7ce1a91e187583c8e64f294584931
+cuts_12_cow_04,fitting,781,foreleg,single_category,high,Limb and hoof descend beneath the front body.,foreleg and hoof,foreleg and hoof,429,96e4559ded95d62e0d61457451bad25cd6e7ce1a91e187583c8e64f294584931
+cuts_12_cow_04,fitting,854,neck,composition,medium,Surface connects the front head fragment to the shoulder and upper trunk.,,,0,96e4559ded95d62e0d61457451bad25cd6e7ce1a91e187583c8e64f294584931
+cuts_12_cow_04,fitting,1044,torso,composition,medium,Patch lies on the chest and extends to the upper forelimb.,,,0,96e4559ded95d62e0d61457451bad25cd6e7ce1a91e187583c8e64f294584931
+cuts_12_cow_04,fitting,1134,torso,composition,medium,Ventral chest patch reaches forward toward the neck.,,,0,96e4559ded95d62e0d61457451bad25cd6e7ce1a91e187583c8e64f294584931
+cuts_12_cow_04,fitting,1627,foreleg,single_category,high,Lower limb and hoof below the anterior chest.,lower foreleg and hoof,lower foreleg and hoof,279,96e4559ded95d62e0d61457451bad25cd6e7ce1a91e187583c8e64f294584931
+cuts_12_cow_04,fitting,2511,torso,composition,medium,Broad midbody extends rearward toward the hip.,,,0,96e4559ded95d62e0d61457451bad25cd6e7ce1a91e187583c8e64f294584931
+cuts_12_cow_08,fitting,79,torso,composition,high,Triangular chest surface behind jaw reaches neck and shoulders.,,,0,d2010f072c641cb831e51c9cd1f518c28e12ebe7543b541de14174b9ead8e12d
+cuts_12_cow_08,fitting,356,foreleg,single_category,high,Short weight-bearing leg and hoof under the front chest.,foreleg and hoof,foreleg and hoof,287,d2010f072c641cb831e51c9cd1f518c28e12ebe7543b541de14174b9ead8e12d
+cuts_12_cow_08,fitting,856,,unknown,low,Thin ear surface is visible only in context views.,,,0,d2010f072c641cb831e51c9cd1f518c28e12ebe7543b541de14174b9ead8e12d
+cuts_12_cow_08,fitting,979,foreleg,single_category,high,Opposite foreleg and hoof descend beside the head.,foreleg and hoof,foreleg and hoof,388,d2010f072c641cb831e51c9cd1f518c28e12ebe7543b541de14174b9ead8e12d
+cuts_12_cow_08,fitting,1406,torso,composition,medium,Chest wall continues into the top of the far foreleg.,,,0,d2010f072c641cb831e51c9cd1f518c28e12ebe7543b541de14174b9ead8e12d
+cuts_12_cow_08,fitting,2344,head,single_category,high,Forehead and upper bridge of the nose.,forehead and nasal bridge,forehead and nasal bridge,520,d2010f072c641cb831e51c9cd1f518c28e12ebe7543b541de14174b9ead8e12d
+cuts_12_cow_08,fitting,2882,head,single_category,high,Long projecting ear attached to skull.,ear,ear,228,d2010f072c641cb831e51c9cd1f518c28e12ebe7543b541de14174b9ead8e12d
+cuts_12_cow_08,fitting,3691,head,single_category,high,Lower face and broad muzzle.,lower face and muzzle,lower face and muzzle,1109,d2010f072c641cb831e51c9cd1f518c28e12ebe7543b541de14174b9ead8e12d
+cuts_12_dog_02,fitting,466,foreleg,single_category,high,Long forelimb and paw immediately beside the lowered head.,foreleg and paw,foreleg and paw,390,17dfd253f1e86598942a4791ffd2dffe2c3cbc9b0c30dba727ac7c52fc2e5550
+cuts_12_dog_02,fitting,1020,foreleg,single_category,high,Contralateral foreleg descends from the short chest remnant.,foreleg,foreleg,332,17dfd253f1e86598942a4791ffd2dffe2c3cbc9b0c30dba727ac7c52fc2e5550
+cuts_12_dog_02,fitting,1128,head,single_category,high,Forehead and bridge between ears and nose.,forehead and nasal bridge,forehead and nasal bridge,386,17dfd253f1e86598942a4791ffd2dffe2c3cbc9b0c30dba727ac7c52fc2e5550
+cuts_12_dog_02,fitting,1581,torso,composition,medium,Chest bridge above the forelegs meets the base of the throat.,,,0,17dfd253f1e86598942a4791ffd2dffe2c3cbc9b0c30dba727ac7c52fc2e5550
+cuts_12_dog_02,fitting,1716,head,single_category,high,Side and underside of jaw above muzzle tip.,lower jaw,lower jaw,276,17dfd253f1e86598942a4791ffd2dffe2c3cbc9b0c30dba727ac7c52fc2e5550
+cuts_12_dog_02,fitting,2424,head,single_category,high,Blunt nasal end of the snout.,muzzle and nose,muzzle and nose,967,17dfd253f1e86598942a4791ffd2dffe2c3cbc9b0c30dba727ac7c52fc2e5550
+cuts_12_dog_02,fitting,3719,head,single_category,high,Highlight follows one projecting ear.,ear,ear,208,17dfd253f1e86598942a4791ffd2dffe2c3cbc9b0c30dba727ac7c52fc2e5550
+cuts_12_dog_02,fitting,4396,head,single_category,high,Other ear and upper cheek.,ear and cheek,ear and cheek,350,17dfd253f1e86598942a4791ffd2dffe2c3cbc9b0c30dba727ac7c52fc2e5550
+cuts_12_fox_02,fitting,316,hind leg,single_category,high,Paw on flexed hind leg immediately beside hanging tail.,hind paw,hind paw,197,e2c72124ac6d8a400ad23d2b831dd5ed6d0eee6211d7f5b0b67e8b681332a9ee
+cuts_12_fox_02,fitting,425,foreleg,single_category,high,Forward leg and paw under opposite end of trunk.,foreleg and paw,foreleg and paw,348,e2c72124ac6d8a400ad23d2b831dd5ed6d0eee6211d7f5b0b67e8b681332a9ee
+cuts_12_fox_02,fitting,1288,tail,single_category,high,Thick tail descends centrally from rump and sweeps sideways.,tail,tail,455,e2c72124ac6d8a400ad23d2b831dd5ed6d0eee6211d7f5b0b67e8b681332a9ee
+cuts_12_fox_02,fitting,1790,foreleg,single_category,high,Other straight forelimb ahead of hocks.,foreleg,foreleg,464,e2c72124ac6d8a400ad23d2b831dd5ed6d0eee6211d7f5b0b67e8b681332a9ee
+cuts_12_fox_02,fitting,2121,hind leg,single_category,high,Opposite rear leg extends beside the tail.,hind leg,hind leg,585,e2c72124ac6d8a400ad23d2b831dd5ed6d0eee6211d7f5b0b67e8b681332a9ee
+cuts_12_fox_02,fitting,2269,torso,single_category,high,Ventral belly rim between the leg pairs.,belly,belly,188,e2c72124ac6d8a400ad23d2b831dd5ed6d0eee6211d7f5b0b67e8b681332a9ee
+cuts_12_fox_02,fitting,2812,hindquarters,single_category,high,Rump cap over tail root and haunches.,rump,rump,193,e2c72124ac6d8a400ad23d2b831dd5ed6d0eee6211d7f5b0b67e8b681332a9ee
+cuts_12_fox_02,fitting,3307,hind leg,composition,high,Large hind thigh and lateral hip continue into hock.,,,0,e2c72124ac6d8a400ad23d2b831dd5ed6d0eee6211d7f5b0b67e8b681332a9ee
+cuts_12_fox_03,validation,301,torso,single_category,high,Belly bridges the forward and rear limb roots.,belly,belly,180,9e3a5b9d3ca1036bebc103b422ad3bb03e475949f5360f1704a80f482dd71121
+cuts_12_fox_03,validation,337,torso,single_category,high,Broad central flank.,flank,flank,128,9e3a5b9d3ca1036bebc103b422ad3bb03e475949f5360f1704a80f482dd71121
+cuts_12_fox_03,validation,1024,,uncertainty,low,Jagged anterior stump could include neck or upper chest.,,,0,9e3a5b9d3ca1036bebc103b422ad3bb03e475949f5360f1704a80f482dd71121
+cuts_12_fox_03,validation,1038,hind leg,single_category,medium,Muscular upper leg above flexed hock at rear of belly.,,,0,9e3a5b9d3ca1036bebc103b422ad3bb03e475949f5360f1704a80f482dd71121
+cuts_12_fox_03,validation,1128,foreleg,single_category,medium,Bent paw-bearing limb under the anterior chest remnant.,,,0,9e3a5b9d3ca1036bebc103b422ad3bb03e475949f5360f1704a80f482dd71121
+cuts_12_fox_03,validation,1618,,unknown,low,Slivers at jagged edge are too small to identify.,,,0,9e3a5b9d3ca1036bebc103b422ad3bb03e475949f5360f1704a80f482dd71121
+cuts_12_fox_03,validation,2260,hind leg,single_category,medium,Flexed hock and paw beneath broad rear thigh.,,,0,9e3a5b9d3ca1036bebc103b422ad3bb03e475949f5360f1704a80f482dd71121
+cuts_12_fox_03,validation,3655,foreleg,single_category,medium,Extended limb and paw originate from same anterior end as shorter limb.,,,0,9e3a5b9d3ca1036bebc103b422ad3bb03e475949f5360f1704a80f482dd71121
+cuts_12_fox_04,fitting,160,hindquarters,composition,high,Bulging haunch at tail root extends onto proximal rear thigh.,,,0,da1d6b549a54b8ac7851382e803945e211d13fbbb553b00bcd8dcdc9f3750af7
+cuts_12_fox_04,fitting,578,torso,composition,high,Lateral abdomen tapers rearward into the hip beside the tail.,,,0,da1d6b549a54b8ac7851382e803945e211d13fbbb553b00bcd8dcdc9f3750af7
+cuts_12_fox_04,fitting,1047,foreleg,single_category,high,Forward paw and lower leg stand ahead of tail-bearing pelvis.,lower foreleg and paw,lower foreleg and paw,433,da1d6b549a54b8ac7851382e803945e211d13fbbb553b00bcd8dcdc9f3750af7
+cuts_12_fox_04,fitting,1925,foreleg,single_category,high,Other cranial lower leg extends down from the cut belly.,lower foreleg,lower foreleg,474,da1d6b549a54b8ac7851382e803945e211d13fbbb553b00bcd8dcdc9f3750af7
+cuts_12_fox_04,fitting,3140,tail,single_category,high,Thick bushy appendage hangs behind the hind legs without a paw.,tail,tail,502,da1d6b549a54b8ac7851382e803945e211d13fbbb553b00bcd8dcdc9f3750af7
+cuts_12_fox_04,fitting,3501,hind leg,single_category,high,Thigh and lower leg descend immediately alongside the tail.,hind thigh and lower leg,hind thigh and lower leg,462,da1d6b549a54b8ac7851382e803945e211d13fbbb553b00bcd8dcdc9f3750af7
+cuts_12_fox_04,fitting,4031,,uncertainty,low,Small inward-facing patch at tail attachment is difficult to localize.,,,0,da1d6b549a54b8ac7851382e803945e211d13fbbb553b00bcd8dcdc9f3750af7
+cuts_12_fox_04,fitting,5487,hind leg,single_category,high,Bent hock and paw beneath the rounded haunch.,hock and hind paw,hock and hind paw,351,da1d6b549a54b8ac7851382e803945e211d13fbbb553b00bcd8dcdc9f3750af7
+cuts_12_lion_01,fitting,484,torso,single_category,high,Chest remnant broadens behind mane and surrounds leg roots.,chest,chest,256,c26b1d5e93b603731192e78164d92c5b2f6a0aeed0c2f6c1323304c34fa1b486
+cuts_12_lion_01,fitting,646,foreleg,single_category,medium,Paw-bearing leg on far side of the chest.,,,0,c26b1d5e93b603731192e78164d92c5b2f6a0aeed0c2f6c1323304c34fa1b486
+cuts_12_lion_01,fitting,2424,head,single_category,high,Frontal face immediately above muzzle.,frontal face,frontal face,359,c26b1d5e93b603731192e78164d92c5b2f6a0aeed0c2f6c1323304c34fa1b486
+cuts_12_lion_01,fitting,2688,head,single_category,high,Crown and brow above eyes.,crown and brow,crown and brow,445,c26b1d5e93b603731192e78164d92c5b2f6a0aeed0c2f6c1323304c34fa1b486
+cuts_12_lion_01,fitting,2746,head,single_category,high,Rounded lateral ear at edge of skull.,ear,ear,223,c26b1d5e93b603731192e78164d92c5b2f6a0aeed0c2f6c1323304c34fa1b486
+cuts_12_lion_01,fitting,3246,neck,composition,high,Mane encircles neck and spreads onto upper chest.,,,0,c26b1d5e93b603731192e78164d92c5b2f6a0aeed0c2f6c1323304c34fa1b486
+cuts_12_lion_01,fitting,3503,foreleg,single_category,high,Leg and paw directly under mane and shoulder.,foreleg and paw,foreleg and paw,335,c26b1d5e93b603731192e78164d92c5b2f6a0aeed0c2f6c1323304c34fa1b486
+cuts_12_lion_01,fitting,4316,head,single_category,high,Rounded muzzle and lower face.,muzzle and lower face,lower face and muzzle,766,c26b1d5e93b603731192e78164d92c5b2f6a0aeed0c2f6c1323304c34fa1b486
+cuts_12_wolf_03,validation,92,foreleg,single_category,high,Foreleg at cranial cut opposite hanging tail.,foreleg,foreleg,356,2f6954c479cf95c0d410f3a6141afe80ce254596b4962c1ce0da33386da98a1e
+cuts_12_wolf_03,validation,608,torso,composition,high,Dorsal and lateral trunk reaches rump cap.,,,0,2f6954c479cf95c0d410f3a6141afe80ce254596b4962c1ce0da33386da98a1e
+cuts_12_wolf_03,validation,1770,foreleg,single_category,high,Other anterior leg in front of hind limbs.,foreleg,foreleg,350,2f6954c479cf95c0d410f3a6141afe80ce254596b4962c1ce0da33386da98a1e
+cuts_12_wolf_03,validation,2821,,unknown,low,Thin strip below tail base has no qualifying view.,,,0,2f6954c479cf95c0d410f3a6141afe80ce254596b4962c1ce0da33386da98a1e
+cuts_12_wolf_03,validation,3031,hindquarters,single_category,high,Pelvic strip beside tail attachment.,pelvis,pelvis,255,2f6954c479cf95c0d410f3a6141afe80ce254596b4962c1ce0da33386da98a1e
+cuts_12_wolf_03,validation,4327,hind leg,composition,high,Hind leg and thigh broaden onto lateral hip.,,,0,2f6954c479cf95c0d410f3a6141afe80ce254596b4962c1ce0da33386da98a1e
+cuts_12_wolf_03,validation,5018,hind leg,single_category,high,Other hind leg descends alongside tail.,hind leg,hind leg,373,2f6954c479cf95c0d410f3a6141afe80ce254596b4962c1ce0da33386da98a1e
+cuts_12_wolf_03,validation,5277,tail,single_category,high,Broad hanging tail tapers to free tip.,tail,tail,347,2f6954c479cf95c0d410f3a6141afe80ce254596b4962c1ce0da33386da98a1e
+cuts_13_cow_07,fitting,72,torso,composition,medium,Broad back and trunk extend forward into the neck.,,,0,fb882fa27c6e4bacaa6c9ebaca248826cdf64bc39fdffc97c70ad57485c0e737
+cuts_13_cow_07,fitting,351,head,single_category,high,Face and jaw on one side of the head.,face and jaw,face and jaw,569,fb882fa27c6e4bacaa6c9ebaca248826cdf64bc39fdffc97c70ad57485c0e737
+cuts_13_cow_07,fitting,844,head,composition,medium,Head surrounds the ear and reaches back into the neck.,,,0,fb882fa27c6e4bacaa6c9ebaca248826cdf64bc39fdffc97c70ad57485c0e737
+cuts_13_cow_07,fitting,1738,,unknown,low,Muzzle fragment has no qualifying selected camera.,,,0,fb882fa27c6e4bacaa6c9ebaca248826cdf64bc39fdffc97c70ad57485c0e737
+cuts_13_cow_07,fitting,1819,neck,composition,medium,Long underside connection from head to chest extends into the shoulder.,,,0,fb882fa27c6e4bacaa6c9ebaca248826cdf64bc39fdffc97c70ad57485c0e737
+cuts_13_cow_07,fitting,3810,foreleg,single_category,high,Leg and hoof under the front shoulder.,foreleg and hoof,foreleg and hoof,276,fb882fa27c6e4bacaa6c9ebaca248826cdf64bc39fdffc97c70ad57485c0e737
+cuts_13_cow_07,fitting,3968,head,single_category,high,Ear projects laterally from the head.,ear,ear,208,fb882fa27c6e4bacaa6c9ebaca248826cdf64bc39fdffc97c70ad57485c0e737
+cuts_13_cow_07,fitting,4144,foreleg,composition,medium,Forelimb and hoof with a small patch at the shoulder.,,,0,fb882fa27c6e4bacaa6c9ebaca248826cdf64bc39fdffc97c70ad57485c0e737
+cuts_13_dog_07,validation,380,hind leg,single_category,high,Lower rear leg under haunch beside tail.,lower hind leg,lower hind leg,275,2f3b242d2e43ae5aacc7034244ca0f3cfe406f590fd6bd18cdc50645a881f75c
+cuts_13_dog_07,validation,673,foreleg,single_category,high,Forepaw and lower leg at cranial cut opposite tail.,lower foreleg and paw,lower foreleg and paw,357,2f3b242d2e43ae5aacc7034244ca0f3cfe406f590fd6bd18cdc50645a881f75c
+cuts_13_dog_07,validation,834,tail,single_category,high,Free tail curves away from rump.,tail,tail,254,2f3b242d2e43ae5aacc7034244ca0f3cfe406f590fd6bd18cdc50645a881f75c
+cuts_13_dog_07,validation,2842,hindquarters,single_category,high,Central pelvic surface around tail attachment.,pelvis,pelvis,409,2f3b242d2e43ae5aacc7034244ca0f3cfe406f590fd6bd18cdc50645a881f75c
+cuts_13_dog_07,validation,3399,hind leg,single_category,high,Opposite rear leg from upper thigh to paw.,hind leg and paw,hind leg and paw,409,2f3b242d2e43ae5aacc7034244ca0f3cfe406f590fd6bd18cdc50645a881f75c
+cuts_13_dog_07,validation,3904,hindquarters,composition,high,Rump and upper thigh above rear paw.,,,0,2f3b242d2e43ae5aacc7034244ca0f3cfe406f590fd6bd18cdc50645a881f75c
+cuts_13_dog_07,validation,4054,torso,single_category,high,Truncated trunk surface extends forward from hips.,trunk,trunk,402,2f3b242d2e43ae5aacc7034244ca0f3cfe406f590fd6bd18cdc50645a881f75c
+cuts_13_dog_07,validation,4673,foreleg,single_category,high,Obliquely cut forward leg reaches past other forepaw.,foreleg,foreleg,255,2f3b242d2e43ae5aacc7034244ca0f3cfe406f590fd6bd18cdc50645a881f75c
+cuts_13_fox_01,fitting,91,torso,composition,high,Cut flank runs into chest and throat below head.,,,0,098d4293405481e210055c51b52dad5bb4a8af8449f0122617c04a60fa5ac4eb
+cuts_13_fox_01,fitting,374,foreleg,single_category,high,Forepaw at end of straight leg below head.,front paw,front paw,150,098d4293405481e210055c51b52dad5bb4a8af8449f0122617c04a60fa5ac4eb
+cuts_13_fox_01,fitting,493,head,single_category,high,Tall ear and attached skull surface.,ear and skull,ear and skull,362,098d4293405481e210055c51b52dad5bb4a8af8449f0122617c04a60fa5ac4eb
+cuts_13_fox_01,fitting,1065,hind leg,single_category,high,Rear leg and paw under truncated haunch.,hind leg and paw,hind leg and paw,333,098d4293405481e210055c51b52dad5bb4a8af8449f0122617c04a60fa5ac4eb
+cuts_13_fox_01,fitting,1717,foreleg,single_category,high,Straight limb shaft beneath shoulder.,foreleg shaft,foreleg shaft,230,098d4293405481e210055c51b52dad5bb4a8af8449f0122617c04a60fa5ac4eb
+cuts_13_fox_01,fitting,3056,head,single_category,high,Small patch on underside of muzzle.,underside of muzzle,underside of muzzle,297,098d4293405481e210055c51b52dad5bb4a8af8449f0122617c04a60fa5ac4eb
+cuts_13_fox_01,fitting,3321,hindquarters,composition,high,Cut hip surface continues down upper hind thigh.,,,0,098d4293405481e210055c51b52dad5bb4a8af8449f0122617c04a60fa5ac4eb
+cuts_13_fox_01,fitting,4696,head,single_category,high,Face and nose below ear.,face and nose,face and nose,736,098d4293405481e210055c51b52dad5bb4a8af8449f0122617c04a60fa5ac4eb
+cuts_14_dog_01,fitting,298,hind leg,composition,high,Long cut hind leg widens into hip beside tail.,,,0,abda74b57a84dbbf2336ed0342ab929b7fa7bc7af301565c814e8e87ca8b5ef3
+cuts_14_dog_01,fitting,547,hindquarters,composition,high,Opposite haunch with a strip down the truncated leg.,,,0,abda74b57a84dbbf2336ed0342ab929b7fa7bc7af301565c814e8e87ca8b5ef3
+cuts_14_dog_01,fitting,709,tail,single_category,high,Free tail curves upward from rump.,tail,tail,545,abda74b57a84dbbf2336ed0342ab929b7fa7bc7af301565c814e8e87ca8b5ef3
+cuts_14_dog_01,fitting,1062,head,single_category,high,Forehead and long muzzle between the ears.,forehead and muzzle,forehead and muzzle,317,abda74b57a84dbbf2336ed0342ab929b7fa7bc7af301565c814e8e87ca8b5ef3
+cuts_14_dog_01,fitting,1221,torso,composition,high,Back extends into pelvic cap above tail.,,,0,abda74b57a84dbbf2336ed0342ab929b7fa7bc7af301565c814e8e87ca8b5ef3
+cuts_14_dog_01,fitting,3514,head,single_category,high,"Ear, cheek and side of nose.",ear and cheek and side of nose,ear and cheek and side of nose,451,abda74b57a84dbbf2336ed0342ab929b7fa7bc7af301565c814e8e87ca8b5ef3
+cuts_14_dog_01,fitting,4291,neck,composition,high,Nape bridges shoulder and the far ear.,,,0,abda74b57a84dbbf2336ed0342ab929b7fa7bc7af301565c814e8e87ca8b5ef3
+cuts_14_dog_01,fitting,5602,,unknown,low,Narrow muzzle edge is below visibility threshold.,,,0,abda74b57a84dbbf2336ed0342ab929b7fa7bc7af301565c814e8e87ca8b5ef3
+cuts_14_dog_03,fitting,734,,unknown,low,Small upper ear fragment lacks a qualifying view.,,,0,f1fdfcfae1b81ca5017e9b9f817723e6d0c30376c02cff93ee342aa92da6c60b
+cuts_14_dog_03,fitting,1031,,unknown,low,Opposite small pinna is visible only in context.,,,0,f1fdfcfae1b81ca5017e9b9f817723e6d0c30376c02cff93ee342aa92da6c60b
+cuts_14_dog_03,fitting,1348,torso,composition,high,Cut chest and shoulder extend forward under throat.,,,0,f1fdfcfae1b81ca5017e9b9f817723e6d0c30376c02cff93ee342aa92da6c60b
+cuts_14_dog_03,fitting,2494,neck,composition,high,Nape strip behind skull continues to dorsal trunk remnant.,,,0,f1fdfcfae1b81ca5017e9b9f817723e6d0c30376c02cff93ee342aa92da6c60b
+cuts_14_dog_03,fitting,3085,head,single_category,high,"Crown, brow and cheek surround base of muzzle.",crown and brow and cheek,crown and brow and cheek,358,f1fdfcfae1b81ca5017e9b9f817723e6d0c30376c02cff93ee342aa92da6c60b
+cuts_14_dog_03,fitting,3305,head,single_category,high,Lateral face below ear and behind muzzle.,side of face,side of face,336,f1fdfcfae1b81ca5017e9b9f817723e6d0c30376c02cff93ee342aa92da6c60b
+cuts_14_dog_03,fitting,3545,head,single_category,high,Lower jaw follows the mouth line.,lower jaw,lower jaw,412,f1fdfcfae1b81ca5017e9b9f817723e6d0c30376c02cff93ee342aa92da6c60b
+cuts_14_dog_03,fitting,3777,head,single_category,high,Upper snout and nose project forward.,muzzle and nose,muzzle and nose,534,f1fdfcfae1b81ca5017e9b9f817723e6d0c30376c02cff93ee342aa92da6c60b
+cuts_14_dog_07,validation,343,torso,single_category,medium,Long dorsal and lateral body strip tapers toward the cut front.,,,0,a5a3e0bad149c16eba662115483af37501d6357e7f1b260352f7d6ab15556405
+cuts_14_dog_07,validation,828,,uncertainty,low,Jagged anterior stump has little evidence for neck versus chest.,,,0,a5a3e0bad149c16eba662115483af37501d6357e7f1b260352f7d6ab15556405
+cuts_14_dog_07,validation,1828,torso,single_category,high,Broad flank ahead of tail-bearing pelvis.,flank,flank,208,a5a3e0bad149c16eba662115483af37501d6357e7f1b260352f7d6ab15556405
+cuts_14_dog_07,validation,2601,tail,single_category,high,Free tail curves away from rump.,tail,tail,597,a5a3e0bad149c16eba662115483af37501d6357e7f1b260352f7d6ab15556405
+cuts_14_dog_07,validation,3067,hind leg,single_category,high,Rear leg and paw under lateral haunch.,hind leg and paw,hind leg and paw,318,a5a3e0bad149c16eba662115483af37501d6357e7f1b260352f7d6ab15556405
+cuts_14_dog_07,validation,3607,hindquarters,composition,high,Pelvic cap extends down outer thigh.,,,0,a5a3e0bad149c16eba662115483af37501d6357e7f1b260352f7d6ab15556405
+cuts_14_dog_07,validation,3889,hindquarters,composition,high,Other hip and upper thigh beside tail root.,,,0,a5a3e0bad149c16eba662115483af37501d6357e7f1b260352f7d6ab15556405
+cuts_14_dog_07,validation,4084,hind leg,single_category,high,Lower rear limb and paw continuous with opposite thigh.,lower hind leg and paw,lower hind leg and paw,318,a5a3e0bad149c16eba662115483af37501d6357e7f1b260352f7d6ab15556405
+cuts_14_lion_02,fitting,246,neck,composition,high,Mane-covered lateral neck spreads onto upper chest.,,,0,2861611a869be90c0f41e63129951786eb7514fe260b26f281f847e50158e4a1
+cuts_14_lion_02,fitting,721,neck,composition,medium,Mane meets ear base and cheek at cranial end.,,,0,2861611a869be90c0f41e63129951786eb7514fe260b26f281f847e50158e4a1
+cuts_14_lion_02,fitting,915,head,single_category,high,Face borders the open mouth and upper muzzle.,face and upper muzzle,face and upper muzzle,239,2861611a869be90c0f41e63129951786eb7514fe260b26f281f847e50158e4a1
+cuts_14_lion_02,fitting,1570,,unknown,low,Small projection inside the open mouth lacks qualifying coverage.,,,0,2861611a869be90c0f41e63129951786eb7514fe260b26f281f847e50158e4a1
+cuts_14_lion_02,fitting,2370,torso,composition,medium,Chest strip incorporates proximal forelimb roots.,,,0,2861611a869be90c0f41e63129951786eb7514fe260b26f281f847e50158e4a1
+cuts_14_lion_02,fitting,2589,foreleg,single_category,high,Truncated limb descends beneath shoulder.,foreleg,foreleg,132,2861611a869be90c0f41e63129951786eb7514fe260b26f281f847e50158e4a1
+cuts_14_lion_02,fitting,3794,torso,composition,high,Broad opposite trunk remnant continues into nape.,,,0,2861611a869be90c0f41e63129951786eb7514fe260b26f281f847e50158e4a1
+cuts_14_lion_02,fitting,4327,head,single_category,high,Protruding upper muzzle.,upper muzzle,upper muzzle,604,2861611a869be90c0f41e63129951786eb7514fe260b26f281f847e50158e4a1
+cuts_14_lion_05,validation,453,torso,composition,high,Cut shoulder and chest wall extend under the neck.,,,0,f84f8ba1788fb219adcc572360d676acb3c61f49289929953fc2ebec806dc2e4
+cuts_14_lion_05,validation,616,head,composition,medium,Ear-side strip continues laterally down the mane.,,,0,f84f8ba1788fb219adcc572360d676acb3c61f49289929953fc2ebec806dc2e4
+cuts_14_lion_05,validation,1397,,unknown,low,Small projection in the open mouth lacks qualifying views.,,,0,f84f8ba1788fb219adcc572360d676acb3c61f49289929953fc2ebec806dc2e4
+cuts_14_lion_05,validation,1653,neck,single_category,high,Mane and throat frame the lower face.,mane and throat,mane and throat,169,f84f8ba1788fb219adcc572360d676acb3c61f49289929953fc2ebec806dc2e4
+cuts_14_lion_05,validation,1732,torso,composition,high,Dorsal neck continues backward to cut trunk.,,,0,f84f8ba1788fb219adcc572360d676acb3c61f49289929953fc2ebec806dc2e4
+cuts_14_lion_05,validation,2040,neck,composition,medium,Side of mane reaches ear base and cheek.,,,0,f84f8ba1788fb219adcc572360d676acb3c61f49289929953fc2ebec806dc2e4
+cuts_14_lion_05,validation,3387,head,single_category,high,Frontal face surrounding open mouth.,frontal face,frontal face,544,f84f8ba1788fb219adcc572360d676acb3c61f49289929953fc2ebec806dc2e4
+cuts_14_lion_05,validation,4503,head,single_category,high,Upper mouth and muzzle tip.,upper mouth and muzzle,upper mouth and muzzle,413,f84f8ba1788fb219adcc572360d676acb3c61f49289929953fc2ebec806dc2e4
+cuts_15_cow_01,fitting,22,torso,single_category,high,Broad belly and flank ahead of the hind legs.,belly and flank,belly and flank,152,23665711c3851a188f27e2882d8ad99bd1372a6fdff7dbd1c25ec5434b0d6a0d
+cuts_15_cow_01,fitting,624,tail,single_category,high,Long narrow shaft hangs down the middle of the rump.,tail,tail,205,23665711c3851a188f27e2882d8ad99bd1372a6fdff7dbd1c25ec5434b0d6a0d
+cuts_15_cow_01,fitting,919,,unknown,low,Small tail-tip surface never reaches qualifying visibility.,,,0,23665711c3851a188f27e2882d8ad99bd1372a6fdff7dbd1c25ec5434b0d6a0d
+cuts_15_cow_01,fitting,1269,torso,single_category,high,Other abdominal wall extends forward to cut edge.,abdominal wall,abdominal wall,172,23665711c3851a188f27e2882d8ad99bd1372a6fdff7dbd1c25ec5434b0d6a0d
+cuts_15_cow_01,fitting,1489,hindquarters,composition,high,Rump cap runs forward along dorsal abdomen.,,,0,23665711c3851a188f27e2882d8ad99bd1372a6fdff7dbd1c25ec5434b0d6a0d
+cuts_15_cow_01,fitting,1590,hind leg,composition,high,Hind leg including upper haunch beside tail.,,,0,23665711c3851a188f27e2882d8ad99bd1372a6fdff7dbd1c25ec5434b0d6a0d
+cuts_15_cow_01,fitting,2114,hindquarters,single_category,medium,Pelvic strip lies immediately lateral to the hanging tail.,,,0,23665711c3851a188f27e2882d8ad99bd1372a6fdff7dbd1c25ec5434b0d6a0d
+cuts_15_cow_01,fitting,3166,hind leg,single_category,high,Opposite hind leg from thigh to hoof.,hind leg and hoof,hind leg and hoof,352,23665711c3851a188f27e2882d8ad99bd1372a6fdff7dbd1c25ec5434b0d6a0d
+cuts_15_cow_05,fitting,265,head,single_category,high,Face and cheek around eye and nasal bridge.,face and cheek,face and cheek,421,bbe53bd7978135c9a8526967fcabc28a5231763fb0489246e470ff0fcb4f80c4
+cuts_15_cow_05,fitting,490,neck,composition,high,Throat descends into cut breast and a strip of upper back.,,,0,bbe53bd7978135c9a8526967fcabc28a5231763fb0489246e470ff0fcb4f80c4
+cuts_15_cow_05,fitting,571,head,single_category,high,Near projecting ear.,ear,ear,181,bbe53bd7978135c9a8526967fcabc28a5231763fb0489246e470ff0fcb4f80c4
+cuts_15_cow_05,fitting,691,head,single_category,high,Opposite ear and its base.,ear and base,ear and base,282,bbe53bd7978135c9a8526967fcabc28a5231763fb0489246e470ff0fcb4f80c4
+cuts_15_cow_05,fitting,1025,head,single_category,high,Narrow facial strip meets inner mouth border.,face and mouth border,face and mouth border,303,bbe53bd7978135c9a8526967fcabc28a5231763fb0489246e470ff0fcb4f80c4
+cuts_15_cow_05,fitting,1169,head,single_category,high,Lower jaw tip below upper nose.,lower jaw,lower jaw,154,bbe53bd7978135c9a8526967fcabc28a5231763fb0489246e470ff0fcb4f80c4
+cuts_15_cow_05,fitting,1579,head,single_category,high,Upper muzzle opens above the lower jaw.,upper muzzle,upper muzzle,645,bbe53bd7978135c9a8526967fcabc28a5231763fb0489246e470ff0fcb4f80c4
+cuts_15_cow_05,fitting,2908,neck,composition,high,Thick neck behind ears widens over cut shoulder.,,,0,bbe53bd7978135c9a8526967fcabc28a5231763fb0489246e470ff0fcb4f80c4
+cuts_15_lion_01,fitting,266,neck,composition,high,From behind ear the broad neck surface continues over withers.,,,0,da1c567d577ccd6076e5931e8c0012303830d22ed085b6ab1f422e1190f56a6f
+cuts_15_lion_01,fitting,831,head,composition,medium,Cheek-side mane joins lateral throat.,,,0,da1c567d577ccd6076e5931e8c0012303830d22ed085b6ab1f422e1190f56a6f
+cuts_15_lion_01,fitting,1324,foreleg,single_category,high,Single leg and paw extend beneath anterior chest.,foreleg and paw,foreleg and paw,154,da1c567d577ccd6076e5931e8c0012303830d22ed085b6ab1f422e1190f56a6f
+cuts_15_lion_01,fitting,1492,head,single_category,high,Crown and ear strip above face.,crown and ear,crown and ear,226,da1c567d577ccd6076e5931e8c0012303830d22ed085b6ab1f422e1190f56a6f
+cuts_15_lion_01,fitting,1606,,unknown,low,Small lower mouth fragment lacks qualifying views.,,,0,da1c567d577ccd6076e5931e8c0012303830d22ed085b6ab1f422e1190f56a6f
+cuts_15_lion_01,fitting,3186,torso,composition,high,Pectoral surface between foreleg roots rises toward throat.,,,0,da1c567d577ccd6076e5931e8c0012303830d22ed085b6ab1f422e1190f56a6f
+cuts_15_lion_01,fitting,3280,torso,composition,high,Broad opposite shoulder and back meet the upper mane.,,,0,da1c567d577ccd6076e5931e8c0012303830d22ed085b6ab1f422e1190f56a6f
+cuts_15_lion_01,fitting,3710,head,single_category,high,Face and nasal projection in profile.,face and muzzle,face and muzzle,966,da1c567d577ccd6076e5931e8c0012303830d22ed085b6ab1f422e1190f56a6f
+cuts_15_lion_03,fitting,181,neck,composition,medium,Broad surface behind skull extends over shoulder and cut chest.,,,0,a59e883febf21c26952d01aaa71fe928049f6a67e5fffa62cca728f8b3c7e357
+cuts_15_lion_03,fitting,190,neck,single_category,high,Thick mane-covered side of neck immediately behind cheek.,mane and side of neck,mane and side of neck,291,a59e883febf21c26952d01aaa71fe928049f6a67e5fffa62cca728f8b3c7e357
+cuts_15_lion_03,fitting,1396,,uncertainty,low,Long cut lateral surface merges continuously with limb attachment.,,,0,a59e883febf21c26952d01aaa71fe928049f6a67e5fffa62cca728f8b3c7e357
+cuts_15_lion_03,fitting,3104,head,single_category,high,Rounded ear and adjacent side of skull.,ear and skull,ear and skull,232,a59e883febf21c26952d01aaa71fe928049f6a67e5fffa62cca728f8b3c7e357
+cuts_15_lion_03,fitting,4190,head,single_category,high,Crown and ear-side facial surface.,crown and side of face,crown and side of face,300,a59e883febf21c26952d01aaa71fe928049f6a67e5fffa62cca728f8b3c7e357
+cuts_15_lion_03,fitting,4555,,unknown,low,Small facial strip lacks a qualifying view.,,,0,a59e883febf21c26952d01aaa71fe928049f6a67e5fffa62cca728f8b3c7e357
+cuts_15_lion_03,fitting,4568,head,single_category,high,Rounded projecting muzzle visible in profile.,muzzle,muzzle,794,a59e883febf21c26952d01aaa71fe928049f6a67e5fffa62cca728f8b3c7e357
+cuts_15_lion_03,fitting,4947,foreleg,single_category,medium,Long tapering limb with terminal foot emerges from the shoulder-side remnant.,,,0,a59e883febf21c26952d01aaa71fe928049f6a67e5fffa62cca728f8b3c7e357
+cuts_15_wolf_01,fitting,556,torso,single_category,high,Large abdominal barrel cut off in front.,abdomen,abdomen,293,be8427488496c2dd2f76796f9ebadf12eae821774a7813ec898757c31ed0a08e
+cuts_15_wolf_01,fitting,577,,uncertainty,low,Small ventral projection merges into belly and inner thigh without a clear distal joint.,,,0,be8427488496c2dd2f76796f9ebadf12eae821774a7813ec898757c31ed0a08e
+cuts_15_wolf_01,fitting,1399,hindquarters,composition,high,Rounded hip below tail base continues onto the upper leg.,,,0,be8427488496c2dd2f76796f9ebadf12eae821774a7813ec898757c31ed0a08e
+cuts_15_wolf_01,fitting,1525,tail,single_category,high,Free tapered tail curves away from rump.,tail,tail,340,be8427488496c2dd2f76796f9ebadf12eae821774a7813ec898757c31ed0a08e
+cuts_15_wolf_01,fitting,1795,hind leg,single_category,high,Inner thigh under tail narrows toward hock.,inner hind thigh,inner hind thigh,192,be8427488496c2dd2f76796f9ebadf12eae821774a7813ec898757c31ed0a08e
+cuts_15_wolf_01,fitting,2025,hind leg,single_category,high,Bent rear hock and paw.,hock and hind paw,hock and hind paw,257,be8427488496c2dd2f76796f9ebadf12eae821774a7813ec898757c31ed0a08e
+cuts_15_wolf_01,fitting,2857,hind leg,single_category,high,Lower leg and paw under opposite haunch.,lower hind leg and paw,lower hind leg and paw,261,be8427488496c2dd2f76796f9ebadf12eae821774a7813ec898757c31ed0a08e
+cuts_15_wolf_01,fitting,3547,hindquarters,composition,high,Lateral rump joins rear thigh immediately below tail.,,,0,be8427488496c2dd2f76796f9ebadf12eae821774a7813ec898757c31ed0a08e
+cuts_16_dog_01,fitting,12,hindquarters,single_category,medium,Rear arch at the end of the back extends down the truncated side.,,,0,740492f81f0b3a812de1695e7ab150fc13d7a28f4ed4dad88516ef1b7d326fdb
+cuts_16_dog_01,fitting,669,head,single_category,high,Erect ear joins a narrow band of crown.,ear and crown,crown and ear,225,740492f81f0b3a812de1695e7ab150fc13d7a28f4ed4dad88516ef1b7d326fdb
+cuts_16_dog_01,fitting,827,head,single_category,high,Opposite ear and temple.,ear and temple,ear and temple,422,740492f81f0b3a812de1695e7ab150fc13d7a28f4ed4dad88516ef1b7d326fdb
+cuts_16_dog_01,fitting,869,neck,single_category,high,Dorsal neck extends caudally from the ears.,nape,nape,94,740492f81f0b3a812de1695e7ab150fc13d7a28f4ed4dad88516ef1b7d326fdb
+cuts_16_dog_01,fitting,1346,torso,single_category,high,Broad flank between neck base and curved rear end.,flank,flank,182,740492f81f0b3a812de1695e7ab150fc13d7a28f4ed4dad88516ef1b7d326fdb
+cuts_16_dog_01,fitting,1707,head,composition,medium,Patch follows the lower jaw edge into the throat.,,,0,740492f81f0b3a812de1695e7ab150fc13d7a28f4ed4dad88516ef1b7d326fdb
+cuts_16_dog_01,fitting,3944,head,single_category,high,"Face, nose and upper muzzle occupy the cranial prominence.",face and muzzle and nose,face and muzzle and nose,405,740492f81f0b3a812de1695e7ab150fc13d7a28f4ed4dad88516ef1b7d326fdb
+cuts_16_dog_01,fitting,4370,neck,composition,high,Throat under ear continues onto the underside of jaw.,,,0,740492f81f0b3a812de1695e7ab150fc13d7a28f4ed4dad88516ef1b7d326fdb
+cuts_16_dog_02,fitting,417,foreleg,single_category,high,Bent limb directly below cranial chest.,foreleg,foreleg,300,73a72190976b136e9625d3cccceaf953f2edd2302eb704dc6c7719d8ad97e678
+cuts_16_dog_02,fitting,539,neck,composition,high,Narrow dorsal neck strip continues into cut flank.,,,0,73a72190976b136e9625d3cccceaf953f2edd2302eb704dc6c7719d8ad97e678
+cuts_16_dog_02,fitting,886,head,single_category,high,"One ear, brow and cheek.",ear and brow and cheek,ear and brow and cheek,416,73a72190976b136e9625d3cccceaf953f2edd2302eb704dc6c7719d8ad97e678
+cuts_16_dog_02,fitting,1241,head,single_category,high,Nose and protruding muzzle.,muzzle and nose,muzzle and nose,998,73a72190976b136e9625d3cccceaf953f2edd2302eb704dc6c7719d8ad97e678
+cuts_16_dog_02,fitting,3573,torso,composition,high,Broad dorsal trunk narrows into nape between ears.,,,0,73a72190976b136e9625d3cccceaf953f2edd2302eb704dc6c7719d8ad97e678
+cuts_16_dog_02,fitting,3740,torso,composition,medium,Chest underside extends onto the surviving proximal forelimb.,,,0,73a72190976b136e9625d3cccceaf953f2edd2302eb704dc6c7719d8ad97e678
+cuts_16_dog_02,fitting,3904,head,single_category,high,Opposite ear and its base.,ear and base,ear and base,173,73a72190976b136e9625d3cccceaf953f2edd2302eb704dc6c7719d8ad97e678
+cuts_16_dog_02,fitting,5705,head,single_category,high,Face surface surrounds the muzzle and forehead.,face and forehead,face and forehead,338,73a72190976b136e9625d3cccceaf953f2edd2302eb704dc6c7719d8ad97e678
+cuts_16_fox_04,fitting,293,head,single_category,high,Projecting nose and jaw at far end from tail.,nose and jaw,nose and jaw,968,734a26369e96aa2dfc0c401e41310a53b9ba5ec24c28fcc9cfa57525faac46c1
+cuts_16_fox_04,fitting,335,hindquarters,single_category,high,Rump curves over both sides of the tail attachment.,rump,rump,157,734a26369e96aa2dfc0c401e41310a53b9ba5ec24c28fcc9cfa57525faac46c1
+cuts_16_fox_04,fitting,426,neck,composition,medium,Long bridge from behind ears across residual upper body.,,,0,734a26369e96aa2dfc0c401e41310a53b9ba5ec24c28fcc9cfa57525faac46c1
+cuts_16_fox_04,fitting,576,tail,single_category,high,Thick free tail sweeps around behind the cut rump.,tail,tail,491,734a26369e96aa2dfc0c401e41310a53b9ba5ec24c28fcc9cfa57525faac46c1
+cuts_16_fox_04,fitting,677,head,single_category,high,Ear and lateral cheek directly behind muzzle.,ear and cheek,ear and cheek,457,734a26369e96aa2dfc0c401e41310a53b9ba5ec24c28fcc9cfa57525faac46c1
+cuts_16_fox_04,fitting,708,head,single_category,high,Other ear and upper skull.,ear and skull,ear and skull,374,734a26369e96aa2dfc0c401e41310a53b9ba5ec24c28fcc9cfa57525faac46c1
+cuts_16_fox_04,fitting,1902,,uncertainty,low,Small surface at the interrupted root could be tail or underlying rump.,,,0,734a26369e96aa2dfc0c401e41310a53b9ba5ec24c28fcc9cfa57525faac46c1
+cuts_16_fox_04,fitting,4865,,uncertainty,low,Truncated surface beside the tail lacks a distal leg landmark.,,,0,734a26369e96aa2dfc0c401e41310a53b9ba5ec24c28fcc9cfa57525faac46c1
+cuts_16_lion_01,fitting,472,torso,composition,medium,Large flank and shoulder reach toward the head connection.,,,0,c1c111a013e768b491ca77f95ac35f93c7eef72c46116f0ad52a5b38a6451861
+cuts_16_lion_01,fitting,808,head,single_category,high,Ear and adjacent head.,ear and side of head,ear and side of head,240,c1c111a013e768b491ca77f95ac35f93c7eef72c46116f0ad52a5b38a6451861
+cuts_16_lion_01,fitting,961,head,composition,medium,Head-side strip extends back along neck.,,,0,c1c111a013e768b491ca77f95ac35f93c7eef72c46116f0ad52a5b38a6451861
+cuts_16_lion_01,fitting,1397,,unknown,low,Small lower mouth fragment has no qualifying view.,,,0,c1c111a013e768b491ca77f95ac35f93c7eef72c46116f0ad52a5b38a6451861
+cuts_16_lion_01,fitting,2689,tail,single_category,high,Slender rear appendage at the rump.,tail,tail,244,c1c111a013e768b491ca77f95ac35f93c7eef72c46116f0ad52a5b38a6451861
+cuts_16_lion_01,fitting,3029,head,single_category,high,Face and muzzle.,face and muzzle,face and muzzle,931,c1c111a013e768b491ca77f95ac35f93c7eef72c46116f0ad52a5b38a6451861
+cuts_16_lion_01,fitting,3477,torso,composition,medium,Dorsal strip runs along back from neck to rump.,,,0,c1c111a013e768b491ca77f95ac35f93c7eef72c46116f0ad52a5b38a6451861
+cuts_16_lion_01,fitting,4913,hindquarters,composition,medium,Rear hip continues into the truncated hind limb.,,,0,c1c111a013e768b491ca77f95ac35f93c7eef72c46116f0ad52a5b38a6451861
+cuts_16_lion_03,fitting,115,torso,single_category,high,Large uninterrupted side wall from behind head to cut edge.,flank,flank,121,69069aacce3a7c02f92376dfbad607a1302d2eba4236b482730d7477956a23b6
+cuts_16_lion_03,fitting,146,neck,composition,medium,Throat patch touches the open lower jaw and neck base.,,,0,69069aacce3a7c02f92376dfbad607a1302d2eba4236b482730d7477956a23b6
+cuts_16_lion_03,fitting,595,,uncertainty,low,Bent paw-bearing limb has its body attachment truncated.,,,0,69069aacce3a7c02f92376dfbad607a1302d2eba4236b482730d7477956a23b6
+cuts_16_lion_03,fitting,941,head,single_category,high,Ear and lateral skull at back of face.,ear and skull,ear and skull,234,69069aacce3a7c02f92376dfbad607a1302d2eba4236b482730d7477956a23b6
+cuts_16_lion_03,fitting,999,head,single_category,high,"Crown, cheek and opposite ear surround the muzzle.",crown and cheek and ear,crown and cheek and ear,496,69069aacce3a7c02f92376dfbad607a1302d2eba4236b482730d7477956a23b6
+cuts_16_lion_03,fitting,3314,torso,single_category,high,Wide central trunk between head end and cut limb roots.,trunk,trunk,358,69069aacce3a7c02f92376dfbad607a1302d2eba4236b482730d7477956a23b6
+cuts_16_lion_03,fitting,4117,head,single_category,high,Highlight covers the projecting muzzle.,muzzle,muzzle,503,69069aacce3a7c02f92376dfbad607a1302d2eba4236b482730d7477956a23b6
+cuts_16_lion_03,fitting,4560,,uncertainty,low,Bent opposite limb lacks a clear shoulder or pelvic landmark.,,,0,69069aacce3a7c02f92376dfbad607a1302d2eba4236b482730d7477956a23b6
+cuts_17_fox_02,fitting,206,torso,composition,high,Large chest and cut trunk narrowing to neck just behind jaw.,,,0,dbe17a21b431aea07706d85efb893269e28bede47950b937d8ea392152719fbd
+cuts_17_fox_02,fitting,1566,head,single_category,high,Nose and distal muzzle.,muzzle and nose,muzzle and nose,920,dbe17a21b431aea07706d85efb893269e28bede47950b937d8ea392152719fbd
+cuts_17_fox_02,fitting,2447,head,single_category,high,Near ear and surrounding temple.,ear and temple,ear and temple,206,dbe17a21b431aea07706d85efb893269e28bede47950b937d8ea392152719fbd
+cuts_17_fox_02,fitting,2976,head,single_category,high,Opposite ear and crown.,ear and crown,crown and ear,324,dbe17a21b431aea07706d85efb893269e28bede47950b937d8ea392152719fbd
+cuts_17_fox_02,fitting,3162,foreleg,single_category,medium,"Paw-bearing limb beneath cranial trunk, opposite the jagged rear cut.",,,0,dbe17a21b431aea07706d85efb893269e28bede47950b937d8ea392152719fbd
+cuts_17_fox_02,fitting,3391,neck,composition,medium,Strip immediately behind cheek extends into throat.,,,0,dbe17a21b431aea07706d85efb893269e28bede47950b937d8ea392152719fbd
+cuts_17_fox_02,fitting,4431,head,single_category,high,Brow and cheek run forward to muzzle.,brow and cheek,brow and cheek,280,dbe17a21b431aea07706d85efb893269e28bede47950b937d8ea392152719fbd
+cuts_17_fox_02,fitting,4792,foreleg,single_category,medium,Other short leg and paw under the same shoulder region.,,,0,dbe17a21b431aea07706d85efb893269e28bede47950b937d8ea392152719fbd
+cuts_17_lion_01,fitting,253,torso,single_category,high,Broad flank extends forward from the hip toward the cut.,flank,flank,156,1e7b901e04633a60504a0434fb4f956f6a5cca840ac6c3ed0f1409fa5f8f1936
+cuts_17_lion_01,fitting,554,torso,single_category,high,Ventral strip follows the belly.,belly,belly,132,1e7b901e04633a60504a0434fb4f956f6a5cca840ac6c3ed0f1409fa5f8f1936
+cuts_17_lion_01,fitting,655,foreleg,single_category,medium,Truncated downward limb is anterior to the belly and tail-bearing hip.,,,0,1e7b901e04633a60504a0434fb4f956f6a5cca840ac6c3ed0f1409fa5f8f1936
+cuts_17_lion_01,fitting,961,torso,single_category,high,Opposite flank spans the ribcage and abdomen.,flank and ribcage and abdomen,flank and ribcage and abdomen,130,1e7b901e04633a60504a0434fb4f956f6a5cca840ac6c3ed0f1409fa5f8f1936
+cuts_17_lion_01,fitting,1096,tail,single_category,high,Thin hanging central appendage ends in a tuft behind the legs.,tail,tail,438,1e7b901e04633a60504a0434fb4f956f6a5cca840ac6c3ed0f1409fa5f8f1936
+cuts_17_lion_01,fitting,1578,hindquarters,single_category,high,Rounded upper rump surrounds the tail root.,rump,rump,202,1e7b901e04633a60504a0434fb4f956f6a5cca840ac6c3ed0f1409fa5f8f1936
+cuts_17_lion_01,fitting,2027,hind leg,single_category,high,Rear thigh descends to a paw beside the tail.,hind thigh and paw,hind thigh and paw,504,1e7b901e04633a60504a0434fb4f956f6a5cca840ac6c3ed0f1409fa5f8f1936
+cuts_17_lion_01,fitting,3185,hind leg,single_category,high,Contralateral weight-bearing leg joins the tail-side hip.,hind leg,hind leg,558,1e7b901e04633a60504a0434fb4f956f6a5cca840ac6c3ed0f1409fa5f8f1936
+cuts_18_cow_06,fitting,1152,torso,single_category,high,Side of abdomen extends up to the dorsal midline.,abdominal wall,abdominal wall,182,905a2313c5bbb17e2592f092167012ebe63a1b6acf58636d0312e67d1b43723a
+cuts_18_cow_06,fitting,1316,hindquarters,composition,high,Rump lateral to the hanging tail continues down the upper thigh.,,,0,905a2313c5bbb17e2592f092167012ebe63a1b6acf58636d0312e67d1b43723a
+cuts_18_cow_06,fitting,2373,tail,single_category,high,Narrow midline appendage hangs from the rump.,tail,tail,326,905a2313c5bbb17e2592f092167012ebe63a1b6acf58636d0312e67d1b43723a
+cuts_18_cow_06,fitting,3053,hind leg,single_category,high,Lower rear leg and hoof align beneath the tail-side thigh.,lower hind leg and hoof,lower hind leg and hoof,382,905a2313c5bbb17e2592f092167012ebe63a1b6acf58636d0312e67d1b43723a
+cuts_18_cow_06,fitting,3084,hindquarters,composition,high,Opposite hip extends onto proximal hind limb.,,,0,905a2313c5bbb17e2592f092167012ebe63a1b6acf58636d0312e67d1b43723a
+cuts_18_cow_06,fitting,3465,torso,single_category,high,Broad abdominal wall arcs between front cut and hip.,abdominal wall,abdominal wall,218,905a2313c5bbb17e2592f092167012ebe63a1b6acf58636d0312e67d1b43723a
+cuts_18_cow_06,fitting,3689,hind leg,single_category,high,Hock and hoof sit immediately forward of hanging tail.,hock and hoof,hock and hoof,372,905a2313c5bbb17e2592f092167012ebe63a1b6acf58636d0312e67d1b43723a
+cuts_18_cow_06,fitting,4551,foreleg,single_category,high,Leg at the cranial cut descends well forward of the pelvic limbs.,foreleg,foreleg,306,905a2313c5bbb17e2592f092167012ebe63a1b6acf58636d0312e67d1b43723a
+cuts_18_fox_04,fitting,193,torso,composition,medium,Back strip runs from trunk into neck and head.,,,0,60ea34d77bc43631517a1c627511d14265d95506ecf157256ed591d33f08c2df
+cuts_18_fox_04,fitting,324,hindquarters,composition,medium,Rear rump and attached hind leg form one highlighted region.,,,0,60ea34d77bc43631517a1c627511d14265d95506ecf157256ed591d33f08c2df
+cuts_18_fox_04,fitting,417,torso,composition,medium,Large ventral trunk patch extends toward the neck and hip.,,,0,60ea34d77bc43631517a1c627511d14265d95506ecf157256ed591d33f08c2df
+cuts_18_fox_04,fitting,750,foreleg,single_category,high,Front leg and paw under the chest.,foreleg and paw,foreleg and paw,502,60ea34d77bc43631517a1c627511d14265d95506ecf157256ed591d33f08c2df
+cuts_18_fox_04,fitting,756,foreleg,single_category,high,Other front leg and paw under the chest.,foreleg and paw,foreleg and paw,471,60ea34d77bc43631517a1c627511d14265d95506ecf157256ed591d33f08c2df
+cuts_18_fox_04,fitting,1063,head,single_category,high,Ear and adjacent head surface.,ear and side of head,ear and side of head,273,60ea34d77bc43631517a1c627511d14265d95506ecf157256ed591d33f08c2df
+cuts_18_fox_04,fitting,1847,torso,single_category,high,Lateral abdomen behind the chest.,abdominal wall,abdominal wall,137,60ea34d77bc43631517a1c627511d14265d95506ecf157256ed591d33f08c2df
+cuts_18_fox_04,fitting,3302,torso,composition,medium,Chest below the head extends toward the neck.,,,0,60ea34d77bc43631517a1c627511d14265d95506ecf157256ed591d33f08c2df
+cuts_18_wolf_03,validation,241,head,single_category,high,Ear and adjacent side of skull.,ear and skull,ear and skull,297,68658a0f3d3fd355ed21d286e551ded288d90a0f376761a200437ff7dc747613
+cuts_18_wolf_03,validation,280,foreleg,composition,high,Leg shaft and shoulder continue onto cut chest surface.,,,0,68658a0f3d3fd355ed21d286e551ded288d90a0f376761a200437ff7dc747613
+cuts_18_wolf_03,validation,812,head,single_category,high,Opposite ear projecting above face.,ear,ear,241,68658a0f3d3fd355ed21d286e551ded288d90a0f376761a200437ff7dc747613
+cuts_18_wolf_03,validation,1257,neck,composition,high,Throat behind jaw spreads onto cut ribcage.,,,0,68658a0f3d3fd355ed21d286e551ded288d90a0f376761a200437ff7dc747613
+cuts_18_wolf_03,validation,3125,head,single_category,high,Face surface surrounds the snout and brow.,face and brow,face and brow,443,68658a0f3d3fd355ed21d286e551ded288d90a0f376761a200437ff7dc747613
+cuts_18_wolf_03,validation,3403,foreleg,single_category,high,Foreleg and paw beneath cranial chest.,foreleg and paw,foreleg and paw,329,68658a0f3d3fd355ed21d286e551ded288d90a0f376761a200437ff7dc747613
+cuts_18_wolf_03,validation,5220,foreleg,single_category,high,Other forepaw continuous with front leg.,front paw,front paw,154,68658a0f3d3fd355ed21d286e551ded288d90a0f376761a200437ff7dc747613
+cuts_18_wolf_03,validation,5653,head,single_category,high,Blunt protruding muzzle.,muzzle,muzzle,1063,68658a0f3d3fd355ed21d286e551ded288d90a0f376761a200437ff7dc747613
+cuts_19_cow_04,fitting,63,hind leg,single_category,high,Rear hoof and shaft beside tail.,lower hind leg and hoof,lower hind leg and hoof,313,3cdaac51bfb791c5a97a56c2b73b95babab9f55a4a00014bb6d2f8c9b1f1ef4b
+cuts_19_cow_04,fitting,367,torso,composition,high,Dorsal strip runs along back to pelvic cap.,,,0,3cdaac51bfb791c5a97a56c2b73b95babab9f55a4a00014bb6d2f8c9b1f1ef4b
+cuts_19_cow_04,fitting,532,hindquarters,composition,high,Upper haunch and narrow abdominal strip extending forward.,,,0,3cdaac51bfb791c5a97a56c2b73b95babab9f55a4a00014bb6d2f8c9b1f1ef4b
+cuts_19_cow_04,fitting,888,torso,single_category,high,Broad flank and chest wall ahead of hip.,flank and chest,flank and chest,176,3cdaac51bfb791c5a97a56c2b73b95babab9f55a4a00014bb6d2f8c9b1f1ef4b
+cuts_19_cow_04,fitting,1528,tail,single_category,high,Long thin tail hanging behind hind legs.,tail,tail,256,3cdaac51bfb791c5a97a56c2b73b95babab9f55a4a00014bb6d2f8c9b1f1ef4b
+cuts_19_cow_04,fitting,1698,hindquarters,single_category,medium,Rounded pelvic patch medial to hind thigh.,,,0,3cdaac51bfb791c5a97a56c2b73b95babab9f55a4a00014bb6d2f8c9b1f1ef4b
+cuts_19_cow_04,fitting,2399,hind leg,composition,high,Cut opposite hind leg reaches up to outer rump.,,,0,3cdaac51bfb791c5a97a56c2b73b95babab9f55a4a00014bb6d2f8c9b1f1ef4b
+cuts_19_cow_04,fitting,2516,foreleg,single_category,high,Front hoof and lower leg beneath cut chest.,lower foreleg and hoof,lower foreleg and hoof,112,3cdaac51bfb791c5a97a56c2b73b95babab9f55a4a00014bb6d2f8c9b1f1ef4b
+cuts_19_dog_03,fitting,320,hind leg,single_category,high,Hock and paw beneath tail-side hind thigh.,hock and hind paw,hock and hind paw,262,675a592ec44d593c9569f81a4cc7ac11b6601e8f1f4a9c31651324fb198d2b1a
+cuts_19_dog_03,fitting,418,torso,composition,high,Dorsal flank extends back over pelvic cap.,,,0,675a592ec44d593c9569f81a4cc7ac11b6601e8f1f4a9c31651324fb198d2b1a
+cuts_19_dog_03,fitting,680,torso,single_category,high,Anterior cut abdominal wall.,abdominal wall,abdominal wall,194,675a592ec44d593c9569f81a4cc7ac11b6601e8f1f4a9c31651324fb198d2b1a
+cuts_19_dog_03,fitting,916,hindquarters,composition,high,Rounded hip continuous with large thigh.,,,0,675a592ec44d593c9569f81a4cc7ac11b6601e8f1f4a9c31651324fb198d2b1a
+cuts_19_dog_03,fitting,1036,hind leg,composition,high,Other rear thigh rises to rump.,,,0,675a592ec44d593c9569f81a4cc7ac11b6601e8f1f4a9c31651324fb198d2b1a
+cuts_19_dog_03,fitting,1217,tail,single_category,high,Unpaired curved tail between rear legs.,tail,tail,407,675a592ec44d593c9569f81a4cc7ac11b6601e8f1f4a9c31651324fb198d2b1a
+cuts_19_dog_03,fitting,1450,hind leg,single_category,high,Inner surface of extended hind thigh.,inner hind thigh,inner hind thigh,173,675a592ec44d593c9569f81a4cc7ac11b6601e8f1f4a9c31651324fb198d2b1a
+cuts_19_dog_03,fitting,2348,hind leg,single_category,high,Other hind hock and paw.,hock and hind paw,hock and hind paw,245,675a592ec44d593c9569f81a4cc7ac11b6601e8f1f4a9c31651324fb198d2b1a
+cuts_19_fox_02,fitting,109,foreleg,single_category,high,Long limb beside the face descends from the shoulder to the wrist.,foreleg to wrist,foreleg to wrist,206,f3eaf27d03069fd806f7f0e464641af284e0a6a9274a9d7b2f739268c79d19a1
+cuts_19_fox_02,fitting,625,foreleg,single_category,high,Opposite bent forelimb ends in a paw below the cranial trunk.,foreleg and paw,foreleg and paw,404,f3eaf27d03069fd806f7f0e464641af284e0a6a9274a9d7b2f739268c79d19a1
+cuts_19_fox_02,fitting,1145,head,single_category,high,Facial surface extends between the ears and muzzle.,face,face,453,f3eaf27d03069fd806f7f0e464641af284e0a6a9274a9d7b2f739268c79d19a1
+cuts_19_fox_02,fitting,2768,head,single_category,high,Underside of the snout has a pointed nose profile.,underside of muzzle,underside of muzzle,770,f3eaf27d03069fd806f7f0e464641af284e0a6a9274a9d7b2f739268c79d19a1
+cuts_19_fox_02,fitting,2896,head,single_category,high,Triangular ear joins the lateral skull.,ear and skull,ear and skull,369,f3eaf27d03069fd806f7f0e464641af284e0a6a9274a9d7b2f739268c79d19a1
+cuts_19_fox_02,fitting,4409,head,single_category,high,Patch follows the opposite ear.,ear,ear,198,f3eaf27d03069fd806f7f0e464641af284e0a6a9274a9d7b2f739268c79d19a1
+cuts_19_fox_02,fitting,4687,torso,composition,medium,Broad ribcage narrows behind the skull.,,,0,f3eaf27d03069fd806f7f0e464641af284e0a6a9274a9d7b2f739268c79d19a1
+cuts_19_fox_02,fitting,4772,foreleg,single_category,high,Distal paw is continuous with the long shoulder-side limb.,front paw,front paw,249,f3eaf27d03069fd806f7f0e464641af284e0a6a9274a9d7b2f739268c79d19a1
+cuts_1_dog_02,fitting,105,hind leg,single_category,high,Hind leg beside free tail.,hind leg,hind leg,420,bf96c0f191cfcafa595e0781fa6dd64b874eae000b847974673bdaec960d459f
+cuts_1_dog_02,fitting,296,hind leg,single_category,high,Opposite rear lower limb and paw.,lower hind leg and paw,lower hind leg and paw,388,bf96c0f191cfcafa595e0781fa6dd64b874eae000b847974673bdaec960d459f
+cuts_1_dog_02,fitting,484,torso,single_category,high,Ventral belly strip anterior to hips.,belly,belly,114,bf96c0f191cfcafa595e0781fa6dd64b874eae000b847974673bdaec960d459f
+cuts_1_dog_02,fitting,1267,tail,single_category,high,Tail tapers freely behind the rump.,tail,tail,416,bf96c0f191cfcafa595e0781fa6dd64b874eae000b847974673bdaec960d459f
+cuts_1_dog_02,fitting,1489,hindquarters,composition,high,Broad haunch extends onto proximal rear thigh.,,,0,bf96c0f191cfcafa595e0781fa6dd64b874eae000b847974673bdaec960d459f
+cuts_1_dog_02,fitting,2153,torso,composition,medium,Cut anterior chest runs forward toward neck remnant.,,,0,bf96c0f191cfcafa595e0781fa6dd64b874eae000b847974673bdaec960d459f
+cuts_1_dog_02,fitting,2291,torso,composition,high,Dorsal strip links back to rump above tail.,,,0,bf96c0f191cfcafa595e0781fa6dd64b874eae000b847974673bdaec960d459f
+cuts_1_dog_02,fitting,4482,foreleg,single_category,high,Anterior limb and paw descend from the cut chest.,foreleg and paw,foreleg and paw,358,bf96c0f191cfcafa595e0781fa6dd64b874eae000b847974673bdaec960d459f
+cuts_1_lion_04,fitting,149,torso,composition,high,Shoulder and chest broaden into trunk behind the neck.,,,0,63f47e7de8cebe07c779d4d6ff081305d61d7d0519a13272c2b63911fd8fcafc
+cuts_1_lion_04,fitting,240,,unknown,low,Very small lower-mouth projection has only context views.,,,0,63f47e7de8cebe07c779d4d6ff081305d61d7d0519a13272c2b63911fd8fcafc
+cuts_1_lion_04,fitting,704,foreleg,single_category,high,Forepaw and lower leg beneath the chest.,lower foreleg and paw,lower foreleg and paw,371,63f47e7de8cebe07c779d4d6ff081305d61d7d0519a13272c2b63911fd8fcafc
+cuts_1_lion_04,fitting,1037,foreleg,single_category,high,Other forelimb extends forward below the head.,foreleg,foreleg,380,63f47e7de8cebe07c779d4d6ff081305d61d7d0519a13272c2b63911fd8fcafc
+cuts_1_lion_04,fitting,2279,head,composition,medium,Lower jaw border continues under the throat.,,,0,63f47e7de8cebe07c779d4d6ff081305d61d7d0519a13272c2b63911fd8fcafc
+cuts_1_lion_04,fitting,3239,neck,composition,medium,Mane-like upper neck strip reaches the cheek.,,,0,63f47e7de8cebe07c779d4d6ff081305d61d7d0519a13272c2b63911fd8fcafc
+cuts_1_lion_04,fitting,4144,head,single_category,high,Rounded muzzle tip is clear from the front.,muzzle tip,muzzle tip,383,63f47e7de8cebe07c779d4d6ff081305d61d7d0519a13272c2b63911fd8fcafc
+cuts_1_lion_04,fitting,4376,head,single_category,high,Skull and face surround the muzzle.,skull and face,face and skull,426,63f47e7de8cebe07c779d4d6ff081305d61d7d0519a13272c2b63911fd8fcafc
+cuts_1_wolf_01,fitting,2,torso,composition,medium,Truncated ribcage includes a strip down the shoulder attachment.,,,0,3fea7216596bb18f6655f5c12e7d6c61547471d777781183d07c91295d2e0a92
+cuts_1_wolf_01,fitting,203,neck,single_category,high,Throat runs back from jaw toward the chest.,throat,throat,156,3fea7216596bb18f6655f5c12e7d6c61547471d777781183d07c91295d2e0a92
+cuts_1_wolf_01,fitting,235,head,single_category,high,Patch surrounds the lower muzzle.,lower muzzle,lower muzzle,913,3fea7216596bb18f6655f5c12e7d6c61547471d777781183d07c91295d2e0a92
+cuts_1_wolf_01,fitting,730,head,single_category,high,Erect pinna and adjoining crown.,ear and crown,crown and ear,325,3fea7216596bb18f6655f5c12e7d6c61547471d777781183d07c91295d2e0a92
+cuts_1_wolf_01,fitting,2509,head,single_category,high,Foreface extends from brow to nose.,forehead and nose,forehead and nose,434,3fea7216596bb18f6655f5c12e7d6c61547471d777781183d07c91295d2e0a92
+cuts_1_wolf_01,fitting,3123,neck,single_category,high,Broad nape bridges skull and shoulder.,nape,nape,193,3fea7216596bb18f6655f5c12e7d6c61547471d777781183d07c91295d2e0a92
+cuts_1_wolf_01,fitting,4347,head,single_category,high,Opposite pointed ear.,ear,ear,211,3fea7216596bb18f6655f5c12e7d6c61547471d777781183d07c91295d2e0a92
+cuts_1_wolf_01,fitting,4689,foreleg,single_category,high,Intact lower leg and paw directly below the shoulder.,lower foreleg and paw,lower foreleg and paw,354,3fea7216596bb18f6655f5c12e7d6c61547471d777781183d07c91295d2e0a92
+cuts_20_cow_03,validation,217,hindquarters,single_category,high,Rounded rear surface flanking tail.,rump,rump,289,36b26a207529e7811c792a284563cead194b61b077080a3a680ca5d20d2e7056
+cuts_20_cow_03,validation,726,hindquarters,composition,high,Other hip cap and adjacent dorsal abdomen.,,,0,36b26a207529e7811c792a284563cead194b61b077080a3a680ca5d20d2e7056
+cuts_20_cow_03,validation,756,tail,single_category,high,Distinct narrow tail shaft down the rump.,tail,tail,263,36b26a207529e7811c792a284563cead194b61b077080a3a680ca5d20d2e7056
+cuts_20_cow_03,validation,887,hind leg,single_category,high,Rear leg and hoof below tail-bearing thigh.,hind leg and hoof,hind leg and hoof,388,36b26a207529e7811c792a284563cead194b61b077080a3a680ca5d20d2e7056
+cuts_20_cow_03,validation,999,foreleg,single_category,high,Truncated front leg and hoof under cut anterior chest.,foreleg and hoof,foreleg and hoof,302,36b26a207529e7811c792a284563cead194b61b077080a3a680ca5d20d2e7056
+cuts_20_cow_03,validation,2655,hind leg,single_category,high,Contralateral hind leg below pelvic cap.,hind leg,hind leg,357,36b26a207529e7811c792a284563cead194b61b077080a3a680ca5d20d2e7056
+cuts_20_cow_03,validation,2965,torso,single_category,high,Broad abdominal wall and chest above front limbs.,abdomen and chest,abdomen and chest,425,36b26a207529e7811c792a284563cead194b61b077080a3a680ca5d20d2e7056
+cuts_20_cow_03,validation,4591,foreleg,single_category,high,Other foreleg from cut chest to hoof.,foreleg and hoof,foreleg and hoof,324,36b26a207529e7811c792a284563cead194b61b077080a3a680ca5d20d2e7056
+cuts_20_dog_04,fitting,35,hindquarters,composition,high,Tail base and hip spread down the outside of the thigh.,,,0,2234d3abbb387b9d9c96f8945e90528fbafe1ed6b7e9bba37a2b83ac9c50c466
+cuts_20_dog_04,fitting,351,hindquarters,composition,high,Broad opposite haunch tapers down toward the hock.,,,0,2234d3abbb387b9d9c96f8945e90528fbafe1ed6b7e9bba37a2b83ac9c50c466
+cuts_20_dog_04,fitting,960,torso,single_category,high,Barrel-shaped trunk ahead of both haunches.,trunk,trunk,305,2234d3abbb387b9d9c96f8945e90528fbafe1ed6b7e9bba37a2b83ac9c50c466
+cuts_20_dog_04,fitting,1724,foreleg,single_category,high,Isolated leg attaches at the forward edge of the remaining body.,foreleg,foreleg,344,2234d3abbb387b9d9c96f8945e90528fbafe1ed6b7e9bba37a2b83ac9c50c466
+cuts_20_dog_04,fitting,1807,hind leg,single_category,high,Inner thigh continues down the far rear limb.,inner hind thigh and lower leg,inner hind thigh and lower leg,359,2234d3abbb387b9d9c96f8945e90528fbafe1ed6b7e9bba37a2b83ac9c50c466
+cuts_20_dog_04,fitting,2285,tail,single_category,high,Curved appendage projects from mid-rump.,tail,tail,431,2234d3abbb387b9d9c96f8945e90528fbafe1ed6b7e9bba37a2b83ac9c50c466
+cuts_20_dog_04,fitting,2857,hind leg,single_category,high,Lower hind limb below the broad haunch includes the paw.,lower hind leg and paw,lower hind leg and paw,341,2234d3abbb387b9d9c96f8945e90528fbafe1ed6b7e9bba37a2b83ac9c50c466
+cuts_20_dog_04,fitting,4356,hind leg,single_category,high,Paw caps the extended far hind limb.,hind paw,hind paw,103,2234d3abbb387b9d9c96f8945e90528fbafe1ed6b7e9bba37a2b83ac9c50c466
+cuts_20_dog_06,fitting,1094,torso,single_category,high,Abdominal wall in front of tail-bearing pelvis.,abdominal wall,abdominal wall,216,63d890757cdfc47187ed7e446480d07febe7895af0ed9681a2685eabfb7726ad
+cuts_20_dog_06,fitting,1197,foreleg,single_category,high,Paw and shaft on one side of the anterior cut.,lower foreleg and paw,lower foreleg and paw,365,63d890757cdfc47187ed7e446480d07febe7895af0ed9681a2685eabfb7726ad
+cuts_20_dog_06,fitting,1594,foreleg,single_category,high,Other cranial leg extends away from trunk.,foreleg,foreleg,377,63d890757cdfc47187ed7e446480d07febe7895af0ed9681a2685eabfb7726ad
+cuts_20_dog_06,fitting,1650,hind leg,single_category,high,Rear thigh and paw immediately beside tail.,hind thigh and paw,hind thigh and paw,571,63d890757cdfc47187ed7e446480d07febe7895af0ed9681a2685eabfb7726ad
+cuts_20_dog_06,fitting,1734,torso,single_category,high,Broad flank extends along the middle of the body.,flank,flank,112,63d890757cdfc47187ed7e446480d07febe7895af0ed9681a2685eabfb7726ad
+cuts_20_dog_06,fitting,1872,tail,single_category,high,Midline rear appendage curves away from the haunches.,tail,tail,496,63d890757cdfc47187ed7e446480d07febe7895af0ed9681a2685eabfb7726ad
+cuts_20_dog_06,fitting,3133,hindquarters,single_category,high,Cap of rump spans the tail root.,rump,rump,153,63d890757cdfc47187ed7e446480d07febe7895af0ed9681a2685eabfb7726ad
+cuts_20_dog_06,fitting,3288,hind leg,single_category,high,Bent opposite hind leg under tail-side hip.,hind leg,hind leg,527,63d890757cdfc47187ed7e446480d07febe7895af0ed9681a2685eabfb7726ad
+cuts_20_fox_02,fitting,1000,head,single_category,high,Narrow muzzle tip with a distinct mouth line.,muzzle tip,muzzle tip,745,fb861690d62e624878d4a19f040521587b8c60ea438e43e2fbc0e51a0659919c
+cuts_20_fox_02,fitting,1297,foreleg,single_category,high,Leg and paw emerge below the truncated chest behind the jaw.,foreleg and paw,foreleg and paw,406,fb861690d62e624878d4a19f040521587b8c60ea438e43e2fbc0e51a0659919c
+cuts_20_fox_02,fitting,1819,head,single_category,high,Narrow tooth-bearing margin of the cut jaw.,jaw and teeth,jaw and teeth,210,fb861690d62e624878d4a19f040521587b8c60ea438e43e2fbc0e51a0659919c
+cuts_20_fox_02,fitting,2201,foreleg,single_category,high,Opposite forelimb shaft runs beside the muzzle toward the paw.,foreleg shaft,foreleg shaft,185,fb861690d62e624878d4a19f040521587b8c60ea438e43e2fbc0e51a0659919c
+cuts_20_fox_02,fitting,2244,torso,single_category,medium,Broad cut chest surface between the two forelimb roots.,,,0,fb861690d62e624878d4a19f040521587b8c60ea438e43e2fbc0e51a0659919c
+cuts_20_fox_02,fitting,2310,foreleg,single_category,high,Distal paw is continuous with the projecting forelimb.,front paw,front paw,254,fb861690d62e624878d4a19f040521587b8c60ea438e43e2fbc0e51a0659919c
+cuts_20_fox_02,fitting,2398,neck,composition,medium,Ventral throat surface narrows into the back of the lower jaw.,,,0,fb861690d62e624878d4a19f040521587b8c60ea438e43e2fbc0e51a0659919c
+cuts_20_fox_02,fitting,2402,torso,composition,medium,Lateral chest surface tapers forward toward the throat.,,,0,fb861690d62e624878d4a19f040521587b8c60ea438e43e2fbc0e51a0659919c
+cuts_21_cow_04,fitting,504,foreleg,single_category,high,Cranial lower leg under chest far from tail.,lower foreleg,lower foreleg,258,6454b76f25b652e6b04c64e74966c542c04516d573c3b859083bf47a28553a8c
+cuts_21_cow_04,fitting,1720,torso,single_category,high,Broad flank and abdominal barrel.,flank and abdomen,flank and abdomen,328,6454b76f25b652e6b04c64e74966c542c04516d573c3b859083bf47a28553a8c
+cuts_21_cow_04,fitting,1935,hind leg,single_category,high,Lower hind leg and hoof below tail-bearing pelvis.,lower hind leg and hoof,lower hind leg and hoof,464,6454b76f25b652e6b04c64e74966c542c04516d573c3b859083bf47a28553a8c
+cuts_21_cow_04,fitting,2174,tail,composition,high,Hanging tail includes a patch on adjacent rump.,,,0,6454b76f25b652e6b04c64e74966c542c04516d573c3b859083bf47a28553a8c
+cuts_21_cow_04,fitting,2776,hind leg,single_category,high,Opposite rear leg from lower thigh to hoof.,hind leg and hoof,hind leg and hoof,325,6454b76f25b652e6b04c64e74966c542c04516d573c3b859083bf47a28553a8c
+cuts_21_cow_04,fitting,3101,hindquarters,composition,high,Pelvic wall beside tail extends onto upper thigh.,,,0,6454b76f25b652e6b04c64e74966c542c04516d573c3b859083bf47a28553a8c
+cuts_21_cow_04,fitting,3394,torso,composition,high,Cut chest and upper foreleg attachments.,,,0,6454b76f25b652e6b04c64e74966c542c04516d573c3b859083bf47a28553a8c
+cuts_21_cow_04,fitting,4799,foreleg,single_category,high,Other cranial lower leg and hoof.,lower foreleg and hoof,lower foreleg and hoof,368,6454b76f25b652e6b04c64e74966c542c04516d573c3b859083bf47a28553a8c
+cuts_21_dog_01,fitting,942,foreleg,single_category,high,"Forward leg beneath cut chest, separated from tail-bearing limbs.",foreleg,foreleg,410,440fe32a5fd8bb1f15036e8da365df24246d242462cba6ec50677bf93b4226f7
+cuts_21_dog_01,fitting,1078,torso,single_category,high,Broad central belly and chest.,belly and chest,belly and chest,441,440fe32a5fd8bb1f15036e8da365df24246d242462cba6ec50677bf93b4226f7
+cuts_21_dog_01,fitting,1334,tail,single_category,high,Thick tail curves across rear silhouette.,tail,tail,351,440fe32a5fd8bb1f15036e8da365df24246d242462cba6ec50677bf93b4226f7
+cuts_21_dog_01,fitting,3127,,unknown,low,Narrow sliver beside tail root lacks qualifying coverage.,,,0,440fe32a5fd8bb1f15036e8da365df24246d242462cba6ec50677bf93b4226f7
+cuts_21_dog_01,fitting,3722,hind leg,single_category,high,Rear leg with visible paw directly beneath tail attachment.,hind leg and paw,hind leg and paw,499,440fe32a5fd8bb1f15036e8da365df24246d242462cba6ec50677bf93b4226f7
+cuts_21_dog_01,fitting,3751,hindquarters,composition,high,Upper hip continues down to proximal hind limb.,,,0,440fe32a5fd8bb1f15036e8da365df24246d242462cba6ec50677bf93b4226f7
+cuts_21_dog_01,fitting,3973,foreleg,single_category,high,Opposite front leg beneath anterior cut.,foreleg,foreleg,357,440fe32a5fd8bb1f15036e8da365df24246d242462cba6ec50677bf93b4226f7
+cuts_21_dog_01,fitting,4451,hind leg,single_category,high,Other rear leg descends from the broad hip beside tail.,hind leg,hind leg,246,440fe32a5fd8bb1f15036e8da365df24246d242462cba6ec50677bf93b4226f7
+cuts_21_dog_09,fitting,737,hind leg,single_category,high,Leg and paw descend from the rear near the tail.,hind leg and paw,hind leg and paw,366,fc443ff25efe07b4157a0c42790d3274232f9b709632d817517c35433fc43937
+cuts_21_dog_09,fitting,791,torso,single_category,high,Middle trunk connects the distant limb to the rear body.,trunk,trunk,187,fc443ff25efe07b4157a0c42790d3274232f9b709632d817517c35433fc43937
+cuts_21_dog_09,fitting,826,hind leg,single_category,high,Paw at the end of the leg beneath the rump.,hind paw,hind paw,179,fc443ff25efe07b4157a0c42790d3274232f9b709632d817517c35433fc43937
+cuts_21_dog_09,fitting,1018,tail,single_category,high,Narrow projection at the rear of the body.,tail,tail,699,fc443ff25efe07b4157a0c42790d3274232f9b709632d817517c35433fc43937
+cuts_21_dog_09,fitting,1096,foreleg,single_category,medium,Limb and paw at the opposite end from the tail.,,,0,fc443ff25efe07b4157a0c42790d3274232f9b709632d817517c35433fc43937
+cuts_21_dog_09,fitting,2450,hind leg,single_category,high,Leg shaft beneath the rump near the tail.,hind leg shaft,hind leg shaft,219,fc443ff25efe07b4157a0c42790d3274232f9b709632d817517c35433fc43937
+cuts_21_dog_09,fitting,2914,hindquarters,single_category,high,Upper rump strip adjacent to the tail base.,upper rump,upper rump,153,fc443ff25efe07b4157a0c42790d3274232f9b709632d817517c35433fc43937
+cuts_21_dog_09,fitting,3113,hindquarters,single_category,high,Broad rear body above the hind limbs and tail base.,rump,rump,102,fc443ff25efe07b4157a0c42790d3274232f9b709632d817517c35433fc43937
+cuts_21_fox_01,fitting,631,,uncertainty,low,"Limb shaft and attachment are visible, but neither head nor tail establishes which end is anterior.",,,0,1aad9aa2ae8e7449d072673c1cfa8ab4d1039d88e77688e1cdd038e2b3224917
+cuts_21_fox_01,fitting,690,,uncertainty,low,Opposite limb shaft is visible but front versus rear identity is unresolved.,,,0,1aad9aa2ae8e7449d072673c1cfa8ab4d1039d88e77688e1cdd038e2b3224917
+cuts_21_fox_01,fitting,1406,,uncertainty,low,Broad body segment cannot be reliably placed as torso or rump without either end.,,,0,1aad9aa2ae8e7449d072673c1cfa8ab4d1039d88e77688e1cdd038e2b3224917
+cuts_21_fox_01,fitting,1558,torso,single_category,medium,Ventral middle body patch between the two limb pairs.,,,0,1aad9aa2ae8e7449d072673c1cfa8ab4d1039d88e77688e1cdd038e2b3224917
+cuts_21_fox_01,fitting,2152,,uncertainty,low,"Large upper limb and paw, but the missing head and tail leave its front or rear identity uncertain.",,,0,1aad9aa2ae8e7449d072673c1cfa8ab4d1039d88e77688e1cdd038e2b3224917
+cuts_21_fox_01,fitting,3837,,uncertainty,low,Leg and paw at the opposite end of the body with no reliable orientation cue.,,,0,1aad9aa2ae8e7449d072673c1cfa8ab4d1039d88e77688e1cdd038e2b3224917
+cuts_21_fox_01,fitting,4005,,uncertainty,low,Paw on an unidentified limb; front or rear cannot be resolved.,,,0,1aad9aa2ae8e7449d072673c1cfa8ab4d1039d88e77688e1cdd038e2b3224917
+cuts_21_fox_01,fitting,4007,,uncertainty,low,Other paw on an unidentified limb; front or rear cannot be resolved.,,,0,1aad9aa2ae8e7449d072673c1cfa8ab4d1039d88e77688e1cdd038e2b3224917
+cuts_22_cow_07,fitting,222,hindquarters,composition,high,Pelvic cap and lumbar flank wrap around the tail-bearing rump.,,,0,1f6e7ef4898f9e57ad48aa37692c9458e59abce808d5787e67160c47251e5fdd
+cuts_22_cow_07,fitting,1367,torso,single_category,high,Ventral belly strip behind the front legs.,belly,belly,166,1f6e7ef4898f9e57ad48aa37692c9458e59abce808d5787e67160c47251e5fdd
+cuts_22_cow_07,fitting,1576,foreleg,single_category,high,Cranial lower leg forward of rear haunches.,lower foreleg,lower foreleg,294,1f6e7ef4898f9e57ad48aa37692c9458e59abce808d5787e67160c47251e5fdd
+cuts_22_cow_07,fitting,1925,hind leg,single_category,high,Bent hind leg and hoof below tail-bearing hip.,hind leg and hoof,hind leg and hoof,540,1f6e7ef4898f9e57ad48aa37692c9458e59abce808d5787e67160c47251e5fdd
+cuts_22_cow_07,fitting,2136,hind leg,single_category,high,Other hind leg includes medial thigh and hoof.,hind thigh and hoof,hind thigh and hoof,467,1f6e7ef4898f9e57ad48aa37692c9458e59abce808d5787e67160c47251e5fdd
+cuts_22_cow_07,fitting,2540,tail,single_category,high,Long narrow tail descends behind legs.,tail,tail,251,1f6e7ef4898f9e57ad48aa37692c9458e59abce808d5787e67160c47251e5fdd
+cuts_22_cow_07,fitting,3325,foreleg,single_category,high,Extended foreleg under the truncated anterior body.,foreleg,foreleg,356,1f6e7ef4898f9e57ad48aa37692c9458e59abce808d5787e67160c47251e5fdd
+cuts_22_cow_07,fitting,3581,torso,single_category,high,Ribcage occupies middle of trunk between hips and shoulders.,ribcage,ribcage,314,1f6e7ef4898f9e57ad48aa37692c9458e59abce808d5787e67160c47251e5fdd
+cuts_22_dog_05,fitting,294,hind leg,single_category,high,Oblique limb emerges directly from beneath the tail-side rump.,hind leg,hind leg,330,ee3637489c441dee8900a3a723f416b8753f76d792b2a5724564d6c693dcc6ef
+cuts_22_dog_05,fitting,1155,tail,single_category,high,Narrow rear projection arising from the rump.,tail,tail,360,ee3637489c441dee8900a3a723f416b8753f76d792b2a5724564d6c693dcc6ef
+cuts_22_dog_05,fitting,2274,foreleg,single_category,medium,Leg and paw arise on the forward side of the partial trunk.,,,0,ee3637489c441dee8900a3a723f416b8753f76d792b2a5724564d6c693dcc6ef
+cuts_22_dog_05,fitting,2831,hindquarters,single_category,high,Large rump surface surrounds the tail base.,rump,rump,307,ee3637489c441dee8900a3a723f416b8753f76d792b2a5724564d6c693dcc6ef
+cuts_22_dog_05,fitting,2974,hind leg,single_category,high,Leg and paw descend from the rump next to the tail.,hind leg and paw,hind leg and paw,387,ee3637489c441dee8900a3a723f416b8753f76d792b2a5724564d6c693dcc6ef
+cuts_22_dog_05,fitting,3424,hindquarters,single_category,high,Strip at the underside and side of the rump.,lower rump and flank,lower rump and flank,194,ee3637489c441dee8900a3a723f416b8753f76d792b2a5724564d6c693dcc6ef
+cuts_22_dog_05,fitting,3869,torso,composition,medium,Body strip extends forward from the rump into the truncated trunk.,,,0,ee3637489c441dee8900a3a723f416b8753f76d792b2a5724564d6c693dcc6ef
+cuts_22_dog_05,fitting,4530,foreleg,single_category,medium,Limb and paw extend from the forward side of the trunk.,,,0,ee3637489c441dee8900a3a723f416b8753f76d792b2a5724564d6c693dcc6ef
+cuts_22_dog_07,validation,4,torso,composition,medium,Thin chest remnant covers shoulder and proximal forelimb.,,,0,c9214ff43192c7a8ee7390fb81e6b9d1e64e41033c32562813030a4d88e449cc
+cuts_22_dog_07,validation,163,head,single_category,high,Lower jaw tip distinct below upper muzzle.,lower jaw tip,lower jaw tip,240,c9214ff43192c7a8ee7390fb81e6b9d1e64e41033c32562813030a4d88e449cc
+cuts_22_dog_07,validation,378,foreleg,single_category,high,Single long limb with paw descends from shoulder behind head.,foreleg and paw,foreleg and paw,367,c9214ff43192c7a8ee7390fb81e6b9d1e64e41033c32562813030a4d88e449cc
+cuts_22_dog_07,validation,406,head,single_category,high,Surviving pointed ear and base.,ear and base,ear and base,117,c9214ff43192c7a8ee7390fb81e6b9d1e64e41033c32562813030a4d88e449cc
+cuts_22_dog_07,validation,777,head,single_category,high,Side and underside of jaw just behind muzzle tip.,lower jaw,lower jaw,252,c9214ff43192c7a8ee7390fb81e6b9d1e64e41033c32562813030a4d88e449cc
+cuts_22_dog_07,validation,1168,head,single_category,high,Upper and lateral skull anterior to ear.,skull,skull,370,c9214ff43192c7a8ee7390fb81e6b9d1e64e41033c32562813030a4d88e449cc
+cuts_22_dog_07,validation,1327,neck,single_category,high,Narrow throat bridge joins jaw to cut chest.,throat,throat,112,c9214ff43192c7a8ee7390fb81e6b9d1e64e41033c32562813030a4d88e449cc
+cuts_22_dog_07,validation,1597,head,single_category,high,Nasal bridge and muzzle.,nasal bridge and muzzle,nasal bridge and muzzle,384,c9214ff43192c7a8ee7390fb81e6b9d1e64e41033c32562813030a4d88e449cc
+cuts_23_cow_03,validation,236,hindquarters,composition,high,Lateral pelvic surface continues onto bent upper thigh.,,,0,56c4b43075e7b42594ac61a27aa870d5439b163e2d590e8c906cf1e1ce9472c9
+cuts_23_cow_03,validation,809,hind leg,single_category,high,Rear leg and hoof below opposite haunch.,hind leg and hoof,hind leg and hoof,340,56c4b43075e7b42594ac61a27aa870d5439b163e2d590e8c906cf1e1ce9472c9
+cuts_23_cow_03,validation,1229,hindquarters,single_category,high,Opposite rump immediately beside hanging tail.,rump,rump,202,56c4b43075e7b42594ac61a27aa870d5439b163e2d590e8c906cf1e1ce9472c9
+cuts_23_cow_03,validation,1348,hindquarters,single_category,high,Dorsal pelvic cap above tail base.,upper pelvis,upper pelvis,96,56c4b43075e7b42594ac61a27aa870d5439b163e2d590e8c906cf1e1ce9472c9
+cuts_23_cow_03,validation,1927,torso,single_category,high,Back and flank anterior to the hip.,back and flank,back and flank,276,56c4b43075e7b42594ac61a27aa870d5439b163e2d590e8c906cf1e1ce9472c9
+cuts_23_cow_03,validation,2159,tail,single_category,high,Slender hanging tail separate from limbs.,tail,tail,274,56c4b43075e7b42594ac61a27aa870d5439b163e2d590e8c906cf1e1ce9472c9
+cuts_23_cow_03,validation,2972,hind leg,single_category,high,Other rear lower leg and hoof.,lower hind leg and hoof,lower hind leg and hoof,432,56c4b43075e7b42594ac61a27aa870d5439b163e2d590e8c906cf1e1ce9472c9
+cuts_23_cow_03,validation,3284,torso,single_category,high,Ventral belly extends forward to cut edge.,belly,belly,193,56c4b43075e7b42594ac61a27aa870d5439b163e2d590e8c906cf1e1ce9472c9
+cuts_23_cow_08,fitting,1264,torso,single_category,high,Mid-body flank anterior to tail-bearing rear.,flank,flank,157,89a3fff5e9b2fdd5b01d6d5c4c91c27f468e62177b7d27649f7aee69a27b01bc
+cuts_23_cow_08,fitting,1503,torso,single_category,high,Large opposite abdominal wall.,abdominal wall,abdominal wall,258,89a3fff5e9b2fdd5b01d6d5c4c91c27f468e62177b7d27649f7aee69a27b01bc
+cuts_23_cow_08,fitting,1718,hindquarters,composition,high,Rounded haunch continues to the cut hind foot.,,,0,89a3fff5e9b2fdd5b01d6d5c4c91c27f468e62177b7d27649f7aee69a27b01bc
+cuts_23_cow_08,fitting,2778,hind leg,single_category,high,Opposite short hind limb with hoof beneath tail.,hind leg and hoof,hind leg and hoof,437,89a3fff5e9b2fdd5b01d6d5c4c91c27f468e62177b7d27649f7aee69a27b01bc
+cuts_23_cow_08,fitting,2916,head,composition,medium,Thin ear-like cranial projection joins the truncated poll.,,,0,89a3fff5e9b2fdd5b01d6d5c4c91c27f468e62177b7d27649f7aee69a27b01bc
+cuts_23_cow_08,fitting,3050,hindquarters,single_category,high,Broad pelvic cap above tail and hind legs.,upper pelvis,upper pelvis,162,89a3fff5e9b2fdd5b01d6d5c4c91c27f468e62177b7d27649f7aee69a27b01bc
+cuts_23_cow_08,fitting,3724,head,single_category,medium,Lateral ear-like projection at the end opposite the tail.,,,0,89a3fff5e9b2fdd5b01d6d5c4c91c27f468e62177b7d27649f7aee69a27b01bc
+cuts_23_cow_08,fitting,4064,tail,single_category,high,Unpaired narrow shaft descends down centre of rear.,tail,tail,327,89a3fff5e9b2fdd5b01d6d5c4c91c27f468e62177b7d27649f7aee69a27b01bc
+cuts_24_cow_03,validation,454,torso,single_category,high,Belly and lower flank anterior to the hips.,belly and flank,belly and flank,143,f7862f66d51b5bd7f15e94f0c377b9900e69590a7634848e3a8b21441c165a3a
+cuts_24_cow_03,validation,606,hindquarters,single_category,high,Dorsal rump cap wraps around tail attachment.,upper rump,upper rump,175,f7862f66d51b5bd7f15e94f0c377b9900e69590a7634848e3a8b21441c165a3a
+cuts_24_cow_03,validation,772,hindquarters,composition,high,Opposite haunch and adjacent ventral abdominal strip.,,,0,f7862f66d51b5bd7f15e94f0c377b9900e69590a7634848e3a8b21441c165a3a
+cuts_24_cow_03,validation,1854,hind leg,single_category,high,Cut rear leg beside tail.,hind leg,hind leg,214,f7862f66d51b5bd7f15e94f0c377b9900e69590a7634848e3a8b21441c165a3a
+cuts_24_cow_03,validation,2068,tail,single_category,high,Narrow hanging midline tail.,tail,tail,267,f7862f66d51b5bd7f15e94f0c377b9900e69590a7634848e3a8b21441c165a3a
+cuts_24_cow_03,validation,2140,torso,single_category,high,Extensive lateral and dorsal trunk wall.,flank and back,back and flank,212,f7862f66d51b5bd7f15e94f0c377b9900e69590a7634848e3a8b21441c165a3a
+cuts_24_cow_03,validation,3030,hindquarters,composition,high,Lateral hip extends onto proximal bent thigh.,,,0,f7862f66d51b5bd7f15e94f0c377b9900e69590a7634848e3a8b21441c165a3a
+cuts_24_cow_03,validation,3276,hind leg,single_category,high,Hind leg and hoof below that thigh.,hind leg and hoof,hind leg and hoof,380,f7862f66d51b5bd7f15e94f0c377b9900e69590a7634848e3a8b21441c165a3a
+cuts_24_dog_01,fitting,327,hindquarters,single_category,high,Dome of pelvis wraps around the tail attachment.,pelvis,pelvis,369,3424e5b5b2516cbdabfb9ed727671de31c6b4cd17738c4154b4aa3fda4bc099e
+cuts_24_dog_01,fitting,394,neck,composition,medium,Long anterior strip runs from below ear through shoulder onto cut upper forelimb.,,,0,3424e5b5b2516cbdabfb9ed727671de31c6b4cd17738c4154b4aa3fda4bc099e
+cuts_24_dog_01,fitting,611,torso,composition,high,Dorsal surface bridges lumbar trunk and nape.,,,0,3424e5b5b2516cbdabfb9ed727671de31c6b4cd17738c4154b4aa3fda4bc099e
+cuts_24_dog_01,fitting,1119,,unknown,low,Ear-sized patch has no qualifying image.,,,0,3424e5b5b2516cbdabfb9ed727671de31c6b4cd17738c4154b4aa3fda4bc099e
+cuts_24_dog_01,fitting,1539,torso,single_category,high,Rib and abdominal side wall between the limbs.,ribcage and abdomen,ribcage and abdomen,258,3424e5b5b2516cbdabfb9ed727671de31c6b4cd17738c4154b4aa3fda4bc099e
+cuts_24_dog_01,fitting,2681,tail,single_category,high,Free tapered projection arises above the rear leg.,tail,tail,385,3424e5b5b2516cbdabfb9ed727671de31c6b4cd17738c4154b4aa3fda4bc099e
+cuts_24_dog_01,fitting,3212,head,single_category,high,"Face, crown and visible ear form the cranial end.",face and crown and ear,face and crown and ear,405,3424e5b5b2516cbdabfb9ed727671de31c6b4cd17738c4154b4aa3fda4bc099e
+cuts_24_dog_01,fitting,3612,hind leg,single_category,high,Truncated thigh descends from the tail-bearing rump.,hind thigh,hind thigh,342,3424e5b5b2516cbdabfb9ed727671de31c6b4cd17738c4154b4aa3fda4bc099e
+cuts_25_dog_07,validation,754,torso,composition,medium,Trunk remnant and a separate strip on brow share this region.,,,0,e142cfce6958abf4a9c0c7753b1fc76b7588e6692af85ad65824e5e8f674d960
+cuts_25_dog_07,validation,1851,head,single_category,high,Lower jaw follows the mouth line.,lower jaw,lower jaw,685,e142cfce6958abf4a9c0c7753b1fc76b7588e6692af85ad65824e5e8f674d960
+cuts_25_dog_07,validation,2199,head,single_category,high,Projecting snout and upper nose.,muzzle and nose,muzzle and nose,341,e142cfce6958abf4a9c0c7753b1fc76b7588e6692af85ad65824e5e8f674d960
+cuts_25_dog_07,validation,2315,head,single_category,high,One pointed ear and lateral base.,ear and base,ear and base,285,e142cfce6958abf4a9c0c7753b1fc76b7588e6692af85ad65824e5e8f674d960
+cuts_25_dog_07,validation,2459,head,single_category,high,Opposite ear and temple.,ear and temple,ear and temple,252,e142cfce6958abf4a9c0c7753b1fc76b7588e6692af85ad65824e5e8f674d960
+cuts_25_dog_07,validation,2503,head,single_category,high,Cheek between ear and jaw.,cheek,cheek,154,e142cfce6958abf4a9c0c7753b1fc76b7588e6692af85ad65824e5e8f674d960
+cuts_25_dog_07,validation,2577,neck,composition,medium,Throat and neck extend onto chest with a narrow strip at the brow.,,,0,e142cfce6958abf4a9c0c7753b1fc76b7588e6692af85ad65824e5e8f674d960
+cuts_25_dog_07,validation,4572,head,single_category,high,Face above cheek and muzzle.,upper face,upper face,145,e142cfce6958abf4a9c0c7753b1fc76b7588e6692af85ad65824e5e8f674d960
+cuts_25_lion_02,fitting,399,head,single_category,high,Lower jaw tip sits below the open mouth.,lower jaw tip,lower jaw tip,274,8c0851bf70320a72ed092273e039860d01f0c42078fdaf296427511c7264aaa9
+cuts_25_lion_02,fitting,773,head,composition,medium,Crown and ears continue into dorsal mane.,,,0,8c0851bf70320a72ed092273e039860d01f0c42078fdaf296427511c7264aaa9
+cuts_25_lion_02,fitting,2503,torso,composition,high,Dorsal trunk extends to the rounded rump.,,,0,8c0851bf70320a72ed092273e039860d01f0c42078fdaf296427511c7264aaa9
+cuts_25_lion_02,fitting,2595,tail,single_category,high,Thin separate shaft descends from the mid-rump.,tail,tail,321,8c0851bf70320a72ed092273e039860d01f0c42078fdaf296427511c7264aaa9
+cuts_25_lion_02,fitting,3024,head,single_category,high,Upper muzzle above the mouth cleft.,upper muzzle,upper muzzle,593,8c0851bf70320a72ed092273e039860d01f0c42078fdaf296427511c7264aaa9
+cuts_25_lion_02,fitting,3736,hindquarters,composition,high,Outer hip extends down the truncated thigh beside the tail.,,,0,8c0851bf70320a72ed092273e039860d01f0c42078fdaf296427511c7264aaa9
+cuts_25_lion_02,fitting,4297,neck,composition,high,Lateral neck continues up the cheek beside the muzzle.,,,0,8c0851bf70320a72ed092273e039860d01f0c42078fdaf296427511c7264aaa9
+cuts_25_lion_02,fitting,4895,torso,single_category,high,Broad side wall behind the neck and ahead of the tail.,flank,flank,328,8c0851bf70320a72ed092273e039860d01f0c42078fdaf296427511c7264aaa9
+cuts_2_dog_01,fitting,273,,uncertainty,low,"Straight shaft reaches a paw, but the proximal body is cut away.",,,0,fe1305369870cb741532399577f7d573da28de740e4fa1ec69c9c2de5dcfbbac
+cuts_2_dog_01,fitting,373,,uncertainty,low,Slender leg behind the nearer pair lacks a diagnostic attachment.,,,0,fe1305369870cb741532399577f7d573da28de740e4fa1ec69c9c2de5dcfbbac
+cuts_2_dog_01,fitting,675,,uncertainty,low,Long lower limb has no visible head or hip landmark.,,,0,fe1305369870cb741532399577f7d573da28de740e4fa1ec69c9c2de5dcfbbac
+cuts_2_dog_01,fitting,857,torso,single_category,medium,Broad central underside spans the limb bases.,,,0,fe1305369870cb741532399577f7d573da28de740e4fa1ec69c9c2de5dcfbbac
+cuts_2_dog_01,fitting,2445,,uncertainty,low,"Tapered leg and paw are clear, but its position along the body is ambiguous.",,,0,fe1305369870cb741532399577f7d573da28de740e4fa1ec69c9c2de5dcfbbac
+cuts_2_dog_01,fitting,2759,,uncertainty,low,Wide transverse strip above the legs could be belly or pelvic surface.,,,0,fe1305369870cb741532399577f7d573da28de740e4fa1ec69c9c2de5dcfbbac
+cuts_2_dog_01,fitting,2869,,uncertainty,low,Isolated paw cap cannot establish which pair it belongs to.,,,0,fe1305369870cb741532399577f7d573da28de740e4fa1ec69c9c2de5dcfbbac
+cuts_2_dog_01,fitting,3236,,unknown,low,Toe patch is small in every view and none meets the visibility threshold.,,,0,fe1305369870cb741532399577f7d573da28de740e4fa1ec69c9c2de5dcfbbac
+cuts_2_lion_03,fitting,313,head,composition,medium,Facial strip continues behind jaw down the neck.,,,0,5af1335490033171083b9adafd2606c11a26b883b92d6c6d252bcb61118ea345
+cuts_2_lion_03,fitting,438,torso,composition,high,Most of the abdomen and a narrow strip reaching rump.,,,0,5af1335490033171083b9adafd2606c11a26b883b92d6c6d252bcb61118ea345
+cuts_2_lion_03,fitting,1285,tail,single_category,high,Thin long tail curves away from pelvic end.,tail,tail,271,5af1335490033171083b9adafd2606c11a26b883b92d6c6d252bcb61118ea345
+cuts_2_lion_03,fitting,3208,foreleg,single_category,high,Limb projects from shoulder below head.,foreleg,foreleg,395,5af1335490033171083b9adafd2606c11a26b883b92d6c6d252bcb61118ea345
+cuts_2_lion_03,fitting,3307,hindquarters,single_category,high,Pelvic patch surrounds tail base and proximal thigh.,pelvis and upper haunch,pelvis and upper haunch,368,5af1335490033171083b9adafd2606c11a26b883b92d6c6d252bcb61118ea345
+cuts_2_lion_03,fitting,3819,hind leg,composition,high,Rear leg and patch on adjacent hip.,,,0,5af1335490033171083b9adafd2606c11a26b883b92d6c6d252bcb61118ea345
+cuts_2_lion_03,fitting,5046,neck,composition,high,Mane and chest form the broad area behind skull.,,,0,5af1335490033171083b9adafd2606c11a26b883b92d6c6d252bcb61118ea345
+cuts_2_lion_03,fitting,5776,head,single_category,high,Small terminal patch follows muzzle profile.,muzzle tip,muzzle tip,438,5af1335490033171083b9adafd2606c11a26b883b92d6c6d252bcb61118ea345
+cuts_3_cow_02,fitting,20,,uncertainty,low,"Small band across limb root and underside, with little attachment context.",,,0,b0e0295eb3f968eafa999ee38c2ef1daaad1c8f1b183d192dda2f8603a20514b
+cuts_3_cow_02,fitting,204,,uncertainty,low,Large rounded end-cap may be hip or remaining chest wall.,,,0,b0e0295eb3f968eafa999ee38c2ef1daaad1c8f1b183d192dda2f8603a20514b
+cuts_3_cow_02,fitting,951,,uncertainty,low,Weight-bearing leg is clear but head and tail landmarks are absent.,,,0,b0e0295eb3f968eafa999ee38c2ef1daaad1c8f1b183d192dda2f8603a20514b
+cuts_3_cow_02,fitting,1163,torso,single_category,high,Central abdominal wall between limb pairs.,abdominal wall,abdominal wall,214,b0e0295eb3f968eafa999ee38c2ef1daaad1c8f1b183d192dda2f8603a20514b
+cuts_3_cow_02,fitting,1452,,uncertainty,low,Cut shaft and hoof have an ambiguous proximal attachment.,,,0,b0e0295eb3f968eafa999ee38c2ef1daaad1c8f1b183d192dda2f8603a20514b
+cuts_3_cow_02,fitting,2055,,uncertainty,low,Narrow end of trunk above a limb lacks diagnostic pelvic landmarks.,,,0,b0e0295eb3f968eafa999ee38c2ef1daaad1c8f1b183d192dda2f8603a20514b
+cuts_3_cow_02,fitting,3275,,uncertainty,low,Slim lower limb isolated by the oblique body cut.,,,0,b0e0295eb3f968eafa999ee38c2ef1daaad1c8f1b183d192dda2f8603a20514b
+cuts_3_cow_02,fitting,3583,,uncertainty,low,Opposite leg and hoof lack an identifiable shoulder or tail root.,,,0,b0e0295eb3f968eafa999ee38c2ef1daaad1c8f1b183d192dda2f8603a20514b
+cuts_3_fox_02,fitting,375,hindquarters,composition,high,Rounded haunch next to tail root tapers onto the rear leg.,,,0,301bc8de89cffbffc2ead137dd825b9d0384ec6789db12b0ec45d73fc1fa89eb
+cuts_3_fox_02,fitting,1082,hind leg,single_category,high,Curved lower leg and paw beneath that haunch.,lower hind leg and paw,lower hind leg and paw,180,301bc8de89cffbffc2ead137dd825b9d0384ec6789db12b0ec45d73fc1fa89eb
+cuts_3_fox_02,fitting,1625,torso,single_category,high,Broad belly surface spans the space between limb pairs.,belly,belly,282,301bc8de89cffbffc2ead137dd825b9d0384ec6789db12b0ec45d73fc1fa89eb
+cuts_3_fox_02,fitting,2497,hind leg,single_category,high,Hind leg descends directly beside the tail.,hind leg,hind leg,506,301bc8de89cffbffc2ead137dd825b9d0384ec6789db12b0ec45d73fc1fa89eb
+cuts_3_fox_02,fitting,2951,hindquarters,single_category,high,Rounded rump over tail base and proximal hind legs.,rump,rump,172,301bc8de89cffbffc2ead137dd825b9d0384ec6789db12b0ec45d73fc1fa89eb
+cuts_3_fox_02,fitting,3105,tail,single_category,high,Thick midline tail hangs to the ground and sweeps sideways.,tail,tail,462,301bc8de89cffbffc2ead137dd825b9d0384ec6789db12b0ec45d73fc1fa89eb
+cuts_3_fox_02,fitting,3619,foreleg,single_category,medium,Paw and shaft on the end of the body opposite the tail.,,,0,301bc8de89cffbffc2ead137dd825b9d0384ec6789db12b0ec45d73fc1fa89eb
+cuts_3_fox_02,fitting,3696,foreleg,single_category,medium,Other limb of the forward pair extends from the cut chest.,,,0,301bc8de89cffbffc2ead137dd825b9d0384ec6789db12b0ec45d73fc1fa89eb
+cuts_3_wolf_02,fitting,0,torso,single_category,high,Belly wall clearly spans the two pairs of legs.,belly,belly,142,62b15f599d0cd9b51c49f1fafa3c0afedf1a07f62a6f6396e00750fd7de0a5a8
+cuts_3_wolf_02,fitting,338,hind leg,single_category,medium,"Lower limb below broad caudal haunch, with flexed profile from above.",,,0,62b15f599d0cd9b51c49f1fafa3c0afedf1a07f62a6f6396e00750fd7de0a5a8
+cuts_3_wolf_02,fitting,492,torso,composition,medium,Narrow chest remnant wraps around the forward limb roots.,,,0,62b15f599d0cd9b51c49f1fafa3c0afedf1a07f62a6f6396e00750fd7de0a5a8
+cuts_3_wolf_02,fitting,1628,hind leg,composition,medium,Rear limb surface extends up across one side of the apparent hip.,,,0,62b15f599d0cd9b51c49f1fafa3c0afedf1a07f62a6f6396e00750fd7de0a5a8
+cuts_3_wolf_02,fitting,1904,,uncertainty,low,Cut rounded patch could be pelvis or upper thigh.,,,0,62b15f599d0cd9b51c49f1fafa3c0afedf1a07f62a6f6396e00750fd7de0a5a8
+cuts_3_wolf_02,fitting,2233,foreleg,single_category,medium,Long relatively straight limb under the narrow chest end.,,,0,62b15f599d0cd9b51c49f1fafa3c0afedf1a07f62a6f6396e00750fd7de0a5a8
+cuts_3_wolf_02,fitting,2518,hind leg,single_category,medium,Bulging thigh above the bent caudal lower limb.,,,0,62b15f599d0cd9b51c49f1fafa3c0afedf1a07f62a6f6396e00750fd7de0a5a8
+cuts_3_wolf_02,fitting,3493,foreleg,single_category,medium,Second straight shaft at the opposite end from the haunches.,,,0,62b15f599d0cd9b51c49f1fafa3c0afedf1a07f62a6f6396e00750fd7de0a5a8
+cuts_3_wolf_03,validation,175,torso,single_category,high,Breast and pectoral surface between the straight anterior limbs.,chest,chest,117,f39aad62e71b266c0e6e3369d1946abafb731f84327e164435dbf3d61bda4aa3
+cuts_3_wolf_03,validation,473,foreleg,single_category,high,Front shaft extends down beneath chest to paw.,lower foreleg and paw,lower foreleg and paw,175,f39aad62e71b266c0e6e3369d1946abafb731f84327e164435dbf3d61bda4aa3
+cuts_3_wolf_03,validation,704,,unknown,low,Tiny projection at the cut has no qualifying view.,,,0,f39aad62e71b266c0e6e3369d1946abafb731f84327e164435dbf3d61bda4aa3
+cuts_3_wolf_03,validation,739,torso,single_category,high,Belly strip bridges chest and rear thigh.,belly,belly,180,f39aad62e71b266c0e6e3369d1946abafb731f84327e164435dbf3d61bda4aa3
+cuts_3_wolf_03,validation,1341,hind leg,single_category,high,Angled rear limb with hock and paw well behind anterior pair.,hind leg and hock and paw,hind leg and hock and paw,436,f39aad62e71b266c0e6e3369d1946abafb731f84327e164435dbf3d61bda4aa3
+cuts_3_wolf_03,validation,1993,neck,composition,medium,Upper cranial chest extends toward a cut neck stump.,,,0,f39aad62e71b266c0e6e3369d1946abafb731f84327e164435dbf3d61bda4aa3
+cuts_3_wolf_03,validation,2831,foreleg,single_category,high,Paw on the straight limb below chest.,front paw,front paw,163,f39aad62e71b266c0e6e3369d1946abafb731f84327e164435dbf3d61bda4aa3
+cuts_3_wolf_03,validation,3058,foreleg,single_category,high,Other front leg descends directly from shoulder.,foreleg,foreleg,382,f39aad62e71b266c0e6e3369d1946abafb731f84327e164435dbf3d61bda4aa3
+cuts_4_cow_07,fitting,109,hind leg,single_category,medium,Angulated lower leg beneath the rounded haunch.,,,0,8e6cfd8ad96abd7aeaf7e6448af4f7e7f432f09d9955cfc4a133687bf24edee3
+cuts_4_cow_07,fitting,172,hindquarters,single_category,high,Rounded muscular pelvic cap behind the abdomen.,pelvis,pelvis,177,8e6cfd8ad96abd7aeaf7e6448af4f7e7f432f09d9955cfc4a133687bf24edee3
+cuts_4_cow_07,fitting,304,hind leg,composition,medium,Band across transition from hip to thigh.,,,0,8e6cfd8ad96abd7aeaf7e6448af4f7e7f432f09d9955cfc4a133687bf24edee3
+cuts_4_cow_07,fitting,431,torso,single_category,high,Broad flank and belly between limb pairs.,flank and belly,belly and flank,200,8e6cfd8ad96abd7aeaf7e6448af4f7e7f432f09d9955cfc4a133687bf24edee3
+cuts_4_cow_07,fitting,2132,torso,composition,medium,Opposite chest surface extends onto the near shoulder.,,,0,8e6cfd8ad96abd7aeaf7e6448af4f7e7f432f09d9955cfc4a133687bf24edee3
+cuts_4_cow_07,fitting,3395,foreleg,single_category,medium,"Lower leg below cut anterior chest, opposite the haunch.",,,0,8e6cfd8ad96abd7aeaf7e6448af4f7e7f432f09d9955cfc4a133687bf24edee3
+cuts_4_cow_07,fitting,3488,foreleg,single_category,medium,Second straight forelimb at the chest end.,,,0,8e6cfd8ad96abd7aeaf7e6448af4f7e7f432f09d9955cfc4a133687bf24edee3
+cuts_4_cow_07,fitting,3939,hind leg,single_category,medium,Opposite rear shaft beneath rounded thigh.,,,0,8e6cfd8ad96abd7aeaf7e6448af4f7e7f432f09d9955cfc4a133687bf24edee3
+cuts_4_dog_05,fitting,46,foreleg,single_category,high,"Straight anterior leg beneath cut trunk, opposite tail-bearing hips.",foreleg,foreleg,390,5041773e1de509da1a7668f999b90be5e4496076c038428d3af5cf0bdeae179a
+cuts_4_dog_05,fitting,468,hind leg,single_category,high,Rear leg crosses inward below large haunch.,hind leg,hind leg,302,5041773e1de509da1a7668f999b90be5e4496076c038428d3af5cf0bdeae179a
+cuts_4_dog_05,fitting,1119,hindquarters,composition,high,Upper hind thigh meets rump alongside tail.,,,0,5041773e1de509da1a7668f999b90be5e4496076c038428d3af5cf0bdeae179a
+cuts_4_dog_05,fitting,2003,torso,single_category,high,Cut belly spans forward pair of limb roots.,belly,belly,257,5041773e1de509da1a7668f999b90be5e4496076c038428d3af5cf0bdeae179a
+cuts_4_dog_05,fitting,2340,tail,single_category,high,Unpaired cylindrical appendage projects from mid-rump.,tail,tail,364,5041773e1de509da1a7668f999b90be5e4496076c038428d3af5cf0bdeae179a
+cuts_4_dog_05,fitting,3157,hindquarters,composition,high,Opposite hip runs down into thigh.,,,0,5041773e1de509da1a7668f999b90be5e4496076c038428d3af5cf0bdeae179a
+cuts_4_dog_05,fitting,3424,hind leg,single_category,high,Hind limb beneath tail-side hip ends in paw.,hind leg and paw,hind leg and paw,374,5041773e1de509da1a7668f999b90be5e4496076c038428d3af5cf0bdeae179a
+cuts_4_dog_05,fitting,3851,foreleg,single_category,high,Second forward limb crosses the other below cut chest.,foreleg,foreleg,378,5041773e1de509da1a7668f999b90be5e4496076c038428d3af5cf0bdeae179a
+cuts_4_lion_02,fitting,30,foreleg,single_category,high,Bent forelimb shaft just below the chest.,foreleg shaft,foreleg shaft,188,281b5c49d4d4b97ac60ea4bc717a794200b22bcf4193baba7626486e761b6f17
+cuts_4_lion_02,fitting,331,head,single_category,high,Lower jaw below the protruding muzzle.,lower jaw,lower jaw,408,281b5c49d4d4b97ac60ea4bc717a794200b22bcf4193baba7626486e761b6f17
+cuts_4_lion_02,fitting,1048,foreleg,single_category,high,Other forelimb and broad paw at front of body.,foreleg and paw,foreleg and paw,381,281b5c49d4d4b97ac60ea4bc717a794200b22bcf4193baba7626486e761b6f17
+cuts_4_lion_02,fitting,1671,neck,composition,high,Lateral neck continues into chest between limb roots.,,,0,281b5c49d4d4b97ac60ea4bc717a794200b22bcf4193baba7626486e761b6f17
+cuts_4_lion_02,fitting,1760,torso,single_category,high,Broad cut body remnant behind the shoulders.,trunk,trunk,86,281b5c49d4d4b97ac60ea4bc717a794200b22bcf4193baba7626486e761b6f17
+cuts_4_lion_02,fitting,2559,head,single_category,high,Side of face extends back from nose over cheek.,side of face and cheek,side of face and cheek,268,281b5c49d4d4b97ac60ea4bc717a794200b22bcf4193baba7626486e761b6f17
+cuts_4_lion_02,fitting,3274,head,single_category,high,Rounded muzzle at front of skull.,muzzle,muzzle,482,281b5c49d4d4b97ac60ea4bc717a794200b22bcf4193baba7626486e761b6f17
+cuts_4_lion_02,fitting,4364,foreleg,single_category,high,Paw continuous with the bent forelimb shaft.,front paw,front paw,192,281b5c49d4d4b97ac60ea4bc717a794200b22bcf4193baba7626486e761b6f17
+cuts_4_wolf_03,validation,422,foreleg,single_category,high,Straight foreleg at cut chest opposite tail.,foreleg,foreleg,392,898966dafca52109be1f6612fc058c80a3deeb3a94547fdfd74ca3ce946f1fc9
+cuts_4_wolf_03,validation,743,,uncertainty,low,Small midline patch on interrupted tail attachment lacks a clear boundary.,,,0,898966dafca52109be1f6612fc058c80a3deeb3a94547fdfd74ca3ce946f1fc9
+cuts_4_wolf_03,validation,968,hind leg,composition,high,Rear limb extends up over outer haunch.,,,0,898966dafca52109be1f6612fc058c80a3deeb3a94547fdfd74ca3ce946f1fc9
+cuts_4_wolf_03,validation,1870,hindquarters,single_category,high,Rump strip immediately lateral to tail root.,rump,rump,139,898966dafca52109be1f6612fc058c80a3deeb3a94547fdfd74ca3ce946f1fc9
+cuts_4_wolf_03,validation,2939,tail,single_category,high,Thick tapering tail hangs beside hind limbs.,tail,tail,348,898966dafca52109be1f6612fc058c80a3deeb3a94547fdfd74ca3ce946f1fc9
+cuts_4_wolf_03,validation,3699,hind leg,composition,high,Other hind leg includes a broad patch on hip.,,,0,898966dafca52109be1f6612fc058c80a3deeb3a94547fdfd74ca3ce946f1fc9
+cuts_4_wolf_03,validation,3983,torso,single_category,high,Central abdomen between limb pairs.,abdomen,abdomen,291,898966dafca52109be1f6612fc058c80a3deeb3a94547fdfd74ca3ce946f1fc9
+cuts_4_wolf_03,validation,4496,foreleg,single_category,high,Other foreleg and paw beneath anterior cut.,foreleg and paw,foreleg and paw,335,898966dafca52109be1f6612fc058c80a3deeb3a94547fdfd74ca3ce946f1fc9
+cuts_5_cow_02,fitting,83,neck,composition,high,Throat and neck base spread into cranial chest.,,,0,380b6ba72b40475386d03e5ef55a5d74c5a436d2d67a32707880535e5e12ce1a
+cuts_5_cow_02,fitting,647,head,single_category,high,Long lateral ear.,ear,ear,222,380b6ba72b40475386d03e5ef55a5d74c5a436d2d67a32707880535e5e12ce1a
+cuts_5_cow_02,fitting,908,torso,single_category,high,Broad side of trunk between neck and rear dome.,flank,flank,199,380b6ba72b40475386d03e5ef55a5d74c5a436d2d67a32707880535e5e12ce1a
+cuts_5_cow_02,fitting,985,head,single_category,high,Forehead and crown between ears.,forehead and crown,forehead and crown,305,380b6ba72b40475386d03e5ef55a5d74c5a436d2d67a32707880535e5e12ce1a
+cuts_5_cow_02,fitting,1215,hindquarters,composition,high,Rounded rump includes the visibly descending central tail shaft.,,,0,380b6ba72b40475386d03e5ef55a5d74c5a436d2d67a32707880535e5e12ce1a
+cuts_5_cow_02,fitting,1377,head,single_category,high,One side of nose and upper muzzle.,muzzle and nose,muzzle and nose,626,380b6ba72b40475386d03e5ef55a5d74c5a436d2d67a32707880535e5e12ce1a
+cuts_5_cow_02,fitting,2394,head,single_category,high,Opposite lateral ear.,ear,ear,210,380b6ba72b40475386d03e5ef55a5d74c5a436d2d67a32707880535e5e12ce1a
+cuts_5_cow_02,fitting,2724,head,single_category,high,Lower snout and jaw tip.,lower muzzle and jaw,lower muzzle and jaw,672,380b6ba72b40475386d03e5ef55a5d74c5a436d2d67a32707880535e5e12ce1a
+cuts_5_cow_08,fitting,473,hindquarters,composition,medium,Rear dome includes short central segment of hanging tail.,,,0,19f1d2203e391526c231f235977ea8dc501ea64f777d293bb29a8518271f5e7c
+cuts_5_cow_08,fitting,678,head,single_category,high,One lateral ear beside the poll.,ear,ear,239,19f1d2203e391526c231f235977ea8dc501ea64f777d293bb29a8518271f5e7c
+cuts_5_cow_08,fitting,1687,,unknown,low,Thin lower lip is below the visibility threshold.,,,0,19f1d2203e391526c231f235977ea8dc501ea64f777d293bb29a8518271f5e7c
+cuts_5_cow_08,fitting,1826,head,single_category,high,"Skull, cheek and forehead around muzzle.",skull and cheek and forehead,skull and cheek and forehead,809,19f1d2203e391526c231f235977ea8dc501ea64f777d293bb29a8518271f5e7c
+cuts_5_cow_08,fitting,2594,head,single_category,high,Upper muzzle and nostril surface.,muzzle and nose,muzzle and nose,632,19f1d2203e391526c231f235977ea8dc501ea64f777d293bb29a8518271f5e7c
+cuts_5_cow_08,fitting,2668,torso,composition,high,Broad back and flank reach forward to nape.,,,0,19f1d2203e391526c231f235977ea8dc501ea64f777d293bb29a8518271f5e7c
+cuts_5_cow_08,fitting,3636,neck,single_category,high,Throat under jaw extends down to chest.,throat,throat,113,19f1d2203e391526c231f235977ea8dc501ea64f777d293bb29a8518271f5e7c
+cuts_5_cow_08,fitting,4254,head,single_category,high,Opposite lateral ear.,ear,ear,201,19f1d2203e391526c231f235977ea8dc501ea64f777d293bb29a8518271f5e7c
+cuts_5_fox_01,fitting,347,torso,single_category,high,Long central back strip behind neck.,back,back,175,773946b558e41d4512db7cb83b0a9be51188b45cd9445584b28df9459ba4170b
+cuts_5_fox_01,fitting,594,tail,single_category,medium,Separate broad hanging appendage projects centrally behind rump.,,,0,773946b558e41d4512db7cb83b0a9be51188b45cd9445584b28df9459ba4170b
+cuts_5_fox_01,fitting,1278,neck,composition,high,Nape continues from behind skull down cranial back.,,,0,773946b558e41d4512db7cb83b0a9be51188b45cd9445584b28df9459ba4170b
+cuts_5_fox_01,fitting,1428,head,single_category,high,Snout and mouth along jagged anterior cut.,snout and mouth,snout and mouth,1073,773946b558e41d4512db7cb83b0a9be51188b45cd9445584b28df9459ba4170b
+cuts_5_fox_01,fitting,2032,hindquarters,single_category,high,Rounded rear surface flanking tail.,hindquarters,hindquarters,299,773946b558e41d4512db7cb83b0a9be51188b45cd9445584b28df9459ba4170b
+cuts_5_fox_01,fitting,4170,head,single_category,high,Cheek and forehead surround the muzzle.,cheek and forehead,cheek and forehead,223,773946b558e41d4512db7cb83b0a9be51188b45cd9445584b28df9459ba4170b
+cuts_5_fox_01,fitting,5664,head,single_category,high,Erect rounded-triangular ear.,ear,ear,196,773946b558e41d4512db7cb83b0a9be51188b45cd9445584b28df9459ba4170b
+cuts_5_fox_01,fitting,5979,head,single_category,high,Other ear and side of face.,ear and side of face,ear and side of face,446,773946b558e41d4512db7cb83b0a9be51188b45cd9445584b28df9459ba4170b
+cuts_5_wolf_01,fitting,486,torso,composition,high,Dorsal and lateral trunk reaches forward to nape.,,,0,26849a6156c119cba086c3a3594b2e72eee542ae7153229661f5886fb6279043
+cuts_5_wolf_01,fitting,859,head,single_category,high,One ear projects above the cut face.,ear,ear,266,26849a6156c119cba086c3a3594b2e72eee542ae7153229661f5886fb6279043
+cuts_5_wolf_01,fitting,1950,hindquarters,composition,medium,Haunch beside tail root extends to cut upper thigh.,,,0,26849a6156c119cba086c3a3594b2e72eee542ae7153229661f5886fb6279043
+cuts_5_wolf_01,fitting,2056,torso,single_category,high,Broad flank and ribcage behind head.,flank and ribcage,flank and ribcage,367,26849a6156c119cba086c3a3594b2e72eee542ae7153229661f5886fb6279043
+cuts_5_wolf_01,fitting,2686,tail,single_category,high,Free tail curves down from rear.,tail,tail,340,26849a6156c119cba086c3a3594b2e72eee542ae7153229661f5886fb6279043
+cuts_5_wolf_01,fitting,3104,head,single_category,high,Frontal skull remnant between ears.,frontal skull,frontal skull,233,26849a6156c119cba086c3a3594b2e72eee542ae7153229661f5886fb6279043
+cuts_5_wolf_01,fitting,3357,head,single_category,high,Contralateral ear and crown.,ear and crown,crown and ear,381,26849a6156c119cba086c3a3594b2e72eee542ae7153229661f5886fb6279043
+cuts_5_wolf_01,fitting,3421,hindquarters,composition,high,Rear haunch narrows down truncated thigh beside tail.,,,0,26849a6156c119cba086c3a3594b2e72eee542ae7153229661f5886fb6279043
+cuts_5_wolf_02,fitting,388,hindquarters,composition,medium,Broad back surface reaches the lateral rump behind the mid-flank.,,,0,710bf54695057c86dd82418d7b945ec548354cbd8aa2429f642789a9fe4e562d
+cuts_5_wolf_02,fitting,456,neck,single_category,high,Nape behind ears broadens toward shoulders.,nape,nape,337,710bf54695057c86dd82418d7b945ec548354cbd8aa2429f642789a9fe4e562d
+cuts_5_wolf_02,fitting,1435,head,single_category,high,Forehead and one ear down to side of muzzle.,forehead and ear and side of muzzle,forehead and ear and side of muzzle,522,710bf54695057c86dd82418d7b945ec548354cbd8aa2429f642789a9fe4e562d
+cuts_5_wolf_02,fitting,1648,torso,single_category,high,Mid-body flank immediately behind the neck.,flank,flank,178,710bf54695057c86dd82418d7b945ec548354cbd8aa2429f642789a9fe4e562d
+cuts_5_wolf_02,fitting,1750,head,single_category,high,Side of skull in front of nape.,side of skull,side of skull,410,710bf54695057c86dd82418d7b945ec548354cbd8aa2429f642789a9fe4e562d
+cuts_5_wolf_02,fitting,2874,hindquarters,single_category,medium,Rounded rear surface with central groove at caudal end.,,,0,710bf54695057c86dd82418d7b945ec548354cbd8aa2429f642789a9fe4e562d
+cuts_5_wolf_02,fitting,3261,head,single_category,high,Opposite erect ear and its base.,ear and base,ear and base,217,710bf54695057c86dd82418d7b945ec548354cbd8aa2429f642789a9fe4e562d
+cuts_5_wolf_02,fitting,4545,torso,composition,high,Long dorsal and lateral trunk reaches forward toward neck.,,,0,710bf54695057c86dd82418d7b945ec548354cbd8aa2429f642789a9fe4e562d
+cuts_6_cow_02,fitting,504,torso,composition,high,Dorsal back spans the flank and top of the rump.,,,0,d6d624a5a60791db261005482c6ab96b5cfde7b247b66789bfd179077559fb62
+cuts_6_cow_02,fitting,1084,head,single_category,high,Ear extends sideways from temple.,ear,ear,303,d6d624a5a60791db261005482c6ab96b5cfde7b247b66789bfd179077559fb62
+cuts_6_cow_02,fitting,1629,torso,single_category,high,Broad lateral ribcage behind neck.,ribcage,ribcage,134,d6d624a5a60791db261005482c6ab96b5cfde7b247b66789bfd179077559fb62
+cuts_6_cow_02,fitting,2068,head,single_category,high,"Nose, muzzle and lower face.",muzzle and nose and lower face,muzzle and nose and lower face,1319,d6d624a5a60791db261005482c6ab96b5cfde7b247b66789bfd179077559fb62
+cuts_6_cow_02,fitting,2450,tail,single_category,high,Distinct narrow tail descending over rump.,tail,tail,246,d6d624a5a60791db261005482c6ab96b5cfde7b247b66789bfd179077559fb62
+cuts_6_cow_02,fitting,2829,head,composition,high,Forehead patch and throat behind the jaw.,,,0,d6d624a5a60791db261005482c6ab96b5cfde7b247b66789bfd179077559fb62
+cuts_6_cow_02,fitting,4494,hindquarters,composition,medium,Rump wraps beside tail onto the truncated upper rear limbs.,,,0,d6d624a5a60791db261005482c6ab96b5cfde7b247b66789bfd179077559fb62
+cuts_6_cow_02,fitting,4646,head,single_category,high,Opposite ear projecting beside skull.,ear,ear,207,d6d624a5a60791db261005482c6ab96b5cfde7b247b66789bfd179077559fb62
+cuts_6_cow_03,validation,279,torso,composition,high,Broad back narrows into nape behind ears.,,,0,5fa4805fb8e43b7a82deeb3010fad8b2d8a7cc3abf5c302aae857dd18203ae6e
+cuts_6_cow_03,validation,1872,torso,composition,medium,Ventral flank extends into truncated rear limb beneath rump.,,,0,5fa4805fb8e43b7a82deeb3010fad8b2d8a7cc3abf5c302aae857dd18203ae6e
+cuts_6_cow_03,validation,2377,hindquarters,composition,high,Rear dome includes the visible central tail shaft.,,,0,5fa4805fb8e43b7a82deeb3010fad8b2d8a7cc3abf5c302aae857dd18203ae6e
+cuts_6_cow_03,validation,2611,,unknown,low,Small outer ear lacks any qualifying view.,,,0,5fa4805fb8e43b7a82deeb3010fad8b2d8a7cc3abf5c302aae857dd18203ae6e
+cuts_6_cow_03,validation,2638,head,single_category,high,Crown and nasal bridge down to muzzle.,crown and nasal bridge,crown and nasal bridge,1022,5fa4805fb8e43b7a82deeb3010fad8b2d8a7cc3abf5c302aae857dd18203ae6e
+cuts_6_cow_03,validation,3853,neck,single_category,high,Neck directly behind skull encircles ear base and throat.,neck and throat,neck and throat,212,5fa4805fb8e43b7a82deeb3010fad8b2d8a7cc3abf5c302aae857dd18203ae6e
+cuts_6_cow_03,validation,4018,head,single_category,high,Opposite ear projecting laterally.,ear,ear,211,5fa4805fb8e43b7a82deeb3010fad8b2d8a7cc3abf5c302aae857dd18203ae6e
+cuts_6_cow_03,validation,5130,head,single_category,high,Cheek and jaw below forehead.,cheek and jaw,cheek and jaw,434,5fa4805fb8e43b7a82deeb3010fad8b2d8a7cc3abf5c302aae857dd18203ae6e
+cuts_7_cow_03,validation,14,torso,single_category,high,Broad back and flank between rump and neck.,back and flank,back and flank,332,4bc4e9b1cf562196482fa6366733c5254b787eeb8b8f5085e4f49184b8119037
+cuts_7_cow_03,validation,494,head,single_category,high,"Forehead, face and muzzle.",forehead and face and muzzle,forehead and face and muzzle,983,4bc4e9b1cf562196482fa6366733c5254b787eeb8b8f5085e4f49184b8119037
+cuts_7_cow_03,validation,759,,unknown,low,Small ear lacks qualifying views.,,,0,4bc4e9b1cf562196482fa6366733c5254b787eeb8b8f5085e4f49184b8119037
+cuts_7_cow_03,validation,2191,,uncertainty,low,Oblique cut side below shoulder lacks a visible limb joint.,,,0,4bc4e9b1cf562196482fa6366733c5254b787eeb8b8f5085e4f49184b8119037
+cuts_7_cow_03,validation,2445,tail,single_category,high,Distinct narrow tail shaft down rump.,tail,tail,138,4bc4e9b1cf562196482fa6366733c5254b787eeb8b8f5085e4f49184b8119037
+cuts_7_cow_03,validation,2804,neck,single_category,high,Surface directly behind head extends down throat.,neck and throat,neck and throat,239,4bc4e9b1cf562196482fa6366733c5254b787eeb8b8f5085e4f49184b8119037
+cuts_7_cow_03,validation,2829,hindquarters,single_category,high,Rounded pelvic surface on both sides of tail.,pelvis,pelvis,368,4bc4e9b1cf562196482fa6366733c5254b787eeb8b8f5085e4f49184b8119037
+cuts_7_cow_03,validation,4367,head,single_category,high,Opposite ear projecting beside face.,ear,ear,200,4bc4e9b1cf562196482fa6366733c5254b787eeb8b8f5085e4f49184b8119037
+cuts_7_dog_05,fitting,100,torso,composition,medium,Shoulder and back extend forward to the neck.,,,0,20fa0204cc24c01976ace1efb4167b1fbd028eded471137de34c2632a9615612
+cuts_7_dog_05,fitting,921,head,single_category,high,Ear and adjacent head.,ear and side of head,ear and side of head,286,20fa0204cc24c01976ace1efb4167b1fbd028eded471137de34c2632a9615612
+cuts_7_dog_05,fitting,4325,hindquarters,composition,medium,Broad posterior flank extends from rump into trunk.,,,0,20fa0204cc24c01976ace1efb4167b1fbd028eded471137de34c2632a9615612
+cuts_7_dog_05,fitting,4427,hind leg,single_category,medium,Truncated leg below the rear body.,,,0,20fa0204cc24c01976ace1efb4167b1fbd028eded471137de34c2632a9615612
+cuts_7_dog_05,fitting,5729,head,single_category,high,Face and muzzle.,face and muzzle,face and muzzle,649,20fa0204cc24c01976ace1efb4167b1fbd028eded471137de34c2632a9615612
+cuts_7_dog_05,fitting,6123,head,single_category,high,Cheek and jaw at the face.,cheek and jaw,cheek and jaw,847,20fa0204cc24c01976ace1efb4167b1fbd028eded471137de34c2632a9615612
+cuts_7_dog_05,fitting,6291,head,single_category,high,Ear and adjacent side of head.,ear and side of head,ear and side of head,307,20fa0204cc24c01976ace1efb4167b1fbd028eded471137de34c2632a9615612
+cuts_7_dog_05,fitting,6531,hind leg,single_category,medium,Bent limb projecting from the rear flank.,,,0,20fa0204cc24c01976ace1efb4167b1fbd028eded471137de34c2632a9615612
+cuts_7_dog_06,fitting,205,neck,composition,high,Ventral throat extends onto a long cut chest strip.,,,0,7d9d43677ed2ba04b086c3b679a522ce20a9889bfb60588aa389aa9e96b15af4
+cuts_7_dog_06,fitting,411,,unknown,low,Thin lower lip is below threshold in both views.,,,0,7d9d43677ed2ba04b086c3b679a522ce20a9889bfb60588aa389aa9e96b15af4
+cuts_7_dog_06,fitting,810,head,single_category,high,One ear outlined beside crown.,ear,ear,256,7d9d43677ed2ba04b086c3b679a522ce20a9889bfb60588aa389aa9e96b15af4
+cuts_7_dog_06,fitting,906,head,single_category,high,Face surrounds projecting snout.,face and muzzle,face and muzzle,492,7d9d43677ed2ba04b086c3b679a522ce20a9889bfb60588aa389aa9e96b15af4
+cuts_7_dog_06,fitting,2823,,uncertainty,low,Posterior body fragment lacks tail or limb attachments to distinguish flank from hip.,,,0,7d9d43677ed2ba04b086c3b679a522ce20a9889bfb60588aa389aa9e96b15af4
+cuts_7_dog_06,fitting,3030,head,single_category,high,Opposite ear and narrow adjoining crown.,ear and crown,crown and ear,225,7d9d43677ed2ba04b086c3b679a522ce20a9889bfb60588aa389aa9e96b15af4
+cuts_7_dog_06,fitting,3310,torso,composition,high,Dorsal surface extends from behind ears across trunk.,,,0,7d9d43677ed2ba04b086c3b679a522ce20a9889bfb60588aa389aa9e96b15af4
+cuts_7_dog_06,fitting,4723,head,single_category,high,Muzzle tip projects from front of face.,muzzle tip,muzzle tip,528,7d9d43677ed2ba04b086c3b679a522ce20a9889bfb60588aa389aa9e96b15af4
+cuts_7_fox_01,fitting,35,neck,composition,high,Broad neck-to-chest wall behind the face.,,,0,4354c1423a5b59ce838f4469699201e07a9e9cdd66914813b918e10e84f632ff
+cuts_7_fox_01,fitting,469,head,single_category,high,Outer ear projects from one side of crown.,ear,ear,175,4354c1423a5b59ce838f4469699201e07a9e9cdd66914813b918e10e84f632ff
+cuts_7_fox_01,fitting,601,head,single_category,high,Contralateral ear and its base.,ear and base,ear and base,225,4354c1423a5b59ce838f4469699201e07a9e9cdd66914813b918e10e84f632ff
+cuts_7_fox_01,fitting,1601,torso,composition,high,Long cut trunk surface continues to the neck below head.,,,0,4354c1423a5b59ce838f4469699201e07a9e9cdd66914813b918e10e84f632ff
+cuts_7_fox_01,fitting,1889,head,single_category,high,Forehead patch above nose.,forehead,forehead,91,4354c1423a5b59ce838f4469699201e07a9e9cdd66914813b918e10e84f632ff
+cuts_7_fox_01,fitting,2297,head,single_category,high,Temple and cheek at ear base.,temple and cheek,temple and cheek,153,4354c1423a5b59ce838f4469699201e07a9e9cdd66914813b918e10e84f632ff
+cuts_7_fox_01,fitting,2688,head,composition,medium,Rear and lower jaw meet the skull-to-neck junction.,,,0,4354c1423a5b59ce838f4469699201e07a9e9cdd66914813b918e10e84f632ff
+cuts_7_fox_01,fitting,3705,head,single_category,high,Broad muzzle and nose.,muzzle and nose,muzzle and nose,1117,4354c1423a5b59ce838f4469699201e07a9e9cdd66914813b918e10e84f632ff
+cuts_8_cow_05,fitting,474,neck,composition,high,Dorsal neck extends from behind ears across withers.,,,0,9750c32599c68fabc452ba03b347541e442eb1bb2295e6bfbddc9d1fdcd3c794
+cuts_8_cow_05,fitting,586,head,single_category,high,One elongated ear and its attachment.,ear and base,ear and base,285,9750c32599c68fabc452ba03b347541e442eb1bb2295e6bfbddc9d1fdcd3c794
+cuts_8_cow_05,fitting,1628,head,single_category,high,Lower lip and jawline below muzzle.,lower lip and jaw,lower lip and jaw,388,9750c32599c68fabc452ba03b347541e442eb1bb2295e6bfbddc9d1fdcd3c794
+cuts_8_cow_05,fitting,2110,head,single_category,high,Forehead and upper bridge of the face.,forehead and nasal bridge,forehead and nasal bridge,495,9750c32599c68fabc452ba03b347541e442eb1bb2295e6bfbddc9d1fdcd3c794
+cuts_8_cow_05,fitting,2444,head,single_category,high,Blunt nasal end of muzzle.,muzzle and nose,muzzle and nose,591,9750c32599c68fabc452ba03b347541e442eb1bb2295e6bfbddc9d1fdcd3c794
+cuts_8_cow_05,fitting,2813,foreleg,single_category,high,Lower foreleg beneath the surviving shoulder.,lower foreleg,lower foreleg,227,9750c32599c68fabc452ba03b347541e442eb1bb2295e6bfbddc9d1fdcd3c794
+cuts_8_cow_05,fitting,2842,head,single_category,high,Opposite ear protrudes from skull.,ear,ear,194,9750c32599c68fabc452ba03b347541e442eb1bb2295e6bfbddc9d1fdcd3c794
+cuts_8_cow_05,fitting,3486,neck,composition,high,Throat broadens into lateral chest above the foreleg.,,,0,9750c32599c68fabc452ba03b347541e442eb1bb2295e6bfbddc9d1fdcd3c794
+cuts_8_cow_08,fitting,1305,head,single_category,high,Face and cranial vault anterior to ears.,face and skull,face and skull,806,4a83b4612894cbaca2655c5d14ff15798a01c3d44d554656d0ee199b119799a1
+cuts_8_cow_08,fitting,1334,head,single_category,high,Lower jaw and muzzle tip.,lower jaw and muzzle,lower jaw and muzzle,198,4a83b4612894cbaca2655c5d14ff15798a01c3d44d554656d0ee199b119799a1
+cuts_8_cow_08,fitting,2786,head,single_category,high,One laterally projecting ear.,ear,ear,238,4a83b4612894cbaca2655c5d14ff15798a01c3d44d554656d0ee199b119799a1
+cuts_8_cow_08,fitting,2880,head,single_category,high,Opposite ear and attachment.,ear and base,ear and base,232,4a83b4612894cbaca2655c5d14ff15798a01c3d44d554656d0ee199b119799a1
+cuts_8_cow_08,fitting,3436,torso,composition,high,Chest and shoulders extend forward into throat.,,,0,4a83b4612894cbaca2655c5d14ff15798a01c3d44d554656d0ee199b119799a1
+cuts_8_cow_08,fitting,3976,head,single_category,high,Upper muzzle cap.,upper muzzle,upper muzzle,594,4a83b4612894cbaca2655c5d14ff15798a01c3d44d554656d0ee199b119799a1
+cuts_8_cow_08,fitting,4841,foreleg,single_category,high,Foreleg and hoof beneath near shoulder.,foreleg and hoof,foreleg and hoof,342,4a83b4612894cbaca2655c5d14ff15798a01c3d44d554656d0ee199b119799a1
+cuts_8_cow_08,fitting,5870,foreleg,single_category,high,Opposite foreleg and hoof beneath head.,foreleg and hoof,foreleg and hoof,206,4a83b4612894cbaca2655c5d14ff15798a01c3d44d554656d0ee199b119799a1
+cuts_8_fox_02,fitting,41,foreleg,single_category,medium,Leg extends from the forward side of the partial body opposite the tail.,,,0,1c3691c07b9a1ff8096b150e79d60c867ab03be807859705ee5cb7d553a7b7df
+cuts_8_fox_02,fitting,343,hindquarters,composition,medium,Hip wraps down into the upper bent rear leg.,,,0,1c3691c07b9a1ff8096b150e79d60c867ab03be807859705ee5cb7d553a7b7df
+cuts_8_fox_02,fitting,538,hindquarters,composition,medium,Small patches occur near the tail base and down the adjacent leg.,,,0,1c3691c07b9a1ff8096b150e79d60c867ab03be807859705ee5cb7d553a7b7df
+cuts_8_fox_02,fitting,1494,torso,composition,medium,Broad trunk reaches back across the rump.,,,0,1c3691c07b9a1ff8096b150e79d60c867ab03be807859705ee5cb7d553a7b7df
+cuts_8_fox_02,fitting,1937,hind leg,single_category,high,Paw and lower bent leg beneath the rump.,lower hind leg and paw,lower hind leg and paw,201,1c3691c07b9a1ff8096b150e79d60c867ab03be807859705ee5cb7d553a7b7df
+cuts_8_fox_02,fitting,2388,tail,single_category,high,Large tapering appendage projects from the rump.,tail,tail,376,1c3691c07b9a1ff8096b150e79d60c867ab03be807859705ee5cb7d553a7b7df
+cuts_8_fox_02,fitting,3747,hind leg,composition,medium,Rear limb extends up into the rump beneath the tail.,,,0,1c3691c07b9a1ff8096b150e79d60c867ab03be807859705ee5cb7d553a7b7df
+cuts_8_fox_02,fitting,4019,hind leg,single_category,high,Paw at the end of the rear limb.,hind paw,hind paw,163,1c3691c07b9a1ff8096b150e79d60c867ab03be807859705ee5cb7d553a7b7df
+cuts_8_wolf_02,fitting,498,torso,single_category,high,Broad longitudinal back extends from cut edge toward rump.,back,back,115,aa9a6cdfc686417ecdcb94645689479419806e8f88afc7c38b7c100c23466215
+cuts_8_wolf_02,fitting,638,tail,single_category,high,Proximal central tail lies over the hind limbs.,tail root,tail root,410,aa9a6cdfc686417ecdcb94645689479419806e8f88afc7c38b7c100c23466215
+cuts_8_wolf_02,fitting,722,hind leg,single_category,high,Far rear leg ends in a paw lateral to the tail.,hind leg and paw,hind leg and paw,306,aa9a6cdfc686417ecdcb94645689479419806e8f88afc7c38b7c100c23466215
+cuts_8_wolf_02,fitting,796,torso,single_category,high,Large cut flank anterior to the haunches.,flank,flank,239,aa9a6cdfc686417ecdcb94645689479419806e8f88afc7c38b7c100c23466215
+cuts_8_wolf_02,fitting,924,tail,single_category,high,End of unpaired central tail curls laterally above the feet.,distal tail,distal tail,233,aa9a6cdfc686417ecdcb94645689479419806e8f88afc7c38b7c100c23466215
+cuts_8_wolf_02,fitting,1131,hindquarters,single_category,high,Rounded hip surface between trunk and hind leg.,hip,hip,123,aa9a6cdfc686417ecdcb94645689479419806e8f88afc7c38b7c100c23466215
+cuts_8_wolf_02,fitting,1699,hind leg,composition,high,Opposite thigh and upper haunch continue down to ankle.,,,0,aa9a6cdfc686417ecdcb94645689479419806e8f88afc7c38b7c100c23466215
+cuts_8_wolf_02,fitting,2548,hind leg,single_category,high,Paw on the leg descending from the near hip.,hind paw,hind paw,115,aa9a6cdfc686417ecdcb94645689479419806e8f88afc7c38b7c100c23466215
+cuts_9_cow_05,fitting,183,neck,composition,medium,Broad side behind the head extends toward the shoulder.,,,0,35830de63f4d7fe83bc0e6516ff75915de998bb5604a73ecb0e9b00b85a3841e
+cuts_9_cow_05,fitting,331,head,single_category,high,Lower jaw and muzzle.,lower jaw and muzzle,lower jaw and muzzle,390,35830de63f4d7fe83bc0e6516ff75915de998bb5604a73ecb0e9b00b85a3841e
+cuts_9_cow_05,fitting,631,head,single_category,high,Ear protrudes from side of head.,ear,ear,263,35830de63f4d7fe83bc0e6516ff75915de998bb5604a73ecb0e9b00b85a3841e
+cuts_9_cow_05,fitting,839,head,single_category,high,Forehead and cheek.,forehead and cheek,cheek and forehead,423,35830de63f4d7fe83bc0e6516ff75915de998bb5604a73ecb0e9b00b85a3841e
+cuts_9_cow_05,fitting,2050,head,single_category,high,Upper muzzle.,upper muzzle,upper muzzle,726,35830de63f4d7fe83bc0e6516ff75915de998bb5604a73ecb0e9b00b85a3841e
+cuts_9_cow_05,fitting,2543,head,single_category,high,Ear on the head.,ear,ear,184,35830de63f4d7fe83bc0e6516ff75915de998bb5604a73ecb0e9b00b85a3841e
+cuts_9_cow_05,fitting,3863,foreleg,single_category,medium,Foot and partial leg underneath the front body.,,,0,35830de63f4d7fe83bc0e6516ff75915de998bb5604a73ecb0e9b00b85a3841e
+cuts_9_cow_05,fitting,4058,torso,composition,medium,Broad shoulder and trunk reach forward into neck and down onto upper limb.,,,0,35830de63f4d7fe83bc0e6516ff75915de998bb5604a73ecb0e9b00b85a3841e
+cuts_9_dog_01,fitting,388,hind leg,single_category,high,Rear lower leg and paw beneath tail-bearing hip.,lower hind leg and paw,lower hind leg and paw,290,bc79dabccc79b039dc1fd15e06dde62adfb330d623c54dd8ea76bf5454b1a17b
+cuts_9_dog_01,fitting,811,torso,single_category,high,Truncated lower abdomen ahead of tail and thighs.,lower abdomen,lower abdomen,331,bc79dabccc79b039dc1fd15e06dde62adfb330d623c54dd8ea76bf5454b1a17b
+cuts_9_dog_01,fitting,1999,hind leg,composition,high,Outer upper leg continues onto haunch.,,,0,bc79dabccc79b039dc1fd15e06dde62adfb330d623c54dd8ea76bf5454b1a17b
+cuts_9_dog_01,fitting,2188,hindquarters,single_category,medium,Small central pelvic surface under tail between thigh roots.,,,0,bc79dabccc79b039dc1fd15e06dde62adfb330d623c54dd8ea76bf5454b1a17b
+cuts_9_dog_01,fitting,2359,tail,single_category,high,Free tapered tail projects above rump.,tail,tail,419,bc79dabccc79b039dc1fd15e06dde62adfb330d623c54dd8ea76bf5454b1a17b
+cuts_9_dog_01,fitting,2794,hind leg,single_category,high,Opposite rear paw and shaft.,lower hind leg and paw,lower hind leg and paw,266,bc79dabccc79b039dc1fd15e06dde62adfb330d623c54dd8ea76bf5454b1a17b
+cuts_9_dog_01,fitting,3026,hindquarters,composition,high,Tail-side hip continues onto other upper thigh.,,,0,bc79dabccc79b039dc1fd15e06dde62adfb330d623c54dd8ea76bf5454b1a17b
+cuts_9_dog_01,fitting,3595,hindquarters,single_category,high,Rounded dorsal rump cap beside tail base.,upper rump,upper rump,109,bc79dabccc79b039dc1fd15e06dde62adfb330d623c54dd8ea76bf5454b1a17b
+cuts_9_dog_07,validation,415,hindquarters,composition,high,Haunch beside tail extends onto other upper hind leg.,,,0,08d4d693c0b20a2a8f4c04073a4d89a4647ecb57e21da31d073c9ae0e50c0d99
+cuts_9_dog_07,validation,693,torso,single_category,high,Mid-abdominal band between chest and pelvis.,abdomen,abdomen,293,08d4d693c0b20a2a8f4c04073a4d89a4647ecb57e21da31d073c9ae0e50c0d99
+cuts_9_dog_07,validation,1388,torso,composition,medium,Cut anterior ribcage includes proximal forelimb root.,,,0,08d4d693c0b20a2a8f4c04073a4d89a4647ecb57e21da31d073c9ae0e50c0d99
+cuts_9_dog_07,validation,1563,hindquarters,composition,high,Opposite hip and upper thigh beside tail.,,,0,08d4d693c0b20a2a8f4c04073a4d89a4647ecb57e21da31d073c9ae0e50c0d99
+cuts_9_dog_07,validation,1760,foreleg,single_category,high,Leg forward of the rear pair beneath cut chest.,foreleg,foreleg,337,08d4d693c0b20a2a8f4c04073a4d89a4647ecb57e21da31d073c9ae0e50c0d99
+cuts_9_dog_07,validation,1873,tail,single_category,high,Free tail curves away from rump.,tail,tail,490,08d4d693c0b20a2a8f4c04073a4d89a4647ecb57e21da31d073c9ae0e50c0d99
+cuts_9_dog_07,validation,2431,hind leg,single_category,high,Paw-bearing rear leg below the broad far haunch.,hind leg and paw,hind leg and paw,275,08d4d693c0b20a2a8f4c04073a4d89a4647ecb57e21da31d073c9ae0e50c0d99
+cuts_9_dog_07,validation,4552,hind leg,single_category,high,Opposite hind hock and paw.,hock and hind paw,hock and hind paw,400,08d4d693c0b20a2a8f4c04073a4d89a4647ecb57e21da31d073c9ae0e50c0d99
+cuts_9_dog_08,fitting,991,foreleg,single_category,high,Straight limb at forward cut stands ahead of the haunch.,foreleg,foreleg,441,3494f202cccb42731ca7d5aa8ed3ce834d9c9e8013f218b5c10de5a1b9adf0db
+cuts_9_dog_08,fitting,1248,tail,single_category,high,Tapered hanging tip between the hind limbs has no paw.,distal tail,distal tail,266,3494f202cccb42731ca7d5aa8ed3ce834d9c9e8013f218b5c10de5a1b9adf0db
+cuts_9_dog_08,fitting,1567,torso,single_category,high,Flank and underside anterior to the hips.,flank and belly,belly and flank,271,3494f202cccb42731ca7d5aa8ed3ce834d9c9e8013f218b5c10de5a1b9adf0db
+cuts_9_dog_08,fitting,1646,hind leg,composition,high,Upper extended hind leg meets the lateral hip.,,,0,3494f202cccb42731ca7d5aa8ed3ce834d9c9e8013f218b5c10de5a1b9adf0db
+cuts_9_dog_08,fitting,2794,tail,single_category,high,Narrow tail root drops from the rump.,tail root,tail root,202,3494f202cccb42731ca7d5aa8ed3ce834d9c9e8013f218b5c10de5a1b9adf0db
+cuts_9_dog_08,fitting,3561,hind leg,single_category,high,Extended rear limb ends in a lifted paw.,hind leg and paw,hind leg and paw,344,3494f202cccb42731ca7d5aa8ed3ce834d9c9e8013f218b5c10de5a1b9adf0db
+cuts_9_dog_08,fitting,4238,torso,single_category,high,Broad opposite flank above the belly.,flank,flank,150,3494f202cccb42731ca7d5aa8ed3ce834d9c9e8013f218b5c10de5a1b9adf0db
+cuts_9_dog_08,fitting,4482,hind leg,composition,high,Bent weight-bearing hind limb includes the rounded hip.,,,0,3494f202cccb42731ca7d5aa8ed3ce834d9c9e8013f218b5c10de5a1b9adf0db
+cuts_9_lion_05,validation,919,torso,single_category,high,Broad central abdominal wall between limb pairs.,abdominal wall,abdominal wall,214,ea402ca0ba4d30dfae92647311f0e71011e7fb3902c12a3e4af4c5c985d63fc2
+cuts_9_lion_05,validation,1332,hind leg,composition,high,Hind limb rises up to rounded lateral hip.,,,0,ea402ca0ba4d30dfae92647311f0e71011e7fb3902c12a3e4af4c5c985d63fc2
+cuts_9_lion_05,validation,2983,torso,composition,high,Shoulder and back meet dorsal neck behind face.,,,0,ea402ca0ba4d30dfae92647311f0e71011e7fb3902c12a3e4af4c5c985d63fc2
+cuts_9_lion_05,validation,3204,neck,composition,medium,Mane encircles lateral face and throat.,,,0,ea402ca0ba4d30dfae92647311f0e71011e7fb3902c12a3e4af4c5c985d63fc2
+cuts_9_lion_05,validation,3589,,unknown,low,Tiny mouth projection never meets the visibility threshold.,,,0,ea402ca0ba4d30dfae92647311f0e71011e7fb3902c12a3e4af4c5c985d63fc2
+cuts_9_lion_05,validation,4343,foreleg,single_category,high,Straight limb and paw beneath shoulder immediately behind head.,foreleg and paw,foreleg and paw,453,ea402ca0ba4d30dfae92647311f0e71011e7fb3902c12a3e4af4c5c985d63fc2
+cuts_9_lion_05,validation,4363,hind leg,single_category,high,Paw at distal end of angled hind limb.,hind paw,hind paw,130,ea402ca0ba4d30dfae92647311f0e71011e7fb3902c12a3e4af4c5c985d63fc2
+cuts_9_lion_05,validation,4915,head,single_category,high,Surviving muzzle tip projects from front of skull.,muzzle tip,muzzle tip,404,ea402ca0ba4d30dfae92647311f0e71011e7fb3902c12a3e4af4c5c985d63fc2
+cuts_9_wolf_01,fitting,708,foreleg,single_category,high,Cut anterior leg well ahead of the tail-bearing rump.,foreleg,foreleg,230,74359f77e31c70e7f99919f6d882ca9e9ec2d5b5eb82843f16e15de047edcac6
+cuts_9_wolf_01,fitting,1236,torso,single_category,high,Lower abdominal wall immediately ahead of hind leg.,lower abdomen,lower abdomen,280,74359f77e31c70e7f99919f6d882ca9e9ec2d5b5eb82843f16e15de047edcac6
+cuts_9_wolf_01,fitting,1807,torso,single_category,high,Opposite flank from cut body edge back to hip.,flank,flank,218,74359f77e31c70e7f99919f6d882ca9e9ec2d5b5eb82843f16e15de047edcac6
+cuts_9_wolf_01,fitting,1839,hindquarters,composition,high,Upper haunch below tail and thigh down to hock.,,,0,74359f77e31c70e7f99919f6d882ca9e9ec2d5b5eb82843f16e15de047edcac6
+cuts_9_wolf_01,fitting,1940,hindquarters,composition,high,Dorsal rump spans lumbar flank and upper opposite thigh.,,,0,74359f77e31c70e7f99919f6d882ca9e9ec2d5b5eb82843f16e15de047edcac6
+cuts_9_wolf_01,fitting,2620,tail,single_category,high,Long free tail tapers away from pelvis.,tail,tail,343,74359f77e31c70e7f99919f6d882ca9e9ec2d5b5eb82843f16e15de047edcac6
+cuts_9_wolf_01,fitting,3988,hind leg,single_category,high,Distal paw and hock on lifted rear leg.,hock and hind paw,hock and hind paw,262,74359f77e31c70e7f99919f6d882ca9e9ec2d5b5eb82843f16e15de047edcac6
+cuts_9_wolf_01,fitting,4382,hind leg,single_category,high,Other bent hind leg and paw.,hind leg and paw,hind leg and paw,338,74359f77e31c70e7f99919f6d882ca9e9ec2d5b5eb82843f16e15de047edcac6
