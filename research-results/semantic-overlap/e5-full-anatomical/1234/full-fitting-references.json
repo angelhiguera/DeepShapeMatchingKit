@@ -1,0 +1,62 @@
+{
+  "E2": {
+    "metrics": {
+      "bce": 0.043342758522448226,
+      "iou": 0.9371411174974974,
+      "balanced_accuracy": 0.9728624601580269,
+      "precision": 0.9677590315576595,
+      "recall": 0.9663729573382657,
+      "auroc": 0.9980387432828742,
+      "average_precision": 0.9935658949459176,
+      "predicted_positive_fraction": 0.38117459747240773,
+      "anatomical_rnc": 0.8717114909532222,
+      "strict_correct": 687293,
+      "strict_comparisons": 982175,
+      "strict_agreement": 0.6997663349199481,
+      "bce_grad_norm": 0.5599366426467896,
+      "weighted_rnc_grad_norm": 0.211234450340271,
+      "grad_cosine": -0.33896881341934204
+    },
+    "checkpoint_sha256": "dff6027bd9cc1f8c715f70a813c4eb96e2305511cccba012b959cb2aa3460c84"
+  },
+  "E3": {
+    "metrics": {
+      "bce": 0.03395794954477869,
+      "iou": 0.9478956493177393,
+      "balanced_accuracy": 0.9770705132765664,
+      "precision": 0.9805908016092564,
+      "recall": 0.9639483371838868,
+      "auroc": 0.9983934872552479,
+      "average_precision": 0.9945915900340041,
+      "predicted_positive_fraction": 0.37539157606791546,
+      "anatomical_rnc": 0.35150560693062366,
+      "strict_correct": 921196,
+      "strict_comparisons": 982175,
+      "strict_agreement": 0.937914322803981,
+      "bce_grad_norm": 0.4895791709423065,
+      "weighted_rnc_grad_norm": 0.09547045081853867,
+      "grad_cosine": -0.21786151826381683
+    },
+    "checkpoint_sha256": "ba0da7975ade93ae4c14686872454ab401a8f512715e6dea26e9e2aa774e16a8"
+  },
+  "E4": {
+    "metrics": {
+      "bce": 0.042258680701513396,
+      "iou": 0.939511523974165,
+      "balanced_accuracy": 0.9730728350314117,
+      "precision": 0.9744653539568501,
+      "recall": 0.9630597744316434,
+      "auroc": 0.9981619284397175,
+      "average_precision": 0.9953686485498344,
+      "predicted_positive_fraction": 0.37762428327987974,
+      "anatomical_rnc": 1.1314592057977744,
+      "strict_correct": 495225,
+      "strict_comparisons": 982175,
+      "strict_agreement": 0.5042125894061649,
+      "bce_grad_norm": 2.536928176879883,
+      "weighted_rnc_grad_norm": 0.7896991968154907,
+      "grad_cosine": -0.8750736713409424
+    },
+    "checkpoint_sha256": "69924d86871970122d6878695286b87b6cdf21ff38b4e48354604914570f416c"
+  }
+}

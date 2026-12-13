@@ -1,0 +1,14 @@
+{
+  "iou": {
+    "step": 3000,
+    "value": 0.6038012221776227,
+    "file": "best-iou.pth",
+    "sha256": "eab7b6a88c38264c50e20cbfb87c95ec96860f527c76b4791908ee4492c44e10"
+  },
+  "bce": {
+    "step": 3000,
+    "value": 0.3112613674667146,
+    "file": "best-bce.pth",
+    "sha256": "eff5825fa2ccd5e84902f9bfb646708fba2a410fc166f428b1722fc1cde520f6"
+  }
+}

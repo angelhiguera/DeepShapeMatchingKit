@@ -200,17 +200,22 @@ def main():
     plot_recall(data)
     seed_table=table(["Seed",*ARMS,"E5 − E3"],[[s,*(f'{data["validation",s,a]["iou"]:.5f}' for a in ARMS),
                      f'{data["validation",s,"E5"]["iou"]-data["validation",s,"E3"]["iou"]:+.5f}'] for s in SEEDS])
-    sections=["# E5 full anatomical supervision","## Fixed 15,200-update endpoint",seed_table,
-        "All tables give means and sample standard deviations across the three matched seeds. Paired differences are E5 minus the baseline. Smaller BCE, anatomical loss and geodesic error indicate improvement. Predicted positive fraction describes output prevalence.",
+    sections=["# E5 full anatomical supervision",
+        "Expanding anatomical supervision from 50 to 94 fitting pairs improved mean validation anatomical ranking and descriptor retrieval. E3 retained the highest mean validation overlap IoU. E5 led all four arms on mean strict anatomical agreement, direct geodesic error and Recall@K at each budget from 1% through 50%.",
+        "Seed 42 accounted for the mean reduction in geodesic error and the mean gains at the 1%, 5% and 10% recall budgets. On each of those measures, seeds 1234 and 2027 favored E3. At the 50% budget all three seeds favored E5. The paired results therefore support a consistent gain at the broadest nontrivial retrieval budget and a seed-dependent result at tighter budgets.",
+        "## Validation IoU at 15,200 updates",seed_table,
+        "The metric tables give means and sample standard deviations across the three matched seeds. Paired differences are E5 minus the baseline. Smaller BCE, anatomical loss and geodesic error indicate improvement. Predicted positive fraction describes output prevalence.",
         "## Reserved validation",tables["validation"],"![Validation learning curves](curves-validation.png)",
         "## Unrestricted direct correspondence",direct,"![Recall at fixed target budgets](recall.png)",
         "The four frozen queries and ground-truth vertices use the same camera and cosine scale in each panel. "+
         " · ".join(f"[Seed {s}](heatmaps-{s}.png)" for s in SEEDS),
         "## Common 50 fitting pairs",tables["annotated_fitting"],"![Common fitting learning curves](curves-annotated_fitting.png)",
         "## All 94 fitting pairs",tables["full_fitting"],
-        "All four fixed checkpoints were evaluated against the same full anatomical targets. The full-fitting diagnostics describe in-sample performance.",
+        "Each arm's three fixed checkpoints were evaluated against the same full anatomical targets. E5 gained 0.0061 in mean strict agreement over E3 on the original 50 fitting pairs and 0.0609 on all 94. The latter includes the 44 pairs that first supplied anatomical supervision in E5. Both are in-sample diagnostics.",
         "## Measured E5 exposures",table(["Seed","BCE","Aux enabled","Positive loss","Zero loss","Ordinal pair","Tie-only pair","Tie-only anchor exposures"],
         [[r["seed"],r["bce"],r["aux_enabled"],r["positive"],r["zero"],r["informative"],r["tie_only_pair"],r["tie_only_anchors"]] for r in exposures]),
+        "The epoch-indexed sampler used the same pair order in all runs. The four fitting pairs with an empty endpoint account for the 646 zero-loss updates in each seed. The 721,062 tie-only anchor exposures occurred within sampled pairs that also contained informative anchors.",
+        "All three jobs completed with exit code zero. Initial parameter hashes matched each seed's E2, E3 and E4 runs. Sample-order digests, per-pair exposure counts and manifest hashes matched as well. All 27 periodic, endpoint and validation-selected E5 checkpoint files passed SHA-256, optimizer-step and scheduler-step checks. [Marvin accounting](slurm-accounting.txt) · [Checkpoint verification](checkpoint-verification.csv)",
         "The validation population comprises nine fixed pairs across five identities. Seed variation does not quantify variation across validation populations. The annotations have no independent anatomical accuracy assessment. Validation-selected extrema reuse the selection sample.",
         "[Protocol and limitations](protocol.md) · [Paired changes against every baseline](paired-endpoints.csv) · [Endpoint means and SDs](endpoint-summary.csv) · [Validation selections](validation-selected.csv) · [Training controls](matched-controls.csv) · [Coverage and gallery](../anatomical-expansion-v2/README.md)"]
     (OUT/"README.md").write_text("\n\n".join(sections)+"\n")
