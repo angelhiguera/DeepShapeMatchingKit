@@ -3,7 +3,7 @@ import torch
 import torch.nn.functional as F
 
 
-def _prepare(features, region_ids, text_embeddings):
+def _prepare(features, region_ids, text_embeddings, allow_empty):
     if features.ndim != 2 or text_embeddings.ndim != 2:
         raise ValueError('Expected [N,D] features and [K,L] text embeddings')
     if region_ids.ndim != 1 or len(region_ids) != len(features):
@@ -14,7 +14,7 @@ def _prepare(features, region_ids, text_embeddings):
     if torch.any(ids < -1) or torch.any(ids >= len(text_embeddings)):
         raise ValueError('Region IDs out of range; -1 means unlabelled')
     valid = ids >= 0
-    if not valid.any():
+    if not allow_empty and not valid.any():
         raise ValueError('Shape has no annotated vertices')
     groups, compact = torch.unique(ids[valid], sorted=True, return_inverse=True)
     labels = text_embeddings.detach().to(device=features.device, dtype=torch.float32)[groups]
@@ -43,7 +43,7 @@ def _ranked_group_loss(a, b, ia, ib, allowed, temperature, chunk_size):
 
 def groupwise_rnc_loss(features_x, features_y, region_ids_x, region_ids_y,
                        text_embeddings_x, text_embeddings_y, *, temperature=0.1,
-                       chunk_size=256, symmetric=True, tie_eps=1e-6):
+                       chunk_size=256, symmetric=True, tie_eps=1e-6, allow_empty=False):
     """Cosine feature similarity; cosine-distance ranks; sum over group members.
 
     Inputs are unbatched. Region IDs index the corresponding embedding table.
@@ -52,10 +52,13 @@ def groupwise_rnc_loss(features_x, features_y, region_ids_x, region_ids_y,
     """
     if temperature <= 0 or chunk_size <= 0 or tie_eps < 0:
         raise ValueError('Invalid temperature, chunk size or tie tolerance')
-    x, ix, tx = _prepare(features_x, region_ids_x, text_embeddings_x)
-    y, iy, ty = _prepare(features_y, region_ids_y, text_embeddings_y)
+    x, ix, tx = _prepare(features_x, region_ids_x, text_embeddings_x, allow_empty)
+    y, iy, ty = _prepare(features_y, region_ids_y, text_embeddings_y, allow_empty)
     if x.device != y.device or x.shape[1] != y.shape[1] or tx.shape[1] != ty.shape[1]:
         raise ValueError('Incompatible feature or embedding dimensions/devices')
+
+    if len(x) == 0 or len(y) == 0:
+        return x[:0].sum() + y[:0].sum()
 
     def directional(a, b, ia, ib, ta, tb):
         # For each source region and reference target region j, keep all

@@ -16,10 +16,11 @@ import yaml
 
 from datasets.anatomical_partialsmal_dataset import AnatomicalPartialSMALDataset, check_file
 from datasets.data_sampler import EnlargedSampler
-from losses.groupwise_rnc import anatomical_rnc_loss
+from losses.groupwise_rnc import anatomical_rnc_loss, groupwise_rnc_loss
 from models import build_model
 from models.semantic_overlap_model import binary_overlap_metrics, overlap_target
 from scripts.semantic_overlap.anatomical_diagnostic import gradient_vector, network_digest, strict_rank_counts
+from scripts.semantic_overlap import e4_inputs
 from utils.collate_utils import custom_collate_fn
 from utils.misc import set_random_seed
 from utils.tensor_util import to_device
@@ -86,7 +87,14 @@ def evaluate(model, pairs, gradients):
         for key, data in pairs.items():
             x, y, fx, fy, lx, ly = model._forward_pair(data)
             ix, iy = x["anatomical_ids"][0], y["anatomical_ids"][0]
-            aux = anatomical_rnc_loss(fx[0], fy[0], ix, iy, **model.rnc_options)
+            graph_options = {k:v for k,v in model.rnc_options.items() if k != "allow_empty"}
+            graph_loss = anatomical_rnc_loss(fx[0], fy[0], ix, iy, **graph_options)
+            diagnostics = {"anatomical_rnc":graph_loss.item()}
+            aux = graph_loss
+            if "region_ids" in x:
+                aux = groupwise_rnc_loss(fx[0], fy[0], x["region_ids"][0], y["region_ids"][0],
+                                         x["text_embeddings"][0], y["text_embeddings"][0], **model.rnc_options)
+                diagnostics["fine_name_rnc"] = aux.item()
             bces = []
             for shape, logits, a, b, ia, ib in ((x, lx, fx, fy, ix, iy), (y, ly, fy, fx, iy, ix)):
                 target = overlap_target(shape, logits)
@@ -99,7 +107,7 @@ def evaluate(model, pairs, gradients):
                 rows.append(dict(pair="|".join(key), source=shape["name"][0], bce=bce.item(),
                                  **binary_overlap_metrics(logits.detach(), target), auroc=roc_auc_score(gt, score),
                                  average_precision=average_precision_score(gt, score),
-                                 predicted_positive_fraction=(score > 0).mean(), anatomical_rnc=aux.item(),
+                                 predicted_positive_fraction=(score > 0).mean(), **diagnostics,
                                  strict_correct=hits, strict_comparisons=comps))
             if gradients:
                 bsum += gradient_vector(sum(bces) / 2, params, retain_graph=True)
@@ -141,7 +149,7 @@ def smoke(model, fitting, extra, validation, out):
     net = model.networks[NET]
     with torch.no_grad():
         x,y = fitting[informative]["first"], fitting[informative]["second"]
-        clean = [{k:v for k,v in s.items() if k not in ("anatomical_ids","corr","partiality_mask")} for s in (x,y)]
+        clean = [{k:v for k,v in s.items() if k not in ("anatomical_ids","region_ids","text_embeddings","corr","partiality_mask")} for s in (x,y)]
         for actual, expected in zip(net(*clean), net(x,y)):
             torch.testing.assert_close(actual, expected)
     # Exercise the complete monitoring path before allocating full jobs.
@@ -154,17 +162,22 @@ def smoke(model, fitting, extra, validation, out):
 def run(arm, out, train, seed=SEED, save_selected=False):
     out.mkdir(parents=True, exist_ok=False)
     opt = yaml.safe_load(Path("options/semantic_overlap/train/anatomical_e1.yaml").read_text())
+    fine_names = arm in ("E4","smoke-E4")
+    if fine_names:
+        e4_inputs.verify()
+        opt["train"]["rnc_type"] = "fine_names"
+        opt["train"]["rnc_options"]["allow_empty"] = True
     dsopt = dict(opt["datasets"]["train_dataset"])
     for k in ("name","type","subset_manifest","load_anatomy"):
         dsopt.pop(k)
     dsopt["data_root"] = str(train)
     opt["datasets"] = dict(common=dsopt, annotated="vertices/fitting.json", validation="vertices/validation.json",
-                           additional="additional.json" if arm in ("E2","E3","smoke") else None)
+                           additional="additional.json" if arm in ("E2","E3","smoke","E4","smoke-E4") else None)
     opt.update(manual_seed=seed, is_train=True, dist=False, world_size=1, rank=0)
     opt["path"]["models"] = str(out)
     opt["train"].pop("total_epochs")
     opt["train"].update(total_updates=BUDGET, measure_extractor_gradients=False,
-                        rnc_weight=.1 if arm in ("E1","E3","smoke") else 0.)
+                        rnc_weight=.1 if arm in ("E1","E3","smoke","E4","smoke-E4") else 0.)
     opt["train"]["schedulers"][NET].update(step_size=BUDGET//2)
     write(out / "config.json", opt)
     write(out / "additional.json", extra_manifest(train))
@@ -174,15 +187,18 @@ def run(arm, out, train, seed=SEED, save_selected=False):
          patch("utils.dino_util.compute_shape_dino_features", side_effect=RuntimeError("DINO cache miss")):
         fit = load_pairs(dsopt, EXPANSION / "vertices/fitting.json", True, model.device)
         val = load_pairs(dsopt, EXPANSION / "vertices/validation.json", True, model.device)
-        extra = load_pairs(dsopt, out / "additional.json", False, model.device) if arm in ("E2","E3","smoke") else {}
-    if arm == "smoke":
+        extra = load_pairs(dsopt, out / "additional.json", False, model.device) if arm in ("E2","E3","smoke","E4","smoke-E4") else {}
+    if fine_names:
+        e4_inputs.attach(fit, model.device)
+        e4_inputs.attach(val, model.device)
+    if arm in ("smoke","smoke-E4"):
         return smoke(model, fit, extra, val, out)
     training = {**fit, **extra}
     keys = sorted(training)
     sampler = EnlargedSampler(keys, 1, 0)
     initial = network_digest(model.networks[NET])
     optimizer = model.optimizers[NET]
-    auxiliary_enabled = arm in ("E1","E3")
+    auxiliary_enabled = arm in ("E1","E3","E4")
     order = hashlib.sha256()
     exposures = Counter()
     freq = Counter()
@@ -252,7 +268,7 @@ def run(arm, out, train, seed=SEED, save_selected=False):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("arm", choices=("smoke","E0","E1","E2","E3"))
+    parser.add_argument("arm", choices=("smoke","smoke-E4","E0","E1","E2","E3","E4"))
     parser.add_argument("out", type=Path)
     parser.add_argument("--train", type=Path, required=True)
     parser.add_argument("--seed", type=int, default=SEED)
