@@ -1,0 +1,26 @@
+{
+  "job": "29602708",
+  "gpu": "NVIDIA A40",
+  "torch": "2.3.0+cu121",
+  "checkpoints": {
+    "E0": {
+      "path": "/lustre/scratch/data/s23ahigu_hpc-echomatch/semantic-pilot-v1/anatomical-1000-NUSceh/run-29602637/diagnostic/step-1000.pth",
+      "sha256": "4ee37429df2eeb49ce52c331d614e4056065a68c41ea34a9ad186a5f9de49939"
+    },
+    "E1": {
+      "path": "/lustre/scratch/data/s23ahigu_hpc-echomatch/semantic-pilot-v1/anatomical-1000-NUSceh/run-29602638/diagnostic/step-1000.pth",
+      "sha256": "5019cd268848711d6e9f1541b8a31180684a8cf8dd5556c0eb027c255734ca1c"
+    }
+  },
+  "loader_samples": 100,
+  "mask_instances": 200,
+  "unique_masks": 100,
+  "max_repeat_logit_difference": {
+    "E0": 0.0,
+    "E1": 0.0
+  },
+  "repeat_threshold_disagreements": {
+    "E0": 0,
+    "E1": 0
+  }
+}

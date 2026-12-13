@@ -12,7 +12,7 @@ source "$HOME/.venvs/deepshapematchingkit/bin/activate"
 set -u
 mode=${1:?Specify a smoke, controlled or diagnostic arm}
 case "$mode" in
-    smoke|anatomical_e0|anatomical_e1|diagnostic_E0|diagnostic_E1) ;;
+    smoke|anatomical_e0|anatomical_e1|diagnostic_E0|diagnostic_E1|heldout_1000) ;;
     *) exit 2 ;;
 esac
 work="$SLURM_SUBMIT_DIR/run-$SLURM_JOB_ID"
@@ -32,6 +32,10 @@ prepare_split() {
     # Private directories of links. Cache misses or invalidations stay local.
     cp -as "$official/$split/dino" "$official/$split/diffusion" "$view/"
 }
+if [[ $mode == heldout_1000 ]]; then
+    prepare_split test
+    exec python -u -m scripts.semantic_overlap.anatomical_heldout "$work/heldout"
+fi
 prepare_split train
 if [[ $mode == smoke ]]; then
     python -u -m scripts.semantic_overlap.anatomical_smoke
