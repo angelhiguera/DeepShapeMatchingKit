@@ -1,0 +1,17 @@
+{
+  "checkpoint": "checkpoints/echo_match/echo_match_psmal_dino.pth",
+  "sha256": "acbe75fd2091980fb9628f4458b118287af5639e11f05023c1af42a69849fe59",
+  "source_revision": "ecad048af3c6d76201d81e8c998aa621e6a11422",
+  "config_sha256": "d3785683d05f68f59ae1bce2bb00c16a2490afcec6c3b8e1dc2e4d6a42de2051",
+  "checkpoint_epoch": 158,
+  "checkpoint_updates": 48000,
+  "official_training_maps": 304,
+  "validation_maps_in_training_inventory": 18,
+  "official_training_maps_touching_each_validation_identity": {
+    "cow_03": 36,
+    "dog_07": 20,
+    "fox_03": 28,
+    "lion_05": 16,
+    "wolf_03": 32
+  }
+}

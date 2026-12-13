@@ -1,0 +1,58 @@
+[
+  {
+    "source": "cuts_14_lion_05",
+    "target": "cuts_22_dog_07",
+    "structure": "Head",
+    "query": 1045,
+    "truth": 749,
+    "target_vertices": 1964,
+    "ranks": {
+      "DINO": 35,
+      "EchoMatch": 2,
+      "E2": 3,
+      "E3": 1
+    }
+  },
+  {
+    "source": "cuts_23_cow_03",
+    "target": "cuts_12_fox_03",
+    "structure": "Distal limb",
+    "query": 398,
+    "truth": 1434,
+    "target_vertices": 2178,
+    "ranks": {
+      "DINO": 2,
+      "EchoMatch": 3,
+      "E2": 111,
+      "E3": 340
+    }
+  },
+  {
+    "source": "cuts_7_cow_03",
+    "target": "cuts_4_wolf_03",
+    "structure": "Torso",
+    "query": 546,
+    "truth": 772,
+    "target_vertices": 2650,
+    "ranks": {
+      "DINO": 142,
+      "EchoMatch": 2,
+      "E2": 646,
+      "E3": 1
+    }
+  },
+  {
+    "source": "cuts_13_dog_07",
+    "target": "cuts_9_lion_05",
+    "structure": "Hindquarters",
+    "query": 1203,
+    "truth": 1537,
+    "target_vertices": 2569,
+    "ranks": {
+      "DINO": 2136,
+      "EchoMatch": 4,
+      "E2": 140,
+      "E3": 571
+    }
+  }
+]
