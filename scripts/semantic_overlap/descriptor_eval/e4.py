@@ -32,14 +32,13 @@ def evidence(seed,arm):
 
 
 @torch.inference_mode()
-def measure(seed,arm,*,folder=None,out=OUT,cache=CACHE):
-    folder = folder if folder is not None else evidence(seed,arm)
+def checkpoint_scores(seed, arm, step, folder, cache=None):
     relative=folder.relative_to(ROOT)
-    checkpoint=Path("results/semantic_overlap")/relative/"step-15200.pth"
+    checkpoint=Path("results/semantic_overlap")/relative/f"step-{step}.pth"
     assert sha(checkpoint)==json.loads((folder/"checkpoint-hashes.json").read_text())[checkpoint.name]
     net=SemanticOverlapNet().eval()
     state=torch.load(checkpoint,map_location="cpu",weights_only=True)
-    assert state["iter"]==15200
+    assert state["iter"]==step
     net.load_state_dict(state["networks"]["semantic_overlap_net"])
     dataset=AnatomicalPartialSMALDataset(data_root=str(WORK/"train"),subset_manifest=MANIFEST,load_anatomy=False,
                return_evecs=True, return_corr=True, return_dino=True, return_faces=True,num_evecs=50)
@@ -51,7 +50,7 @@ def measure(seed,arm,*,folder=None,out=OUT,cache=CACHE):
                 data={k:v for k,v in shape.items() if k not in ("corr","partiality_mask")}
                 fields[shape["name"][0]]=norm(net.feature_extractor(data=data)[0].numpy())
     assert len(fields)==18
-    anchors=json.loads((DIRECT/"visual-anchors.json").read_text())
+    anchors=json.loads((DIRECT/"visual-anchors.json").read_text()) if cache is not None else []
     rows=[]
     for pair in json.loads(MANIFEST.read_text())["pairs"]:
         for d in pair["directions"]:
@@ -76,6 +75,12 @@ def measure(seed,arm,*,folder=None,out=OUT,cache=CACHE):
                     assert q[loc]==anchor["query"] and gt[loc]==anchor["truth"] and target==anchor["target"]
                     np.savez(cache/f"{seed}-{arm}-{source}.npz",cosine=sim[loc],rank=ranks[loc])
     assert sum(r["queries"] for r in rows)==13594
+    return rows
+
+
+def measure(seed,arm,*,folder=None,out=OUT,cache=CACHE):
+    folder = folder if folder is not None else evidence(seed,arm)
+    rows = checkpoint_scores(seed, arm, 15200, folder, cache)
     write_csv(out/f"descriptor-{seed}-{arm}.csv",rows)
 
 
