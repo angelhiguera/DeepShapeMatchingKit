@@ -32,8 +32,9 @@ def describe(values):
     return f"{mean(values):.4f} ± {stdev(values):.4f}"
 
 
-def descriptor(seed, arm):
-    root = OUT if arm == "E5" else e4.OUT
+def descriptor(seed, arm, root=None):
+    if root is None:
+        root = OUT if arm == "E5" else e4.OUT
     with (root/f"descriptor-{seed}-{arm}.csv").open() as stream:
         rows = list(csv.DictReader(stream))
     assert len(rows) == 18 and all(int(r["seed"]) == seed and r["arm"] == arm for r in rows)
@@ -43,7 +44,7 @@ def descriptor(seed, arm):
 
 
 def verify_checkpoints(folder, seed, run, selected):
-    binaries = Path("results/semantic_overlap/e5-full-anatomical") / str(seed)
+    binaries = Path("results/semantic_overlap") / folder.relative_to(e4.ROOT)
     expected = {name:(int(name[5:-4]), digest) for name,digest in run["checkpoints"].items()}
     assert sorted(step for step,_ in expected.values()) == [2500,5000,7500,10000,12500,15000,15200]
     for v in selected.values():

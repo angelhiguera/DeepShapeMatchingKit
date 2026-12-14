@@ -1,0 +1,76 @@
+{
+  "job": "29613927",
+  "annotated": 50,
+  "extra": 44,
+  "validation": 9,
+  "records": [
+    {
+      "kind": "informative",
+      "pair": [
+        "cuts_0_cow_02",
+        "cuts_22_dog_05"
+      ],
+      "bce_loss": 0.6711524724960327,
+      "rnc_loss_weighted": 0.04017236828804016,
+      "bce_extractor_grad_norm": 0.09486385434865952,
+      "rnc_extractor_grad_norm": 3.2302298545837402,
+      "weighted_rnc_extractor_grad_norm": 0.16151149570941925
+    },
+    {
+      "kind": "no_eligible_target",
+      "pair": [
+        "cuts_19_fox_02",
+        "cuts_2_dog_01"
+      ],
+      "bce_loss": 0.740230143070221,
+      "rnc_loss_weighted": 0.0,
+      "bce_extractor_grad_norm": 0.1206018403172493,
+      "rnc_extractor_grad_norm": 0.0,
+      "weighted_rnc_extractor_grad_norm": 0.0
+    },
+    {
+      "kind": "informative",
+      "pair": [
+        "cuts_0_cow_04",
+        "cuts_14_lion_04"
+      ],
+      "bce_loss": 0.744585394859314,
+      "rnc_loss_weighted": 0.042677413672208786,
+      "bce_extractor_grad_norm": 0.12513884902000427,
+      "rnc_extractor_grad_norm": 0.23947548866271973,
+      "weighted_rnc_extractor_grad_norm": 0.011973774991929531
+    }
+  ],
+  "inference_input_check": true,
+  "fitting": {
+    "bce": 0.7146396411860243,
+    "iou": 0.37909415729884155,
+    "balanced_accuracy": 0.5,
+    "precision": 0.37909415729884155,
+    "recall": 1.0,
+    "auroc": 0.5407075593438085,
+    "average_precision": 0.48444268623117953,
+    "predicted_positive_fraction": 1.0,
+    "anatomical_rnc": 0.8332639579126175,
+    "strict_correct": 365461,
+    "strict_comparisons": 982175,
+    "strict_agreement": 0.3720935678468705
+  },
+  "validation_metrics": {
+    "bce": 0.7247100604905022,
+    "iou": 0.3139320105568761,
+    "balanced_accuracy": 0.5,
+    "precision": 0.3139320105568761,
+    "recall": 1.0,
+    "auroc": 0.4809139433158143,
+    "average_precision": 0.363455675876896,
+    "predicted_positive_fraction": 1.0,
+    "anatomical_rnc": 0.876558972729577,
+    "strict_correct": 43527,
+    "strict_comparisons": 111802,
+    "strict_agreement": 0.3893221945940144,
+    "bce_grad_norm": 0.09388416260480881,
+    "weighted_rnc_grad_norm": 0.00153559900354594,
+    "grad_cosine": 0.14683571457862854
+  }
+}

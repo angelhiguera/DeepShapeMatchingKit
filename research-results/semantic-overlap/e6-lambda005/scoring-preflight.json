@@ -1,0 +1,27 @@
+{
+  "preflight_job": 29614191,
+  "seed": 1234,
+  "queries": 13594,
+  "validation_directions": 18,
+  "verified_cache_files": 54,
+  "query_weighted_marvin_minus_archived": {
+    "geodesic": 0.0,
+    "exact": 0.0,
+    "recall_1": 0.0,
+    "recall_5": 0.0,
+    "recall_10": 0.0,
+    "recall_25": 0.0,
+    "recall_50": 0.0,
+    "recall_100": 0.0
+  },
+  "maximum_absolute_direction_delta": {
+    "geodesic": 0.0,
+    "exact": 0.0,
+    "recall_1": 0.0,
+    "recall_5": 0.0,
+    "recall_10": 0.0,
+    "recall_25": 0.0,
+    "recall_50": 0.0,
+    "recall_100": 0.0
+  }
+}

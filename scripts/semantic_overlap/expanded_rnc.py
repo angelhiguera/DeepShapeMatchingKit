@@ -78,7 +78,7 @@ def load_pairs(opt, subset, anatomy, device):
     return batches
 
 
-def evaluate(model, pairs, gradients):
+def evaluate(model, pairs, gradients, diagnostic_weight=0.1):
     model.eval()
     rows = []
     bsum = asum = 0
@@ -111,7 +111,7 @@ def evaluate(model, pairs, gradients):
                                  strict_correct=hits, strict_comparisons=comps))
             if gradients:
                 bsum += gradient_vector(sum(bces) / 2, params, retain_graph=True)
-                asum += gradient_vector(aux * 0.1, params, retain_graph=False)
+                asum += gradient_vector(aux * diagnostic_weight, params, retain_graph=False)
     summary = {k:float(np.mean([r[k] for r in rows])) for k in rows[0]
                if k not in ("pair","source","strict_correct","strict_comparisons")}
     correct, total = [sum(r[k] for r in rows) for k in ("strict_correct","strict_comparisons")]
@@ -124,26 +124,28 @@ def evaluate(model, pairs, gradients):
     return summary, rows
 
 
-def smoke(model, fitting, extra, validation, out, full=False):
+def smoke(model, fitting, extra, validation, out, full=False, weight=0.1):
     model.measure_gradients = True
     stats = read(EXPANSION / "pair-supervision.json")["fitting"]
     informative = next(tuple(p["meshes"]) for p in stats if p["informative"])
     empty = next(tuple(p["meshes"]) for p in stats if not p["informative"])
     records = []
-    cases = [("informative", informative, fitting[informative], .1),
-             ("no_eligible_target", empty, fitting[empty], .1)]
+    cases = [("informative", informative, fitting[informative], weight),
+             ("no_eligible_target", empty, fitting[empty], weight)]
     if full:
         new_stats = read(FULL / "pair-supervision.json")["additional_fitting"]
         sample = next(tuple(p["meshes"]) for p in new_stats if p["informative"])
-        cases.append(("informative", sample, extra[sample], .1))
+        cases.append(("informative", sample, extra[sample], weight))
     else:
         cases.append(("unannotated", next(iter(extra)), next(iter(extra.values())), 0.))
-    for kind, key, data, weight in cases:
-        model.rnc_weight = weight
+    for kind, key, data, case_weight in cases:
+        model.rnc_weight = case_weight
         model.feed_data(data)
         metrics = {k:float(v) for k,v in model.get_loss_metrics().items()}
         assert metrics["bce_loss"] > 0 and metrics["bce_extractor_grad_norm"] > 0
         if kind == "informative":
+            np.testing.assert_allclose(metrics["weighted_rnc_extractor_grad_norm"],
+                                       case_weight * metrics["rnc_extractor_grad_norm"], rtol=1e-6)
             assert metrics["weighted_rnc_extractor_grad_norm"] > 0 and metrics["rnc_loss_weighted"] > 0
         elif kind == "no_eligible_target":
             assert metrics["weighted_rnc_extractor_grad_norm"] == metrics["rnc_loss_weighted"] == 0
@@ -160,7 +162,7 @@ def smoke(model, fitting, extra, validation, out, full=False):
             torch.testing.assert_close(actual, expected)
     # Exercise the complete monitoring path before allocating full jobs.
     fv,_ = evaluate(model, {**fitting, **extra} if full else fitting, False)
-    vv,_ = evaluate(model, validation, True)
+    vv,_ = evaluate(model, validation, True, weight)
     write(out / "smoke.json", dict(job=os.environ["SLURM_JOB_ID"], annotated=len(fitting), extra=len(extra),
           validation=len(validation), records=records, inference_input_check=True, fitting=fv, validation_metrics=vv))
 
@@ -168,7 +170,10 @@ def smoke(model, fitting, extra, validation, out, full=False):
 def run(arm, out, train, seed=SEED, save_selected=False):
     out.mkdir(parents=True, exist_ok=False)
     opt = yaml.safe_load(Path("options/semantic_overlap/train/anatomical_e1.yaml").read_text())
-    full = arm in ("E5", "smoke-E5")
+    full = arm in ("E5", "smoke-E5", "E6", "smoke-E6")
+    weight = 0.05 if arm in ("E6", "smoke-E6") else 0.1
+    expanded = full or arm in ("E2", "E3", "smoke", "E4", "smoke-E4")
+    auxiliary_enabled = full or arm in ("E1", "E3", "smoke", "E4", "smoke-E4")
     fine_names = arm in ("E4","smoke-E4")
     if fine_names:
         from scripts.semantic_overlap import e4_inputs
@@ -180,14 +185,14 @@ def run(arm, out, train, seed=SEED, save_selected=False):
         dsopt.pop(k)
     dsopt["data_root"] = str(train)
     opt["datasets"] = dict(common=dsopt, annotated="vertices/fitting.json", validation="vertices/validation.json",
-                           additional="additional.json" if arm in ("E2","E3","smoke","E4","smoke-E4","E5","smoke-E5") else None)
+                           additional="additional.json" if expanded else None)
     if full:
         opt["datasets"]["additional_anatomy"] = str(FULL / "vertices/additional_fitting.json")
     opt.update(manual_seed=seed, is_train=True, dist=False, world_size=1, rank=0)
     opt["path"]["models"] = str(out)
     opt["train"].pop("total_epochs")
     opt["train"].update(total_updates=BUDGET, measure_extractor_gradients=False,
-                        rnc_weight=.1 if arm in ("E1","E3","smoke","E4","smoke-E4","E5","smoke-E5") else 0.)
+                        rnc_weight=weight if auxiliary_enabled else 0.)
     opt["train"]["schedulers"][NET].update(step_size=BUDGET//2)
     write(out / "config.json", opt)
     write(out / "additional.json", extra_manifest(train))
@@ -198,7 +203,7 @@ def run(arm, out, train, seed=SEED, save_selected=False):
         fit = load_pairs(dsopt, EXPANSION / "vertices/fitting.json", True, model.device)
         val = load_pairs(dsopt, EXPANSION / "vertices/validation.json", True, model.device)
         extra_path = FULL / "vertices/additional_fitting.json" if full else out / "additional.json"
-        extra = load_pairs(dsopt, extra_path, full, model.device) if arm in ("E2","E3","smoke","E4","smoke-E4","E5","smoke-E5") else {}
+        extra = load_pairs(dsopt, extra_path, full, model.device) if expanded else {}
     if fine_names:
         e4_inputs.attach(fit, model.device)
         e4_inputs.attach(val, model.device)
@@ -209,8 +214,8 @@ def run(arm, out, train, seed=SEED, save_selected=False):
         assert set(fit).isdisjoint(extra)
         stats = read(FULL / "pair-supervision.json")["additional_fitting"] + read(EXPANSION / "pair-supervision.json")["fitting"]
         signal = {tuple(p["meshes"]): p for p in stats}
-    if arm in ("smoke","smoke-E4","smoke-E5"):
-        return smoke(model, fit, extra, val, out, full)
+    if arm.startswith("smoke"):
+        return smoke(model, fit, extra, val, out, full, weight)
     training = {**fit, **extra}
     keys = sorted(training)
     sampler = EnlargedSampler(keys, 1, 0)
@@ -219,7 +224,6 @@ def run(arm, out, train, seed=SEED, save_selected=False):
         from scripts.semantic_overlap.e5_controls import references, finish
         assert all(r["initial_sha256"] == initial for r in references(seed).values())
     optimizer = model.optimizers[NET]
-    auxiliary_enabled = arm in ("E1","E3","E4","E5")
     actual = {key: Counter() for key in keys} if full else {}
     order = hashlib.sha256()
     exposures = Counter()
@@ -233,7 +237,7 @@ def run(arm, out, train, seed=SEED, save_selected=False):
             if full and step == BUDGET:
                 splits.insert(1, ("full_fitting",training))
             for split, pairs in splits:
-                summary, rows = evaluate(model, pairs, step in (0,7500,BUDGET))
+                summary, rows = evaluate(model, pairs, step in (0,7500,BUDGET), weight)
                 curve.append(dict(step=step, split=split, **summary))
                 if split=="validation" or step==BUDGET:
                     write(out / f"{split}-{step}.json", rows)
@@ -264,7 +268,7 @@ def run(arm, out, train, seed=SEED, save_selected=False):
             step += 1
             model.curr_epoch, model.curr_iter = epoch, step
             active = auxiliary_enabled and (full or key in fit)
-            model.rnc_weight = .1 if active else 0.
+            model.rnc_weight = weight if active else 0.
             assert optimizer.param_groups[0]["lr"] == (.001 if step <= 7600 else .0005)
             model.feed_data(training[key])
             for loss in model.loss_metrics.values():
@@ -303,13 +307,13 @@ def run(arm, out, train, seed=SEED, save_selected=False):
           output=str(out.resolve()), fitting_manifest_sha256=sha(EXPANSION/"vertices/fitting.json"),
           validation_manifest_sha256=sha(EXPANSION/"vertices/validation.json"), additional_sha256=sha(out/"additional.json")))
 
-    if full:
+    if arm == "E5":
         finish(model, training, out, seed)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("arm", choices=("smoke","smoke-E4","E0","E1","E2","E3","E4","E5","smoke-E5"))
+    parser.add_argument("arm", choices=("smoke","smoke-E4","E0","E1","E2","E3","E4","E5","smoke-E5","E6","smoke-E6"))
     parser.add_argument("out", type=Path)
     parser.add_argument("--train", type=Path, required=True)
     parser.add_argument("--seed", type=int, default=SEED)
