@@ -1,0 +1,1394 @@
+{
+  "selection_sha256": "5037d8bac7f487cfe324fa8c819f51e7051aa154f465468a588071e85c6d6740",
+  "device": "cpu",
+  "processor": "arm64",
+  "torch": "2.15.0",
+  "threads": 2,
+  "sklearn": "1.9.1",
+  "numpy": "1.26.4",
+  "maps": [
+    {
+      "pair": [
+        "cuts_0_cougar_04",
+        "cuts_14_horse_02"
+      ],
+      "source": "cuts_14_horse_02",
+      "target": "cuts_0_cougar_04",
+      "map_sha256": "d789ce4a90778b55bc6fcf39ae62f83ec0d86e8e7688d11d01804d698be40e5e",
+      "off_sha256": "7043ea0b91e4715707a93bc5ae5740f40d036b1a70731f26fc83d4ef83352a3e",
+      "loader_entry": "cuts_0_cougar_04_cuts_14_horse_02.vts"
+    },
+    {
+      "pair": [
+        "cuts_0_cougar_04",
+        "cuts_14_horse_02"
+      ],
+      "source": "cuts_0_cougar_04",
+      "target": "cuts_14_horse_02",
+      "map_sha256": "29b5e53b085a1d668a9b56f05ee089eb40d46bcbbfcfc9f9d02ed9f6f9927f6f",
+      "off_sha256": "2c4e5bd2e11c46a6bd0f636c9504b48a29b16a8095ebc9c9ec868980335b5bc5",
+      "loader_entry": "cuts_0_cougar_04_cuts_14_horse_02.vts"
+    },
+    {
+      "pair": [
+        "cuts_0_hippo_01",
+        "cuts_23_horse_05"
+      ],
+      "source": "cuts_23_horse_05",
+      "target": "cuts_0_hippo_01",
+      "map_sha256": "c4dd15a1ae5c347af6e420eee8388854007a9a7207b883b4dfbf3b25895845bd",
+      "off_sha256": "9c4c8db8622b8fe20d4215708a997c2b997dbce9c59255469df6f2ed3a0330f3",
+      "loader_entry": "cuts_0_hippo_01_cuts_23_horse_05.vts"
+    },
+    {
+      "pair": [
+        "cuts_0_hippo_01",
+        "cuts_23_horse_05"
+      ],
+      "source": "cuts_0_hippo_01",
+      "target": "cuts_23_horse_05",
+      "map_sha256": "ba56af06400ab003945c8383ae73d5238b7e216baf2aeb53e3a0ba4b3610be67",
+      "off_sha256": "1820b65ffde052347a5d72d536860b6b9f03e0b9e78f2bf01b4da728dbaaf80e",
+      "loader_entry": "cuts_0_hippo_01_cuts_23_horse_05.vts"
+    },
+    {
+      "pair": [
+        "cuts_0_hippo_05",
+        "cuts_22_horse_06"
+      ],
+      "source": "cuts_22_horse_06",
+      "target": "cuts_0_hippo_05",
+      "map_sha256": "effc88bbfe429882c30b8cb797aa0ec50b1a21128742574dcece9e87e26b28a4",
+      "off_sha256": "117bf5ed393ed34029d1933b673f8e164306fff336eb5546a6ac6c25ac9c2406",
+      "loader_entry": "cuts_0_hippo_05_cuts_22_horse_06.vts"
+    },
+    {
+      "pair": [
+        "cuts_0_hippo_05",
+        "cuts_22_horse_06"
+      ],
+      "source": "cuts_0_hippo_05",
+      "target": "cuts_22_horse_06",
+      "map_sha256": "57ff06630f8390494b24aaa243d5813f95fe9e8a49a68f7fafa6566db634e8be",
+      "off_sha256": "a85839e4b50933e984958490d49883ac080dd07af6dee383ad54a8c571feab6f",
+      "loader_entry": "cuts_0_hippo_05_cuts_22_horse_06.vts"
+    },
+    {
+      "pair": [
+        "cuts_0_horse_04",
+        "cuts_9_cougar_03"
+      ],
+      "source": "cuts_9_cougar_03",
+      "target": "cuts_0_horse_04",
+      "map_sha256": "63b5185896f88616a5aa918153d88542479ff0ae9186c878fd49c015392cad81",
+      "off_sha256": "11e93301f0465ccc58f9487c8af973c785ef16aba68d79b6f451c0f47cad69d6",
+      "loader_entry": "cuts_0_horse_04_cuts_9_cougar_03.vts"
+    },
+    {
+      "pair": [
+        "cuts_0_horse_04",
+        "cuts_9_cougar_03"
+      ],
+      "source": "cuts_0_horse_04",
+      "target": "cuts_9_cougar_03",
+      "map_sha256": "66b9677034025619a64e1e6d4265d28ce7ebe81029978548ac99bd56d592ce6a",
+      "off_sha256": "f4f79313b6a38d3c491075649aa4b32880972c7217cba528696ca8338ba2710d",
+      "loader_entry": "cuts_0_horse_04_cuts_9_cougar_03.vts"
+    },
+    {
+      "pair": [
+        "cuts_0_horse_07",
+        "cuts_11_hippo_05"
+      ],
+      "source": "cuts_11_hippo_05",
+      "target": "cuts_0_horse_07",
+      "map_sha256": "44c2ffb64fb8b4300a11ab27d6032008cce7df6712f96e7d1d139deb4393a2a1",
+      "off_sha256": "4e3b7183eb05f8eebd7de80964221ba1ae6f2738725be833a953a708994fb41e",
+      "loader_entry": "cuts_0_horse_07_cuts_11_hippo_05.vts"
+    },
+    {
+      "pair": [
+        "cuts_0_horse_07",
+        "cuts_11_hippo_05"
+      ],
+      "source": "cuts_0_horse_07",
+      "target": "cuts_11_hippo_05",
+      "map_sha256": "2ffdb04421acbe4970d7e152ed3cbffc5c28525c7b2ce08989e7707bb645e657",
+      "off_sha256": "4af14e73ace74ed397156ca62388278dd69aaa57530f9e648a8c096555283b01",
+      "loader_entry": "cuts_0_horse_07_cuts_11_hippo_05.vts"
+    },
+    {
+      "pair": [
+        "cuts_0_horse_07",
+        "cuts_24_hippo_06"
+      ],
+      "source": "cuts_24_hippo_06",
+      "target": "cuts_0_horse_07",
+      "map_sha256": "525c900ad8a6c40755a2b6d6f6c730f3226abd3c9e6a386cff33da092a3d302d",
+      "off_sha256": "2ca8ffcfddd88ab0b844dbee87311df8947a279d83520f52cc438b9bb95c2b98",
+      "loader_entry": "cuts_0_horse_07_cuts_24_hippo_06.vts"
+    },
+    {
+      "pair": [
+        "cuts_0_horse_07",
+        "cuts_24_hippo_06"
+      ],
+      "source": "cuts_0_horse_07",
+      "target": "cuts_24_hippo_06",
+      "map_sha256": "69644358eb4525495cc0f3d832e9b31e13b851b51c2474bf60d6bfa9151afd23",
+      "off_sha256": "4af14e73ace74ed397156ca62388278dd69aaa57530f9e648a8c096555283b01",
+      "loader_entry": "cuts_0_horse_07_cuts_24_hippo_06.vts"
+    },
+    {
+      "pair": [
+        "cuts_10_cougar_03",
+        "cuts_7_horse_06"
+      ],
+      "source": "cuts_7_horse_06",
+      "target": "cuts_10_cougar_03",
+      "map_sha256": "8cf6cceedcd1ffd5f33d4df08752d5a902de245324b78b02605eefa7faace29b",
+      "off_sha256": "4aa1303bc954c3aebe0295d8616a2915d98c45abdc23be50590b22ae47de0c41",
+      "loader_entry": "cuts_10_cougar_03_cuts_7_horse_06.vts"
+    },
+    {
+      "pair": [
+        "cuts_10_cougar_03",
+        "cuts_7_horse_06"
+      ],
+      "source": "cuts_10_cougar_03",
+      "target": "cuts_7_horse_06",
+      "map_sha256": "9d7de78169c4bfcfe02e43f3e53c1f48b6a32ea5d40535dd512c913478f26f2d",
+      "off_sha256": "70cc96385c020357302252d5dd15c5eb97d856052abceaaf149c39b8c0f7b406",
+      "loader_entry": "cuts_10_cougar_03_cuts_7_horse_06.vts"
+    },
+    {
+      "pair": [
+        "cuts_10_hippo_03",
+        "cuts_18_cougar_02"
+      ],
+      "source": "cuts_18_cougar_02",
+      "target": "cuts_10_hippo_03",
+      "map_sha256": "324b7a9a9f2262b87e69db5f48589ded5d82bc633abb73cc75abf79d8b19dd78",
+      "off_sha256": "1ce000fd95b3789dee32042fb629e0290b29c468574554579e19e54cfb2145ec",
+      "loader_entry": "cuts_10_hippo_03_cuts_18_cougar_02.vts"
+    },
+    {
+      "pair": [
+        "cuts_10_hippo_03",
+        "cuts_18_cougar_02"
+      ],
+      "source": "cuts_10_hippo_03",
+      "target": "cuts_18_cougar_02",
+      "map_sha256": "00c3521155852d970d51af943b9bee4aee39ff49cab8a7f277e09d239e6af677",
+      "off_sha256": "de8084978bf4b659beba9f33f0f33f0d1aef0faaf6546d17db24c1b34be8ef91",
+      "loader_entry": "cuts_10_hippo_03_cuts_18_cougar_02.vts"
+    },
+    {
+      "pair": [
+        "cuts_10_horse_05",
+        "cuts_13_hippo_03"
+      ],
+      "source": "cuts_13_hippo_03",
+      "target": "cuts_10_horse_05",
+      "map_sha256": "69d60875c48a0eefb2524f993f3a3283a5d3c7737e30c40eee81d91f424c968e",
+      "off_sha256": "47193ea2caad971f48cbbce3e112f85e7775e219aed39193060fbe41d24d9547",
+      "loader_entry": "cuts_10_horse_05_cuts_13_hippo_03.vts"
+    },
+    {
+      "pair": [
+        "cuts_10_horse_05",
+        "cuts_13_hippo_03"
+      ],
+      "source": "cuts_10_horse_05",
+      "target": "cuts_13_hippo_03",
+      "map_sha256": "344749e38bc2a24c7f948592b339b107ce85e744fc32f43bfc20e51436453289",
+      "off_sha256": "12a64c2e4a88e6bef52fa3fe9e10daf99612ccc6719d1d79338c7e3d8ac64573",
+      "loader_entry": "cuts_10_horse_05_cuts_13_hippo_03.vts"
+    },
+    {
+      "pair": [
+        "cuts_11_cougar_03",
+        "cuts_12_horse_10"
+      ],
+      "source": "cuts_12_horse_10",
+      "target": "cuts_11_cougar_03",
+      "map_sha256": "fffff781231335c26487b2b5aa3136b6d92e554a266771228073dd1a9e88e8e0",
+      "off_sha256": "8bf896b5a3ad589123d3417cc0cd8173bedf61337a57b4ef9f437473201c49bc",
+      "loader_entry": "cuts_11_cougar_03_cuts_12_horse_10.vts"
+    },
+    {
+      "pair": [
+        "cuts_11_cougar_03",
+        "cuts_12_horse_10"
+      ],
+      "source": "cuts_11_cougar_03",
+      "target": "cuts_12_horse_10",
+      "map_sha256": "f9743597588d7a5444ae94064419ab9b4e1ea2008be587f00ed246cfee33134f",
+      "off_sha256": "b02122aa11502a20cc7c4c0be65f927911371e6f28a57ae7de7c8898eb79b327",
+      "loader_entry": "cuts_11_cougar_03_cuts_12_horse_10.vts"
+    },
+    {
+      "pair": [
+        "cuts_11_hippo_01",
+        "cuts_20_horse_01"
+      ],
+      "source": "cuts_20_horse_01",
+      "target": "cuts_11_hippo_01",
+      "map_sha256": "73df76211ee8ebf97c1187eaa2230df08d958594ec40d4746b407aad754d45a4",
+      "off_sha256": "41232d252e55ad53332b92e724887237f8744cac058f936785ce45922b3801fa",
+      "loader_entry": "cuts_11_hippo_01_cuts_20_horse_01.vts"
+    },
+    {
+      "pair": [
+        "cuts_11_hippo_01",
+        "cuts_20_horse_01"
+      ],
+      "source": "cuts_11_hippo_01",
+      "target": "cuts_20_horse_01",
+      "map_sha256": "0a85ace56f10d8ac6987e4e1a3186fd1daa747e01b994d6273a36b62c4e3905e",
+      "off_sha256": "63a2b1ae62424d39e3a3ec3b96200d85324dbd8d91f88adbddfe89ebccdc239e",
+      "loader_entry": "cuts_11_hippo_01_cuts_20_horse_01.vts"
+    },
+    {
+      "pair": [
+        "cuts_11_horse_07",
+        "cuts_3_hippo_03"
+      ],
+      "source": "cuts_3_hippo_03",
+      "target": "cuts_11_horse_07",
+      "map_sha256": "13f9c9975342aace02940d4876021bfa87bd434e531fc81980c9cacdf5551b19",
+      "off_sha256": "2373719c30bf99555fdce0f85f5612ca988e0bf49625c4a1b94156be4ed1eb2b",
+      "loader_entry": "cuts_11_horse_07_cuts_3_hippo_03.vts"
+    },
+    {
+      "pair": [
+        "cuts_11_horse_07",
+        "cuts_3_hippo_03"
+      ],
+      "source": "cuts_11_horse_07",
+      "target": "cuts_3_hippo_03",
+      "map_sha256": "1d28e88d7db3db94316f745262febd1b83c0e1fab8adf3c9475e66b73df9dabb",
+      "off_sha256": "948f1821e39c70b7cdbba5df39d0fa796be8d9f220f1edab8b35818bc2066b72",
+      "loader_entry": "cuts_11_horse_07_cuts_3_hippo_03.vts"
+    },
+    {
+      "pair": [
+        "cuts_11_horse_08",
+        "cuts_19_hippo_03"
+      ],
+      "source": "cuts_19_hippo_03",
+      "target": "cuts_11_horse_08",
+      "map_sha256": "dc4e338c6abf666c688da7981b60244bf8d11ff99fcd43584e2b069393571232",
+      "off_sha256": "31d131cb94f345655fca40a268da39aa765c376b551a93db04a98dc437346cf1",
+      "loader_entry": "cuts_11_horse_08_cuts_19_hippo_03.vts"
+    },
+    {
+      "pair": [
+        "cuts_11_horse_08",
+        "cuts_19_hippo_03"
+      ],
+      "source": "cuts_11_horse_08",
+      "target": "cuts_19_hippo_03",
+      "map_sha256": "f4c1f19308501f334d52251d69a1a6fa6fd9b3a361be0a4dc7d47d1dbeefdddb",
+      "off_sha256": "b019ee0853d2151e3eddae28161fdb795d466b7ae1823b72079f89d0366b21db",
+      "loader_entry": "cuts_11_horse_08_cuts_19_hippo_03.vts"
+    },
+    {
+      "pair": [
+        "cuts_12_hippo_01",
+        "cuts_7_horse_10"
+      ],
+      "source": "cuts_7_horse_10",
+      "target": "cuts_12_hippo_01",
+      "map_sha256": "6711877286bd6752490bedef1983ce59ad3c6bd7af165e3e0c974ed00fe4bda6",
+      "off_sha256": "b3567f6ad9fa183f964f1e581fdb14e1a6c2184844fe4afea11b49edaaf30fb5",
+      "loader_entry": "cuts_12_hippo_01_cuts_7_horse_10.vts"
+    },
+    {
+      "pair": [
+        "cuts_12_hippo_01",
+        "cuts_7_horse_10"
+      ],
+      "source": "cuts_12_hippo_01",
+      "target": "cuts_7_horse_10",
+      "map_sha256": "ff1b2f7280c8af7df442fc145df6bb2cc28f711a9dee3486c6556c52d3c84e75",
+      "off_sha256": "0ff93d11134241226124f2688ddceb388ebe97663e57674cfb9eea1988d2b2a0",
+      "loader_entry": "cuts_12_hippo_01_cuts_7_horse_10.vts"
+    },
+    {
+      "pair": [
+        "cuts_12_horse_06",
+        "cuts_6_hippo_04"
+      ],
+      "source": "cuts_6_hippo_04",
+      "target": "cuts_12_horse_06",
+      "map_sha256": "96914268c8658af96fde5d904a778137a46ba238bae9e75f44b7dbca0095801f",
+      "off_sha256": "dfeab96527a206c7d8728eb6f02504e70c85cf29f341b3ec9a708fe6045603a4",
+      "loader_entry": "cuts_12_horse_06_cuts_6_hippo_04.vts"
+    },
+    {
+      "pair": [
+        "cuts_12_horse_06",
+        "cuts_6_hippo_04"
+      ],
+      "source": "cuts_12_horse_06",
+      "target": "cuts_6_hippo_04",
+      "map_sha256": "720ab6f7c25a81c36926ccfd3d1f0ea32dbac4ef2bc21d399e147a19522d2f27",
+      "off_sha256": "4cfb3744f7f548bcdd597f9a804ede7f1be771f524b8962ea7742d9957d7ec81",
+      "loader_entry": "cuts_12_horse_06_cuts_6_hippo_04.vts"
+    },
+    {
+      "pair": [
+        "cuts_12_horse_10",
+        "cuts_13_hippo_04"
+      ],
+      "source": "cuts_13_hippo_04",
+      "target": "cuts_12_horse_10",
+      "map_sha256": "2866edb8521f6b8e7b555abc08fe97ad2b7b9de23789475a7611f9828fd9c511",
+      "off_sha256": "37fca38936f7975ca65a542394ada27f25e1521be4943c40b8fc9b0de5386058",
+      "loader_entry": "cuts_12_horse_10_cuts_13_hippo_04.vts"
+    },
+    {
+      "pair": [
+        "cuts_12_horse_10",
+        "cuts_13_hippo_04"
+      ],
+      "source": "cuts_12_horse_10",
+      "target": "cuts_13_hippo_04",
+      "map_sha256": "f02f73a3b50819307efb39ad6190b933a36a8154a131ee1b793aa3dbd45a78fd",
+      "off_sha256": "8bf896b5a3ad589123d3417cc0cd8173bedf61337a57b4ef9f437473201c49bc",
+      "loader_entry": "cuts_12_horse_10_cuts_13_hippo_04.vts"
+    },
+    {
+      "pair": [
+        "cuts_13_hippo_04",
+        "cuts_16_horse_01"
+      ],
+      "source": "cuts_16_horse_01",
+      "target": "cuts_13_hippo_04",
+      "map_sha256": "0d0a98163222738122791658ef544745fe7ac8d4eee72d74d2c6a59ce6fa6e7d",
+      "off_sha256": "138ea1c728531f957b8e99ede2799386e1d63a7b9f4b2093244c374f890da24d",
+      "loader_entry": "cuts_13_hippo_04_cuts_16_horse_01.vts"
+    },
+    {
+      "pair": [
+        "cuts_13_hippo_04",
+        "cuts_16_horse_01"
+      ],
+      "source": "cuts_13_hippo_04",
+      "target": "cuts_16_horse_01",
+      "map_sha256": "ce4738ae34c1c661fa3ba2fae5826621d1495836a947f57929a0451bf31f48eb",
+      "off_sha256": "37fca38936f7975ca65a542394ada27f25e1521be4943c40b8fc9b0de5386058",
+      "loader_entry": "cuts_13_hippo_04_cuts_16_horse_01.vts"
+    },
+    {
+      "pair": [
+        "cuts_14_cougar_04",
+        "cuts_7_horse_05"
+      ],
+      "source": "cuts_7_horse_05",
+      "target": "cuts_14_cougar_04",
+      "map_sha256": "2cff637e7ef876e7a8821c942b5d3cce73a7a172f28bd044f54a03f7042a159a",
+      "off_sha256": "526aa359e24476a2503cf71f077f1568115f589827f97793335f22120a88f762",
+      "loader_entry": "cuts_14_cougar_04_cuts_7_horse_05.vts"
+    },
+    {
+      "pair": [
+        "cuts_14_cougar_04",
+        "cuts_7_horse_05"
+      ],
+      "source": "cuts_14_cougar_04",
+      "target": "cuts_7_horse_05",
+      "map_sha256": "7a914d49d43d9a8b298298f423681473a55bd04de7ca7727cfc9d18cc75611be",
+      "off_sha256": "73267b9740f4e35a2415c4964cd454ac8c60ffc9e22e819bb3e4a2f6537458d9",
+      "loader_entry": "cuts_14_cougar_04_cuts_7_horse_05.vts"
+    },
+    {
+      "pair": [
+        "cuts_14_horse_02",
+        "cuts_18_hippo_03"
+      ],
+      "source": "cuts_18_hippo_03",
+      "target": "cuts_14_horse_02",
+      "map_sha256": "0d0729d9dc227fbc46be32fe22edc7306da0c7beaf1b456db584932dc47ef08c",
+      "off_sha256": "9bc7285ed113b0b761c3da01ca0cbcddd861bfb888f3bad6ad2c6de25318e38e",
+      "loader_entry": "cuts_14_horse_02_cuts_18_hippo_03.vts"
+    },
+    {
+      "pair": [
+        "cuts_14_horse_02",
+        "cuts_18_hippo_03"
+      ],
+      "source": "cuts_14_horse_02",
+      "target": "cuts_18_hippo_03",
+      "map_sha256": "4bae9d48039cb847afa5d83c5c0d70df83618c3e9b4401ccd0c6d48cbfc1a041",
+      "off_sha256": "7043ea0b91e4715707a93bc5ae5740f40d036b1a70731f26fc83d4ef83352a3e",
+      "loader_entry": "cuts_14_horse_02_cuts_18_hippo_03.vts"
+    },
+    {
+      "pair": [
+        "cuts_14_horse_10",
+        "cuts_20_hippo_05"
+      ],
+      "source": "cuts_20_hippo_05",
+      "target": "cuts_14_horse_10",
+      "map_sha256": "fe4e464470d4a61c0dfb10c645b3de26fcc527974184615e8e23cfb67573e307",
+      "off_sha256": "6fdf7c3c7b2eb427c85f04d4f912964429cce9b7559875205274c8c9432be744",
+      "loader_entry": "cuts_14_horse_10_cuts_20_hippo_05.vts"
+    },
+    {
+      "pair": [
+        "cuts_14_horse_10",
+        "cuts_20_hippo_05"
+      ],
+      "source": "cuts_14_horse_10",
+      "target": "cuts_20_hippo_05",
+      "map_sha256": "9337a8ce722ecbc372658e10c9c5ee9bd172c58ddc215976d9f75577e72c912e",
+      "off_sha256": "1965c831afbaebacbc8e6e61317276c8a619095f3cac9e14218359073ed670c7",
+      "loader_entry": "cuts_14_horse_10_cuts_20_hippo_05.vts"
+    },
+    {
+      "pair": [
+        "cuts_15_horse_01",
+        "cuts_23_hippo_02"
+      ],
+      "source": "cuts_23_hippo_02",
+      "target": "cuts_15_horse_01",
+      "map_sha256": "2929da17552fb076c58d22edd12b47fb654585d383c7473c823e746cc97845a6",
+      "off_sha256": "981e5324874ebd4c1edbcfdc1700a63b01fefb332dff64bfd70c9f69346ea0f6",
+      "loader_entry": "cuts_15_horse_01_cuts_23_hippo_02.vts"
+    },
+    {
+      "pair": [
+        "cuts_15_horse_01",
+        "cuts_23_hippo_02"
+      ],
+      "source": "cuts_15_horse_01",
+      "target": "cuts_23_hippo_02",
+      "map_sha256": "b47411e0499fccea93fc56aca32de2eaf4b7f377b8fb3dc6e1aa80d27d118016",
+      "off_sha256": "ca3bb0d9ab3564f8cc0088856f8c4a0e8ebd63f920dcbaa1965a8c2bee016683",
+      "loader_entry": "cuts_15_horse_01_cuts_23_hippo_02.vts"
+    },
+    {
+      "pair": [
+        "cuts_15_horse_09",
+        "cuts_25_hippo_01"
+      ],
+      "source": "cuts_25_hippo_01",
+      "target": "cuts_15_horse_09",
+      "map_sha256": "0f21face032dce88c8dc95136fcbf4cbe5d2621e5a499706f865700f2c82127c",
+      "off_sha256": "c1a5a8aecc294a1ef1be5efe2a7b80255382b283b6dcf3b189dba656a1823b37",
+      "loader_entry": "cuts_15_horse_09_cuts_25_hippo_01.vts"
+    },
+    {
+      "pair": [
+        "cuts_15_horse_09",
+        "cuts_25_hippo_01"
+      ],
+      "source": "cuts_15_horse_09",
+      "target": "cuts_25_hippo_01",
+      "map_sha256": "6932f25eb878c98583401bd3c7b762b00e0b9de2666da8f15c48cafb758b6360",
+      "off_sha256": "0a288e15b6ca4c237f5ad3e6b511e5d9929609eeff8b64a0efc27d8cb8bd33f0",
+      "loader_entry": "cuts_15_horse_09_cuts_25_hippo_01.vts"
+    },
+    {
+      "pair": [
+        "cuts_16_cougar_01",
+        "cuts_3_horse_07"
+      ],
+      "source": "cuts_3_horse_07",
+      "target": "cuts_16_cougar_01",
+      "map_sha256": "8003958126d789567fd55fd03a73b0e6aff74cc9206ad856aa747a18cbaa0fca",
+      "off_sha256": "96ba3b37584de3b414a09f9f4cfb35b99ad52596443f76f55455d400a1277235",
+      "loader_entry": "cuts_16_cougar_01_cuts_3_horse_07.vts"
+    },
+    {
+      "pair": [
+        "cuts_16_cougar_01",
+        "cuts_3_horse_07"
+      ],
+      "source": "cuts_16_cougar_01",
+      "target": "cuts_3_horse_07",
+      "map_sha256": "adf39813143981f144d3d5a289445e79aca34fbd9f6f449bd185de51a895261a",
+      "off_sha256": "8d0aa51dc0405d9e99ef424027fa8b58467fe1b3c44edeb5c3246ab93de9e452",
+      "loader_entry": "cuts_16_cougar_01_cuts_3_horse_07.vts"
+    },
+    {
+      "pair": [
+        "cuts_16_hippo_01",
+        "cuts_4_cougar_04"
+      ],
+      "source": "cuts_4_cougar_04",
+      "target": "cuts_16_hippo_01",
+      "map_sha256": "c578cb09011719065595a77a599237853212ede77241fadacac85d800717cbc9",
+      "off_sha256": "439641028f2965d37d5a6eb3d28b1ae44fd3044e5ad5984adffe6e8d8a99883d",
+      "loader_entry": "cuts_16_hippo_01_cuts_4_cougar_04.vts"
+    },
+    {
+      "pair": [
+        "cuts_16_hippo_01",
+        "cuts_4_cougar_04"
+      ],
+      "source": "cuts_16_hippo_01",
+      "target": "cuts_4_cougar_04",
+      "map_sha256": "2969de25362a5dfd8fb3ac952bb5f1ca5d5286dc21c6b866ff223bc0f08bdeeb",
+      "off_sha256": "38d85c140bbf671166d5bad262f226eca261045ec42ad34629cddaa256dd5b32",
+      "loader_entry": "cuts_16_hippo_01_cuts_4_cougar_04.vts"
+    },
+    {
+      "pair": [
+        "cuts_16_horse_02",
+        "cuts_4_hippo_04"
+      ],
+      "source": "cuts_4_hippo_04",
+      "target": "cuts_16_horse_02",
+      "map_sha256": "26a06c36a4eaba54a2c4df7a0da0a95a9a6bc9ba99710d0ff817933b8c71a86a",
+      "off_sha256": "87b4f6f6b526b86ec4d936c95ab6405909665f4d85a72ec77e27f2aeef6eb8f6",
+      "loader_entry": "cuts_16_horse_02_cuts_4_hippo_04.vts"
+    },
+    {
+      "pair": [
+        "cuts_16_horse_02",
+        "cuts_4_hippo_04"
+      ],
+      "source": "cuts_16_horse_02",
+      "target": "cuts_4_hippo_04",
+      "map_sha256": "b0daea65e179fb5c4eaafd21e0921b4a1f2afc62ccba8475380308974aa4d670",
+      "off_sha256": "34cd47b0297bdc573f542020694465ee45d05546d4512bb56afa8ba2ce9a77c2",
+      "loader_entry": "cuts_16_horse_02_cuts_4_hippo_04.vts"
+    },
+    {
+      "pair": [
+        "cuts_16_horse_06",
+        "cuts_4_hippo_01"
+      ],
+      "source": "cuts_4_hippo_01",
+      "target": "cuts_16_horse_06",
+      "map_sha256": "7d5ad3830283a50ff30e86301dc5e7766a22cf904581704040ad73a08a276523",
+      "off_sha256": "ca959459e36affea40ae50ad81ca7d9ea17475c235b76feddcb6cdb5fd4199ff",
+      "loader_entry": "cuts_16_horse_06_cuts_4_hippo_01.vts"
+    },
+    {
+      "pair": [
+        "cuts_16_horse_06",
+        "cuts_4_hippo_01"
+      ],
+      "source": "cuts_16_horse_06",
+      "target": "cuts_4_hippo_01",
+      "map_sha256": "f6b02eb7c9a4e054e897762c1559a8b020a300a936b87f0af206bea1731d8b45",
+      "off_sha256": "67bcee55bf3029bb1473d76625647a854f23733f0f229a1d71dd9fd8a4480af8",
+      "loader_entry": "cuts_16_horse_06_cuts_4_hippo_01.vts"
+    },
+    {
+      "pair": [
+        "cuts_16_horse_09",
+        "cuts_22_cougar_04"
+      ],
+      "source": "cuts_22_cougar_04",
+      "target": "cuts_16_horse_09",
+      "map_sha256": "2666b671f3fca253f07ac04d2356f0889aba52ec263a37721b25c4152b58d917",
+      "off_sha256": "526b416db8e6672c4731106c56542a766b8324afab36e9dc796f1f55c319760c",
+      "loader_entry": "cuts_16_horse_09_cuts_22_cougar_04.vts"
+    },
+    {
+      "pair": [
+        "cuts_16_horse_09",
+        "cuts_22_cougar_04"
+      ],
+      "source": "cuts_16_horse_09",
+      "target": "cuts_22_cougar_04",
+      "map_sha256": "9a3303acb84a4de82c14f9d4df3bc85358384cfbe1c8a446976147a24d4c07ca",
+      "off_sha256": "8b39242f69f4af8ebb64ed9683d288110e5f1d472127345486d8eaa38d8ba39c",
+      "loader_entry": "cuts_16_horse_09_cuts_22_cougar_04.vts"
+    },
+    {
+      "pair": [
+        "cuts_17_hippo_02",
+        "cuts_24_horse_08"
+      ],
+      "source": "cuts_24_horse_08",
+      "target": "cuts_17_hippo_02",
+      "map_sha256": "f1e2b583e0bdf894e6fad29ed224e9a24ddfd183f803de0357c3fa3d2cc9ca86",
+      "off_sha256": "704d5db079cc9ee6cf6f1d42e78d5e319081d958be161836652630cfd14d7891",
+      "loader_entry": "cuts_17_hippo_02_cuts_24_horse_08.vts"
+    },
+    {
+      "pair": [
+        "cuts_17_hippo_02",
+        "cuts_24_horse_08"
+      ],
+      "source": "cuts_17_hippo_02",
+      "target": "cuts_24_horse_08",
+      "map_sha256": "340136c76ca6121f26639c75ac88b01add774308febf6cc7efb6ef2f20bb9253",
+      "off_sha256": "18519592e95a0cb4988e7cd86b19dcac950f13a37a5cdb37c903e7688ee2bcb7",
+      "loader_entry": "cuts_17_hippo_02_cuts_24_horse_08.vts"
+    },
+    {
+      "pair": [
+        "cuts_17_horse_10",
+        "cuts_2_hippo_05"
+      ],
+      "source": "cuts_2_hippo_05",
+      "target": "cuts_17_horse_10",
+      "map_sha256": "c9fb183cfc9f5383b41ce13b1da536cc4b714b39d932b0e030a925561a62427a",
+      "off_sha256": "7b468958449d1ff6009cfeb721965182eccc13ba5305b2a32bbb26dbc64d2e96",
+      "loader_entry": "cuts_17_horse_10_cuts_2_hippo_05.vts"
+    },
+    {
+      "pair": [
+        "cuts_17_horse_10",
+        "cuts_2_hippo_05"
+      ],
+      "source": "cuts_17_horse_10",
+      "target": "cuts_2_hippo_05",
+      "map_sha256": "657d86133fff5f4cb3273d115a7110a3ae1242eeda56b78e1a2dd1ed3e72e6d6",
+      "off_sha256": "a0a6a4e5eb69bcd2799e92193261310b41effd8aaa48d58ea0cc6d79864e78f0",
+      "loader_entry": "cuts_17_horse_10_cuts_2_hippo_05.vts"
+    },
+    {
+      "pair": [
+        "cuts_18_cougar_01",
+        "cuts_20_horse_03"
+      ],
+      "source": "cuts_20_horse_03",
+      "target": "cuts_18_cougar_01",
+      "map_sha256": "cd092f02f17a7c08935ce0d17916d6cec79eb28413ed0d237f88be599a2a4488",
+      "off_sha256": "e1b40b564465373d1851965ba3594585bab9ec3a9cbf7658a1f565bf4ba98733",
+      "loader_entry": "cuts_18_cougar_01_cuts_20_horse_03.vts"
+    },
+    {
+      "pair": [
+        "cuts_18_cougar_01",
+        "cuts_20_horse_03"
+      ],
+      "source": "cuts_18_cougar_01",
+      "target": "cuts_20_horse_03",
+      "map_sha256": "436d9550e3ad6bc0292d364e94a39afa2b6c5602eb94ec135888944f8b4e03af",
+      "off_sha256": "578a7feee2b7a6c9f2874151130240eeeb5b230f62bbeea66614d81bc24ddecc",
+      "loader_entry": "cuts_18_cougar_01_cuts_20_horse_03.vts"
+    },
+    {
+      "pair": [
+        "cuts_18_cougar_02",
+        "cuts_9_hippo_03"
+      ],
+      "source": "cuts_9_hippo_03",
+      "target": "cuts_18_cougar_02",
+      "map_sha256": "6f61df69deb453e1d14d7ab00fe16da83c12c6ac5e58e619efbd4d67d56ccb79",
+      "off_sha256": "04592d22f9d6f9b172484f98e2f3e6057868dbe85420e1ca52f40c2d16fb1b65",
+      "loader_entry": "cuts_18_cougar_02_cuts_9_hippo_03.vts"
+    },
+    {
+      "pair": [
+        "cuts_18_cougar_02",
+        "cuts_9_hippo_03"
+      ],
+      "source": "cuts_18_cougar_02",
+      "target": "cuts_9_hippo_03",
+      "map_sha256": "147230604a2723a923d3f0c7429e0f84d216de231534798bcb0f0a74e2455079",
+      "off_sha256": "1ce000fd95b3789dee32042fb629e0290b29c468574554579e19e54cfb2145ec",
+      "loader_entry": "cuts_18_cougar_02_cuts_9_hippo_03.vts"
+    },
+    {
+      "pair": [
+        "cuts_18_hippo_05",
+        "cuts_3_horse_03"
+      ],
+      "source": "cuts_3_horse_03",
+      "target": "cuts_18_hippo_05",
+      "map_sha256": "49c236d2072cda9d1aabe681551742d8bb8bd65fb14cbf21d513004939c4cb51",
+      "off_sha256": "d5f16dc8a615d069053edd533210defd624c1c22fa7c93afbf774f540f439a58",
+      "loader_entry": "cuts_18_hippo_05_cuts_3_horse_03.vts"
+    },
+    {
+      "pair": [
+        "cuts_18_hippo_05",
+        "cuts_3_horse_03"
+      ],
+      "source": "cuts_18_hippo_05",
+      "target": "cuts_3_horse_03",
+      "map_sha256": "dc536cb964f94a7e0413f5927a8e1a97aa09a0669b077d08a69786de9c963904",
+      "off_sha256": "e3569319bbc482a74486c3b2c84c1e30f57ffecd379d65401c8aa8e1fc9e4fc4",
+      "loader_entry": "cuts_18_hippo_05_cuts_3_horse_03.vts"
+    },
+    {
+      "pair": [
+        "cuts_18_hippo_05",
+        "cuts_6_horse_02"
+      ],
+      "source": "cuts_6_horse_02",
+      "target": "cuts_18_hippo_05",
+      "map_sha256": "261b80027ceab076a08e920ac2108cbe1cd1b7df5ab926911b8df9844737715d",
+      "off_sha256": "168b91c3e6f4040653d074f3ebf5fb7f4d8cc251b1e93e4756743bc2fd5e5b6f",
+      "loader_entry": "cuts_18_hippo_05_cuts_6_horse_02.vts"
+    },
+    {
+      "pair": [
+        "cuts_18_hippo_05",
+        "cuts_6_horse_02"
+      ],
+      "source": "cuts_18_hippo_05",
+      "target": "cuts_6_horse_02",
+      "map_sha256": "8fa6834e0d6d15a81ff38de0122e5fa6d53a8774561ab784e1f81e7a4d1ce162",
+      "off_sha256": "e3569319bbc482a74486c3b2c84c1e30f57ffecd379d65401c8aa8e1fc9e4fc4",
+      "loader_entry": "cuts_18_hippo_05_cuts_6_horse_02.vts"
+    },
+    {
+      "pair": [
+        "cuts_18_horse_06",
+        "cuts_5_cougar_02"
+      ],
+      "source": "cuts_5_cougar_02",
+      "target": "cuts_18_horse_06",
+      "map_sha256": "806f8977a0184692246a119bedb73b9ec5477994fc7cdf6116fca02236e42841",
+      "off_sha256": "88951014ed10c4d55246291a353299e838b3fd071810565dda1f3cd47b2ed07e",
+      "loader_entry": "cuts_18_horse_06_cuts_5_cougar_02.vts"
+    },
+    {
+      "pair": [
+        "cuts_18_horse_06",
+        "cuts_5_cougar_02"
+      ],
+      "source": "cuts_18_horse_06",
+      "target": "cuts_5_cougar_02",
+      "map_sha256": "82d69cafc2400fcc42c6273591998c2e559dafc4722e4e65378681d7c08f0676",
+      "off_sha256": "c676aafc8ecdd245b3e70111e03d6fb36b22fb6fa3dadcc1f5779eec5d01e31d",
+      "loader_entry": "cuts_18_horse_06_cuts_5_cougar_02.vts"
+    },
+    {
+      "pair": [
+        "cuts_18_horse_06",
+        "cuts_6_cougar_01"
+      ],
+      "source": "cuts_6_cougar_01",
+      "target": "cuts_18_horse_06",
+      "map_sha256": "292bfcdbcd150d38e45f8ab2a8a1ca689f80d3e609b2c66699c65bcb2ce06d90",
+      "off_sha256": "ee98fca0bb0a993d2ac3f0abd37020be1fb7166f8c5819b61e0f51f7dc3f4324",
+      "loader_entry": "cuts_18_horse_06_cuts_6_cougar_01.vts"
+    },
+    {
+      "pair": [
+        "cuts_18_horse_06",
+        "cuts_6_cougar_01"
+      ],
+      "source": "cuts_18_horse_06",
+      "target": "cuts_6_cougar_01",
+      "map_sha256": "96dae395899b771082d19be1c1eb7119881a03e911944e220e36c9e1cba9ab44",
+      "off_sha256": "c676aafc8ecdd245b3e70111e03d6fb36b22fb6fa3dadcc1f5779eec5d01e31d",
+      "loader_entry": "cuts_18_horse_06_cuts_6_cougar_01.vts"
+    },
+    {
+      "pair": [
+        "cuts_18_horse_10",
+        "cuts_1_cougar_01"
+      ],
+      "source": "cuts_1_cougar_01",
+      "target": "cuts_18_horse_10",
+      "map_sha256": "57e9c9d3e1e4d9e32b9995164b0130b684533a050be8c5099a5c7ed4cf9e6847",
+      "off_sha256": "352e8307c4143d2e361ec961db49dc1b968ee21b5165c107c2614da8c33909dc",
+      "loader_entry": "cuts_18_horse_10_cuts_1_cougar_01.vts"
+    },
+    {
+      "pair": [
+        "cuts_18_horse_10",
+        "cuts_1_cougar_01"
+      ],
+      "source": "cuts_18_horse_10",
+      "target": "cuts_1_cougar_01",
+      "map_sha256": "549b480005fce812447c5893f02ee60a20631fd69c9d06b104b1a2768547c23e",
+      "off_sha256": "c5c41e5c6aec47874fb92cf8074add2994139d919f2204152535060aee87e00d",
+      "loader_entry": "cuts_18_horse_10_cuts_1_cougar_01.vts"
+    },
+    {
+      "pair": [
+        "cuts_19_hippo_06",
+        "cuts_8_horse_02"
+      ],
+      "source": "cuts_8_horse_02",
+      "target": "cuts_19_hippo_06",
+      "map_sha256": "75625521ab85a01a2e1d8100da6e63afe7f02be1e25e6268bb2bb70980ca57ab",
+      "off_sha256": "92fd86c0e8387e219e83956458249b95d38e15acf4ae14f80122807c96afd128",
+      "loader_entry": "cuts_19_hippo_06_cuts_8_horse_02.vts"
+    },
+    {
+      "pair": [
+        "cuts_19_hippo_06",
+        "cuts_8_horse_02"
+      ],
+      "source": "cuts_19_hippo_06",
+      "target": "cuts_8_horse_02",
+      "map_sha256": "8eb053b987d4229f2cadb393fe89dd6229cb87c60e96b780721bd618337f5469",
+      "off_sha256": "88f1875b358b8103c713b7448339448d19e0cf41582324252fcb4d6ea5558338",
+      "loader_entry": "cuts_19_hippo_06_cuts_8_horse_02.vts"
+    },
+    {
+      "pair": [
+        "cuts_1_horse_05",
+        "cuts_23_hippo_06"
+      ],
+      "source": "cuts_23_hippo_06",
+      "target": "cuts_1_horse_05",
+      "map_sha256": "0654b807523877b533f25df93f85ba3dfa87fe34168824fb3fb874e3b07d0e03",
+      "off_sha256": "5d0e0a1a08949a2e7a40c0c828de0932ea2a6cedaa192ce7d7424167b3c01c3a",
+      "loader_entry": "cuts_1_horse_05_cuts_23_hippo_06.vts"
+    },
+    {
+      "pair": [
+        "cuts_1_horse_05",
+        "cuts_23_hippo_06"
+      ],
+      "source": "cuts_1_horse_05",
+      "target": "cuts_23_hippo_06",
+      "map_sha256": "a67f1a68672df8c07989de80c689eff7de7d439ba50b729a32329462f9bb1b83",
+      "off_sha256": "6354970889c626276e2c7324110027dd02c5245412d10acf8deaed5f488dcf55",
+      "loader_entry": "cuts_1_horse_05_cuts_23_hippo_06.vts"
+    },
+    {
+      "pair": [
+        "cuts_21_cougar_04",
+        "cuts_23_hippo_06"
+      ],
+      "source": "cuts_23_hippo_06",
+      "target": "cuts_21_cougar_04",
+      "map_sha256": "806d5284fcc2f641f0731bb8f16688409b4344541914c8c78e78ae6aa010b62f",
+      "off_sha256": "5d0e0a1a08949a2e7a40c0c828de0932ea2a6cedaa192ce7d7424167b3c01c3a",
+      "loader_entry": "cuts_21_cougar_04_cuts_23_hippo_06.vts"
+    },
+    {
+      "pair": [
+        "cuts_21_cougar_04",
+        "cuts_23_hippo_06"
+      ],
+      "source": "cuts_21_cougar_04",
+      "target": "cuts_23_hippo_06",
+      "map_sha256": "7c8337139e2cd7625a81e1bfc414381f3b58a093732bffa41e9bf9f2c80cdc52",
+      "off_sha256": "50e60aedcbc106decf8bd31aa91c8f82b3ecc598927439e5bbe32ed6469b5d80",
+      "loader_entry": "cuts_21_cougar_04_cuts_23_hippo_06.vts"
+    },
+    {
+      "pair": [
+        "cuts_21_hippo_02",
+        "cuts_23_horse_08"
+      ],
+      "source": "cuts_23_horse_08",
+      "target": "cuts_21_hippo_02",
+      "map_sha256": "92ed27f0251cf39b62f6137033a15f3df20eead288b53b354e08915ce7c5a7e7",
+      "off_sha256": "d8ab153f4490602a01dea120e033a00da371a49665b314c8b6752a0d95d040c8",
+      "loader_entry": "cuts_21_hippo_02_cuts_23_horse_08.vts"
+    },
+    {
+      "pair": [
+        "cuts_21_hippo_02",
+        "cuts_23_horse_08"
+      ],
+      "source": "cuts_21_hippo_02",
+      "target": "cuts_23_horse_08",
+      "map_sha256": "fb1092c0197fbfd1034b54783ade55234eded74ae4d8625671b4f4e94c426961",
+      "off_sha256": "524d77a1c63f004df92b9a96335f0a6b2f8c070a9bfedb7aa6a54f99c4976fd8",
+      "loader_entry": "cuts_21_hippo_02_cuts_23_horse_08.vts"
+    },
+    {
+      "pair": [
+        "cuts_21_horse_07",
+        "cuts_7_hippo_05"
+      ],
+      "source": "cuts_7_hippo_05",
+      "target": "cuts_21_horse_07",
+      "map_sha256": "e93f405e93d65ac8146f177ad438573da34cbbe279448aa96cb4c3ab412ec1d4",
+      "off_sha256": "099ceaeea9a197b342eaace48fd7eaf696885c57275723bb38f959dc77c088a8",
+      "loader_entry": "cuts_21_horse_07_cuts_7_hippo_05.vts"
+    },
+    {
+      "pair": [
+        "cuts_21_horse_07",
+        "cuts_7_hippo_05"
+      ],
+      "source": "cuts_21_horse_07",
+      "target": "cuts_7_hippo_05",
+      "map_sha256": "1922ba97fd083e8f101c9eb3cc6a600461e81db3b23ec72211fb7430f33560cd",
+      "off_sha256": "f62ac37cbc42ee2499b8543ac3751338f6840bc15041c8f84557b1a37a064a79",
+      "loader_entry": "cuts_21_horse_07_cuts_7_hippo_05.vts"
+    },
+    {
+      "pair": [
+        "cuts_22_cougar_02",
+        "cuts_4_horse_01"
+      ],
+      "source": "cuts_4_horse_01",
+      "target": "cuts_22_cougar_02",
+      "map_sha256": "be15f03dcb3aa8dec231209cb384057465b2aad26aa62e60f3a2972bc37ebb67",
+      "off_sha256": "0e315070888463913b73b7386b4b28b9fd53d231546fb2a605aeeefc00be3e06",
+      "loader_entry": "cuts_22_cougar_02_cuts_4_horse_01.vts"
+    },
+    {
+      "pair": [
+        "cuts_22_cougar_02",
+        "cuts_4_horse_01"
+      ],
+      "source": "cuts_22_cougar_02",
+      "target": "cuts_4_horse_01",
+      "map_sha256": "319b0b0cd847f73b8e897b17f3e01acdbd2f56ca825e4b2d1275f6121780a737",
+      "off_sha256": "185677e21ca1b50aa69eb5eeae98f78052170787994dec4156ca93d5d68e5576",
+      "loader_entry": "cuts_22_cougar_02_cuts_4_horse_01.vts"
+    },
+    {
+      "pair": [
+        "cuts_22_hippo_02",
+        "cuts_8_horse_08"
+      ],
+      "source": "cuts_8_horse_08",
+      "target": "cuts_22_hippo_02",
+      "map_sha256": "4923a8dc4b3fd7c56afcc861fca1575c91fd470c786d921add468764dc666601",
+      "off_sha256": "58585955bac28ed22ae10a14202d34f087fb459bc1093a3da42a82fdb92453a7",
+      "loader_entry": "cuts_22_hippo_02_cuts_8_horse_08.vts"
+    },
+    {
+      "pair": [
+        "cuts_22_hippo_02",
+        "cuts_8_horse_08"
+      ],
+      "source": "cuts_22_hippo_02",
+      "target": "cuts_8_horse_08",
+      "map_sha256": "edd3928cc712334fabd57032bb3afc33926bc85170c3b1addffec4b06b799185",
+      "off_sha256": "223a4d657ceafc792f7719df4ac0b427494c19a8819ce832878cb71a51e6cddc",
+      "loader_entry": "cuts_22_hippo_02_cuts_8_horse_08.vts"
+    },
+    {
+      "pair": [
+        "cuts_22_horse_08",
+        "cuts_4_hippo_04"
+      ],
+      "source": "cuts_4_hippo_04",
+      "target": "cuts_22_horse_08",
+      "map_sha256": "0bc6457bc6e7c32857dc31faff467c3cfa6e0d9ec5d3310ec120fa8d5f852093",
+      "off_sha256": "87b4f6f6b526b86ec4d936c95ab6405909665f4d85a72ec77e27f2aeef6eb8f6",
+      "loader_entry": "cuts_22_horse_08_cuts_4_hippo_04.vts"
+    },
+    {
+      "pair": [
+        "cuts_22_horse_08",
+        "cuts_4_hippo_04"
+      ],
+      "source": "cuts_22_horse_08",
+      "target": "cuts_4_hippo_04",
+      "map_sha256": "d5dc31abfdecedf3bbb331aa2af81a1f2a34d37901c5a45f407f56d673d601ab",
+      "off_sha256": "b4a4342dfbd545ac8b948b2bbb80ee8d9378b55a413e42e4a4379d4dc2b7ca4f",
+      "loader_entry": "cuts_22_horse_08_cuts_4_hippo_04.vts"
+    },
+    {
+      "pair": [
+        "cuts_23_hippo_05",
+        "cuts_9_horse_01"
+      ],
+      "source": "cuts_9_horse_01",
+      "target": "cuts_23_hippo_05",
+      "map_sha256": "7fe69b6b11fa2cb809a6de7f89d46b37a610ae7c3e4c928f16bfa8e70b10311a",
+      "off_sha256": "bc2bba24fc2e77b74c3f374b6b4b44ee3313fa231665ba98e0abf19623465b81",
+      "loader_entry": "cuts_23_hippo_05_cuts_9_horse_01.vts"
+    },
+    {
+      "pair": [
+        "cuts_23_hippo_05",
+        "cuts_9_horse_01"
+      ],
+      "source": "cuts_23_hippo_05",
+      "target": "cuts_9_horse_01",
+      "map_sha256": "4bf2289fc7f0ad3f438217ac11c41d2ed15adeb2ebba7d36f15f20a4472707f7",
+      "off_sha256": "eb9cf64af70ba9e298605b8f448993b318e8aee238e1f998192cb901ff542fc3",
+      "loader_entry": "cuts_23_hippo_05_cuts_9_horse_01.vts"
+    },
+    {
+      "pair": [
+        "cuts_23_horse_01",
+        "cuts_2_hippo_05"
+      ],
+      "source": "cuts_2_hippo_05",
+      "target": "cuts_23_horse_01",
+      "map_sha256": "8e77a70d184e6efc2d18b5a12d1e58876b894e3b2322cb570a36223e8fb45ac0",
+      "off_sha256": "7b468958449d1ff6009cfeb721965182eccc13ba5305b2a32bbb26dbc64d2e96",
+      "loader_entry": "cuts_23_horse_01_cuts_2_hippo_05.vts"
+    },
+    {
+      "pair": [
+        "cuts_23_horse_01",
+        "cuts_2_hippo_05"
+      ],
+      "source": "cuts_23_horse_01",
+      "target": "cuts_2_hippo_05",
+      "map_sha256": "a9be344c9932c09908d11307231488848a48e6bf6d33fa28635bc3b069bd91b8",
+      "off_sha256": "578525fd2d948b6c17f3c2834842be4d24996fbec0949d7d02c664d81a364b07",
+      "loader_entry": "cuts_23_horse_01_cuts_2_hippo_05.vts"
+    },
+    {
+      "pair": [
+        "cuts_25_hippo_02",
+        "cuts_4_horse_06"
+      ],
+      "source": "cuts_4_horse_06",
+      "target": "cuts_25_hippo_02",
+      "map_sha256": "0dab44806bf5cbdd8605d742bb712710ec1fa382d09e909b8a44169fee450ee9",
+      "off_sha256": "bfd98d8b1990132ed6cbe58d861d813d320a66e533ae79985aa65bff3695f4fe",
+      "loader_entry": "cuts_25_hippo_02_cuts_4_horse_06.vts"
+    },
+    {
+      "pair": [
+        "cuts_25_hippo_02",
+        "cuts_4_horse_06"
+      ],
+      "source": "cuts_25_hippo_02",
+      "target": "cuts_4_horse_06",
+      "map_sha256": "9933515f4170d739814c12863eba8d77f91c2b3337ff9dd80dd56ed86fda99e7",
+      "off_sha256": "1e4c7f2ce0bb38a29d80f1e1e8f90cf170d54adc7fb59d26f79695fd9f02b8e1",
+      "loader_entry": "cuts_25_hippo_02_cuts_4_horse_06.vts"
+    },
+    {
+      "pair": [
+        "cuts_2_hippo_03",
+        "cuts_6_horse_08"
+      ],
+      "source": "cuts_6_horse_08",
+      "target": "cuts_2_hippo_03",
+      "map_sha256": "c86aa472d7224b3d4d3cd373efef51c7ba24418740f82770eee6788d07910932",
+      "off_sha256": "7d0578b9ff920b7c95e64c8d89b505206d0fea342146d288bc30b047a3e1af16",
+      "loader_entry": "cuts_2_hippo_03_cuts_6_horse_08.vts"
+    },
+    {
+      "pair": [
+        "cuts_2_hippo_03",
+        "cuts_6_horse_08"
+      ],
+      "source": "cuts_2_hippo_03",
+      "target": "cuts_6_horse_08",
+      "map_sha256": "38e40a8d1dc3db10edd558fd6ec66b884a8dfbe6ae80c869e325d477a3a8e700",
+      "off_sha256": "ba82d6229d9bcbda01fa4ae11171001e34a3e194feadeb9740f21abf56476e0b",
+      "loader_entry": "cuts_2_hippo_03_cuts_6_horse_08.vts"
+    },
+    {
+      "pair": [
+        "cuts_3_hippo_04",
+        "cuts_6_horse_10"
+      ],
+      "source": "cuts_6_horse_10",
+      "target": "cuts_3_hippo_04",
+      "map_sha256": "93906a92e9fdda76d35dc086161f3ed35eef42efd4595237ce5e55c4074f4690",
+      "off_sha256": "4f61e5758640249994ac56b9cae96c7c251b2ee8acc4b1bf84c83d05550d08ae",
+      "loader_entry": "cuts_3_hippo_04_cuts_6_horse_10.vts"
+    },
+    {
+      "pair": [
+        "cuts_3_hippo_04",
+        "cuts_6_horse_10"
+      ],
+      "source": "cuts_3_hippo_04",
+      "target": "cuts_6_horse_10",
+      "map_sha256": "224c426e9509767687da5782f3b3b4ba1eeefac0406e2135f52928405995c95d",
+      "off_sha256": "6f816c9c7167b9ec4682de291d253ea20c76b58489c071467f9baec205d3ebce",
+      "loader_entry": "cuts_3_hippo_04_cuts_6_horse_10.vts"
+    },
+    {
+      "pair": [
+        "cuts_4_hippo_04",
+        "cuts_9_cougar_02"
+      ],
+      "source": "cuts_9_cougar_02",
+      "target": "cuts_4_hippo_04",
+      "map_sha256": "5431257f2bc7b002f4adfeb15dab632da58e7ddf681c7ff042593039b549b939",
+      "off_sha256": "7ee3cdf7aadb2fdc8dcd4a39c361cc81fee66ffad843e55edd128e31c3008eec",
+      "loader_entry": "cuts_4_hippo_04_cuts_9_cougar_02.vts"
+    },
+    {
+      "pair": [
+        "cuts_4_hippo_04",
+        "cuts_9_cougar_02"
+      ],
+      "source": "cuts_4_hippo_04",
+      "target": "cuts_9_cougar_02",
+      "map_sha256": "146eb25abc70638444d5dca4a4cfbf4ecae612471542c814f6cc11eaca6f03c0",
+      "off_sha256": "87b4f6f6b526b86ec4d936c95ab6405909665f4d85a72ec77e27f2aeef6eb8f6",
+      "loader_entry": "cuts_4_hippo_04_cuts_9_cougar_02.vts"
+    }
+  ],
+  "feature_sha256": {
+    "dino/68e65b18cf680407009e4c9545afddffda37c8ef_0.npz": "3ec704d18f8b28fdccad6e4428a999132487375f4a474a0f4871b23d3a3a6d0a",
+    "diffusion/68e65b18cf680407009e4c9545afddffda37c8ef_0.npz": "1affb96f3478df172cece666e13420064757d89aea2cb632cb2d4df7c51022bd",
+    "dino/1746d3ac102297efdf1e5ada06132c4b4826c49b_0.npz": "b9f7b69f34118799115e84e7e0ed05cbf5fcac57c4f65acbbd0f03206fec5007",
+    "diffusion/1746d3ac102297efdf1e5ada06132c4b4826c49b_0.npz": "545ae362465a0e26b6612c58e20407567c6636dd1c611852aace6263d9c8a541",
+    "dino/16d9e51556304e168d6199d1db66b08a8a305249_0.npz": "545a22c596ffaa6e3d6fe1cc55533849236fcb718d74725e32481500258d99fa",
+    "diffusion/16d9e51556304e168d6199d1db66b08a8a305249_0.npz": "c3dc369fa795c7513d9f969a96798ee37d3e5eb3fa8390f7708b1b86c5b53548",
+    "dino/a32d82409266b71c6edd99358fd80441d8172228_0.npz": "21e668619151d99d2550b8d38b15051de43ab71691e772f40e22359e1ea871f0",
+    "diffusion/a32d82409266b71c6edd99358fd80441d8172228_0.npz": "d380c479dad60032a3f6f473ad85aa7452fa149ce30eaf993aff02ae0e56a97b",
+    "dino/610cfe23e122a3d2f69a97bc0d23d038c86324cc_0.npz": "b426d71e80cd957863fd618d8e968a8027e643165b5050b061c0a87991d1f37c",
+    "diffusion/610cfe23e122a3d2f69a97bc0d23d038c86324cc_0.npz": "454793b8280652e81cb4068e78061113cce818888396069c5c51f134d3a2c6e9",
+    "dino/11933d952f3c4dbc026be1a3522ce20e40ba174d_0.npz": "5b0cfb82f2348d3ea5ded2de1fdf0695b249608f4caa75451d1e0dfb1d03cd24",
+    "diffusion/11933d952f3c4dbc026be1a3522ce20e40ba174d_0.npz": "d33412daa0775283d17f4cea74a3bf4a45f972d8e53d4c4919257ae4bad12d60",
+    "dino/8a66dc65fb0035505242fcde889f897f7680f6a1_0.npz": "f2d2a92522645858b3aa3cf7ef802039c45e1038b056b90d6d54963c2c22c76f",
+    "diffusion/8a66dc65fb0035505242fcde889f897f7680f6a1_0.npz": "173de0e83780682904dfdbd35ff97112a32e3790ff12de3cdffcee5d8fb91a2a",
+    "dino/19b38e717a98e6bf9265ecefac319b9fa93b1123_0.npz": "274f1120fdb10125e70e4da8969bb154c02921c6b2243e29853f6c6f58e89349",
+    "diffusion/19b38e717a98e6bf9265ecefac319b9fa93b1123_0.npz": "b228a3b253cac60b23a82aa1b5421108b1587fa6b9a531a043a1a127168e82df",
+    "dino/9b248847f0f0ea5abf50c4f2ee2e8ee0d42754b1_0.npz": "8809485a6794a0cd11c7b1a8431ffacb3dc0955800230870b53b0c3d1bfd1576",
+    "diffusion/9b248847f0f0ea5abf50c4f2ee2e8ee0d42754b1_0.npz": "3352c06dce16180477269d23bbb596592011cae16c11b1a9574db3b1aeb38647",
+    "dino/70b5ce891a1dc93a1f2a9c2765c5d2e5f670696c_0.npz": "2a5b99bcd6ef7998610b60ed3d937d01f6c6103332dc22489467415fe3bd657d",
+    "diffusion/70b5ce891a1dc93a1f2a9c2765c5d2e5f670696c_0.npz": "1d3794057ade172c479d51fd0e117e5c37ff6964667334179ea55f82763498c4",
+    "dino/5f3bf480b12953f154d11ea78aed6aa190ff5d04_0.npz": "9fe6208f5822b0993112c5bd6e6b20e98ca85319a5c58273a4bb2e5021b7fd15",
+    "diffusion/5f3bf480b12953f154d11ea78aed6aa190ff5d04_0.npz": "7d3714866a6497da1a102be7580f01ea36450b2e57e0aa74742fa8c6237da135",
+    "dino/3d55b8be3819716d72213cb81a9d7fbd7046cfe4_0.npz": "fa6e56c88f7db926330173b10dad2cbaa7cbe2eb67c7a21183d07a7d99de3d14",
+    "diffusion/3d55b8be3819716d72213cb81a9d7fbd7046cfe4_0.npz": "d8369460d3af1bd56768a83f7dba5e3e8d3b6556663caff7e710e3c2d9000819",
+    "dino/0aab8c5b19d5a80975c2e6738a08b53f77b284e9_0.npz": "0e6297ca8c0820554b9cc89d0b3dacb14791089f36fe7af3ec55241791d6d2db",
+    "diffusion/0aab8c5b19d5a80975c2e6738a08b53f77b284e9_0.npz": "164a74bf188ef63219cc8cf8839f8ff2b1f566aa44859c0129662388ac8fb9b6",
+    "dino/62e238e676ca00ef882a270d83bb12a631c5a343_0.npz": "bd439e5459a6a5e0a1091e25682d3112eeb18ac6fa5cbcf47802c367be744272",
+    "diffusion/62e238e676ca00ef882a270d83bb12a631c5a343_0.npz": "0d5c930e75094b5ab9dd3471ba366adfc28f473e5066dd10e15537cb6ad3f805",
+    "dino/58be2a8efdeee912f38e9dc00b1f3550eee29534_0.npz": "c171716cf318cd0bac78a54a2641dabc5396aab95ada813c0798a05178934afe",
+    "diffusion/58be2a8efdeee912f38e9dc00b1f3550eee29534_0.npz": "e68088e12ffffd3e23fc78be9cbad0d2d226e9e09d8688cc380bfee55798ff64",
+    "dino/8449bcf053ee65bb730dd913921872ccc5847249_0.npz": "0a660349032a1590cfc866b48ac3735c85a745a6fb7f9e15e09c23cbcfd19cc7",
+    "diffusion/8449bcf053ee65bb730dd913921872ccc5847249_0.npz": "27676eed2f527bfac517d5807d3d41579e3f881025e183e68980dfa8db6cb16e",
+    "dino/e82623f7315695826562bbc6ad81ed807af27baf_0.npz": "d7382fabd94b83317705d939376d66b80fb0fb64588bcb78cab78cb72ded2002",
+    "diffusion/e82623f7315695826562bbc6ad81ed807af27baf_0.npz": "4a5f194f6a3d9cb47fb78a935809dbbf17bc0776b2d7c0f876c40e38eca5d634",
+    "dino/fbfd5012844aa3435960453e2af3406b9ff77961_0.npz": "b06f6be8b4c75861cd4c51a0648267d5b212d690ee731df9bf0c0c2e22fc8483",
+    "diffusion/fbfd5012844aa3435960453e2af3406b9ff77961_0.npz": "9247a3e8ad58427b8c4f9c2e49e3d9d94de51774977f20d940a029df4eefb4f3",
+    "dino/0578bc660ee6da3b7107cd544f6e73d218264144_0.npz": "c35d09ca6aca994896404299e8ddd4280a7ebf30eb1788855d8d02939a533c7a",
+    "diffusion/0578bc660ee6da3b7107cd544f6e73d218264144_0.npz": "d23d2805191e928d03f8a0fa9aeedd197eabb9c5dcc669d67ddfc4d09185e8ef",
+    "dino/8d51dadbf9136347c45d11f372a5092abfcd6815_0.npz": "83ad7ea4d199c77ba7c4ed73a4dcfd2313274cf7d11fd6e6b205ea8ce852405e",
+    "diffusion/8d51dadbf9136347c45d11f372a5092abfcd6815_0.npz": "8e320c2d46a760902cc5e75b437fed69bef6edf5935af357454ac14b5ac34343",
+    "dino/681473e76ff666ca2710c2de3a4543a9fd1cdcc5_0.npz": "7a0cc5f5175a39f27259c2fd176a8b80e23f405be7729a2f827a33bcf63b6c97",
+    "diffusion/681473e76ff666ca2710c2de3a4543a9fd1cdcc5_0.npz": "06bed4f0c7e4fd4e5be1d84d7a3af994ed0b46a286ad706a637471b5decd24d2",
+    "dino/239f966f9294451ccab41650bdbabcb5102481cf_0.npz": "c0145e718e5e57589fd27110ea92b966adff1e348629166ab3fa38dfef90efd6",
+    "diffusion/239f966f9294451ccab41650bdbabcb5102481cf_0.npz": "3148f6907c06c48c501995de44772bdd6bf615f2c0fc0ba3938e208d196afefc",
+    "dino/fdfbc1c8d1316d33561f2a4dfb938d57541d0725_0.npz": "e9e2dc3a2414928a6984720b762f129c031854714f218af7dd21f2f243bbab77",
+    "diffusion/fdfbc1c8d1316d33561f2a4dfb938d57541d0725_0.npz": "93e802dfe2644e7e86faed2c9ecb6915ac3837b87cfb93fb4cb0f1d59052218e",
+    "dino/92fcb1822d55f1fa57109f5f9d4c91a86f94d55d_0.npz": "f729f511ecfca2b6ad1e76204a49c4f1d8928f7c547db718db40b1a0ba0e163b",
+    "diffusion/92fcb1822d55f1fa57109f5f9d4c91a86f94d55d_0.npz": "3777b6634b825232e0c4b9794a3fb46c4140de1681fb73fd9f9570312de49ebc",
+    "dino/028150e1a9e2bf495a6dd462420c0dcaf9c095e7_0.npz": "07a1771acab1c5cb9a1d397bed0dc5c106459f7fd465583a162cfd15ee602ede",
+    "diffusion/028150e1a9e2bf495a6dd462420c0dcaf9c095e7_0.npz": "fef5d5a9e01cc51b83e281ec4098677d93f462bc711c569b2f3f8c4c983d10e2",
+    "dino/9bc290475a1bf86071118d5da1ef523f9e60b993_0.npz": "da862db15e955e36f09b49f2748e99e73316a67963195cb6dd2ade79192bead3",
+    "diffusion/9bc290475a1bf86071118d5da1ef523f9e60b993_0.npz": "a679834e21c1772a0ca76ac20d1c1717c0297f67a0607eee6dbc76cd1e15d270",
+    "dino/dee2874ecc89d403eedf9bf963ef9a07dc7d553a_0.npz": "ce053893de417334da828452a9798382028320dfe342f6000ac663969f32c4f7",
+    "diffusion/dee2874ecc89d403eedf9bf963ef9a07dc7d553a_0.npz": "965535cb7916c344d90996c2c2e9f30f1035c1caef9ae41faa40b29cdd15dc45",
+    "dino/0e749f807af1bef594d3a5e050b43dc714758466_0.npz": "6f5deb5bf0b8e1c1df728f00cba98803579ae6d98b653579517ed5bdf5800195",
+    "diffusion/0e749f807af1bef594d3a5e050b43dc714758466_0.npz": "f84a8fbc3f33d78b9b119cb0833e8e1027430f1c12f60643cddb35df82ec33be",
+    "dino/0b5931e37ec4709699778eb206c7e088632a96b3_0.npz": "282c522808412d3bccde999001e3a1e2156b83ac56105c4763404ff4a58e3a4c",
+    "diffusion/0b5931e37ec4709699778eb206c7e088632a96b3_0.npz": "6f1610ad635d4a22f940ffe5073a1e5b1072fcb6603251e10fdaa71dbb2f3a5b",
+    "dino/17e50bc2898c16d9c9b9e7b2f4347e19b45413de_0.npz": "5741038c9003733ff54ef2dc5202c47abc71c53dc20c2008322d8f4959fd4373",
+    "diffusion/17e50bc2898c16d9c9b9e7b2f4347e19b45413de_0.npz": "54f1d18f0dc877dde7021ea4041d3f7d0b7f7be119e4320a1fdc6d387671be98",
+    "dino/a82655e83749909678e92ccb2f3c27f7973dd7f4_0.npz": "faa8f0274089fcc4579aee7c16281e630b837b9eed3cb550fed70a12b7f4b8d1",
+    "diffusion/a82655e83749909678e92ccb2f3c27f7973dd7f4_0.npz": "1d993a7acff3dd93a56122257ebbdd77a6e1e75310b2e3d5c81645b209685184",
+    "dino/dec4c84bcfc671352174826f0653beda1b551342_0.npz": "b19da5c7417af004eca466340fe0dca049b87c8cc5a45c3e483779197d090f02",
+    "diffusion/dec4c84bcfc671352174826f0653beda1b551342_0.npz": "ab38c2e8153f5157f913a4a6d13c7a64c990cc1ee0e406329f9af44d885de9cc",
+    "dino/20f805c638309df39ee0632e26ae5da0a4533bdb_0.npz": "83e8c67d9b0a4d063f4dda494c85c4140200608886464e1f21441e272a8fb19b",
+    "diffusion/20f805c638309df39ee0632e26ae5da0a4533bdb_0.npz": "743240ddb65acb544ab4c0544591f6a32b59c80fb28e95ba3c194bde91f9e9b7",
+    "dino/6de0374c0c515f2e130679d9a99b554fa220d5c9_0.npz": "5f2022ae9bec9a774abdf7de10dc1120460502a4c901e026aa58b8afef45893b",
+    "diffusion/6de0374c0c515f2e130679d9a99b554fa220d5c9_0.npz": "01bc657cfaec42d3d34fee96fd280f5a54716794f6c9d272b8722453f4b99eef",
+    "dino/e148f2c433f5b613462c34825a8d73cead46ea66_0.npz": "663e70c2ccbb6c2a69a376b749814c769ca3e3e148e20ae660b0152bb37d9a1b",
+    "diffusion/e148f2c433f5b613462c34825a8d73cead46ea66_0.npz": "7ac05acb8f3042a4280561d5e1f55a254e4263217f2a780a1301106b30eada4e",
+    "dino/5362756a62e525eecd32c06a46f9dc0fe6f2619a_0.npz": "dc38cbb42570de25096937a3e785a7c7a230eaf9cfe46f5fc7f70cf3e319b556",
+    "diffusion/5362756a62e525eecd32c06a46f9dc0fe6f2619a_0.npz": "115c85b882652b827478f51d688c7f0783a13a6591aad4e48b1b4e1bb86e97d0",
+    "dino/f1ee4d6e899954a95062dfc771c9481e9fe09493_0.npz": "c79874acb29a7bf4af05c6f2496814f83fbc0819fe45e157e3e7467b514720bb",
+    "diffusion/f1ee4d6e899954a95062dfc771c9481e9fe09493_0.npz": "8e6452f46d0f94b9fe91c6118f3fff8d900ba0b791f33e137737e5a5c07e137a",
+    "dino/54454a57f39d253007d8773d6a87a41fb698aa4b_0.npz": "2cdb3acde280a1e177db5561b4cbf3160a746ddf8f27a50b64deb20926612cbe",
+    "diffusion/54454a57f39d253007d8773d6a87a41fb698aa4b_0.npz": "3916503824b2f5eb673b2e88905566d1a4a4bd540af3817af06f9aa0185de1c6",
+    "dino/233b04f152f15d5fae2323c29f2a71211064b0d2_0.npz": "0334b7aac803bc620a862fe29389bee32e2eeb5e1751b6c7873476f66fe3f8a1",
+    "diffusion/233b04f152f15d5fae2323c29f2a71211064b0d2_0.npz": "51223400836d00ededcc1f3f9e47a76200b293bdbadf488c785b49f1b2b0d106",
+    "dino/c2ba9aa415fea25c8a6c31333f546a8a2834a5c0_0.npz": "a1e8be07b6852523de9c0f572dfc56382526161681290f14df0feec13b1708ef",
+    "diffusion/c2ba9aa415fea25c8a6c31333f546a8a2834a5c0_0.npz": "bf5b6caa7398e42c28c33fd29f1abbf2de3ee14bd2ed4b7fb7f366392a8d8bc1",
+    "dino/d4605422933e46deb24d4281bbdf83879ba3c6db_0.npz": "8228fd3843bcef0beda6b688da6121f41b265426141add051ab762756e8c143e",
+    "diffusion/d4605422933e46deb24d4281bbdf83879ba3c6db_0.npz": "e8d509058737fd05cafcb68f16cd18eb74aa2ded083528e341776480e51bdde7",
+    "dino/8a594bbb6b36855959d81dc751d8c08f97fc1251_0.npz": "7906342c49f911abc2bcb17036dcda092aeb27390d512520f422d16a3477b206",
+    "diffusion/8a594bbb6b36855959d81dc751d8c08f97fc1251_0.npz": "47e7d3265605b4cf6abda7064536940aa002d9a0445c3ade995cb050fab29f71",
+    "dino/9a318b8a6dd43f07f9b578d5e91188f202f971cf_0.npz": "59f665e9386db21b17063874c4e723c78d0a0582cc8c081c40da43cfe8c8f158",
+    "diffusion/9a318b8a6dd43f07f9b578d5e91188f202f971cf_0.npz": "bf796efae2ac74a2d3baa1d9b19292a6b4fa64ec3ffe4281efbfd3bacf531ff9",
+    "dino/cda4066e24606585da08ef0e18cf76c664c370cc_0.npz": "57e85c2a2b0c4e81bbd44e366b5705b5b062d215fdc95f3036cef45dc6370e3a",
+    "diffusion/cda4066e24606585da08ef0e18cf76c664c370cc_0.npz": "a41761d10cff248c0a177ae9b069af7c001c62d64e3cf00638518a21bfd75b80",
+    "dino/fc08745db8e4e3f800201d36b0e0074c78226fff_0.npz": "2245c86e6e44bd97f4642763f29104974cde4b9ba3ff23c6146bb68da6c18b75",
+    "diffusion/fc08745db8e4e3f800201d36b0e0074c78226fff_0.npz": "2e0ec0f6745463260e79c3ebabeb57e9db2d1d1d0f308d6a6015c8a8d950b918",
+    "dino/f034757ac4760a624fb196c392b6f76f06314498_0.npz": "00d0ba2b68baedc1d76ac3f5eefee8e9e675b931cb45cbe320f8129d77999f97",
+    "diffusion/f034757ac4760a624fb196c392b6f76f06314498_0.npz": "484a798cf988eb4dc011f63ce2d814b5041239f4c526c6b938d46370535f826f",
+    "dino/00bd50700f4e86196e8ea4729e9df6e97cf7cbe8_0.npz": "1d65ac3e3066bf81a4007ed630b8d00ef62a9fc9eade604b69e6735bee1a116d",
+    "diffusion/00bd50700f4e86196e8ea4729e9df6e97cf7cbe8_0.npz": "853d6b65c1ded0f176f8c318911eb7ae012d92a6bdcc56c906d17e5bbdec8e6e",
+    "dino/bb2a7ab3a59b268fcbff800b97ae028624eb0c34_0.npz": "18457daa5be27aa88f3ea1c9afa28d801e6d5f05d87791137057ef29527ebec9",
+    "diffusion/bb2a7ab3a59b268fcbff800b97ae028624eb0c34_0.npz": "f14fae3315cc2516861a9cb612d421ffebeea150affde5d47cc7df88817ffc4b",
+    "dino/f69dd9af2aa00ad5ba5bfbd490e30514b251bde2_0.npz": "bc73cfc67363445f9276a55666561d79159799238afc4a56258cc223164614f8",
+    "diffusion/f69dd9af2aa00ad5ba5bfbd490e30514b251bde2_0.npz": "4a560cb94672bce62afa8264d4c1ff7ec6b30b0c5e2aa2ecd9c40099024fb155",
+    "dino/6d6097067d00aab91f22268cc0ea8d3132ee4192_0.npz": "5927488d2a09f6f436625e01aff5e42a36fb4ccdd261cc7f25bbdff9bcc9d5e5",
+    "diffusion/6d6097067d00aab91f22268cc0ea8d3132ee4192_0.npz": "41f73c53ad0cc82897cd173efe38c4cb6fa68cd02a70395ffa8f9b8035575d2e",
+    "dino/c8f0fcf3bc3988990cd78980afd770933e2c35eb_0.npz": "c1d25c559c3ce7ed684984be55e08c54cd457a2c5edd9bb83a6140d2dbf4311d",
+    "diffusion/c8f0fcf3bc3988990cd78980afd770933e2c35eb_0.npz": "453883ee6bedcbbec2c74bdacab33891ea76a8a91ff3ec493e1a193583208e8d",
+    "dino/4967533ae65b97ece8d84a1559a65c9e36cfc0cb_0.npz": "01694dbfd5550565890d315caf20cd168a75124e00d2b82464758d6e353bd80b",
+    "diffusion/4967533ae65b97ece8d84a1559a65c9e36cfc0cb_0.npz": "e00468630bd5c49c9eefb6f458d98d11cc041406dc07aca526b6543feedc2fc3",
+    "dino/fec0399df38c7ee551eb444a8fb3346d00d6bac1_0.npz": "24ecbf71bc36e7bad4da826a618f37a78a763e64160cc8d697a1a9be70d52f78",
+    "diffusion/fec0399df38c7ee551eb444a8fb3346d00d6bac1_0.npz": "d741c8ca79bb1508076942b91b6f3c25a8a54beb1ab6b2f2c41fdeaae1548129",
+    "dino/f6e6787762428a98222fd95393df36f2c9f3cbd1_0.npz": "b5312b46b0cf4f5de378ed26d02fe05f6e7dfab75f4505bd6a0cdfd6b1ec3642",
+    "diffusion/f6e6787762428a98222fd95393df36f2c9f3cbd1_0.npz": "8634075952ecf89ef788bd02f0b68ac8663d850044af3df390982dcf07dcda25",
+    "dino/6424642f85d593014df0609c0cbe289dd57eaef3_0.npz": "874e01121a725b358b5147633eefe220145ee52437a260654fa5f917bd06023a",
+    "diffusion/6424642f85d593014df0609c0cbe289dd57eaef3_0.npz": "1fb79f4086855304ee55484df1a05f85707faac3b7874b8654c78ad681c5296e",
+    "dino/ecd76b2c1319bfa0e969c9ef5e30d746f0321a15_0.npz": "c42f190e9bafec927fb308707abb6cef2e08084c1101a080fc91950c501d71a8",
+    "diffusion/ecd76b2c1319bfa0e969c9ef5e30d746f0321a15_0.npz": "680c98a1156887e394a5fdf97834def1956d194991abe60e0f1332da35fac92e",
+    "dino/32b572876336e0ea75c3a3a833fecbf63aecc3db_0.npz": "b78f729df03dc46c05fa207fba67114dd6ec0f8386361c32621b74ad68d15ba0",
+    "diffusion/32b572876336e0ea75c3a3a833fecbf63aecc3db_0.npz": "ad1838a607014a586cb3f224a90bb2d3f0e78460226002b516e6fb9b78793d5d",
+    "dino/b4c40561684241ff1581081cc7d14038cee84e04_0.npz": "cb8328ae4040e65b7dd5a7fb9d2dc5ba9bbac740301c1db5acdfec060283586a",
+    "diffusion/b4c40561684241ff1581081cc7d14038cee84e04_0.npz": "e61eb35c2856cbfae021f88dd150f7c039d6a753f143663816e5683a9b143845",
+    "dino/11338a6aa6802f2d3418b57bebbf750eb285638d_0.npz": "a93ce4584f04f7009d9b964aac1b9f09528bdd40a988c14cce607b231aa6a274",
+    "diffusion/11338a6aa6802f2d3418b57bebbf750eb285638d_0.npz": "f29e2264512e9defe26ce7b9c058c41dc2d5be106b35b56d85af48d5b0ae1238",
+    "dino/b613f8ffb8af61ba49feb7e940a56e813ab2d33e_0.npz": "13d4b3a7bb41569fb4f02abab129e6fa4b1f9b82d23a36c41b87d35c6cfa46f8",
+    "diffusion/b613f8ffb8af61ba49feb7e940a56e813ab2d33e_0.npz": "134acbfe94230b126862375f9751a214b8557549a98b7bbf3ddc752f53beeb1b",
+    "dino/e0a4ce01cf2c71a5e4bc7aeeffa8cb06e21df6bb_0.npz": "d2a0dca48d8addf72a1230cae3701e186d307b2ef58a9a5a353b9f7b9c35f953",
+    "diffusion/e0a4ce01cf2c71a5e4bc7aeeffa8cb06e21df6bb_0.npz": "95a8c01fed915c39ccfa175169bbd7f5cc61b3634c9e9b2135b08ea147a6ea80",
+    "dino/9a355daa7653f36a69b893fca5328f900c60ba6d_0.npz": "3f8d424fd2d4ee4b142a62c2cbaf981480471209ab8504a084a5934c3c52c63d",
+    "diffusion/9a355daa7653f36a69b893fca5328f900c60ba6d_0.npz": "149522c75d25c690c4498571313018e30949eebbe58c2130143077af2e9df0e8",
+    "dino/612e45d4fce2bf4d8457b27e2b53c96668f2dfa0_0.npz": "dee4e1885900cfbd294de2d607f03833543ffd1681182d37e9f8ff1aa1988a91",
+    "diffusion/612e45d4fce2bf4d8457b27e2b53c96668f2dfa0_0.npz": "cc34f8adf51a177e317236adb44b4e41d5209feb22a7992bd22b410f198ca162",
+    "dino/292533e2170da53ca3c6feb0b7cc6f534d6627df_0.npz": "fd89ee9bcf25d984ff1b2c726c7c793fce456f4ecb14a1f9641b6c8d219cf45d",
+    "diffusion/292533e2170da53ca3c6feb0b7cc6f534d6627df_0.npz": "97bd50d61c007195f72e6bf324db9f74be46a83e0f7a017f6046446947e9c5c1",
+    "dino/0e630a01f1be94564ec9a3a4cba18e9a77c12272_0.npz": "3c74b63e57d9610388ce1d6d81bf553823dc2c4625369b753d7d17ec476b8448",
+    "diffusion/0e630a01f1be94564ec9a3a4cba18e9a77c12272_0.npz": "fb15c889ee5e20caebeb6f2186a7d01a09125687287aabef00775f44ae6a571a",
+    "dino/6715118e5fd8a182714ac13f92cb87992535d2f7_0.npz": "47a046906b9f43d44820a4d79156e42186ec327933e284aa21486cd905f31e73",
+    "diffusion/6715118e5fd8a182714ac13f92cb87992535d2f7_0.npz": "984486c6649312f2b44a64c323293f45949727c127c96e2599af2da097800067",
+    "dino/d0ccc80d7abcb40cf6eec06defe4a053ec2724d1_0.npz": "a5713e2c3656e55b48db6defebd62b23c1f58380d839fc20bdb42dbfe68345fd",
+    "diffusion/d0ccc80d7abcb40cf6eec06defe4a053ec2724d1_0.npz": "e72ee00c73fbb11ca3ff4f7c9ad6801b28ec7f3a6e743cd4689486fd93017954",
+    "dino/ad2a43a6a691101e75b93b197e53561f2f7fde33_0.npz": "81b231071860f337d05b92773aadbaa17ae549853aa4c45bdef4cbf7e075f028",
+    "diffusion/ad2a43a6a691101e75b93b197e53561f2f7fde33_0.npz": "0f549f6cb1dc58bbcc1f355edda2a481ad33731534890e6392d81ff124e59017",
+    "dino/0b8a94c9e975e768c24c10dc05132c3e5de34fcd_0.npz": "257a39be8cc6de26d6527de88001f74335eae0ff8ac309c91795f1d7ffc17271",
+    "diffusion/0b8a94c9e975e768c24c10dc05132c3e5de34fcd_0.npz": "c76810dd8ef66ea3022e17d4d30264f0fb566edb69cc83ee5dc9df83ed1b656e",
+    "dino/f2d99efa4d4fd75aae1432398fd306114811acdb_0.npz": "a62fc88bf82cb8c1670f9d4965728d5c21a02066b4dbc955d0c107cfd8eb1c79",
+    "diffusion/f2d99efa4d4fd75aae1432398fd306114811acdb_0.npz": "c84fb32dcdcfd5325582fcb8be964386e1bbc1a7dab6cf5a34596888f396bf40",
+    "dino/e6e394a73fddeb7807cd6bb4b302602b1db58035_0.npz": "31c5141672d1f2c08c21cfc20065b7e2a7214b876d06781f7f4460f0b35a12c3",
+    "diffusion/e6e394a73fddeb7807cd6bb4b302602b1db58035_0.npz": "5e3b5a25b25c1cb5386b81361d8c9b3a143d2d3054598d9845f99ad1d9af51c9",
+    "dino/68a3b5d79a7796cc01677c745853438f55abb988_0.npz": "d52185fe392f1f3b957e4014684c786f1159bad6416627983498de28a8225778",
+    "diffusion/68a3b5d79a7796cc01677c745853438f55abb988_0.npz": "23973cfa76387b8b7b3249adc4181de471da6ffeedf17fc0e68cb80beda2e42b",
+    "dino/b86b83b520da94e477c118924f4b8351eb86eee1_0.npz": "b804c3c4f7685bf63df871a7a3603bb975ae9aca6c51f627862305b39edbc590",
+    "diffusion/b86b83b520da94e477c118924f4b8351eb86eee1_0.npz": "6f9cf38f41b53752b779c2a341d34a4dba4fabaa59a3da791d3b5f2e28158446",
+    "dino/437374b7fc782d31a485532bc19841b8cdf359b6_0.npz": "58dd009cb2385dddfde448bb4dc53b23a79f57a606934ced98c7685f9a3fb470",
+    "diffusion/437374b7fc782d31a485532bc19841b8cdf359b6_0.npz": "78c69a2f3a877d2ae9e22ca19d88e81bdb2776a2589618f3a69c2c72c6b6e1f0",
+    "dino/c16380c2ba5b8b422e0aabf37edab9f7712f78bd_0.npz": "9b4f3f176e81c9b880c00953a0e020a62278e01fcffc7810f08206bc47458059",
+    "diffusion/c16380c2ba5b8b422e0aabf37edab9f7712f78bd_0.npz": "ab8d2b46766c11d2b1f75905964b65a23938e41b644d91ada093af9d72564b04",
+    "dino/ca20dadf4d8f72581d99b49b24fca7a2f50a8d71_0.npz": "19efc8869c5545f3b6f7a50e29dc255c755c468fccb211fe705667926f102458",
+    "diffusion/ca20dadf4d8f72581d99b49b24fca7a2f50a8d71_0.npz": "da4f989c62cf80974f47cb9a162c7af08e17b3faceea5b28c3781210b32bb1c7",
+    "dino/69d8e9cd89d28c24871ca322a8bda491660e7aaa_0.npz": "93046fda680331ee923604aba12f44feb993381280acbc52a65e3268afaa452a",
+    "diffusion/69d8e9cd89d28c24871ca322a8bda491660e7aaa_0.npz": "a95933053dcb6f23fca81839f25ebe345e74e69defc259f5d537283fda654639",
+    "dino/9ae9039d36a71f099ffbc9c51e83d5f8869b0c38_0.npz": "fee1f42cfe3889963481fed06bca66f4c1b7f42f3d5ed5395f2f00905a374ed3",
+    "diffusion/9ae9039d36a71f099ffbc9c51e83d5f8869b0c38_0.npz": "fc1f141bf50d1bcf2e994a8e30a55af0a7abae317da05217f6fc0a999ac85354",
+    "dino/4450f2554aee5674dced9213cb256ab8266d401b_0.npz": "f4d3e9c7826f9f6a2c8d17031c131eef48c369bcc2a64fb5e9fd43cabd769f3d",
+    "diffusion/4450f2554aee5674dced9213cb256ab8266d401b_0.npz": "18f2695b337ae6c2645dae65842325df9be64763833d525407711baa6a451641",
+    "dino/413b9c345a9a1a2f75a316e75af7524ea290cbf3_0.npz": "30201e440efc5c1bd75698ca372525a95194f65c8730cb8191555a0f3a09ce7f",
+    "diffusion/413b9c345a9a1a2f75a316e75af7524ea290cbf3_0.npz": "2dce127cc3a0ffe64c07c12f5b803f44f28ec61aa95ae447a6121f92020809fc",
+    "dino/8177087ecdb38650c4b1d7314850fda777a5f0c0_0.npz": "70a594be7f545fa6e9705178e63bb893935d38b515689525bc7740cb1ceea67c",
+    "diffusion/8177087ecdb38650c4b1d7314850fda777a5f0c0_0.npz": "8f0de006272c71d89cfad83a0474d7fe7e9b707b9bcfb2a1b1539a82d4bd97a3",
+    "dino/49b0e1fff046d426fa1167e60b8ded5dae59a725_0.npz": "17a0c0a633007daa59035e25e08bf60f46609493c826d32f040d660d00fd326a",
+    "diffusion/49b0e1fff046d426fa1167e60b8ded5dae59a725_0.npz": "22913b10d7d8f8cd6ead7d11720d72dfc59da649828eb7bd0e9a286ec88abd08",
+    "dino/c28a1bd8c365f95aa406a2e8f176e6720954bc3b_0.npz": "e1a670084bd8fcfd67e7c506920b38cc9d0fee25294ec6ab8766817fd4463b8b",
+    "diffusion/c28a1bd8c365f95aa406a2e8f176e6720954bc3b_0.npz": "77f2c7da4e91411058720172f1f6850fe8bebbcf226844959fb17e83fe29ac09",
+    "dino/8cd19f69ce01a8e79bce964b0e7c43a5909cee64_0.npz": "6cdd34b250d989fc7dde014b5faa73f6d3eaa07c0863b0e92edb79e39fd312bf",
+    "diffusion/8cd19f69ce01a8e79bce964b0e7c43a5909cee64_0.npz": "3ea7f7e2d208d7133275611be068eaf40e919252c8c0d9c2b34fed03e6e43dfe",
+    "dino/234e47223b512c22d6ef535d963134b51d6112d4_0.npz": "19bb86e5c0abc8b338078ea56664ce721c709dbd407eee656e03997de94f2807",
+    "diffusion/234e47223b512c22d6ef535d963134b51d6112d4_0.npz": "96a340974dec6e57ed81a7e3df68a14fe3f63d4f9152da8cba738f6d788db218",
+    "dino/4565d4e37486375a92e2afa7ab6981d81fc55768_0.npz": "341ed765250b9eff8e1e8b043e574516d62587b554745c0bc9612937110ad2d7",
+    "diffusion/4565d4e37486375a92e2afa7ab6981d81fc55768_0.npz": "f04d3d945410efcafbe520abe16d580037619831e3f0575bf4a9f33f0c29ffc5",
+    "dino/4d3b6e5a8e8fefcb7933b2994816583f43b5ba7f_0.npz": "87c5462c53fa2d3542475d768d9e3e60af6358ea964e96269407bac962671cf2",
+    "diffusion/4d3b6e5a8e8fefcb7933b2994816583f43b5ba7f_0.npz": "73057ac41b568c9339fe2e014d36b43b8ad02d7bfd5ac8ede661040726ee1a68",
+    "dino/8c41d3540b383ca29bd347c2f81f4909ebed7505_0.npz": "984e0f43cc6f2338243ba54c64c4cb02db1b82c71934703a1eb0319fdc741d41",
+    "diffusion/8c41d3540b383ca29bd347c2f81f4909ebed7505_0.npz": "9a2afa5f75f024ce48163b92632268047dd4d47dcc08425c7f69b81b8cb18326",
+    "dino/16a8ced3ec604cd73bdda70bf0889023f9c8c447_0.npz": "da275438b4309b2490106efca3c39046bc9d651d694119c4fb3d9c04735441e5",
+    "diffusion/16a8ced3ec604cd73bdda70bf0889023f9c8c447_0.npz": "a74cd38ad74ce2557d7db69f1b79f58575ae2ad08a7e343f96948899f228f16c"
+  },
+  "raw_sha256": {
+    "cuts_0_cougar_04__cuts_14_horse_02.npz": "0a5351cf9cf7c12e50dd19e0f3bae5fa2b06c955735259afcae395f3670e3fb0",
+    "cuts_0_hippo_01__cuts_23_horse_05.npz": "292f0829a57ac4f7097fb558dc2ee7d7a850a32f24cb15116c8710770118a8bc",
+    "cuts_0_hippo_05__cuts_22_horse_06.npz": "2101c1bacf3e0e591e72ab6934ee509ff669c1630917d1263de3105cfc80c1d5",
+    "cuts_0_horse_04__cuts_9_cougar_03.npz": "fab5bb5e74d8171f68b9d2156cb4b49fd27dcabfac601873c388f49f9f7282d2",
+    "cuts_0_horse_07__cuts_11_hippo_05.npz": "e4670c4b963dbce9190f3e6dbc1dda0fb4ee9b06f6726bdd1df486e50e4725df",
+    "cuts_0_horse_07__cuts_24_hippo_06.npz": "8fdf01aa42e4000a9d829915affca93acd7d1c8eb1a442a633c47a15b80de910",
+    "cuts_10_cougar_03__cuts_7_horse_06.npz": "b2d25ef2aa1ee05b58daad38d03f7128ca8d99db10d6beee61969a349a6be281",
+    "cuts_10_hippo_03__cuts_18_cougar_02.npz": "f19d4ae06d24dc519debbdd4df305e45657fd4691c8948016d2191352bf30997",
+    "cuts_10_horse_05__cuts_13_hippo_03.npz": "e526c76f95369e22308ccea3eacb9fe57dc6526c02ccf799425b154e540daa30",
+    "cuts_11_cougar_03__cuts_12_horse_10.npz": "219df71453f084a7f7a0c64c7238a157783d271238e886078aa744d3b9f93c81",
+    "cuts_11_hippo_01__cuts_20_horse_01.npz": "fd215f2da6c1710d712530487d16c413def27b97f19c2e03de9feea6db27404e",
+    "cuts_11_hippo_05__cuts_0_horse_07.npz": "9503c555aa484c6900ec625cfa2955aeaf8f26768b95b026135adefce72f5a4d",
+    "cuts_11_horse_07__cuts_3_hippo_03.npz": "82cb1192bb09146f13f0853f5a235ccde2bac87ec57f2c2e8d5354615bfe78cf",
+    "cuts_11_horse_08__cuts_19_hippo_03.npz": "581d58bfbab46a572e4f6d13ce24d83d34a7def87131807f654bd009e0684f5f",
+    "cuts_12_hippo_01__cuts_7_horse_10.npz": "2a3dadbfd2e36e9a5ccc6f2e9b13a49a3dd8cc86006b430c33a59bdc19649f5c",
+    "cuts_12_horse_06__cuts_6_hippo_04.npz": "7eb6cfa30e8bd69d09d8b63a01e944a143f3042b801de6892575f4ed139c768f",
+    "cuts_12_horse_10__cuts_11_cougar_03.npz": "3c4f16b5be115113d5fe85e6139883a1b1ef1bc752c6f7c7f3e558e95564a242",
+    "cuts_12_horse_10__cuts_13_hippo_04.npz": "872859092fffec1604cfd1abd72bee9b6753a7cc5be7b262d0c01523c591cd01",
+    "cuts_13_hippo_03__cuts_10_horse_05.npz": "fa903689c6afe63fd22e20d9907980ac9dc6838201a44456847dec4d35a3e428",
+    "cuts_13_hippo_04__cuts_12_horse_10.npz": "e4f5e3bbf74b9b0581c55dd7a90e8bcf64c7e23feef58780e5c919dbf5fb9857",
+    "cuts_13_hippo_04__cuts_16_horse_01.npz": "f441d706f4106cccd4fc9df12b205d5be03372a42d2b03e4bf359c2bc10dd733",
+    "cuts_14_cougar_04__cuts_7_horse_05.npz": "9abd7adaf0f8c6a239f545a1f0929dce3824394c2d6f129afa7dfe7588318a52",
+    "cuts_14_horse_02__cuts_0_cougar_04.npz": "1adace32209b8240ff2eb2e923456efb43b607c8b8d29930ee0bab078679a5c5",
+    "cuts_14_horse_02__cuts_18_hippo_03.npz": "309255ea406628bb62133044d922ee5c11de3bedb5da26fda5139b131b05ed6c",
+    "cuts_14_horse_10__cuts_20_hippo_05.npz": "a0a7a3d95c54d1f95b5d98bf086f55426250862ce52095db85ecf91532c708a4",
+    "cuts_15_horse_01__cuts_23_hippo_02.npz": "805006905169d8a05adfb2ef5017bb0eb84fdfa2913b2f70322c8dbd936a27cd",
+    "cuts_15_horse_09__cuts_25_hippo_01.npz": "7d58318ce8c6e813db2c2bbf0e5f603dee6bac17bb23194225a15ed41b70baf4",
+    "cuts_16_cougar_01__cuts_3_horse_07.npz": "89c966dfa5455c79869e17e65683788c4c8d36acaf9d304619c73939e4e2391c",
+    "cuts_16_hippo_01__cuts_4_cougar_04.npz": "2555564893246607c1353f71a08c164ef4d79c7844a281717918c3ed497aed23",
+    "cuts_16_horse_01__cuts_13_hippo_04.npz": "2654e2c12b496067e491a151a9f5aee334bf2088ef9cfec232cb1c5ec9aa1bd7",
+    "cuts_16_horse_02__cuts_4_hippo_04.npz": "f6ad2b1176151d0afa935636065daf4e7047e25e14e600bb7c37d65c98373e22",
+    "cuts_16_horse_06__cuts_4_hippo_01.npz": "c00bafa0fd675d70c46fbebf0282a37ef9e2f0aedaa97613373b042f51331b8c",
+    "cuts_16_horse_09__cuts_22_cougar_04.npz": "7fde60653e82d840f1fe47c11059ee664c787bdd52b11ce18ce81533545a263f",
+    "cuts_17_hippo_02__cuts_24_horse_08.npz": "a55bf3cb342a937da41013bad976e27e0e0b0c6808a69ea70aa7d96513099045",
+    "cuts_17_horse_10__cuts_2_hippo_05.npz": "12bcbbf3c025d7c7498a6ab2d25f724bac7db9f0e1fcddaccf6ef48e0794e779",
+    "cuts_18_cougar_01__cuts_20_horse_03.npz": "f026eed978556105bdeecf6872f76e3a12aafc36a5912af7c942e5461ee10364",
+    "cuts_18_cougar_02__cuts_10_hippo_03.npz": "45f7ca13b9d11eab64cc19d1775d44051e7d9fb927e492e6aa2cc3b8908502f8",
+    "cuts_18_cougar_02__cuts_9_hippo_03.npz": "df66e5d3794928f9fac9ed79fbf2edfa7fa75f496d4227105b138ec34054a99e",
+    "cuts_18_hippo_03__cuts_14_horse_02.npz": "84cd33f7f7a63e120ca7842fd4dccfb53eb2c7a01c255d8d5c96f1478a3666b0",
+    "cuts_18_hippo_05__cuts_3_horse_03.npz": "2764540f57ec391268d650026afbc751b281f358c015940f761bf1cd8ee3c95c",
+    "cuts_18_hippo_05__cuts_6_horse_02.npz": "4bfa4fe20e03711362fe5c58910125f50f4a89bd5473335a18d1e0c48b4e2b79",
+    "cuts_18_horse_06__cuts_5_cougar_02.npz": "860d626431cad7f6ea0ec68aa55e5d63048491991af0403a6131f6fb67e27deb",
+    "cuts_18_horse_06__cuts_6_cougar_01.npz": "f8227e8b24cf7b67a779cfd110ab8d11d615ca5b81773151e6d72d0d9da427ff",
+    "cuts_18_horse_10__cuts_1_cougar_01.npz": "6a8f011861728f453d5602c6ae37b105c771d69cb6b9960ca5d9d3e4fb0e22b1",
+    "cuts_19_hippo_03__cuts_11_horse_08.npz": "8b4eb49af0125531f29504641f29c584cd35271f8566362b6c0dba4c23d647d5",
+    "cuts_19_hippo_06__cuts_8_horse_02.npz": "d4febffece2c62dd08d5c46e3b32188e144a39fbeeda2f1c8168468414e66559",
+    "cuts_1_cougar_01__cuts_18_horse_10.npz": "afea9498262ea6280f32f536a521da475e74895740bd234d77ef07c1b3c85816",
+    "cuts_1_horse_05__cuts_23_hippo_06.npz": "a9b178a9bac87a3103382ce3491e23524276fd9b5a9107afb744d1880486c088",
+    "cuts_20_hippo_05__cuts_14_horse_10.npz": "42fabc90c9201e5ad5149fd902e1a3512154671a62355cc434c7e349dbee29a0",
+    "cuts_20_horse_01__cuts_11_hippo_01.npz": "a1892f40590ae544315da7b96bc1a9608f3904aadff987ab97713f804ea0ccaf",
+    "cuts_20_horse_03__cuts_18_cougar_01.npz": "2cf8de3d24eae6b313e59fd627c0a3c917a91ac7b0aee0933e0000bf03261143",
+    "cuts_21_cougar_04__cuts_23_hippo_06.npz": "32d2ec8c2dc29bf29d27e0fb9efb2ecadbf8717c2439818677e5b1beb05397ef",
+    "cuts_21_hippo_02__cuts_23_horse_08.npz": "b0ed08b47257c1a5dddbcd61ed6ee5445d8427bd09b60e71e5384c28e0393970",
+    "cuts_21_horse_07__cuts_7_hippo_05.npz": "26f0bd48edf97955442c84fdf18f90788c67c9b14acaa5dada53e1838718a580",
+    "cuts_22_cougar_02__cuts_4_horse_01.npz": "3eda34a38e580439d06a90373ca7cf3196f75963efa5f2896b0a2885468c17dd",
+    "cuts_22_cougar_04__cuts_16_horse_09.npz": "0767f3594a3a0eb8097c7434629858ca91074c7361dbeecdd8612677c3649bd2",
+    "cuts_22_hippo_02__cuts_8_horse_08.npz": "8a9c6fda200a77d757dffb5459dfe44aeb405b287b4ca0c93bf2264ba02cd57f",
+    "cuts_22_horse_06__cuts_0_hippo_05.npz": "a4721fc09936aefadda7493793be7948ddf7d3f8aac14ff15c5669cdf9d729fc",
+    "cuts_22_horse_08__cuts_4_hippo_04.npz": "f638b269271c466a3932e71ff671a91b544e4e64c8d035fa5a7ec5c4d33cb9b5",
+    "cuts_23_hippo_02__cuts_15_horse_01.npz": "2fafbdb8191845647d50c94fd14861ef5b2bf660b137d5b9d9a41040c9688684",
+    "cuts_23_hippo_05__cuts_9_horse_01.npz": "c6d17213dd7ac3d47efd6358c04220edfa5686544c701e951f2bf2a1d0300399",
+    "cuts_23_hippo_06__cuts_1_horse_05.npz": "c9b877865c3111d30b253932ff6155a6888c69f9fbf36a48444e69a397fd0c7a",
+    "cuts_23_hippo_06__cuts_21_cougar_04.npz": "b7acf96ac4cc703e59524123d2c7dcac68396b73a40e68d0d62fdd699d460d34",
+    "cuts_23_horse_01__cuts_2_hippo_05.npz": "2160f181efc265951e4926bec31b0f23d2e614f56b476c6347060278f2ee32be",
+    "cuts_23_horse_05__cuts_0_hippo_01.npz": "9ff5e6c58a93cb696713d09a2d35110481451c55bc75c1cb1438301ad3779e3b",
+    "cuts_23_horse_08__cuts_21_hippo_02.npz": "60d5bc35a8bdaf3a9c3a2a5c0e0c50eed77e22ce2d1647b2d20c017b1ac8801e",
+    "cuts_24_hippo_06__cuts_0_horse_07.npz": "f1353351766172a2a90b779e1f65c92b2d1ba091b5ee1fc783e123ac724f721a",
+    "cuts_24_horse_08__cuts_17_hippo_02.npz": "53202ae35bbe6a2268a325416f947d6dd03cbc386c457778c9d5b5de2ea261f0",
+    "cuts_25_hippo_01__cuts_15_horse_09.npz": "d25ba088f050d52420d7bd4a866fffcbb2b79f29bbbbb1c17a6413c9fbad1988",
+    "cuts_25_hippo_02__cuts_4_horse_06.npz": "2100ad5b84aa7bd81aedcd0c3fa08047f9be79bda98942324a7ef6345d085c15",
+    "cuts_2_hippo_03__cuts_6_horse_08.npz": "281ae32f9fd2dbd129206174c92f2bd2ffe0db62b149479ac0cff2d19cbf0dc0",
+    "cuts_2_hippo_05__cuts_17_horse_10.npz": "1b68780b888cbc8e09076bca631f32fe37084603c439699a958db7b5ac2a91ff",
+    "cuts_2_hippo_05__cuts_23_horse_01.npz": "5b94c03a8d3be77d928969920c24c1e374602d8df69a825623ff889634051911",
+    "cuts_3_hippo_03__cuts_11_horse_07.npz": "edabeb654f4c39d93dc4f96fdedc96448e7b73aacf5a4f3e170cf974353ed939",
+    "cuts_3_hippo_04__cuts_6_horse_10.npz": "2f56a0d2858cbbe65ffa9e0c3fd627bd84c0def30d993a9ef39775267ce0f81c",
+    "cuts_3_horse_03__cuts_18_hippo_05.npz": "09c268422dc3ecd29e7c7cb2e1bba068b9765c1bae0bf966f010e7999b0c7f35",
+    "cuts_3_horse_07__cuts_16_cougar_01.npz": "8d7f4d9af544d14d3a14366ff9c771187c26f62f5fcec6edd68827ffb3665db2",
+    "cuts_4_cougar_04__cuts_16_hippo_01.npz": "72f4a11b88000a8b1f280367fa0aad6687d43e3bd41b4f7873360083329d7449",
+    "cuts_4_hippo_01__cuts_16_horse_06.npz": "e3c67b2f980ee40445735f782a12a7df1e9621d83dd32e20eba6e91eca502db9",
+    "cuts_4_hippo_04__cuts_16_horse_02.npz": "b8c2b8a2ff9e92f797fdc2d044528dfad283468f11770c9d26a2823166e85727",
+    "cuts_4_hippo_04__cuts_22_horse_08.npz": "2ee790837e161d23d428ab56962927ad464d6f346a22388e798fe50d2135f019",
+    "cuts_4_hippo_04__cuts_9_cougar_02.npz": "a9a591a77bee5f0fdb1332669fb89b4248d7957bbb6ab566ab82a83902f13110",
+    "cuts_4_horse_01__cuts_22_cougar_02.npz": "69efb6b4f42769144a02da78e1d37da75c9a68d0237e7ff6890cf7f50ffb6a2e",
+    "cuts_4_horse_06__cuts_25_hippo_02.npz": "1e8002d807f3f361f6d27760e4a7e382eea30008143fc3d5d975a24c5d92e2ba",
+    "cuts_5_cougar_02__cuts_18_horse_06.npz": "47695c86738064ec5bc3e78d2df04360008e66bb557d760ddabb3d01fc421b5a",
+    "cuts_6_cougar_01__cuts_18_horse_06.npz": "3db76d09426f3f038a8611c9ecd2efb73405ea1d977073e7dfc58aa0cfa3500b",
+    "cuts_6_hippo_04__cuts_12_horse_06.npz": "b6676e567581088433098b344ed9485de0a02ca422f12cc3f5f222b33cb452c7",
+    "cuts_6_horse_02__cuts_18_hippo_05.npz": "e15f4a17129b66b5afb5337de076fb91fb1d82c5cacb953303a3b699cfed6d02",
+    "cuts_6_horse_08__cuts_2_hippo_03.npz": "eaf31d87ddc541b4465ffa1cc9cdf950543430398db6eb53b7eda642abd356d3",
+    "cuts_6_horse_10__cuts_3_hippo_04.npz": "1a096f5d7e17d0d0cb0f2b60135cd0b56934d49ef1c082f6697568afbd3062fd",
+    "cuts_7_hippo_05__cuts_21_horse_07.npz": "bb92f269ce96b79793e31b6594fb60c383bac33e9d25bb15374a1e06f8e1799f",
+    "cuts_7_horse_05__cuts_14_cougar_04.npz": "f586907dbefcf7bed978094fafef84db53de22630810e6ff6b97961985799bed",
+    "cuts_7_horse_06__cuts_10_cougar_03.npz": "7eb4e01aef5ee0198b39f450c084b620ab9991bcfa6d543834f3f9020b3bd83b",
+    "cuts_7_horse_10__cuts_12_hippo_01.npz": "0fa547ebca3c3a85bc4524acb38917c685600803396c44dbab462d1d4b3306ed",
+    "cuts_8_horse_02__cuts_19_hippo_06.npz": "f4ad8f3b2727ec5a11bdeb51854f69396fe2780a152d8ae81f558e2563c4883f",
+    "cuts_8_horse_08__cuts_22_hippo_02.npz": "03a1db0d6503f7062e57af7c119373c4f5df47db78637162f4297ab3846eab1d",
+    "cuts_9_cougar_02__cuts_4_hippo_04.npz": "6f5e6fcdd87839f26cb95e51f4e39be3e1556c9cdcecbabe9ad1ff669cf79145",
+    "cuts_9_cougar_03__cuts_0_horse_04.npz": "afcdc2cddc0309d759aa1f3a317b98de5a49627c22e9219bfcc7e229af133a9c",
+    "cuts_9_hippo_03__cuts_18_cougar_02.npz": "e7cff46b83094287e63a34e17e13ec11d31e31ad6e549932b5586ba65efbcc88",
+    "cuts_9_horse_01__cuts_23_hippo_05.npz": "576add22c396a322e08a827feda230e58a8b511f10043f54376f9c86a814190b"
+  },
+  "directions_sha256": "60ee946cf9c67677e54a59cdd1e71a9bf89cbcc5ce8da962bdee2b6e3e541b1b"
+}

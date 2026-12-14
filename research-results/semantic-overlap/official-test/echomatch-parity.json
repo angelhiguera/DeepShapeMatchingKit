@@ -1,0 +1,15 @@
+{
+  "upstream_source_sha256": "5998465ab54baf6feb8e49815dbcfed130c1ab4b4afb39f1663615912ccecb89",
+  "upstream_commit": "ecad048af3c6d76201d81e8c998aa621e6a11422",
+  "split": "training-split validation",
+  "map": "cuts_10_fox_03_cuts_14_dog_07.vts",
+  "test": "Executed upstream validate_single through overlap_score21 and compared full probability tensors.",
+  "vertices": [
+    2283,
+    3060
+  ],
+  "maximum_absolute_difference": [
+    0.0,
+    0.0
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "checked_test_predictions": 1600,
+  "vertices_across_masks": 253932,
+  "archive_sha256": "26e91e640ab3f2de2cca1fe03efcbd1590daebb7dabf682982d7972152b82786",
+  "official_map_digests": 100,
+  "unique_official_meshes": 89,
+  "feature_files_checked": 178,
+  "historical_ground_truth_mask_matches": 100,
+  "selection_reconstruction": "byte-identical",
+  "maximum_absolute_rescore_error": {
+    "iou": 0.0,
+    "bce": 4.613448334467307e-07,
+    "balanced_accuracy": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "auroc": 0.0,
+    "average_precision": 0.0,
+    "predicted_positive_fraction": 0.0
+  }
+}
