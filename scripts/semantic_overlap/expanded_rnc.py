@@ -28,7 +28,8 @@ from utils.tensor_util import to_device
 EXPANSION = Path("research-results/semantic-overlap/anatomical-expansion-v1")
 FULL = EXPANSION.with_name("anatomical-expansion-v2")
 PILOT = Path("docs/research-protocols/manifests/partialsmal-pilot.json")
-BUDGET = 15200
+HISTORICAL_UPDATES = 15200
+LR_STEP_SIZE = 7600
 SEED = 1234
 NET = "semantic_overlap_net"
 
@@ -174,7 +175,10 @@ def smoke(model, fitting, extra, validation, out, full=False, weight=0.1, dino=F
           validation=len(validation), records=records, inference_input_check=True, fitting=fv, validation_metrics=vv))
 
 
-def run(arm, out, train, seed=SEED, save_selected=False, smoke_receipt=None):
+def run(arm, out, train, seed=SEED, save_selected=False, smoke_receipt=None, updates=HISTORICAL_UPDATES):
+    if updates <= 0 or (updates != HISTORICAL_UPDATES and arm not in ("E2", "E5")):
+        raise ValueError("A custom positive training budget is supported for E2 and E5")
+    endpoints = {HISTORICAL_UPDATES, updates}
     out.mkdir(parents=True, exist_ok=False)
     opt = yaml.safe_load(Path("options/semantic_overlap/train/anatomical_e1.yaml").read_text())
     dino = arm in ("E7", "E8", "smoke-E8")
@@ -202,9 +206,9 @@ def run(arm, out, train, seed=SEED, save_selected=False, smoke_receipt=None):
     opt.update(manual_seed=seed, is_train=True, dist=False, world_size=1, rank=0)
     opt["path"]["models"] = str(out)
     opt["train"].pop("total_epochs")
-    opt["train"].update(total_updates=BUDGET, measure_extractor_gradients=False,
+    opt["train"].update(total_updates=updates, measure_extractor_gradients=False,
                         rnc_weight=weight if auxiliary_enabled else 0.)
-    opt["train"]["schedulers"][NET].update(step_size=BUDGET//2)
+    opt["train"]["schedulers"][NET].update(step_size=LR_STEP_SIZE)
     write(out / "config.json", opt)
     write(out / "additional.json", extra_manifest(train))
     set_random_seed(seed)
@@ -243,9 +247,9 @@ def run(arm, out, train, seed=SEED, save_selected=False, smoke_receipt=None):
         keys = sorted({**fit, **extra})
         sampler = EnlargedSampler(keys, 1, 0)
         counts, order = Counter(), hashlib.sha256()
-        for epoch in range(1, (BUDGET + len(keys) - 1) // len(keys) + 1):
+        for epoch in range(1, (updates + len(keys) - 1) // len(keys) + 1):
             sampler.set_epoch(epoch)
-            for index in list(sampler)[:BUDGET - (epoch - 1) * len(keys)]:
+            for index in list(sampler)[:updates - (epoch - 1) * len(keys)]:
                 pair = "|".join(keys[index])
                 counts[pair] += 1
                 order.update((pair + "\n").encode())
@@ -269,7 +273,19 @@ def run(arm, out, train, seed=SEED, save_selected=False, smoke_receipt=None):
     if full and not dino:
         from scripts.semantic_overlap.e5_controls import references, finish
         assert all(r["initial_sha256"] == initial for r in references(seed).values())
+    reference = None
+    if updates > HISTORICAL_UPDATES:
+        from scripts.semantic_overlap.dino_controls import historical
+        reference_dir = historical(seed, arm)
+        reference = read(reference_dir / "run.json")
+        assert (initial, torch.cuda.get_device_name(), str(torch.__version__)) == (
+            reference["initial_sha256"], reference["gpu"], reference["torch"])
+        if full:
+            assert read(reference_dir / "supervision-hashes.json") == {
+                p.name: sha(p) for p in (extra_path, FULL / "vertices/fitting.json")}
     optimizer = model.optimizers[NET]
+    scheduler = model.schedulers[NET]
+    assert (scheduler.step_size, scheduler.gamma, scheduler.base_lrs) == (LR_STEP_SIZE, 0.5, [0.001])
     actual = {key: Counter() for key in keys} if full else {}
     order = hashlib.sha256()
     exposures = Counter()
@@ -280,12 +296,12 @@ def run(arm, out, train, seed=SEED, save_selected=False, smoke_receipt=None):
     def record(step):
         with torch.random.fork_rng(devices=[torch.cuda.current_device()]):
             splits = [("annotated_fitting",fit),("validation",val)]
-            if full and step == BUDGET:
+            if full and step in endpoints:
                 splits.insert(1, ("full_fitting",training))
             for split, pairs in splits:
-                summary, rows = evaluate(model, pairs, step in (0,7500,BUDGET), weight)
+                summary, rows = evaluate(model, pairs, step in (0, 7500) or step in endpoints, weight)
                 curve.append(dict(step=step, split=split, **summary))
-                if split=="validation" or step==BUDGET:
+                if split=="validation" or step in endpoints:
                     write(out / f"{split}-{step}.json", rows)
         write(out / "curve.json", curve)
         print(arm, step, "validation IoU", curve[-1]["iou"], flush=True)
@@ -298,7 +314,7 @@ def run(arm, out, train, seed=SEED, save_selected=False, smoke_receipt=None):
                     model.save_model(save_filename=name)
                     selected[metric] = dict(step=step, value=current, file=name, sha256=sha(out / name))
             write(out / "selected.json", selected)
-        if step and (step % 2500 == 0 or step==BUDGET):
+        if step and (step % 2500 == 0 or step in endpoints):
             name = f"step-{step}.pth"
             model.save_model(save_filename=name)
             checkpoints[name] = sha(out / name)
@@ -310,7 +326,7 @@ def run(arm, out, train, seed=SEED, save_selected=False, smoke_receipt=None):
         if dino:
             log = csv.writer(stream)
             log.writerow(("step", "epoch", "pair", "lr", "bce", "anatomical_rnc", "weight", "weighted_rnc", "total"))
-        while step < BUDGET:
+        while step < updates:
             epoch += 1
             sampler.set_epoch(epoch)
             for index in sampler:
@@ -319,7 +335,7 @@ def run(arm, out, train, seed=SEED, save_selected=False, smoke_receipt=None):
                 model.curr_epoch, model.curr_iter = epoch, step
                 active = auxiliary_enabled and (full or key in fit)
                 model.rnc_weight = weight if active else 0.
-                assert optimizer.param_groups[0]["lr"] == (.001 if step <= 7600 else .0005)
+                assert optimizer.param_groups[0]["lr"] == scheduler.base_lrs[0] * scheduler.gamma ** ((step - 1) // LR_STEP_SIZE)
                 model.feed_data(training[key])
                 for loss in model.loss_metrics.values():
                     if not loss.isfinite().item():
@@ -347,16 +363,28 @@ def run(arm, out, train, seed=SEED, save_selected=False, smoke_receipt=None):
                                   model.rnc_weight, weighted.item() if active else 0.,
                                   (bce + weighted).item() if active else bce.item()))
                 model.optimize_parameters()
-                model.schedulers[NET].step()
+                scheduler.step()
                 order.update(("|".join(key)+"\n").encode())
                 exposures["|".join(key)] += 1
-                if step % 500 == 0 or step == BUDGET:
+                if step % 500 == 0 or step in endpoints:
                     if dino:
                         stream.flush()
                     record(step)
-                if step == BUDGET:
+                if step == HISTORICAL_UPDATES and reference is not None:
+                    prefix = dict(updates=step, sample_order_sha256=order.hexdigest(),
+                                  exposures=dict(exposures), counts=dict(freq),
+                                  fitting_manifest_sha256=sha(EXPANSION / "vertices/fitting.json"),
+                                  validation_manifest_sha256=sha(EXPANSION / "vertices/validation.json"),
+                                  additional_sha256=sha(out / "additional.json"))
+                    assert all(prefix[k] == reference[k] for k in prefix), "Historical prefix controls differ"
+                    prefix["identical_curve"] = curve == read(reference_dir / "curve.json")
+                    prefix["identical_checkpoints"] = {
+                        name: digest == reference["checkpoints"][name] for name, digest in checkpoints.items()}
+                    write(out / "historical-prefix.json", prefix)
+                if step == updates:
                     break
-    assert {int(state["step"]) for state in optimizer.state.values()} == {BUDGET}
+    assert {int(state["step"]) for state in optimizer.state.values()} == {updates}
+    assert scheduler.last_epoch == updates
     if full:
         write(out / "supervision-hashes.json", {p.name: sha(p) for p in (extra_path, FULL / "vertices/fitting.json")})
         write(out / "aux-exposures.json", {"|".join(k): v for k,v in actual.items()})
@@ -368,7 +396,7 @@ def run(arm, out, train, seed=SEED, save_selected=False, smoke_receipt=None):
 
     if dino:
         dino_controls.verify_run(read(out / "run.json"))
-    if arm == "E5":
+    if arm == "E5" and updates == HISTORICAL_UPDATES:
         finish(model, training, out, seed)
 
 
@@ -377,10 +405,11 @@ if __name__ == "__main__":
     parser.add_argument("arm", choices=("smoke","smoke-E4","E0","E1","E2","E3","E4","E5","smoke-E5","E6","smoke-E6","E7","E8","smoke-E8"))
     parser.add_argument("out", type=Path)
     parser.add_argument("--train", type=Path, required=True)
+    parser.add_argument("--updates", type=int, default=HISTORICAL_UPDATES)
     parser.add_argument("--seed", type=int, default=SEED)
     parser.add_argument("--save-selected", action="store_true")
     parser.add_argument("--smoke-receipt", type=Path)
     args = parser.parse_args()
     if args.arm in ("E7", "E8") and args.smoke_receipt is None:
         parser.error("E7/E8 require --smoke-receipt from smoke-E8")
-    run(args.arm, args.out, args.train, args.seed, args.save_selected, args.smoke_receipt)
+    run(args.arm, args.out, args.train, args.seed, args.save_selected, args.smoke_receipt, args.updates)
