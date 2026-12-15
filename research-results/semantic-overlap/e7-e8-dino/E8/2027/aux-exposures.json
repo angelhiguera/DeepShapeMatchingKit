@@ -1,0 +1,660 @@
+{
+  "cuts_0_cow_02|cuts_22_dog_05": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_0_cow_04|cuts_14_lion_04": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_0_cow_07|cuts_18_dog_08": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_0_dog_01|cuts_9_lion_01": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_0_dog_09|cuts_10_lion_04": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_0_fox_01|cuts_9_cow_07": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_10_cow_08|cuts_15_cow_05": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_10_fox_02|cuts_12_lion_01": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_10_lion_01|cuts_21_lion_01": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_10_wolf_01|cuts_18_fox_04": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_11_cow_04|cuts_2_cow_05": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_11_cow_05|cuts_9_wolf_01": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_11_dog_01|cuts_13_fox_01": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_11_dog_01|cuts_1_lion_04": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_11_dog_01|cuts_8_cow_05": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_11_dog_02|cuts_1_cow_08": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_11_dog_04|cuts_5_wolf_02": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_11_dog_09|cuts_25_cow_06": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_11_lion_01|cuts_20_cow_04": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_11_lion_03|cuts_17_dog_02": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_11_lion_04|cuts_18_cow_06": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_11_lion_04|cuts_8_fox_02": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 162,
+    "tie_only_anchors": 236358
+  },
+  "cuts_11_wolf_02|cuts_15_lion_03": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_11_wolf_02|cuts_25_lion_02": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_12_cow_04|cuts_7_dog_05": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_12_cow_07|cuts_22_lion_02": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_12_cow_08|cuts_24_dog_01": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_12_dog_02|cuts_3_fox_02": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_12_dog_02|cuts_9_dog_08": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_12_fox_02|cuts_7_dog_06": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_12_fox_04|cuts_25_lion_02": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_13_cow_07|cuts_21_dog_09": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_13_dog_06|cuts_3_dog_02": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_14_cow_04|cuts_18_cow_07": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_14_dog_01|cuts_20_dog_06": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 162,
+    "tie_only_anchors": 173340
+  },
+  "cuts_14_dog_03|cuts_5_wolf_01": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_14_dog_06|cuts_1_cow_07": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_14_dog_08|cuts_24_cow_08": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 162,
+    "tie_only_anchors": 59940
+  },
+  "cuts_14_fox_01|cuts_3_dog_09": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_14_fox_02|cuts_9_dog_06": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_14_lion_02|cuts_21_cow_04": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_15_cow_01|cuts_16_dog_01": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_15_dog_03|cuts_20_cow_08": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_15_lion_01|cuts_5_fox_01": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_15_wolf_01|cuts_16_fox_04": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 162,
+    "tie_only_anchors": 25434
+  },
+  "cuts_15_wolf_01|cuts_24_dog_01": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 162,
+    "tie_only_anchors": 59778
+  },
+  "cuts_15_wolf_02|cuts_7_cow_02": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_16_dog_01|cuts_8_wolf_02": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_16_dog_02|cuts_3_cow_02": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_16_lion_01|cuts_19_fox_02": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 162,
+    "tie_only_anchors": 139158
+  },
+  "cuts_16_lion_03|cuts_21_dog_01": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_16_lion_03|cuts_22_cow_07": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_17_dog_09|cuts_2_dog_03": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_17_fox_02|cuts_5_fox_01": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_17_lion_01|cuts_18_fox_04": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_18_cow_01|cuts_1_dog_04": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_18_cow_04|cuts_23_fox_01": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_18_cow_05|cuts_8_lion_02": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_18_dog_05|cuts_24_dog_06": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 162,
+    "tie_only_anchors": 27054
+  },
+  "cuts_18_fox_02|cuts_1_dog_06": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_19_cow_01|cuts_9_wolf_02": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_19_cow_04|cuts_9_dog_01": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_19_dog_02|cuts_20_dog_09": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_19_dog_03|cuts_7_dog_06": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_19_fox_01|cuts_2_lion_02": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_19_fox_02|cuts_2_dog_01": {
+    "zero": 162,
+    "informative": 0,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_19_lion_04|cuts_1_lion_03": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_1_dog_01|cuts_6_wolf_02": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_1_dog_02|cuts_9_wolf_01": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_1_wolf_01|cuts_21_fox_01": {
+    "zero": 162,
+    "informative": 0,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_20_dog_04|cuts_7_dog_05": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_20_dog_06|cuts_5_cow_02": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_20_fox_02|cuts_4_dog_05": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_20_fox_04|cuts_24_fox_01": {
+    "zero": 161,
+    "informative": 0,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_21_cow_01|cuts_7_dog_01": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_21_dog_05|cuts_24_dog_04": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_22_fox_04|cuts_23_lion_02": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_23_cow_08|cuts_3_wolf_02": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_23_cow_08|cuts_4_cow_07": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_24_lion_02|cuts_25_cow_04": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_24_wolf_02|cuts_4_lion_01": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_25_lion_04|cuts_2_fox_04": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_2_dog_01|cuts_4_lion_02": {
+    "zero": 161,
+    "informative": 0,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_2_fox_02|cuts_8_wolf_01": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_2_lion_03|cuts_9_cow_05": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_3_cow_02|cuts_6_cow_02": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_4_cow_01|cuts_7_lion_04": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_4_dog_05|cuts_8_cow_05": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_4_fox_02|cuts_6_cow_04": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_4_wolf_01|cuts_7_cow_04": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_5_cow_08|cuts_8_cow_08": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_5_dog_08|cuts_9_cow_02": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_5_wolf_01|cuts_7_fox_01": {
+    "positive": 161,
+    "informative": 161,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  },
+  "cuts_6_dog_08|cuts_9_lion_04": {
+    "positive": 162,
+    "informative": 162,
+    "tie_only_pair": 0,
+    "directions_with_tie_only_anchors": 0,
+    "tie_only_anchors": 0
+  }
+}

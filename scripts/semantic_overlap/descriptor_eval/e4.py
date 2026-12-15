@@ -32,11 +32,11 @@ def evidence(seed,arm):
 
 
 @torch.inference_mode()
-def checkpoint_scores(seed, arm, step, folder, cache=None):
+def checkpoint_scores(seed, arm, step, folder, cache=None, *, use_dino=False):
     relative=folder.relative_to(ROOT)
     checkpoint=Path("results/semantic_overlap")/relative/f"step-{step}.pth"
     assert sha(checkpoint)==json.loads((folder/"checkpoint-hashes.json").read_text())[checkpoint.name]
-    net=SemanticOverlapNet().eval()
+    net=SemanticOverlapNet(use_dino=use_dino).eval()
     state=torch.load(checkpoint,map_location="cpu",weights_only=True)
     assert state["iter"]==step
     net.load_state_dict(state["networks"]["semantic_overlap_net"])

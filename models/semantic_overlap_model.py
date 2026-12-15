@@ -71,6 +71,7 @@ class SemanticOverlapModel(BaseModel):
         if self.rnc_weight and self.anatomical:
             loss = anatomical_rnc_loss(fx[0], fy[0], x["anatomical_ids"][0],
                                        y["anatomical_ids"][0], **self.rnc_options)
+            self.raw_anatomical_loss = loss.detach()
             self.loss_metrics["rnc_loss_weighted"] = self.rnc_weight * loss
         elif self.rnc_weight:
             loss = groupwise_rnc_loss(

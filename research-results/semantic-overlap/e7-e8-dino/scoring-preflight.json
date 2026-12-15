@@ -1,0 +1,10 @@
+{
+  "arm": "E2",
+  "seed": 42,
+  "step": 2500,
+  "verified_validation_cache_files": 54,
+  "directions": 18,
+  "queries": 13594,
+  "max_abs_difference_from_archived_descriptor_metrics": 0.0,
+  "checkpoint_sha256": "cee8690c14f079f092cb34e48a1d70efa12a2716db40fcae8a05ac7e53bad0d3"
+}

@@ -1,0 +1,20 @@
+{
+  "1234": {
+    "initial_sha256": "a1decfe2f0e299ba989449b77cda6c8d85211b909c8004d732f2e02fe69e00df",
+    "historical_weights_sha256": "3410d12e1c00d1f22a43f0dbcc689671b427486e5d90a6f1cc4e18836f38434f",
+    "parameters": 822657,
+    "projection_parameters": 98432
+  },
+  "42": {
+    "initial_sha256": "790d82a330e2aafd197d599a8471b7ff73c5dd45ec4b49eae16451c027ff2b9b",
+    "historical_weights_sha256": "ee4dc082f72951f666fd52b5fb2d9c728d74ee6970df69b26dfa047be99ce1e9",
+    "parameters": 822657,
+    "projection_parameters": 98432
+  },
+  "2027": {
+    "initial_sha256": "ff4f5a83eac4ca87bbc9e2ffde6c15bca87890217b14cf4c7a0c6c520781278c",
+    "historical_weights_sha256": "7c203741c7b46ebc4cb6ef900699169afaa5f56a98de33866fca819d42fc8561",
+    "parameters": 822657,
+    "projection_parameters": 98432
+  }
+}

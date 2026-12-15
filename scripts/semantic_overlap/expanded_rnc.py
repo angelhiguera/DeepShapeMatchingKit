@@ -1,6 +1,7 @@
 """Fixed-update, identity-separated PartialSMAL experiment. Run in the Marvin environment."""
 import argparse
 from collections import Counter
+from contextlib import nullcontext
 import csv
 import hashlib
 import json
@@ -124,7 +125,7 @@ def evaluate(model, pairs, gradients, diagnostic_weight=0.1):
     return summary, rows
 
 
-def smoke(model, fitting, extra, validation, out, full=False, weight=0.1):
+def smoke(model, fitting, extra, validation, out, full=False, weight=0.1, dino=False):
     model.measure_gradients = True
     stats = read(EXPANSION / "pair-supervision.json")["fitting"]
     informative = next(tuple(p["meshes"]) for p in stats if p["informative"])
@@ -138,6 +139,8 @@ def smoke(model, fitting, extra, validation, out, full=False, weight=0.1):
         cases.append(("informative", sample, extra[sample], weight))
     else:
         cases.append(("unannotated", next(iter(extra)), next(iter(extra.values())), 0.))
+    if dino:
+        cases.append(("bce_only", informative, fitting[informative], 0.))
     for kind, key, data, case_weight in cases:
         model.rnc_weight = case_weight
         model.feed_data(data)
@@ -152,6 +155,10 @@ def smoke(model, fitting, extra, validation, out, full=False, weight=0.1):
         else:
             assert "rnc_loss_weighted" not in metrics
         model.optimize_parameters()
+        if dino:
+            grad = model.networks[NET].overlap_head.dino_projection.weight.grad
+            assert grad is not None and grad.isfinite().all() and grad.norm() > 0
+            metrics["projection_grad_norm_after_clip"] = grad.norm().item()
         records.append(dict(kind=kind, pair=key, **metrics))
     model.eval()
     net = model.networks[NET]
@@ -167,12 +174,16 @@ def smoke(model, fitting, extra, validation, out, full=False, weight=0.1):
           validation=len(validation), records=records, inference_input_check=True, fitting=fv, validation_metrics=vv))
 
 
-def run(arm, out, train, seed=SEED, save_selected=False):
+def run(arm, out, train, seed=SEED, save_selected=False, smoke_receipt=None):
     out.mkdir(parents=True, exist_ok=False)
     opt = yaml.safe_load(Path("options/semantic_overlap/train/anatomical_e1.yaml").read_text())
-    full = arm in ("E5", "smoke-E5", "E6", "smoke-E6")
+    dino = arm in ("E7", "E8", "smoke-E8")
+    if dino:
+        from scripts.semantic_overlap import dino_controls
+        opt["networks"][NET]["use_dino"] = True
+    full = arm in ("E5", "smoke-E5", "E6", "smoke-E6", "E8", "smoke-E8")
     weight = 0.05 if arm in ("E6", "smoke-E6") else 0.1
-    expanded = full or arm in ("E2", "E3", "smoke", "E4", "smoke-E4")
+    expanded = full or arm in ("E7", "E2", "E3", "smoke", "E4", "smoke-E4")
     auxiliary_enabled = full or arm in ("E1", "E3", "smoke", "E4", "smoke-E4")
     fine_names = arm in ("E4","smoke-E4")
     if fine_names:
@@ -214,13 +225,48 @@ def run(arm, out, train, seed=SEED, save_selected=False):
         assert set(fit).isdisjoint(extra)
         stats = read(FULL / "pair-supervision.json")["additional_fitting"] + read(EXPANSION / "pair-supervision.json")["fitting"]
         signal = {tuple(p["meshes"]): p for p in stats}
+    init = dino_controls.initialization(model.networks[NET], seed) if dino else {}
+    if dino and full:
+        expected = read(dino_controls.historical(seed, "E5") / "supervision-hashes.json")
+        assert expected == {p.name: sha(p) for p in (extra_path, FULL / "vertices/fitting.json")}
+    if arm == "smoke-E8":
+        from networks.semantic_overlap_network import SemanticOverlapNet
+        expected = {}
+        for matched_seed in (1234, 42, 2027):
+            with torch.random.fork_rng(devices=[]):
+                torch.random.default_generator.manual_seed(matched_seed)
+                net = SemanticOverlapNet(use_dino=True)
+                expected[str(matched_seed)] = dict(initial_sha256=network_digest(net),
+                                                   **dino_controls.initialization(net, matched_seed))
+        write(out / "initializations.json", expected)
+        # Replay the production sampler before allocating six full budgets.
+        keys = sorted({**fit, **extra})
+        sampler = EnlargedSampler(keys, 1, 0)
+        counts, order = Counter(), hashlib.sha256()
+        for epoch in range(1, (BUDGET + len(keys) - 1) // len(keys) + 1):
+            sampler.set_epoch(epoch)
+            for index in list(sampler)[:BUDGET - (epoch - 1) * len(keys)]:
+                pair = "|".join(keys[index])
+                counts[pair] += 1
+                order.update((pair + "\n").encode())
+        parity = dict(pairs=len(keys), updates=sum(counts.values()), exposures=counts,
+                      sample_order_sha256=order.hexdigest(), additional_sha256=sha(out / "additional.json"),
+                      fitting_manifest_sha256=sha(EXPANSION / "vertices/fitting.json"),
+                      validation_manifest_sha256=sha(EXPANSION / "vertices/validation.json"))
+        for matched_seed in (1234, 42, 2027):
+            dino_controls.verify_run(dict(seed=matched_seed, **parity))
+        write(out / "sampler-parity.json", parity)
     if arm.startswith("smoke"):
-        return smoke(model, fit, extra, val, out, full, weight)
+        return smoke(model, fit, extra, val, out, full, weight, dino)
     training = {**fit, **extra}
     keys = sorted(training)
     sampler = EnlargedSampler(keys, 1, 0)
     initial = network_digest(model.networks[NET])
-    if full:
+    if dino:
+        expected = read(smoke_receipt.parent / "initializations.json")[str(seed)]
+        assert read(smoke_receipt)["inference_input_check"]
+        assert dict(initial_sha256=initial, **init) == expected
+    if full and not dino:
         from scripts.semantic_overlap.e5_controls import references, finish
         assert all(r["initial_sha256"] == initial for r in references(seed).values())
     optimizer = model.optimizers[NET]
@@ -260,63 +306,81 @@ def run(arm, out, train, seed=SEED, save_selected=False):
     record(0)
     step = 0
     epoch = 0
-    while step < BUDGET:
-        epoch += 1
-        sampler.set_epoch(epoch)
-        for index in sampler:
-            key = keys[index]
-            step += 1
-            model.curr_epoch, model.curr_iter = epoch, step
-            active = auxiliary_enabled and (full or key in fit)
-            model.rnc_weight = weight if active else 0.
-            assert optimizer.param_groups[0]["lr"] == (.001 if step <= 7600 else .0005)
-            model.feed_data(training[key])
-            for loss in model.loss_metrics.values():
-                if not loss.isfinite().item():
-                    raise FloatingPointError((arm, step, key))
-            freq["bce"] += 1
-            freq["annotated_pair"] += int(full or key in fit)
-            freq["aux_enabled"] += int(active)
-            if active:
-                freq["nonzero_aux"] += int(model.loss_metrics["rnc_loss_weighted"].item() > 0)
-            if full:
-                counts = actual[key]
-                loss = model.loss_metrics["rnc_loss_weighted"].item()
-                counts["positive" if loss > 0 else "zero"] += 1
-                pair = signal[key]
-                ties = [d["counts"]["tie_only"] for d in pair["directions"]]
-                counts["informative"] += int(pair["informative"])
-                counts["tie_only_pair"] += int(any(ties) and not pair["informative"])
-                counts["directions_with_tie_only_anchors"] += sum(n > 0 for n in ties)
-                counts["tie_only_anchors"] += sum(ties)
-            model.optimize_parameters()
-            model.schedulers[NET].step()
-            order.update(("|".join(key)+"\n").encode())
-            exposures["|".join(key)] += 1
-            if step % 500 == 0 or step == BUDGET:
-                record(step)
-            if step == BUDGET:
-                break
+    with ((out / "training-loss.csv").open("x", newline="") if dino else nullcontext()) as stream:
+        if dino:
+            log = csv.writer(stream)
+            log.writerow(("step", "epoch", "pair", "lr", "bce", "anatomical_rnc", "weight", "weighted_rnc", "total"))
+        while step < BUDGET:
+            epoch += 1
+            sampler.set_epoch(epoch)
+            for index in sampler:
+                key = keys[index]
+                step += 1
+                model.curr_epoch, model.curr_iter = epoch, step
+                active = auxiliary_enabled and (full or key in fit)
+                model.rnc_weight = weight if active else 0.
+                assert optimizer.param_groups[0]["lr"] == (.001 if step <= 7600 else .0005)
+                model.feed_data(training[key])
+                for loss in model.loss_metrics.values():
+                    if not loss.isfinite().item():
+                        raise FloatingPointError((arm, step, key))
+                freq["bce"] += 1
+                freq["annotated_pair"] += int(full or key in fit)
+                freq["aux_enabled"] += int(active)
+                if active:
+                    freq["nonzero_aux"] += int(model.loss_metrics["rnc_loss_weighted"].item() > 0)
+                if full:
+                    counts = actual[key]
+                    loss = model.loss_metrics["rnc_loss_weighted"].item()
+                    counts["positive" if loss > 0 else "zero"] += 1
+                    pair = signal[key]
+                    ties = [d["counts"]["tie_only"] for d in pair["directions"]]
+                    counts["informative"] += int(pair["informative"])
+                    counts["tie_only_pair"] += int(any(ties) and not pair["informative"])
+                    counts["directions_with_tie_only_anchors"] += sum(n > 0 for n in ties)
+                    counts["tie_only_anchors"] += sum(ties)
+                if dino:
+                    bce = model.loss_metrics["bce_loss"]
+                    weighted = model.loss_metrics.get("rnc_loss_weighted")
+                    log.writerow((step, epoch, "|".join(key), optimizer.param_groups[0]["lr"],
+                                  bce.item(), model.raw_anatomical_loss.item() if active else "",
+                                  model.rnc_weight, weighted.item() if active else 0.,
+                                  (bce + weighted).item() if active else bce.item()))
+                model.optimize_parameters()
+                model.schedulers[NET].step()
+                order.update(("|".join(key)+"\n").encode())
+                exposures["|".join(key)] += 1
+                if step % 500 == 0 or step == BUDGET:
+                    if dino:
+                        stream.flush()
+                    record(step)
+                if step == BUDGET:
+                    break
     assert {int(state["step"]) for state in optimizer.state.values()} == {BUDGET}
     if full:
         write(out / "supervision-hashes.json", {p.name: sha(p) for p in (extra_path, FULL / "vertices/fitting.json")})
         write(out / "aux-exposures.json", {"|".join(k): v for k,v in actual.items()})
     write(out / "run.json", dict(arm=arm, job=os.environ["SLURM_JOB_ID"], gpu=torch.cuda.get_device_name(),
-          torch=str(torch.__version__), seed=seed, initial_sha256=initial, sample_order_sha256=order.hexdigest(),
+          torch=str(torch.__version__), seed=seed, **init, initial_sha256=initial, sample_order_sha256=order.hexdigest(),
           pairs=len(keys), updates=step, counts=freq, exposures=exposures, checkpoints=checkpoints,
           output=str(out.resolve()), fitting_manifest_sha256=sha(EXPANSION/"vertices/fitting.json"),
           validation_manifest_sha256=sha(EXPANSION/"vertices/validation.json"), additional_sha256=sha(out/"additional.json")))
 
+    if dino:
+        dino_controls.verify_run(read(out / "run.json"))
     if arm == "E5":
         finish(model, training, out, seed)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("arm", choices=("smoke","smoke-E4","E0","E1","E2","E3","E4","E5","smoke-E5","E6","smoke-E6"))
+    parser.add_argument("arm", choices=("smoke","smoke-E4","E0","E1","E2","E3","E4","E5","smoke-E5","E6","smoke-E6","E7","E8","smoke-E8"))
     parser.add_argument("out", type=Path)
     parser.add_argument("--train", type=Path, required=True)
     parser.add_argument("--seed", type=int, default=SEED)
     parser.add_argument("--save-selected", action="store_true")
+    parser.add_argument("--smoke-receipt", type=Path)
     args = parser.parse_args()
-    run(args.arm, args.out, args.train, args.seed, args.save_selected)
+    if args.arm in ("E7", "E8") and args.smoke_receipt is None:
+        parser.error("E7/E8 require --smoke-receipt from smoke-E8")
+    run(args.arm, args.out, args.train, args.seed, args.save_selected, args.smoke_receipt)

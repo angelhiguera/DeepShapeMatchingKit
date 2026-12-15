@@ -1,0 +1,89 @@
+{
+  "job": "29626919",
+  "annotated": 50,
+  "extra": 44,
+  "validation": 9,
+  "records": [
+    {
+      "kind": "informative",
+      "pair": [
+        "cuts_0_cow_02",
+        "cuts_22_dog_05"
+      ],
+      "bce_loss": 0.671096920967102,
+      "rnc_loss_weighted": 0.08034473657608032,
+      "bce_extractor_grad_norm": 0.0949481651186943,
+      "rnc_extractor_grad_norm": 3.2302298545837402,
+      "weighted_rnc_extractor_grad_norm": 0.3230229914188385,
+      "projection_grad_norm_after_clip": 0.0015433750813826919
+    },
+    {
+      "kind": "no_eligible_target",
+      "pair": [
+        "cuts_19_fox_02",
+        "cuts_2_dog_01"
+      ],
+      "bce_loss": 0.7404776811599731,
+      "rnc_loss_weighted": 0.0,
+      "bce_extractor_grad_norm": 0.11801571398973465,
+      "rnc_extractor_grad_norm": 0.0,
+      "weighted_rnc_extractor_grad_norm": 0.0,
+      "projection_grad_norm_after_clip": 0.0021951915696263313
+    },
+    {
+      "kind": "informative",
+      "pair": [
+        "cuts_0_cow_04",
+        "cuts_14_lion_04"
+      ],
+      "bce_loss": 0.7446575164794922,
+      "rnc_loss_weighted": 0.08525726944208145,
+      "bce_extractor_grad_norm": 0.1249215379357338,
+      "rnc_extractor_grad_norm": 0.20118080079555511,
+      "weighted_rnc_extractor_grad_norm": 0.02011808007955551,
+      "projection_grad_norm_after_clip": 0.0019552637822926044
+    },
+    {
+      "kind": "bce_only",
+      "pair": [
+        "cuts_0_cow_02",
+        "cuts_22_dog_05"
+      ],
+      "bce_loss": 0.6687953472137451,
+      "bce_extractor_grad_norm": 0.05538300797343254,
+      "projection_grad_norm_after_clip": 0.001052025705575943
+    }
+  ],
+  "inference_input_check": true,
+  "fitting": {
+    "bce": 0.7114656212482047,
+    "iou": 0.37909415729884155,
+    "balanced_accuracy": 0.5,
+    "precision": 0.37909415729884155,
+    "recall": 1.0,
+    "auroc": 0.5443090850381928,
+    "average_precision": 0.49386908460052753,
+    "predicted_positive_fraction": 1.0,
+    "anatomical_rnc": 0.8305907057637864,
+    "strict_correct": 366487,
+    "strict_comparisons": 982175,
+    "strict_agreement": 0.37313818820474964
+  },
+  "validation_metrics": {
+    "bce": 0.7202551033761766,
+    "iou": 0.3139320105568761,
+    "balanced_accuracy": 0.5,
+    "precision": 0.3139320105568761,
+    "recall": 1.0,
+    "auroc": 0.486428049707601,
+    "average_precision": 0.37118721601117866,
+    "predicted_positive_fraction": 1.0,
+    "anatomical_rnc": 0.8745767143037584,
+    "strict_correct": 44013,
+    "strict_comparisons": 111802,
+    "strict_agreement": 0.39366916513121414,
+    "bce_grad_norm": 0.08770863711833954,
+    "weighted_rnc_grad_norm": 0.0042821308597922325,
+    "grad_cosine": 0.07532632350921631
+  }
+}
