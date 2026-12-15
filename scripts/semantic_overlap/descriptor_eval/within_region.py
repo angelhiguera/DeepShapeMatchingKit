@@ -68,14 +68,18 @@ def population():
     return meshes, labels, directions, coverage
 
 
+def predict_regions(source_queries, target, categories, pools):
+    centers = np.stack([target[idx].mean(axis=0) for idx in pools])
+    scores = source_queries @ centers.T
+    unique = (scores == scores.max(axis=1, keepdims=True)).sum(axis=1) == 1
+    return np.where(unique, categories[scores.argmax(axis=1)], -1)
+
+
 def outcomes(source, target, target_ids, queries, gt):
     categories = np.unique(target_ids[target_ids >= 0])
     pools = [np.flatnonzero(target_ids == k) for k in categories]
-    centers = np.stack([target[idx].mean(axis=0) for idx in pools])
-    scores = source[queries] @ centers.T
     truth = target_ids[gt]
-    unique = (scores == scores.max(axis=1, keepdims=True)).sum(axis=1) == 1
-    region = unique & (categories[scores.argmax(axis=1)] == truth)
+    region = predict_regions(source[queries], target, categories, pools) == truth
     within = np.zeros(len(queries), dtype=bool)
     for k, idx in zip(categories, pools):
         select = np.flatnonzero(truth == k)
@@ -131,6 +135,22 @@ def summary_and_figure(rows, step):
     return summaries
 
 
+def historical_fields(arm, seed, step, meshes):
+    folder = historical(seed, arm)
+    run = read(folder / "run.json")
+    assert (run["arm"], run["seed"], run["updates"]) == (arm, seed, 15200)
+    path = Path("results/semantic_overlap") / folder.relative_to(ROOT) / f"step-{step}.pth"
+    digest = read(folder / "checkpoint-hashes.json")[path.name]
+    assert digest == run["checkpoints"][path.name]
+    check_file(path, digest)
+    state = torch.load(path, weights_only=True, map_location="cpu")
+    assert state["iter"] == step
+    net = SemanticOverlapNet().eval()
+    net.load_state_dict(state["networks"]["semantic_overlap_net"], strict=True)
+    fields = {n: norm(net.feature_extractor(data=s)[0].numpy()) for n, s in meshes.items()}
+    return fields, digest
+
+
 @torch.inference_mode()
 def main():
     with patch("utils.geometry_util.compute_operators", side_effect=RuntimeError("operator cache miss")), \
@@ -146,18 +166,7 @@ def main():
     for step in STEPS:
         for arm in ("E2", "E5"):
             for seed in SEEDS:
-                folder = historical(seed, arm)
-                run = read(folder / "run.json")
-                assert (run["arm"], run["seed"], run["updates"]) == (arm, seed, 15200)
-                path = Path("results/semantic_overlap") / folder.relative_to(ROOT) / f"step-{step}.pth"
-                digest = read(folder / "checkpoint-hashes.json")[path.name]
-                assert digest == run["checkpoints"][path.name]
-                check_file(path, digest)
-                state = torch.load(path, weights_only=True, map_location="cpu")
-                assert state["iter"] == step
-                net = SemanticOverlapNet().eval()
-                net.load_state_dict(state["networks"]["semantic_overlap_net"], strict=True)
-                fields = {n: norm(net.feature_extractor(data=s)[0].numpy()) for n, s in meshes.items()}
+                fields, digest = historical_fields(arm, seed, step, meshes)
                 flags = decisions(fields, labels, directions)
                 archive[f"{arm}_{seed}_{step}"] = flags
                 row = dict(step=step, model=arm, seed=seed, queries=len(flags), checkpoint_sha256=digest)
