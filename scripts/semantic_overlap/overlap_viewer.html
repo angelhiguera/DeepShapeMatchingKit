@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Overlap prediction errors · PartialSMAL</title>
+<style>
+:root{color-scheme:light;font:15px/1.45 "Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1b3036;background:#f7f8f6}
+*{box-sizing:border-box}body{max-width:1360px;margin:auto;padding:20px clamp(14px,3vw,48px) 30px}
+header,.toolbar,.cardhead,.legends,.key,.metadata{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:1px solid #c5cecb;padding-bottom:15px}h1{font:500 clamp(24px,3vw,38px)/1.1 Georgia,serif;letter-spacing:-.03em;margin:0}
+.metadata{font-size:13px;color:#425657}.metadata span+span{border-left:1px solid #abb8b4;padding-left:12px}
+.toolbar{margin:18px 0 12px;align-items:end}label.control{display:grid;gap:3px;font-size:12px;font-weight:650;color:#46605d}
+select,button{font:inherit;color:#223a39;background:#fff;border:1px solid #afbfbb;border-radius:6px;padding:8px;cursor:pointer}
+select{max-width:100%;font-size:14px}button:hover,select:hover{border-color:#538777}input{accent-color:#20715d}.spacer{flex:1}
+.small{font-size:13px}.legends{min-height:32px;column-gap:20px;margin-bottom:12px}.key{gap:6px;font-size:13px}.swatch{width:12px;height:12px;border-radius:3px;box-shadow:inset 0 0 0 1px #0001}
+.ramp{background:linear-gradient(90deg,#282765,#16878a,#f4dc62);height:9px;width:90px;border-radius:3px}.line{width:18px;border-top:3px solid #61309a}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.panel{border:1px solid #cbd4d1;border-radius:8px;overflow:hidden;background:white}
+.cardhead{justify-content:space-between;padding:8px 14px;gap:3px 12px;border-bottom:1px solid #dee5e1}
+h2{font-size:14px;font-weight:650;margin:0}.caption{font-size:12px;color:#40585b;font-variant-numeric:tabular-nums}
+canvas{display:block;width:100%;height:clamp(195px,28vh,360px);touch-action:none;cursor:grab;background:#ecf0ee}canvas:active{cursor:grabbing}
+.hint{margin:12px 0 0;color:#465b59;font-size:13px}#status{color:#8d261a}
+@media(max-width:720px){body{padding:12px}.toolbar{gap:8px}.spacer{display:none}.grid{gap:6px}.cardhead{padding:5px 7px}.caption{font-size:11px}canvas{height:185px}}
+</style></head><body>
+<header><h1>Overlap prediction errors</h1><div class="metadata"><span>PartialSMAL validation</span><span>Seed 1234</span><span>15,200 updates</span></div></header>
+<main><div class="toolbar">
+<label class="control">Validation pair<select id="pair"></select></label>
+<label class="control">Left view<select id="left"></select></label><label class="control">Right view<select id="right"></select></label>
+<span class="spacer"></span><label class="small"><input type="checkbox" id="boundary"> Ground-truth boundary</label><button id="reset">Reset cameras</button>
+</div><div class="legends" id="legend" aria-label="Active color keys"></div>
+<div class="grid" id="grid"></div>
+<p class="hint">Each row shows one mesh. Drag either view to rotate both, scroll to zoom, or Shift-drag to pan. With a view focused, use arrow keys to rotate and + / − to zoom.</p>
+<p id="status" role="alert"></p></main>
+<script type="application/json" id="data">__PAIR_DATA__</script>
+<script>
+"use strict";
+const pairs=JSON.parse(document.getElementById("data").textContent);
+const byId=id=>document.getElementById(id);
+const modes={gt:"Ground-truth mask", E2p:"E2 probabilities", E5p:"E5 probabilities", E2e:"E2 errors", E5e:"E5 errors"};
+const colors=["#d2d7d6","#239251","#da3443","#f88f23"]; // TN, TP, FP, FN
+const probabilityColors=["#282765","#16878a","#f4dc62"];
+const vertexShader=`
+attribute vec3 position, bary, values;
+attribute float lightness;
+uniform mat3 rotation;
+uniform vec3 center;
+uniform float radius;
+uniform vec2 scale, pan;
+varying vec3 weights, corners;
+varying float shade;
+void main(){
+  vec3 p=rotation*((position-center)/radius);
+  gl_Position=vec4(p.xy*scale+pan,-p.z*0.4,1.);
+  weights=bary; corners=values; shade=lightness;
+}`;
+const fragmentShader=`
+precision highp float;
+varying vec3 weights, corners;
+varying float shade;
+uniform int mode;
+uniform vec3 palette[4], ramp[3];
+void main(){
+  if(mode==2){gl_FragColor=vec4(.38,.19,.60,1.);return;}
+  if(mode==1){
+    float p=clamp(dot(weights,corners),0.,1.);
+    vec3 rgb=p<.5?mix(ramp[0],ramp[1],2.*p):mix(ramp[1],ramp[2],2.*p-1.);
+    gl_FragColor=vec4(rgb,1.);return;
+  }
+  float k=weights.x>=weights.y && weights.x>=weights.z?corners.x:(weights.y>=weights.z?corners.y:corners.z);
+  vec3 rgb=k<.5?palette[0]:(k<1.5?palette[1]:(k<2.5?palette[2]:palette[3]));
+  gl_FragColor=vec4(rgb*shade,1.);
+}`;
+function decode(text,Type){
+  return new Type(Uint8Array.from(atob(text),ch=>ch.charCodeAt(0)).buffer);
+}
+function rgb(hex){return [1,3,5].map(i=>parseInt(hex.slice(i,i+2),16)/255);}
+function meshData(raw){
+  const pos=decode(raw.vertices,Float32Array), faces=decode(raw.faces,Uint16Array), edges=decode(raw.boundary,Uint16Array);
+  const gt=decode(raw.gt,Uint8Array), fields={gt}, iou={};
+  for(const arm of ["E2","E5"]){
+    const p=decode(raw[arm].probability,Float32Array);
+    fields[arm+"p"]=p; iou[arm]=raw[arm].iou;
+    fields[arm+"e"]=gt.map((g,i)=>p[i]>.5?(g?1:2):(g?3:0));
+  }
+  const lo=[Infinity,Infinity,Infinity], hi=[-Infinity,-Infinity,-Infinity];
+  for(let i=0;i<pos.length;i++){const a=i%3;lo[a]=Math.min(lo[a],pos[i]);hi[a]=Math.max(hi[a],pos[i]);}
+  const center=lo.map((x,a)=>(x+hi[a])/2);
+  let radius=0;
+  for(let i=0;i<pos.length;i+=3) radius=Math.max(radius,Math.hypot(...center.map((x,a)=>pos[i+a]-x)));
+  // Duplicate corners only in draw buffers. Face and label indices stay in their original order.
+  const positions=new Float32Array(faces.length*3), bary=new Float32Array(positions.length), light=new Float32Array(faces.length);
+  for(let i=0;i<faces.length;i+=3){
+    const a=3*faces[i], b=3*faces[i+1], c=3*faces[i+2];
+    const u=[0,1,2].map(j=>pos[b+j]-pos[a+j]), v=[0,1,2].map(j=>pos[c+j]-pos[a+j]);
+    const n=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]];
+    const shade=.83+.17*Math.abs((.4*n[0]-.8*n[1]+.447*n[2])/(Math.hypot(...n)||1));
+    for(let j=0;j<3;j++){
+      const index=3*faces[i+j];
+      positions.set(pos.subarray(index,index+3),3*(i+j));bary[3*(i+j)+j]=1;light[i+j]=shade;
+    }
+  }
+  const lines=new Float32Array(edges.length*3);
+  edges.forEach((v,i)=>lines.set(pos.subarray(3*v,3*v+3),3*i));
+  return {name:raw.name,fields,iou,center,radius,faces,positions,bary,light,lines};
+}
+function compile(gl,type,src){
+  const shader=gl.createShader(type);gl.shaderSource(shader,src);gl.compileShader(shader);
+  if(!gl.getShaderParameter(shader,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(shader));
+  return shader;
+}
+class Panel{
+  constructor(row,col){
+    this.row=row;this.col=col;
+    const node=document.createElement("section");node.className="panel";
+    node.innerHTML='<div class="cardhead"><h2></h2><span class="caption"></span></div><canvas tabindex="0"></canvas>';
+    byId("grid").append(node);this.node=node;
+    const canvas=this.canvas=node.querySelector("canvas");
+    const gl=this.gl=canvas.getContext("webgl",{alpha:false,antialias:true});
+    if(!gl)throw Error("3D rendering requires WebGL. Enable graphics acceleration or open this file in another browser.");
+    const program=this.program=gl.createProgram();
+    gl.attachShader(program,compile(gl,gl.VERTEX_SHADER,vertexShader));
+    gl.attachShader(program,compile(gl,gl.FRAGMENT_SHADER,fragmentShader));gl.linkProgram(program);
+    if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
+    gl.useProgram(program);
+    this.u={};for(const k of ["rotation","scale","pan","center","radius","mode","palette[0]","ramp[0]"])this.u[k]=gl.getUniformLocation(program,k);
+    gl.uniform3fv(this.u["palette[0]"],colors.flatMap(rgb));gl.uniform3fv(this.u["ramp[0]"],probabilityColors.flatMap(rgb));
+    this.attr={};for(const name of ["position","bary","values","lightness"])this.attr[name]=gl.getAttribLocation(program,name);
+    this.buffers={};for(const name of ["position","bary","values","lightness","lines"])this.buffers[name]=gl.createBuffer();
+    gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.clearColor(.927,.941,.933,1);
+    this.controls();
+  }
+  upload(name,array){
+    const gl=this.gl;gl.bindBuffer(gl.ARRAY_BUFFER,this.buffers[name]);gl.bufferData(gl.ARRAY_BUFFER,array,gl.STATIC_DRAW);
+  }
+  bind(name,size,buffer=name){
+    const gl=this.gl, attr=this.attr[name];
+    gl.bindBuffer(gl.ARRAY_BUFFER,this.buffers[buffer]);gl.enableVertexAttribArray(attr);gl.vertexAttribPointer(attr,size,gl.FLOAT,false,0,0);
+  }
+  setMesh(mesh){
+    this.mesh=mesh;this.upload("position",mesh.positions);this.upload("bary",mesh.bary);
+    this.upload("lightness",mesh.light);this.upload("lines",mesh.lines);this.setMode();
+  }
+  setMode(){
+    const m=this.mesh, mode=this.mode=byId(this.col?"right":"left").value;
+    const values=new Float32Array(m.faces.length*3), field=m.fields[mode];
+    for(let i=0;i<m.faces.length;i+=3){
+      const triple=[field[m.faces[i]],field[m.faces[i+1]],field[m.faces[i+2]]];
+      for(let j=0;j<3;j++)values.set(triple,3*(i+j));
+    }
+    this.upload("values",values);
+    this.node.querySelector("h2").textContent=m.name;
+    const arm=mode.slice(0,2);
+    this.node.querySelector(".caption").textContent=modes[mode]+(mode==="gt"?"":" · IoU "+(100*m.iou[arm]).toFixed(2)+"%");
+    this.canvas.setAttribute("aria-label",m.name+" · "+modes[mode]);this.draw();
+  }
+  draw(){
+    const gl=this.gl,c=this.canvas,m=this.mesh,cam=cameras[this.row];
+    const dpr=Math.min(window.devicePixelRatio||1,2),w=Math.round(c.clientWidth*dpr),h=Math.round(c.clientHeight*dpr);
+    if(!w||!h||!m)return;
+    if(c.width!==w||c.height!==h){c.width=w;c.height=h;}
+    gl.viewport(0,0,w,h);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+    const cy=Math.cos(cam.yaw),sy=Math.sin(cam.yaw),cp=Math.cos(cam.pitch),sp=Math.sin(cam.pitch);
+    // Right-handed basis with -Y up. The same transform is used in each view of this mesh.
+    gl.uniformMatrix3fv(this.u.rotation,false,[cy,sp*sy,cp*sy, 0,-cp,sp, sy,-sp*cy,-cp*cy]);
+    gl.uniform3fv(this.u.center,m.center);gl.uniform1f(this.u.radius,m.radius);
+    gl.uniform2f(this.u.scale,cam.zoom*Math.min(1,h/w),cam.zoom*Math.min(1,w/h));
+    gl.uniform2fv(this.u.pan,cam.pan);
+    this.bind("position",3);this.bind("bary",3);this.bind("values",3);this.bind("lightness",1);
+    gl.uniform1i(this.u.mode,this.mode.endsWith("p")?1:0);
+    gl.enable(gl.POLYGON_OFFSET_FILL);gl.polygonOffset(1,1);
+    gl.drawArrays(gl.TRIANGLES,0,m.faces.length);gl.disable(gl.POLYGON_OFFSET_FILL);
+    if(byId("boundary").checked){
+      this.bind("position",3,"lines");
+      for(const name of ["bary","values","lightness"])gl.disableVertexAttribArray(this.attr[name]);
+      gl.uniform1i(this.u.mode,2);gl.drawArrays(gl.LINES,0,m.lines.length/3);
+    }
+  }
+  controls(){
+    const c=this.canvas, row=this.row;let drag=null;
+    c.onpointerdown=e=>{if(drag)return;c.focus();c.setPointerCapture(e.pointerId);drag=[e.pointerId,e.clientX,e.clientY];};
+    c.onpointermove=e=>{
+      if(!drag||e.pointerId!==drag[0])return;
+      const dx=e.clientX-drag[1],dy=e.clientY-drag[2];drag=[e.pointerId,e.clientX,e.clientY];
+      if(e.shiftKey){cameras[row].pan[0]+=2*dx/c.clientWidth;cameras[row].pan[1]-=2*dy/c.clientHeight;}
+      else orbit(row,dx,dy);drawRow(row);
+    };
+    c.onlostpointercapture=()=>{drag=null;};
+    c.onwheel=e=>{e.preventDefault();zoom(row,Math.exp(-.002*e.deltaY));drawRow(row);};
+    c.onkeydown=e=>{
+      const delta={ArrowLeft:[-10,0],ArrowRight:[10,0],ArrowUp:[0,-10],ArrowDown:[0,10]}[e.key];
+      if(delta)orbit(row,...delta);
+      else if(e.key==="+"||e.key==="=")zoom(row,1.15);
+      else if(e.key==="-")zoom(row,1/1.15);
+      else return;
+      e.preventDefault();drawRow(row);
+    };
+  }
+}
+function home(){return {yaw:-.65,pitch:.10,zoom:.95,pan:[0,0]};}
+const cameras=[home(),home()],panels=[];
+function orbit(row,dx,dy){const c=cameras[row];c.yaw+=.009*dx;c.pitch=Math.max(-1.55,Math.min(1.55,c.pitch+.009*dy));}
+function zoom(row,f){cameras[row].zoom=Math.max(.2,Math.min(15,cameras[row].zoom*f));}
+function drawRow(row){panels.filter(p=>p.row===row).forEach(p=>p.draw());}
+function legends(){
+  const active=[byId("left").value,byId("right").value], keys=[];
+  const swatch=(i,name)=>'<span class="key"><i class="swatch" style="background:'+colors[i]+'"></i>'+name+'</span>';
+  if(active.some(m=>m.endsWith("e")))keys.push(...["TN · background","TP · overlap","FP · extra","FN · missed"].map((n,i)=>swatch(i,n)));
+  if(active.includes("gt"))keys.push(swatch(1,"GT overlap"),swatch(0,"GT background"));
+  if(active.some(m=>m.endsWith("p")))keys.push('<span class="key">Overlap probability &nbsp;0 <i class="ramp"></i> 1</span>');
+  if(byId("boundary").checked)keys.push('<span class="key"><i class="line"></i>GT label-change edge</span>');
+  byId("legend").innerHTML=keys.join("");
+}
+function selectPair(){
+  const meshes=pairs[+byId("pair").value].map(meshData);
+  cameras[0]=home();cameras[1]=home();
+  panels.forEach(p=>p.setMesh(meshes[p.row]));legends();
+}
+try{
+  pairs.forEach((p,i)=>byId("pair").add(new Option(p.map(m=>m.name).join(" ↔ "),i)));
+  for(const [col,id] of ["left","right"].entries()){
+    const s=byId(id);for(const [v,title] of Object.entries(modes))s.add(new Option(title,v));
+    s.value=col?"E5e":"E2e";s.onchange=()=>{panels.filter(p=>p.col===col).forEach(p=>p.setMode());legends();};
+  }
+  for(const row of [0,1])for(const col of [0,1])panels.push(new Panel(row,col));
+  byId("pair").onchange=selectPair;
+  byId("boundary").onchange=()=>{panels.forEach(p=>p.draw());legends();};
+  byId("reset").onclick=()=>{cameras[0]=home();cameras[1]=home();panels.forEach(p=>p.draw());};
+  selectPair();new ResizeObserver(()=>panels.forEach(p=>p.draw())).observe(byId("grid"));
+}catch(error){byId("status").textContent=error.message;console.error(error);}
+</script></body></html>
