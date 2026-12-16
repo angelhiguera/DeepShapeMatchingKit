@@ -53,7 +53,8 @@ def validation_pairs():
 
 
 @torch.inference_mode()
-def verified_predictions(pairs, arm, seed):
+def verified_predictions(pairs, arm, seed, *, return_logits=False):
+    """Return verified directional probabilities or the original pre-sigmoid logits."""
     folder = historical(seed, arm)
     run = read(folder / "run.json")
     assert (run["arm"], run["seed"], run["updates"]) == (arm, seed, STEP)
@@ -85,7 +86,8 @@ def verified_predictions(pairs, arm, seed):
                 raise ValueError(f"{arm} {key} {source}: IoU {iou} vs archived {ref['iou']}")
             bce = torch.nn.functional.binary_cross_entropy_with_logits(logits, target).item()
             np.testing.assert_allclose(bce, ref["bce"], rtol=2e-5, atol=1e-5)
-            predictions[key, source] = (probs, ref["iou"])
+            scores = logits.ravel().numpy() if return_logits else probs
+            predictions[key, source] = (scores, ref["iou"])
     assert not archived
     print(f"{arm} seed {seed}: verified all 18 directions · SHA-256 {digest}", flush=True)
     return predictions, digest
