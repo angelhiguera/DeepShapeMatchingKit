@@ -1,0 +1,43 @@
+split,category_a,category_b,distance,a_to_b,b_to_a,total,percent_of_mismatches
+training,torso,foreleg,1,710,717,1427,20.780544633755643
+training,head,neck,1,485,552,1037,15.10120867919033
+training,torso,hindquarters,1,381,337,718,10.455803116353575
+training,torso,hind leg,2,333,384,717,10.441240716470075
+training,hindquarters,tail,1,328,293,621,9.043250327653997
+training,head,tail,4,309,284,593,8.635503130915975
+training,hindquarters,hind leg,1,274,299,573,8.344255133245959
+training,foreleg,hind leg,3,276,222,498,7.252075141983399
+training,head,torso,2,182,129,311,4.528906363768749
+training,hind leg,tail,2,70,66,136,1.980486384156109
+training,neck,foreleg,2,39,59,98,1.4271151885830784
+training,neck,torso,1,52,44,96,1.397990388816077
+training,head,hindquarters,3,24,9,33,0.48055919615552645
+training,torso,tail,2,2,7,9,0.1310615989515072
+training,head,foreleg,3,0,0,0,0.0
+training,head,hind leg,4,0,0,0,0.0
+training,neck,hindquarters,2,0,0,0,0.0
+training,neck,hind leg,3,0,0,0,0.0
+training,neck,tail,3,0,0,0,0.0
+training,hindquarters,foreleg,2,0,0,0,0.0
+training,foreleg,tail,3,0,0,0,0.0
+validation,torso,foreleg,1,85,113,198,43.90243902439025
+validation,head,neck,1,97,42,139,30.82039911308204
+validation,hindquarters,tail,1,32,23,55,12.195121951219512
+validation,torso,hindquarters,1,15,13,28,6.208425720620842
+validation,torso,hind leg,2,12,13,25,5.5432372505543235
+validation,neck,foreleg,2,4,2,6,1.3303769401330376
+validation,head,torso,2,0,0,0,0.0
+validation,head,hindquarters,3,0,0,0,0.0
+validation,head,foreleg,3,0,0,0,0.0
+validation,head,hind leg,4,0,0,0,0.0
+validation,head,tail,4,0,0,0,0.0
+validation,neck,torso,1,0,0,0,0.0
+validation,neck,hindquarters,2,0,0,0,0.0
+validation,neck,hind leg,3,0,0,0,0.0
+validation,neck,tail,3,0,0,0,0.0
+validation,torso,tail,2,0,0,0,0.0
+validation,hindquarters,foreleg,2,0,0,0,0.0
+validation,hindquarters,hind leg,1,0,0,0,0.0
+validation,foreleg,hind leg,3,0,0,0,0.0
+validation,foreleg,tail,3,0,0,0,0.0
+validation,hind leg,tail,2,0,0,0,0.0
