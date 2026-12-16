@@ -8,6 +8,8 @@ Select any of the nine reserved validation pairs. Each row shows all vertices of
 - **Probabilities.** Both models use the same continuous 0–1 scale. The surface interpolates the original vertex probabilities within each triangle.
 - **Ground-truth boundary.** The toggle draws the original mesh edges whose two endpoints have different binary overlap labels. Only visible edges appear. The overlay uses the overlap masks alone.
 
+[Static six-view comparisons and qualitative observations for all nine pairs](sheets/README.md)
+
 ## Reproduce the export
 
 Run from the repository root in the shape-matching evaluation environment with the frozen validation caches and original checkpoints available.
