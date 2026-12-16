@@ -1,0 +1,31 @@
+id,source,source_vertex,source_label,target,target_vertex,target_label
+1,cuts_13_cow_07,1741,head,cuts_21_dog_09,1813,tail
+2,cuts_13_cow_07,1017,head,cuts_21_dog_09,1029,tail
+3,cuts_13_cow_07,430,head,cuts_21_dog_09,1580,tail
+4,cuts_13_cow_07,1170,head,cuts_21_dog_09,1535,tail
+5,cuts_13_cow_07,1104,head,cuts_21_dog_09,2211,tail
+6,cuts_13_cow_07,1410,head,cuts_21_dog_09,1338,tail
+7,cuts_13_cow_07,533,head,cuts_21_dog_09,1336,tail
+8,cuts_13_cow_07,746,head,cuts_21_dog_09,855,tail
+9,cuts_13_cow_07,841,head,cuts_21_dog_09,868,tail
+10,cuts_13_cow_07,2057,head,cuts_21_dog_09,1552,tail
+11,cuts_13_cow_07,11,foreleg,cuts_21_dog_09,1238,hind leg
+12,cuts_13_cow_07,617,foreleg,cuts_21_dog_09,344,hind leg
+13,cuts_13_cow_07,2239,foreleg,cuts_21_dog_09,1945,hind leg
+14,cuts_13_cow_07,2151,foreleg,cuts_21_dog_09,1870,hind leg
+15,cuts_13_cow_07,626,foreleg,cuts_21_dog_09,358,hind leg
+16,cuts_21_dog_09,1813,tail,cuts_13_cow_07,2049,head
+17,cuts_21_dog_09,1024,tail,cuts_13_cow_07,1016,head
+18,cuts_21_dog_09,512,tail,cuts_13_cow_07,102,head
+19,cuts_21_dog_09,1112,tail,cuts_13_cow_07,1411,head
+20,cuts_21_dog_09,826,tail,cuts_13_cow_07,736,head
+21,cuts_21_dog_09,530,tail,cuts_13_cow_07,1406,head
+22,cuts_21_dog_09,917,tail,cuts_13_cow_07,750,head
+23,cuts_21_dog_09,1581,tail,cuts_13_cow_07,50,head
+24,cuts_21_dog_09,1818,tail,cuts_13_cow_07,2054,head
+25,cuts_21_dog_09,1612,tail,cuts_13_cow_07,1807,head
+26,cuts_21_dog_09,1239,hind leg,cuts_13_cow_07,1332,foreleg
+27,cuts_21_dog_09,618,hind leg,cuts_13_cow_07,617,foreleg
+28,cuts_21_dog_09,1979,hind leg,cuts_13_cow_07,2236,foreleg
+29,cuts_21_dog_09,2028,hind leg,cuts_13_cow_07,2245,foreleg
+30,cuts_21_dog_09,1446,hind leg,cuts_13_cow_07,2135,foreleg

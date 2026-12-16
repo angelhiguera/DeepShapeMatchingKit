@@ -7,7 +7,7 @@ Among mapped correspondences with reliable anatomical labels at both endpoints, 
 | Training | 94 (188) | 183,250 | 82,601 (45.08%) | 91.69% | 5.41% | 1.54% | 0.64% | 0.72% |
 | Validation | 9 (18) | 13,594 | 5,663 (41.66%) | 92.04% | 7.42% | 0.55% | 0.00% | 0.00% |
 
-Distance counts edges on the fixed anatomical graph. Of 451 validation mismatches, 420 linked adjacent categories and the other 31 were two edges apart. In training, 593 correspondences were four edges apart; all linked head and tail. [Exact distance counts](distances.csv) · [Coverage](coverage.csv)
+Distance counts edges on the fixed anatomical graph. Of 451 validation mismatches, 420 linked adjacent categories and the other 31 were two edges apart. In training, 593 correspondences were four edges apart; all linked head and tail. [Visual diagnosis of the cow–dog head–tail mismatches](cow07-dog09/README.md) · [Exact distance counts](distances.csv) · [Coverage](coverage.csv)
 
 ## Most frequent mismatches
 
