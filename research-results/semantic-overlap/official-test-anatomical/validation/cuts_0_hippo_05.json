@@ -1,0 +1,11 @@
+{
+  "mesh": "cuts_0_hippo_05",
+  "annotation_sha256": "b2aa61b3c6a06dafc699b5d52e614211a27aebf8af6b86b9d10dccd6955fa857",
+  "packet_sha256": "52167d058ea9d35217da01b22e35bc63ebb6741404704aca1e770447aa9d89c6",
+  "regions": 8,
+  "primary_assigned": 8,
+  "composition": 2,
+  "uncertainty": 0,
+  "unknown": 0,
+  "valid": true
+}

@@ -1,0 +1,58 @@
+{
+  "manifest_sha256": "c3ff1a6b769e0a01aacd63a9ebe7ce27fc6a7bc555967c7a866477ad0f2039a5",
+  "partfield": {
+    "commit": "373025dbd283bb44cc4a6dc78c99994dbc91de32",
+    "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checkpoint": "/home/s23ahigu_hpc/PartField/model/model_objaverse.ckpt",
+    "checkpoint_sha256": "463efc8a3afd3913142aa025e0125c00f16ef452b8de6a132ebe32bbe7877ee4",
+    "config_sha256": "a258a27c48618075b9d9890fc3039220a8732995261761c378a8ba67e78ad500",
+    "torch": "2.4.0+cu124",
+    "python": "3.10.8",
+    "numpy": "2.2.6",
+    "gpu": "NVIDIA A40",
+    "level": 8,
+    "max_levels": 12,
+    "adjacency_option": 0,
+    "preprocess_mesh": false
+  },
+  "batch_manifest_hashes": [
+    "1caf571a3f9db8a7bec75dc322fbea6fa0ca9f6265327b55d8f861fc9ea15e1a",
+    "a9265269df5abacfb0f0f8bc7786fe961f86ddd3907c2298fcc0cdf55ad6725f",
+    "763d64b8862da0ed10436545d4c57683114ae051a7cd4989d86a8ee3e4f88658",
+    "a75eaba09b37dd2da09442a9097e0e26c5963125bca541ab1d956352ddfae652",
+    "4a0c75abf52ee6361d571e2a87b9b9a40b8ba5f3b1b1e0f266bc7d35fe666b50",
+    "da976a90bcf8dbbebf70defbb21d49b72489ba1abc8186152c73c27275d9e471",
+    "f40ab9d15a2ffa9720364769e51cafef6b33ce1721d88b7ea826e48a7a22e27d"
+  ],
+  "scripts": {
+    "scripts/semantic_overlap/partfield_pilot.sbatch": "dd910796d12045c9498917584153a630c0df054644f4bce3b13c158cab75d5a9",
+    "scripts/semantic_overlap/partfield_batch.py": "563a4b92af9de033de8dc8289e32068134b1538a5409838f58e53461e1ee371a",
+    "scripts/semantic_overlap/export_annotation.py": "173b1cfc41321f6fff431e2169a67f6d8d460c4853e77f72452f3442ce82dd79",
+    "scripts/semantic_overlap/render_multiview.py": "1e1b5dc9dac63b093a8142e2b10943fd147cb321cf05a9ec1792243a48c74651",
+    "scripts/semantic_overlap/local_batch.py": "529edd869f81d114a3be8c180045655fbee1457752fe1de8ad2fdad1f6c51bc4",
+    "scripts/semantic_overlap/annotate_regions.py": "7248bfcb5a8d93ac1b5adb4fa9197118d31f134118f0d5a9c4b880b8aaee48e1"
+  },
+  "prompt": {
+    "original": "../anatomical-expansion-v2/prompt-provenance.json",
+    "visual_instructions": "../anatomical-expansion-v2/annotation-prompt.md",
+    "visual_instruction_sha256": "b6b174338c856120fae3c15d9e03f4b2c29be9d3d61fa1986891c4099f1ac844",
+    "packet_template": "scripts/semantic_overlap/annotation_prompt.md",
+    "packet_template_sha256": "284db1c556fd0d697e37fb87bd61cfb2200a52101ea3a91f6eaa8433cb0c4ac7",
+    "visual_model": {
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "source": "Active native annotation session turn configuration",
+      "sampling_parameters": "Not exposed"
+    },
+    "marvin_scratch": "/lustre/scratch/data/s23ahigu_hpc-echomatch/official-test-anatomical-ieaoqT",
+    "partfield_jobs": [
+      29649483,
+      29649484,
+      29649485,
+      29649486,
+      29649487,
+      29649488,
+      29649489
+    ]
+  }
+}

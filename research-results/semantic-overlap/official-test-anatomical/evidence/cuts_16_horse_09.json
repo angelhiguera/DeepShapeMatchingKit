@@ -1,0 +1,241 @@
+{
+  "selection": {
+    "views": [
+      14,
+      18,
+      6
+    ],
+    "max_views": 3,
+    "min_pixels": 256,
+    "min_foreground_fraction": 0.05,
+    "regions": [
+      {
+        "region_id": 0,
+        "partfield_id": 227,
+        "images": [
+          {
+            "view": 14,
+            "path": "highlights/partfield_227/view_14.png",
+            "qualified": false
+          },
+          {
+            "view": 18,
+            "path": "highlights/partfield_227/view_18.png",
+            "qualified": true
+          },
+          {
+            "view": 6,
+            "path": "highlights/partfield_227/view_06.png",
+            "qualified": false
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 1,
+        "partfield_id": 743,
+        "images": [
+          {
+            "view": 14,
+            "path": "highlights/partfield_743/view_14.png",
+            "qualified": true
+          },
+          {
+            "view": 6,
+            "path": "highlights/partfield_743/view_06.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 2,
+        "partfield_id": 871,
+        "images": [
+          {
+            "view": 14,
+            "path": "highlights/partfield_871/view_14.png",
+            "qualified": true
+          },
+          {
+            "view": 18,
+            "path": "highlights/partfield_871/view_18.png",
+            "qualified": true
+          },
+          {
+            "view": 6,
+            "path": "highlights/partfield_871/view_06.png",
+            "qualified": false
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 3,
+        "partfield_id": 1687,
+        "images": [
+          {
+            "view": 14,
+            "path": "highlights/partfield_1687/view_14.png",
+            "qualified": true
+          },
+          {
+            "view": 18,
+            "path": "highlights/partfield_1687/view_18.png",
+            "qualified": true
+          },
+          {
+            "view": 6,
+            "path": "highlights/partfield_1687/view_06.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 4,
+        "partfield_id": 2194,
+        "images": [
+          {
+            "view": 14,
+            "path": "highlights/partfield_2194/view_14.png",
+            "qualified": true
+          },
+          {
+            "view": 18,
+            "path": "highlights/partfield_2194/view_18.png",
+            "qualified": true
+          },
+          {
+            "view": 6,
+            "path": "highlights/partfield_2194/view_06.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 5,
+        "partfield_id": 3569,
+        "images": [
+          {
+            "view": 14,
+            "path": "highlights/partfield_3569/view_14.png",
+            "qualified": true
+          },
+          {
+            "view": 18,
+            "path": "highlights/partfield_3569/view_18.png",
+            "qualified": true
+          },
+          {
+            "view": 6,
+            "path": "highlights/partfield_3569/view_06.png",
+            "qualified": false
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 6,
+        "partfield_id": 4377,
+        "images": [
+          {
+            "view": 14,
+            "path": "highlights/partfield_4377/view_14.png",
+            "qualified": true
+          },
+          {
+            "view": 18,
+            "path": "highlights/partfield_4377/view_18.png",
+            "qualified": true
+          },
+          {
+            "view": 6,
+            "path": "highlights/partfield_4377/view_06.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 7,
+        "partfield_id": 4426,
+        "images": [
+          {
+            "view": 14,
+            "path": "highlights/partfield_4426/view_14.png",
+            "qualified": true
+          },
+          {
+            "view": 18,
+            "path": "highlights/partfield_4426/view_18.png",
+            "qualified": false
+          },
+          {
+            "view": 6,
+            "path": "highlights/partfield_4426/view_06.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      }
+    ]
+  },
+  "hashes": {
+    "global.png": "12e590bd25d334c95c6c9008a94c9dca4d64f880cfa9a36bb7da6843dd625b76",
+    "region_227.png": "7064c01dd422839392d78875bba495210fa181dc55fd47fc38643cdd8fcc58e5",
+    "region_743.png": "9dfd700f8c14a82a02539513951d5d105be2631ed16a851309e85822d08ad782",
+    "region_871.png": "71804340180a64bf7beb8086a1654f9e83c0b3595664ca429576c200264bb89c",
+    "region_1687.png": "d96937019003edf31a427128a09a4d1596980cb2c2940f31c3adecd00f7880fb",
+    "region_2194.png": "8cb36a31a014f6571333e745bae7417f9a60824eb68ed3e1938779e4e3090524",
+    "region_3569.png": "a9000fd7f8f95818fc45433e0e0f8438daacd5a6338259fa0d036507070f4e06",
+    "region_4377.png": "960e5d2bfe7a4231b6749057088a63e43fa093f70dc8482a2021a3becc3d6b5f",
+    "region_4426.png": "28182c860d9a33b90fdf04ebab9a934ba7c590896a4ad0515d2dd8fc1c5b9d68",
+    "prompt.txt": "2c7dc1cf9a8c7501b072104549f2c867c9169f5e835b87800e43fe5e203de3ae"
+  },
+  "geometry": {
+    "vertices": 2507,
+    "faces": 4915,
+    "face_indices_equal": true,
+    "max_normalized_coordinate_error": 2.9080781997758987e-08,
+    "tolerance": 1e-06
+  },
+  "qualifying_cameras": {
+    "227": [
+      18
+    ],
+    "743": [
+      14,
+      6
+    ],
+    "871": [
+      14,
+      18
+    ],
+    "1687": [
+      14,
+      18,
+      6
+    ],
+    "2194": [
+      14,
+      18,
+      6
+    ],
+    "3569": [
+      14,
+      18
+    ],
+    "4377": [
+      14,
+      18,
+      6
+    ],
+    "4426": [
+      14,
+      6
+    ]
+  },
+  "packet_sha256": "1dfff402e3435a62fb54f7d8e20e08233f6571d0aa5db978f73ab8f5aab63d7f"
+}

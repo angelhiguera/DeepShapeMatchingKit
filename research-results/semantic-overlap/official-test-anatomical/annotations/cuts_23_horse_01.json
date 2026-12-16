@@ -1,0 +1,116 @@
+{
+  "mesh": "cuts_23_horse_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "3b4739f819dda95526b0e8bd7384737b60dfea7cf54042fa7ee6bbf518e45eaa",
+  "packet_sha256": "b0411f5d16ccdcf680b52c99d07bb08fbd89e0bbae3ceb406c42e783c37fa0a7",
+  "regions": [
+    {
+      "partfield_id": 435,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        10,
+        2
+      ],
+      "justification": "Hind limb beneath croup."
+    },
+    {
+      "partfield_id": 1343,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        10,
+        2
+      ],
+      "justification": "Tapering tail from rump."
+    },
+    {
+      "partfield_id": 1398,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        10,
+        2
+      ],
+      "justification": "Barrel between hindquarters and neck."
+    },
+    {
+      "partfield_id": 2181,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        22,
+        2
+      ],
+      "justification": "Long flank and dorsal trunk."
+    },
+    {
+      "partfield_id": 2991,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        10,
+        22,
+        2
+      ],
+      "justification": "Rear leg beside tail."
+    },
+    {
+      "partfield_id": 3497,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        10,
+        22,
+        2
+      ],
+      "justification": "Rounded croup surrounding tail root."
+    },
+    {
+      "partfield_id": 3540,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        10,
+        22
+      ],
+      "justification": "Neck narrowing toward ears."
+    },
+    {
+      "partfield_id": 4026,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Ears at anterior tip."
+    }
+  ]
+}

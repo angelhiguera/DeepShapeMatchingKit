@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_19_hippo_06",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "182ff0e00fb13bd45ed07fbf9e49e9d48534fd2e039210cd109955f0f1af429c",
+  "packet_sha256": "ded193a87f10164830a8f351a879fc13d2b10d889836770a8825aa6954bdf378",
+  "regions": [
+    {
+      "partfield_id": 839,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        20,
+        10,
+        13
+      ],
+      "justification": "Upper leg below posterior flank beside tail."
+    },
+    {
+      "partfield_id": 964,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        20,
+        13
+      ],
+      "justification": "Face around eye and ear."
+    },
+    {
+      "partfield_id": 1026,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        20,
+        10,
+        13
+      ],
+      "justification": "Midsection between head and rump."
+    },
+    {
+      "partfield_id": 2291,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        10
+      ],
+      "justification": "Small lower jaw projecting beneath the muzzle."
+    },
+    {
+      "partfield_id": 2427,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        20,
+        13
+      ],
+      "justification": "Broad end of the snout."
+    },
+    {
+      "partfield_id": 2549,
+      "primary": "hindquarters",
+      "secondary": [
+        "tail"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        20,
+        10
+      ],
+      "justification": "Rounded hindquarters include the short hanging tail."
+    },
+    {
+      "partfield_id": 3317,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        20,
+        10,
+        13
+      ],
+      "justification": "Neck runs forward to rear of skull."
+    },
+    {
+      "partfield_id": 4735,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        20,
+        10,
+        13
+      ],
+      "justification": "Rear foot under haunch."
+    }
+  ]
+}

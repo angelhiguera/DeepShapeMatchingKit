@@ -1,0 +1,117 @@
+{
+  "mesh": "cuts_20_hippo_05",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "efffdf80cd9e33c80d8a1f86005f5b02a6379fdc645513c93231c450590ef2f0",
+  "packet_sha256": "4c221414cc99bf9e52e6805d1b90c645cbff57940d9c42ff881833dbcc1c8322",
+  "regions": [
+    {
+      "partfield_id": 92,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15,
+        10
+      ],
+      "justification": "Broad barrel forward of haunch and underside of belly."
+    },
+    {
+      "partfield_id": 186,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15,
+        12
+      ],
+      "justification": "Opposite flank extending to cropped anterior trunk."
+    },
+    {
+      "partfield_id": 372,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15,
+        10
+      ],
+      "justification": "Rear shank and foot beneath croup."
+    },
+    {
+      "partfield_id": 631,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        10
+      ],
+      "justification": "Small pendant tail below visibility requirement."
+    },
+    {
+      "partfield_id": 1092,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15,
+        10,
+        12
+      ],
+      "justification": "Broad rump wrapping around base of tail."
+    },
+    {
+      "partfield_id": 3438,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15,
+        10,
+        12
+      ],
+      "justification": "Rear limb descending beside tail."
+    },
+    {
+      "partfield_id": 3648,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15,
+        10,
+        12
+      ],
+      "justification": "Front leg at cut end opposite tail."
+    },
+    {
+      "partfield_id": 3911,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15,
+        10
+      ],
+      "justification": "Opposite front foot beneath anterior belly."
+    }
+  ]
+}

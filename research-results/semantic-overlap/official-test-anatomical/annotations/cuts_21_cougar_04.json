@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_21_cougar_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "ac7187e8c3b7a26e8f8f5c915298f1d6a17fbf1598ba833c940919561ef0f92f",
+  "packet_sha256": "7cee2bfb326adb1d2ae6875c75661d62ca62152ff175daff6afb1355b218c317",
+  "regions": [
+    {
+      "partfield_id": 391,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        10,
+        1,
+        21
+      ],
+      "justification": "Posterior haunch and upper thigh beside tail."
+    },
+    {
+      "partfield_id": 554,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        10,
+        1,
+        21
+      ],
+      "justification": "Rear leg down to ankle."
+    },
+    {
+      "partfield_id": 850,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        10,
+        1,
+        21
+      ],
+      "justification": "Cropped barrel continuing toward extended limb ahead of hips."
+    },
+    {
+      "partfield_id": 1753,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        10,
+        21
+      ],
+      "justification": "Upper croup surrounding tail insertion."
+    },
+    {
+      "partfield_id": 2013,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        10,
+        1
+      ],
+      "justification": "Far rear foot alongside tail."
+    },
+    {
+      "partfield_id": 4304,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        10,
+        1,
+        21
+      ],
+      "justification": "Extended leg under forward edge of truncated trunk."
+    },
+    {
+      "partfield_id": 4330,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1
+      ],
+      "justification": "Rear paw directly beneath haunch."
+    },
+    {
+      "partfield_id": 4683,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Long slender tail from rump."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_9_horse_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "1b434fb2297c06b35adc5d5a70d8323549eb9c625ae173642773e8a5383ffbdd",
+  "packet_sha256": "3143a672955424b3a5dad055d781694d796e5b6acb1890d25b054e0facb145dd",
+  "regions": [
+    {
+      "partfield_id": 47,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        22,
+        16,
+        4
+      ],
+      "justification": "Dorsal neck runs back onto shoulder at front limb root."
+    },
+    {
+      "partfield_id": 427,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        22,
+        16,
+        4
+      ],
+      "justification": "Distal foreleg and hoof."
+    },
+    {
+      "partfield_id": 532,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        22,
+        16,
+        4
+      ],
+      "justification": "Upper and middle part of bent foreleg."
+    },
+    {
+      "partfield_id": 1582,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        22,
+        4
+      ],
+      "justification": "Throat continues onto shoulder."
+    },
+    {
+      "partfield_id": 2841,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        22,
+        16
+      ],
+      "justification": "Ear and adjacent cheek."
+    },
+    {
+      "partfield_id": 3666,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        22,
+        4
+      ],
+      "justification": "Face and muzzle."
+    },
+    {
+      "partfield_id": 4299,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        22
+      ],
+      "justification": "Opposite ear and poll."
+    },
+    {
+      "partfield_id": 5519,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        22,
+        16
+      ],
+      "justification": "Cheek and lower muzzle."
+    }
+  ]
+}

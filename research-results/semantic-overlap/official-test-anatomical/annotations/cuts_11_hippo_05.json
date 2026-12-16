@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_11_hippo_05",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "eac147f7c2f720cc8df380e507d411714457d340d1b4a420f70fbe4007133b68",
+  "packet_sha256": "fae921878000f0d4f688c0ebe5e015812159e9c082604625282f09ce80c7cf6d",
+  "regions": [
+    {
+      "partfield_id": 553,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        23
+      ],
+      "justification": "Cheek edge and neck folds behind jaw."
+    },
+    {
+      "partfield_id": 1694,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        23,
+        22
+      ],
+      "justification": "Upper snout and jaw hinge."
+    },
+    {
+      "partfield_id": 1739,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        23,
+        22,
+        3
+      ],
+      "justification": "Lower jaw of open mouth."
+    },
+    {
+      "partfield_id": 2589,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        22
+      ],
+      "justification": "Folded neck surface directly behind mouth."
+    },
+    {
+      "partfield_id": 3191,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        23,
+        22,
+        3
+      ],
+      "justification": "Broad cropped trunk extends forward to neck."
+    },
+    {
+      "partfield_id": 4303,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        23,
+        22,
+        3
+      ],
+      "justification": "Front foot under cropped shoulder adjacent to head."
+    },
+    {
+      "partfield_id": 4623,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        23,
+        22,
+        3
+      ],
+      "justification": "Other front foot below chest."
+    },
+    {
+      "partfield_id": 5156,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        23
+      ],
+      "justification": "Small patch inside mouth has no qualifying view."
+    }
+  ]
+}

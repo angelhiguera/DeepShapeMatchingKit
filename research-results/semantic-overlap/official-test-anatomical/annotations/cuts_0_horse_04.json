@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_0_horse_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "5db0bbefc38c8abfa505dab63d043fc095665c486c3f395af3e3e4f330fd09dd",
+  "packet_sha256": "4145609916a12a58540a28ea1ef22e9703643bff8bea918030e4380e011e5b71",
+  "regions": [
+    {
+      "partfield_id": 106,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        13,
+        14,
+        11
+      ],
+      "justification": "Neck behind ears and above shoulder."
+    },
+    {
+      "partfield_id": 379,
+      "primary": "torso",
+      "secondary": [
+        "tail"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        13,
+        11
+      ],
+      "justification": "Dorsal strip continues onto short hanging tail."
+    },
+    {
+      "partfield_id": 401,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        13,
+        14,
+        11
+      ],
+      "justification": "Chest and stump of front limb."
+    },
+    {
+      "partfield_id": 598,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Far ear."
+    },
+    {
+      "partfield_id": 1205,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        13,
+        11
+      ],
+      "justification": "Midsection between limb attachments."
+    },
+    {
+      "partfield_id": 1492,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        13,
+        14,
+        11
+      ],
+      "justification": "Haunch and narrowing hind limb."
+    },
+    {
+      "partfield_id": 2372,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        13,
+        14
+      ],
+      "justification": "Near ear and upper skull."
+    },
+    {
+      "partfield_id": 3960,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        13,
+        14,
+        11
+      ],
+      "justification": "Face and projecting muzzle."
+    }
+  ]
+}

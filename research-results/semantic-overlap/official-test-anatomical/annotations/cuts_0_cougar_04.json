@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_0_cougar_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "1254307e8fe703fec701ff0a61303b0e460fef98de916174b11b2cf0e91313c9",
+  "packet_sha256": "00e0de652cee63b580c06af9277cc68bdfd424848cb5f2e48a923292ad910598",
+  "regions": [
+    {
+      "partfield_id": 24,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        10,
+        14
+      ],
+      "justification": "Broad barrel forward of tail-bearing rump."
+    },
+    {
+      "partfield_id": 503,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        10,
+        14
+      ],
+      "justification": "Far front lower leg beneath cut edge."
+    },
+    {
+      "partfield_id": 602,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        10,
+        14
+      ],
+      "justification": "Hind leg from tail-side haunch to paw."
+    },
+    {
+      "partfield_id": 916,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        10,
+        14
+      ],
+      "justification": "Long hanging taper from rump."
+    },
+    {
+      "partfield_id": 2548,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        9,
+        14
+      ],
+      "justification": "Cropped chest continues into proximal front limb."
+    },
+    {
+      "partfield_id": 3851,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        10,
+        14
+      ],
+      "justification": "Far rear foot below tail."
+    },
+    {
+      "partfield_id": 4581,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        10,
+        14
+      ],
+      "justification": "Upper far hind leg beside tail root."
+    },
+    {
+      "partfield_id": 4965,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        10,
+        14
+      ],
+      "justification": "Extended front leg under anterior cut."
+    }
+  ]
+}

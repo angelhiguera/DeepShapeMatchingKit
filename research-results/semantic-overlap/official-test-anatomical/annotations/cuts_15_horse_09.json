@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_15_horse_09",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "26ec7fdabcc8a7aa13f3eb731be1082f202b33dfd174cdb014560f11ab14722a",
+  "packet_sha256": "545547d5a14359993d13b98d86e8e2e76599e4c8a7ee64ac5e3a8ad6a3ae659b",
+  "regions": [
+    {
+      "partfield_id": 544,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15,
+        6
+      ],
+      "justification": "Short front limb below chest."
+    },
+    {
+      "partfield_id": 602,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        15,
+        18,
+        6
+      ],
+      "justification": "Nape continues back over withers."
+    },
+    {
+      "partfield_id": 1272,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15,
+        18
+      ],
+      "justification": "Prominent ear."
+    },
+    {
+      "partfield_id": 1842,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        15,
+        18,
+        6
+      ],
+      "justification": "Barrel extending onto croup above hind limb."
+    },
+    {
+      "partfield_id": 2293,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        15,
+        6
+      ],
+      "justification": "Narrow hanging appendage at rear next to leg."
+    },
+    {
+      "partfield_id": 2488,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        18
+      ],
+      "justification": "Ear base and side of skull."
+    },
+    {
+      "partfield_id": 3369,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15,
+        6
+      ],
+      "justification": "Rear leg beneath croup."
+    },
+    {
+      "partfield_id": 4114,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15,
+        18
+      ],
+      "justification": "Elongated face and muzzle."
+    }
+  ]
+}

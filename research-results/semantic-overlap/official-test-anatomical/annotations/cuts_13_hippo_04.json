@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_13_hippo_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "7d86a9142cbc2c45ce9e67ea8f1429402c16d537e4faa9edb0c2183832ede3e3",
+  "packet_sha256": "a25969f32acb719df0cc733b19e633d83aaf81728d4cc6d7aaf300f8821b8287",
+  "regions": [
+    {
+      "partfield_id": 670,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        7,
+        14,
+        11
+      ],
+      "justification": "Broad dorsal neck and shoulder above front legs."
+    },
+    {
+      "partfield_id": 761,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        14,
+        11
+      ],
+      "justification": "Front foot and lower leg beneath shoulder."
+    },
+    {
+      "partfield_id": 805,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        14
+      ],
+      "justification": "Forehead and upper skull."
+    },
+    {
+      "partfield_id": 2993,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        11
+      ],
+      "justification": "Lower jaw below mouth."
+    },
+    {
+      "partfield_id": 3913,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        14,
+        11
+      ],
+      "justification": "Broad upper muzzle."
+    },
+    {
+      "partfield_id": 4645,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        11
+      ],
+      "justification": "Opposite forefoot beneath head."
+    },
+    {
+      "partfield_id": 4982,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        7,
+        14,
+        11
+      ],
+      "justification": "Cheek wraps below jaw onto throat."
+    },
+    {
+      "partfield_id": 5532,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        7
+      ],
+      "justification": "Chest and proximal forelimb at cut edge."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "mesh": "cuts_1_cougar_01",
+  "annotation_sha256": "49242bcb3a25353cfcf4725abc0642c937e70a4517321369f43413942991fbd5",
+  "packet_sha256": "5b03ca52720971b1c1f0a0874a87ee555c504f1cbdbe3b27c5e71446cfae78fb",
+  "regions": 8,
+  "primary_assigned": 8,
+  "composition": 4,
+  "uncertainty": 0,
+  "unknown": 0,
+  "valid": true
+}

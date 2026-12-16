@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_18_cougar_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "17499d0e640b53f67bab5a7f67dbbd352de5be0ac12bb93f5e96a88ece04495b",
+  "packet_sha256": "6d0e23615000aa2b773fea98234b28905f1dfc70d7c3640e11e2fbc78695c85b",
+  "regions": [
+    {
+      "partfield_id": 567,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        4,
+        8
+      ],
+      "justification": "Distal leg and paw under the shoulder, partly cut away."
+    },
+    {
+      "partfield_id": 960,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        4,
+        8
+      ],
+      "justification": "Broad ribcage behind the front limbs."
+    },
+    {
+      "partfield_id": 972,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        8
+      ],
+      "justification": "Side of skull extending to nose."
+    },
+    {
+      "partfield_id": 2221,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        4
+      ],
+      "justification": "Small mouth patch has no qualifying view."
+    },
+    {
+      "partfield_id": 2881,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        4,
+        8
+      ],
+      "justification": "Lower foreleg and paw directly below chest."
+    },
+    {
+      "partfield_id": 3278,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        14,
+        4
+      ],
+      "justification": "Ear and crown continue down side of neck."
+    },
+    {
+      "partfield_id": 3718,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        4
+      ],
+      "justification": "Shoulder and anterior chest immediately behind neck."
+    },
+    {
+      "partfield_id": 4781,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        4
+      ],
+      "justification": "Muzzle and lower jaw."
+    }
+  ]
+}

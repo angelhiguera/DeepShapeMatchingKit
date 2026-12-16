@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_17_horse_10",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "6962376fcf06733bc74b5dc46066c24cddb5e5bcf032165d584b638a06e54d7d",
+  "packet_sha256": "526bd24bca42329e9e7fe970ea38a13c9163fe848fb70df398dd05ecb5dbd9d0",
+  "regions": [
+    {
+      "partfield_id": 302,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        17,
+        4,
+        25
+      ],
+      "justification": "Foreleg directly under neck base."
+    },
+    {
+      "partfield_id": 1151,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        17
+      ],
+      "justification": "Rounded ear."
+    },
+    {
+      "partfield_id": 2252,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        17,
+        4,
+        25
+      ],
+      "justification": "Lateral face and upper muzzle."
+    },
+    {
+      "partfield_id": 2754,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        17,
+        4,
+        25
+      ],
+      "justification": "Opposite upright ear."
+    },
+    {
+      "partfield_id": 3390,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        17,
+        4,
+        25
+      ],
+      "justification": "Long dorsal neck behind ears."
+    },
+    {
+      "partfield_id": 3478,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        17,
+        4,
+        25
+      ],
+      "justification": "Cheek-to-shoulder junction extends to chest."
+    },
+    {
+      "partfield_id": 3561,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        17,
+        4,
+        25
+      ],
+      "justification": "Lower muzzle and jaw."
+    },
+    {
+      "partfield_id": 3646,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        17,
+        25
+      ],
+      "justification": "Facial patch between ears and nose."
+    }
+  ]
+}

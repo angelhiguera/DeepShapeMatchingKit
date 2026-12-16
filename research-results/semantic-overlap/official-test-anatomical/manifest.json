@@ -1,0 +1,1114 @@
+{
+  "source": "research-results/semantic-overlap/official-test/evaluation.json",
+  "source_sha256": "886ec7a43800dffa6094a9e791985fddc21ede3abebf8db4bccb0a0a0149b2e8",
+  "pairs": [
+    [
+      "cuts_0_cougar_04",
+      "cuts_14_horse_02"
+    ],
+    [
+      "cuts_0_hippo_01",
+      "cuts_23_horse_05"
+    ],
+    [
+      "cuts_0_hippo_05",
+      "cuts_22_horse_06"
+    ],
+    [
+      "cuts_0_horse_04",
+      "cuts_9_cougar_03"
+    ],
+    [
+      "cuts_0_horse_07",
+      "cuts_11_hippo_05"
+    ],
+    [
+      "cuts_0_horse_07",
+      "cuts_24_hippo_06"
+    ],
+    [
+      "cuts_10_cougar_03",
+      "cuts_7_horse_06"
+    ],
+    [
+      "cuts_10_hippo_03",
+      "cuts_18_cougar_02"
+    ],
+    [
+      "cuts_10_horse_05",
+      "cuts_13_hippo_03"
+    ],
+    [
+      "cuts_11_cougar_03",
+      "cuts_12_horse_10"
+    ],
+    [
+      "cuts_11_hippo_01",
+      "cuts_20_horse_01"
+    ],
+    [
+      "cuts_11_horse_07",
+      "cuts_3_hippo_03"
+    ],
+    [
+      "cuts_11_horse_08",
+      "cuts_19_hippo_03"
+    ],
+    [
+      "cuts_12_hippo_01",
+      "cuts_7_horse_10"
+    ],
+    [
+      "cuts_12_horse_06",
+      "cuts_6_hippo_04"
+    ],
+    [
+      "cuts_12_horse_10",
+      "cuts_13_hippo_04"
+    ],
+    [
+      "cuts_13_hippo_04",
+      "cuts_16_horse_01"
+    ],
+    [
+      "cuts_14_cougar_04",
+      "cuts_7_horse_05"
+    ],
+    [
+      "cuts_14_horse_02",
+      "cuts_18_hippo_03"
+    ],
+    [
+      "cuts_14_horse_10",
+      "cuts_20_hippo_05"
+    ],
+    [
+      "cuts_15_horse_01",
+      "cuts_23_hippo_02"
+    ],
+    [
+      "cuts_15_horse_09",
+      "cuts_25_hippo_01"
+    ],
+    [
+      "cuts_16_cougar_01",
+      "cuts_3_horse_07"
+    ],
+    [
+      "cuts_16_hippo_01",
+      "cuts_4_cougar_04"
+    ],
+    [
+      "cuts_16_horse_02",
+      "cuts_4_hippo_04"
+    ],
+    [
+      "cuts_16_horse_06",
+      "cuts_4_hippo_01"
+    ],
+    [
+      "cuts_16_horse_09",
+      "cuts_22_cougar_04"
+    ],
+    [
+      "cuts_17_hippo_02",
+      "cuts_24_horse_08"
+    ],
+    [
+      "cuts_17_horse_10",
+      "cuts_2_hippo_05"
+    ],
+    [
+      "cuts_18_cougar_01",
+      "cuts_20_horse_03"
+    ],
+    [
+      "cuts_18_cougar_02",
+      "cuts_9_hippo_03"
+    ],
+    [
+      "cuts_18_hippo_05",
+      "cuts_3_horse_03"
+    ],
+    [
+      "cuts_18_hippo_05",
+      "cuts_6_horse_02"
+    ],
+    [
+      "cuts_18_horse_06",
+      "cuts_5_cougar_02"
+    ],
+    [
+      "cuts_18_horse_06",
+      "cuts_6_cougar_01"
+    ],
+    [
+      "cuts_18_horse_10",
+      "cuts_1_cougar_01"
+    ],
+    [
+      "cuts_19_hippo_06",
+      "cuts_8_horse_02"
+    ],
+    [
+      "cuts_1_horse_05",
+      "cuts_23_hippo_06"
+    ],
+    [
+      "cuts_21_cougar_04",
+      "cuts_23_hippo_06"
+    ],
+    [
+      "cuts_21_hippo_02",
+      "cuts_23_horse_08"
+    ],
+    [
+      "cuts_21_horse_07",
+      "cuts_7_hippo_05"
+    ],
+    [
+      "cuts_22_cougar_02",
+      "cuts_4_horse_01"
+    ],
+    [
+      "cuts_22_hippo_02",
+      "cuts_8_horse_08"
+    ],
+    [
+      "cuts_22_horse_08",
+      "cuts_4_hippo_04"
+    ],
+    [
+      "cuts_23_hippo_05",
+      "cuts_9_horse_01"
+    ],
+    [
+      "cuts_23_horse_01",
+      "cuts_2_hippo_05"
+    ],
+    [
+      "cuts_25_hippo_02",
+      "cuts_4_horse_06"
+    ],
+    [
+      "cuts_2_hippo_03",
+      "cuts_6_horse_08"
+    ],
+    [
+      "cuts_3_hippo_04",
+      "cuts_6_horse_10"
+    ],
+    [
+      "cuts_4_hippo_04",
+      "cuts_9_cougar_02"
+    ]
+  ],
+  "meshes": {
+    "cuts_0_cougar_04": {
+      "split": "official_test",
+      "species": "cougar",
+      "identity": "cougar_04",
+      "cut": 0,
+      "vertices": 2976,
+      "faces": 5840,
+      "off_sha256": "2c4e5bd2e11c46a6bd0f636c9504b48a29b16a8095ebc9c9ec868980335b5bc5"
+    },
+    "cuts_0_hippo_01": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_01",
+      "cut": 0,
+      "vertices": 2293,
+      "faces": 4387,
+      "off_sha256": "1820b65ffde052347a5d72d536860b6b9f03e0b9e78f2bf01b4da728dbaaf80e"
+    },
+    "cuts_0_hippo_05": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_05",
+      "cut": 0,
+      "vertices": 3161,
+      "faces": 6238,
+      "off_sha256": "a85839e4b50933e984958490d49883ac080dd07af6dee383ad54a8c571feab6f"
+    },
+    "cuts_0_horse_04": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_04",
+      "cut": 0,
+      "vertices": 2843,
+      "faces": 5519,
+      "off_sha256": "f4f79313b6a38d3c491075649aa4b32880972c7217cba528696ca8338ba2710d"
+    },
+    "cuts_0_horse_07": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_07",
+      "cut": 0,
+      "vertices": 2334,
+      "faces": 4599,
+      "off_sha256": "4af14e73ace74ed397156ca62388278dd69aaa57530f9e648a8c096555283b01"
+    },
+    "cuts_10_cougar_03": {
+      "split": "official_test",
+      "species": "cougar",
+      "identity": "cougar_03",
+      "cut": 10,
+      "vertices": 2683,
+      "faces": 5269,
+      "off_sha256": "70cc96385c020357302252d5dd15c5eb97d856052abceaaf149c39b8c0f7b406"
+    },
+    "cuts_10_hippo_03": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_03",
+      "cut": 10,
+      "vertices": 2696,
+      "faces": 5182,
+      "off_sha256": "de8084978bf4b659beba9f33f0f33f0d1aef0faaf6546d17db24c1b34be8ef91"
+    },
+    "cuts_10_horse_05": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_05",
+      "cut": 10,
+      "vertices": 2513,
+      "faces": 4965,
+      "off_sha256": "12a64c2e4a88e6bef52fa3fe9e10daf99612ccc6719d1d79338c7e3d8ac64573"
+    },
+    "cuts_11_cougar_03": {
+      "split": "official_test",
+      "species": "cougar",
+      "identity": "cougar_03",
+      "cut": 11,
+      "vertices": 2853,
+      "faces": 5653,
+      "off_sha256": "b02122aa11502a20cc7c4c0be65f927911371e6f28a57ae7de7c8898eb79b327"
+    },
+    "cuts_11_hippo_01": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_01",
+      "cut": 11,
+      "vertices": 3272,
+      "faces": 6488,
+      "off_sha256": "63a2b1ae62424d39e3a3ec3b96200d85324dbd8d91f88adbddfe89ebccdc239e"
+    },
+    "cuts_11_hippo_05": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_05",
+      "cut": 11,
+      "vertices": 2965,
+      "faces": 5795,
+      "off_sha256": "4e3b7183eb05f8eebd7de80964221ba1ae6f2738725be833a953a708994fb41e"
+    },
+    "cuts_11_horse_07": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_07",
+      "cut": 11,
+      "vertices": 2789,
+      "faces": 5462,
+      "off_sha256": "948f1821e39c70b7cdbba5df39d0fa796be8d9f220f1edab8b35818bc2066b72"
+    },
+    "cuts_11_horse_08": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_08",
+      "cut": 11,
+      "vertices": 1148,
+      "faces": 2250,
+      "off_sha256": "b019ee0853d2151e3eddae28161fdb795d466b7ae1823b72079f89d0366b21db"
+    },
+    "cuts_12_hippo_01": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_01",
+      "cut": 12,
+      "vertices": 3028,
+      "faces": 5985,
+      "off_sha256": "0ff93d11134241226124f2688ddceb388ebe97663e57674cfb9eea1988d2b2a0"
+    },
+    "cuts_12_horse_06": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_06",
+      "cut": 12,
+      "vertices": 3015,
+      "faces": 5942,
+      "off_sha256": "4cfb3744f7f548bcdd597f9a804ede7f1be771f524b8962ea7742d9957d7ec81"
+    },
+    "cuts_12_horse_10": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_10",
+      "cut": 12,
+      "vertices": 2091,
+      "faces": 4080,
+      "off_sha256": "8bf896b5a3ad589123d3417cc0cd8173bedf61337a57b4ef9f437473201c49bc"
+    },
+    "cuts_13_hippo_03": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_03",
+      "cut": 13,
+      "vertices": 2794,
+      "faces": 5413,
+      "off_sha256": "47193ea2caad971f48cbbce3e112f85e7775e219aed39193060fbe41d24d9547"
+    },
+    "cuts_13_hippo_04": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_04",
+      "cut": 13,
+      "vertices": 3031,
+      "faces": 5974,
+      "off_sha256": "37fca38936f7975ca65a542394ada27f25e1521be4943c40b8fc9b0de5386058"
+    },
+    "cuts_14_cougar_04": {
+      "split": "official_test",
+      "species": "cougar",
+      "identity": "cougar_04",
+      "cut": 14,
+      "vertices": 2860,
+      "faces": 5651,
+      "off_sha256": "73267b9740f4e35a2415c4964cd454ac8c60ffc9e22e819bb3e4a2f6537458d9"
+    },
+    "cuts_14_horse_02": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_02",
+      "cut": 14,
+      "vertices": 2274,
+      "faces": 4438,
+      "off_sha256": "7043ea0b91e4715707a93bc5ae5740f40d036b1a70731f26fc83d4ef83352a3e"
+    },
+    "cuts_14_horse_10": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_10",
+      "cut": 14,
+      "vertices": 2455,
+      "faces": 4797,
+      "off_sha256": "1965c831afbaebacbc8e6e61317276c8a619095f3cac9e14218359073ed670c7"
+    },
+    "cuts_15_horse_01": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_01",
+      "cut": 15,
+      "vertices": 2573,
+      "faces": 5085,
+      "off_sha256": "ca3bb0d9ab3564f8cc0088856f8c4a0e8ebd63f920dcbaa1965a8c2bee016683"
+    },
+    "cuts_15_horse_09": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_09",
+      "cut": 15,
+      "vertices": 2667,
+      "faces": 5116,
+      "off_sha256": "0a288e15b6ca4c237f5ad3e6b511e5d9929609eeff8b64a0efc27d8cb8bd33f0"
+    },
+    "cuts_16_cougar_01": {
+      "split": "official_test",
+      "species": "cougar",
+      "identity": "cougar_01",
+      "cut": 16,
+      "vertices": 2550,
+      "faces": 4996,
+      "off_sha256": "8d0aa51dc0405d9e99ef424027fa8b58467fe1b3c44edeb5c3246ab93de9e452"
+    },
+    "cuts_16_hippo_01": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_01",
+      "cut": 16,
+      "vertices": 2757,
+      "faces": 5452,
+      "off_sha256": "38d85c140bbf671166d5bad262f226eca261045ec42ad34629cddaa256dd5b32"
+    },
+    "cuts_16_horse_01": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_01",
+      "cut": 16,
+      "vertices": 2632,
+      "faces": 5185,
+      "off_sha256": "138ea1c728531f957b8e99ede2799386e1d63a7b9f4b2093244c374f890da24d"
+    },
+    "cuts_16_horse_02": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_02",
+      "cut": 16,
+      "vertices": 2260,
+      "faces": 4419,
+      "off_sha256": "34cd47b0297bdc573f542020694465ee45d05546d4512bb56afa8ba2ce9a77c2"
+    },
+    "cuts_16_horse_06": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_06",
+      "cut": 16,
+      "vertices": 2437,
+      "faces": 4812,
+      "off_sha256": "67bcee55bf3029bb1473d76625647a854f23733f0f229a1d71dd9fd8a4480af8"
+    },
+    "cuts_16_horse_09": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_09",
+      "cut": 16,
+      "vertices": 2507,
+      "faces": 4915,
+      "off_sha256": "8b39242f69f4af8ebb64ed9683d288110e5f1d472127345486d8eaa38d8ba39c"
+    },
+    "cuts_17_hippo_02": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_02",
+      "cut": 17,
+      "vertices": 1990,
+      "faces": 3900,
+      "off_sha256": "18519592e95a0cb4988e7cd86b19dcac950f13a37a5cdb37c903e7688ee2bcb7"
+    },
+    "cuts_17_horse_10": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_10",
+      "cut": 17,
+      "vertices": 2879,
+      "faces": 5704,
+      "off_sha256": "a0a6a4e5eb69bcd2799e92193261310b41effd8aaa48d58ea0cc6d79864e78f0"
+    },
+    "cuts_18_cougar_01": {
+      "split": "official_test",
+      "species": "cougar",
+      "identity": "cougar_01",
+      "cut": 18,
+      "vertices": 2712,
+      "faces": 5327,
+      "off_sha256": "578a7feee2b7a6c9f2874151130240eeeb5b230f62bbeea66614d81bc24ddecc"
+    },
+    "cuts_18_cougar_02": {
+      "split": "official_test",
+      "species": "cougar",
+      "identity": "cougar_02",
+      "cut": 18,
+      "vertices": 3042,
+      "faces": 6044,
+      "off_sha256": "1ce000fd95b3789dee32042fb629e0290b29c468574554579e19e54cfb2145ec"
+    },
+    "cuts_18_hippo_03": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_03",
+      "cut": 18,
+      "vertices": 2526,
+      "faces": 4837,
+      "off_sha256": "9bc7285ed113b0b761c3da01ca0cbcddd861bfb888f3bad6ad2c6de25318e38e"
+    },
+    "cuts_18_hippo_05": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_05",
+      "cut": 18,
+      "vertices": 2373,
+      "faces": 4656,
+      "off_sha256": "e3569319bbc482a74486c3b2c84c1e30f57ffecd379d65401c8aa8e1fc9e4fc4"
+    },
+    "cuts_18_horse_06": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_06",
+      "cut": 18,
+      "vertices": 2399,
+      "faces": 4751,
+      "off_sha256": "c676aafc8ecdd245b3e70111e03d6fb36b22fb6fa3dadcc1f5779eec5d01e31d"
+    },
+    "cuts_18_horse_10": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_10",
+      "cut": 18,
+      "vertices": 3280,
+      "faces": 6499,
+      "off_sha256": "c5c41e5c6aec47874fb92cf8074add2994139d919f2204152535060aee87e00d"
+    },
+    "cuts_19_hippo_03": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_03",
+      "cut": 19,
+      "vertices": 2974,
+      "faces": 5904,
+      "off_sha256": "31d131cb94f345655fca40a268da39aa765c376b551a93db04a98dc437346cf1"
+    },
+    "cuts_19_hippo_06": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_06",
+      "cut": 19,
+      "vertices": 2513,
+      "faces": 4845,
+      "off_sha256": "88f1875b358b8103c713b7448339448d19e0cf41582324252fcb4d6ea5558338"
+    },
+    "cuts_1_cougar_01": {
+      "split": "official_test",
+      "species": "cougar",
+      "identity": "cougar_01",
+      "cut": 1,
+      "vertices": 2581,
+      "faces": 5051,
+      "off_sha256": "352e8307c4143d2e361ec961db49dc1b968ee21b5165c107c2614da8c33909dc"
+    },
+    "cuts_1_horse_05": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_05",
+      "cut": 1,
+      "vertices": 2507,
+      "faces": 4911,
+      "off_sha256": "6354970889c626276e2c7324110027dd02c5245412d10acf8deaed5f488dcf55"
+    },
+    "cuts_20_hippo_05": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_05",
+      "cut": 20,
+      "vertices": 2370,
+      "faces": 4702,
+      "off_sha256": "6fdf7c3c7b2eb427c85f04d4f912964429cce9b7559875205274c8c9432be744"
+    },
+    "cuts_20_horse_01": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_01",
+      "cut": 20,
+      "vertices": 2707,
+      "faces": 5367,
+      "off_sha256": "41232d252e55ad53332b92e724887237f8744cac058f936785ce45922b3801fa"
+    },
+    "cuts_20_horse_03": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_03",
+      "cut": 20,
+      "vertices": 2640,
+      "faces": 5221,
+      "off_sha256": "e1b40b564465373d1851965ba3594585bab9ec3a9cbf7658a1f565bf4ba98733"
+    },
+    "cuts_21_cougar_04": {
+      "split": "official_test",
+      "species": "cougar",
+      "identity": "cougar_04",
+      "cut": 21,
+      "vertices": 2459,
+      "faces": 4847,
+      "off_sha256": "50e60aedcbc106decf8bd31aa91c8f82b3ecc598927439e5bbe32ed6469b5d80"
+    },
+    "cuts_21_hippo_02": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_02",
+      "cut": 21,
+      "vertices": 2462,
+      "faces": 4880,
+      "off_sha256": "524d77a1c63f004df92b9a96335f0a6b2f8c070a9bfedb7aa6a54f99c4976fd8"
+    },
+    "cuts_21_horse_07": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_07",
+      "cut": 21,
+      "vertices": 2420,
+      "faces": 4800,
+      "off_sha256": "f62ac37cbc42ee2499b8543ac3751338f6840bc15041c8f84557b1a37a064a79"
+    },
+    "cuts_22_cougar_02": {
+      "split": "official_test",
+      "species": "cougar",
+      "identity": "cougar_02",
+      "cut": 22,
+      "vertices": 2742,
+      "faces": 5421,
+      "off_sha256": "185677e21ca1b50aa69eb5eeae98f78052170787994dec4156ca93d5d68e5576"
+    },
+    "cuts_22_cougar_04": {
+      "split": "official_test",
+      "species": "cougar",
+      "identity": "cougar_04",
+      "cut": 22,
+      "vertices": 2210,
+      "faces": 4295,
+      "off_sha256": "526b416db8e6672c4731106c56542a766b8324afab36e9dc796f1f55c319760c"
+    },
+    "cuts_22_hippo_02": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_02",
+      "cut": 22,
+      "vertices": 1971,
+      "faces": 3881,
+      "off_sha256": "223a4d657ceafc792f7719df4ac0b427494c19a8819ce832878cb71a51e6cddc"
+    },
+    "cuts_22_horse_06": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_06",
+      "cut": 22,
+      "vertices": 2836,
+      "faces": 5617,
+      "off_sha256": "117bf5ed393ed34029d1933b673f8e164306fff336eb5546a6ac6c25ac9c2406"
+    },
+    "cuts_22_horse_08": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_08",
+      "cut": 22,
+      "vertices": 2334,
+      "faces": 4608,
+      "off_sha256": "b4a4342dfbd545ac8b948b2bbb80ee8d9378b55a413e42e4a4379d4dc2b7ca4f"
+    },
+    "cuts_23_hippo_02": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_02",
+      "cut": 23,
+      "vertices": 1975,
+      "faces": 3861,
+      "off_sha256": "981e5324874ebd4c1edbcfdc1700a63b01fefb332dff64bfd70c9f69346ea0f6"
+    },
+    "cuts_23_hippo_05": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_05",
+      "cut": 23,
+      "vertices": 2244,
+      "faces": 4360,
+      "off_sha256": "eb9cf64af70ba9e298605b8f448993b318e8aee238e1f998192cb901ff542fc3"
+    },
+    "cuts_23_hippo_06": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_06",
+      "cut": 23,
+      "vertices": 2035,
+      "faces": 3977,
+      "off_sha256": "5d0e0a1a08949a2e7a40c0c828de0932ea2a6cedaa192ce7d7424167b3c01c3a"
+    },
+    "cuts_23_horse_01": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_01",
+      "cut": 23,
+      "vertices": 2281,
+      "faces": 4441,
+      "off_sha256": "578525fd2d948b6c17f3c2834842be4d24996fbec0949d7d02c664d81a364b07"
+    },
+    "cuts_23_horse_05": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_05",
+      "cut": 23,
+      "vertices": 2275,
+      "faces": 4464,
+      "off_sha256": "9c4c8db8622b8fe20d4215708a997c2b997dbce9c59255469df6f2ed3a0330f3"
+    },
+    "cuts_23_horse_08": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_08",
+      "cut": 23,
+      "vertices": 2977,
+      "faces": 5820,
+      "off_sha256": "d8ab153f4490602a01dea120e033a00da371a49665b314c8b6752a0d95d040c8"
+    },
+    "cuts_24_hippo_06": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_06",
+      "cut": 24,
+      "vertices": 2031,
+      "faces": 3989,
+      "off_sha256": "2ca8ffcfddd88ab0b844dbee87311df8947a279d83520f52cc438b9bb95c2b98"
+    },
+    "cuts_24_horse_08": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_08",
+      "cut": 24,
+      "vertices": 3072,
+      "faces": 6004,
+      "off_sha256": "704d5db079cc9ee6cf6f1d42e78d5e319081d958be161836652630cfd14d7891"
+    },
+    "cuts_25_hippo_01": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_01",
+      "cut": 25,
+      "vertices": 2124,
+      "faces": 4164,
+      "off_sha256": "c1a5a8aecc294a1ef1be5efe2a7b80255382b283b6dcf3b189dba656a1823b37"
+    },
+    "cuts_25_hippo_02": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_02",
+      "cut": 25,
+      "vertices": 2719,
+      "faces": 5269,
+      "off_sha256": "1e4c7f2ce0bb38a29d80f1e1e8f90cf170d54adc7fb59d26f79695fd9f02b8e1"
+    },
+    "cuts_2_hippo_03": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_03",
+      "cut": 2,
+      "vertices": 2609,
+      "faces": 5104,
+      "off_sha256": "ba82d6229d9bcbda01fa4ae11171001e34a3e194feadeb9740f21abf56476e0b"
+    },
+    "cuts_2_hippo_05": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_05",
+      "cut": 2,
+      "vertices": 2056,
+      "faces": 4027,
+      "off_sha256": "7b468958449d1ff6009cfeb721965182eccc13ba5305b2a32bbb26dbc64d2e96"
+    },
+    "cuts_3_hippo_03": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_03",
+      "cut": 3,
+      "vertices": 2450,
+      "faces": 4811,
+      "off_sha256": "2373719c30bf99555fdce0f85f5612ca988e0bf49625c4a1b94156be4ed1eb2b"
+    },
+    "cuts_3_hippo_04": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_04",
+      "cut": 3,
+      "vertices": 2666,
+      "faces": 5145,
+      "off_sha256": "6f816c9c7167b9ec4682de291d253ea20c76b58489c071467f9baec205d3ebce"
+    },
+    "cuts_3_horse_03": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_03",
+      "cut": 3,
+      "vertices": 959,
+      "faces": 1867,
+      "off_sha256": "d5f16dc8a615d069053edd533210defd624c1c22fa7c93afbf774f540f439a58"
+    },
+    "cuts_3_horse_07": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_07",
+      "cut": 3,
+      "vertices": 2669,
+      "faces": 5242,
+      "off_sha256": "96ba3b37584de3b414a09f9f4cfb35b99ad52596443f76f55455d400a1277235"
+    },
+    "cuts_4_cougar_04": {
+      "split": "official_test",
+      "species": "cougar",
+      "identity": "cougar_04",
+      "cut": 4,
+      "vertices": 2029,
+      "faces": 3975,
+      "off_sha256": "439641028f2965d37d5a6eb3d28b1ae44fd3044e5ad5984adffe6e8d8a99883d"
+    },
+    "cuts_4_hippo_01": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_01",
+      "cut": 4,
+      "vertices": 2547,
+      "faces": 4981,
+      "off_sha256": "ca959459e36affea40ae50ad81ca7d9ea17475c235b76feddcb6cdb5fd4199ff"
+    },
+    "cuts_4_hippo_04": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_04",
+      "cut": 4,
+      "vertices": 2481,
+      "faces": 4762,
+      "off_sha256": "87b4f6f6b526b86ec4d936c95ab6405909665f4d85a72ec77e27f2aeef6eb8f6"
+    },
+    "cuts_4_horse_01": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_01",
+      "cut": 4,
+      "vertices": 2581,
+      "faces": 5091,
+      "off_sha256": "0e315070888463913b73b7386b4b28b9fd53d231546fb2a605aeeefc00be3e06"
+    },
+    "cuts_4_horse_06": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_06",
+      "cut": 4,
+      "vertices": 2217,
+      "faces": 4343,
+      "off_sha256": "bfd98d8b1990132ed6cbe58d861d813d320a66e533ae79985aa65bff3695f4fe"
+    },
+    "cuts_5_cougar_02": {
+      "split": "official_test",
+      "species": "cougar",
+      "identity": "cougar_02",
+      "cut": 5,
+      "vertices": 3204,
+      "faces": 6299,
+      "off_sha256": "88951014ed10c4d55246291a353299e838b3fd071810565dda1f3cd47b2ed07e"
+    },
+    "cuts_6_cougar_01": {
+      "split": "official_test",
+      "species": "cougar",
+      "identity": "cougar_01",
+      "cut": 6,
+      "vertices": 2391,
+      "faces": 4646,
+      "off_sha256": "ee98fca0bb0a993d2ac3f0abd37020be1fb7166f8c5819b61e0f51f7dc3f4324"
+    },
+    "cuts_6_hippo_04": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_04",
+      "cut": 6,
+      "vertices": 2564,
+      "faces": 4911,
+      "off_sha256": "dfeab96527a206c7d8728eb6f02504e70c85cf29f341b3ec9a708fe6045603a4"
+    },
+    "cuts_6_horse_02": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_02",
+      "cut": 6,
+      "vertices": 3061,
+      "faces": 6042,
+      "off_sha256": "168b91c3e6f4040653d074f3ebf5fb7f4d8cc251b1e93e4756743bc2fd5e5b6f"
+    },
+    "cuts_6_horse_08": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_08",
+      "cut": 6,
+      "vertices": 2470,
+      "faces": 4867,
+      "off_sha256": "7d0578b9ff920b7c95e64c8d89b505206d0fea342146d288bc30b047a3e1af16"
+    },
+    "cuts_6_horse_10": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_10",
+      "cut": 6,
+      "vertices": 2576,
+      "faces": 5108,
+      "off_sha256": "4f61e5758640249994ac56b9cae96c7c251b2ee8acc4b1bf84c83d05550d08ae"
+    },
+    "cuts_7_hippo_05": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_05",
+      "cut": 7,
+      "vertices": 2803,
+      "faces": 5397,
+      "off_sha256": "099ceaeea9a197b342eaace48fd7eaf696885c57275723bb38f959dc77c088a8"
+    },
+    "cuts_7_horse_05": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_05",
+      "cut": 7,
+      "vertices": 2747,
+      "faces": 5299,
+      "off_sha256": "526aa359e24476a2503cf71f077f1568115f589827f97793335f22120a88f762"
+    },
+    "cuts_7_horse_06": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_06",
+      "cut": 7,
+      "vertices": 3134,
+      "faces": 6149,
+      "off_sha256": "4aa1303bc954c3aebe0295d8616a2915d98c45abdc23be50590b22ae47de0c41"
+    },
+    "cuts_7_horse_10": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_10",
+      "cut": 7,
+      "vertices": 2458,
+      "faces": 4798,
+      "off_sha256": "b3567f6ad9fa183f964f1e581fdb14e1a6c2184844fe4afea11b49edaaf30fb5"
+    },
+    "cuts_8_horse_02": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_02",
+      "cut": 8,
+      "vertices": 2177,
+      "faces": 4288,
+      "off_sha256": "92fd86c0e8387e219e83956458249b95d38e15acf4ae14f80122807c96afd128"
+    },
+    "cuts_8_horse_08": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_08",
+      "cut": 8,
+      "vertices": 3213,
+      "faces": 6370,
+      "off_sha256": "58585955bac28ed22ae10a14202d34f087fb459bc1093a3da42a82fdb92453a7"
+    },
+    "cuts_9_cougar_02": {
+      "split": "official_test",
+      "species": "cougar",
+      "identity": "cougar_02",
+      "cut": 9,
+      "vertices": 2297,
+      "faces": 4534,
+      "off_sha256": "7ee3cdf7aadb2fdc8dcd4a39c361cc81fee66ffad843e55edd128e31c3008eec"
+    },
+    "cuts_9_cougar_03": {
+      "split": "official_test",
+      "species": "cougar",
+      "identity": "cougar_03",
+      "cut": 9,
+      "vertices": 2620,
+      "faces": 5183,
+      "off_sha256": "11e93301f0465ccc58f9487c8af973c785ef16aba68d79b6f451c0f47cad69d6"
+    },
+    "cuts_9_hippo_03": {
+      "split": "official_test",
+      "species": "hippo",
+      "identity": "hippo_03",
+      "cut": 9,
+      "vertices": 2250,
+      "faces": 4457,
+      "off_sha256": "04592d22f9d6f9b172484f98e2f3e6057868dbe85420e1ca52f40c2d16fb1b65"
+    },
+    "cuts_9_horse_01": {
+      "split": "official_test",
+      "species": "horse",
+      "identity": "horse_01",
+      "cut": 9,
+      "vertices": 2989,
+      "faces": 5941,
+      "off_sha256": "bc2bba24fc2e77b74c3f374b6b4b44ee3313fa231665ba98e0abf19623465b81"
+    }
+  },
+  "batches": [
+    [
+      "cuts_1_cougar_01",
+      "cuts_3_hippo_04",
+      "cuts_11_horse_07",
+      "cuts_18_cougar_01",
+      "cuts_14_horse_10",
+      "cuts_3_hippo_03",
+      "cuts_4_hippo_01",
+      "cuts_3_horse_07",
+      "cuts_14_horse_02",
+      "cuts_10_cougar_03",
+      "cuts_22_hippo_02",
+      "cuts_18_horse_06",
+      "cuts_4_horse_01"
+    ],
+    [
+      "cuts_11_hippo_01",
+      "cuts_6_horse_08",
+      "cuts_19_hippo_06",
+      "cuts_21_hippo_02",
+      "cuts_16_horse_02",
+      "cuts_9_cougar_02",
+      "cuts_16_horse_06",
+      "cuts_6_horse_02",
+      "cuts_20_horse_01",
+      "cuts_0_horse_04",
+      "cuts_16_cougar_01",
+      "cuts_25_hippo_01",
+      "cuts_5_cougar_02"
+    ],
+    [
+      "cuts_18_cougar_02",
+      "cuts_21_horse_07",
+      "cuts_19_hippo_03",
+      "cuts_25_hippo_02",
+      "cuts_23_horse_05",
+      "cuts_0_hippo_05",
+      "cuts_4_cougar_04",
+      "cuts_6_horse_10",
+      "cuts_17_horse_10",
+      "cuts_7_horse_06",
+      "cuts_10_horse_05",
+      "cuts_0_hippo_01",
+      "cuts_23_horse_01"
+    ],
+    [
+      "cuts_4_hippo_04",
+      "cuts_0_horse_07",
+      "cuts_14_cougar_04",
+      "cuts_15_horse_01",
+      "cuts_9_cougar_03",
+      "cuts_18_hippo_05",
+      "cuts_6_cougar_01",
+      "cuts_8_horse_02",
+      "cuts_1_horse_05",
+      "cuts_12_hippo_01",
+      "cuts_15_horse_09",
+      "cuts_18_horse_10",
+      "cuts_22_horse_06"
+    ],
+    [
+      "cuts_13_hippo_04",
+      "cuts_24_hippo_06",
+      "cuts_7_horse_10",
+      "cuts_13_hippo_03",
+      "cuts_20_hippo_05",
+      "cuts_11_hippo_05",
+      "cuts_23_hippo_02",
+      "cuts_10_hippo_03",
+      "cuts_20_horse_03",
+      "cuts_23_hippo_05",
+      "cuts_9_horse_01",
+      "cuts_9_hippo_03",
+      "cuts_24_horse_08"
+    ],
+    [
+      "cuts_11_cougar_03",
+      "cuts_3_horse_03",
+      "cuts_11_horse_08",
+      "cuts_0_cougar_04",
+      "cuts_2_hippo_05",
+      "cuts_22_cougar_04",
+      "cuts_7_hippo_05",
+      "cuts_17_hippo_02",
+      "cuts_7_horse_05",
+      "cuts_2_hippo_03",
+      "cuts_23_horse_08",
+      "cuts_16_hippo_01",
+      "cuts_4_horse_06"
+    ],
+    [
+      "cuts_16_horse_09",
+      "cuts_23_hippo_06",
+      "cuts_16_horse_01",
+      "cuts_6_hippo_04",
+      "cuts_21_cougar_04",
+      "cuts_22_horse_08",
+      "cuts_18_hippo_03",
+      "cuts_12_horse_10",
+      "cuts_8_horse_08",
+      "cuts_12_horse_06",
+      "cuts_22_cougar_02"
+    ]
+  ]
+}

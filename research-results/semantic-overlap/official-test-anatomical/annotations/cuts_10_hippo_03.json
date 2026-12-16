@@ -1,0 +1,117 @@
+{
+  "mesh": "cuts_10_hippo_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "549bcd315fa8a56f7990ff3a34aa12b1dd9289dd1ecd940569ef838be7443676",
+  "packet_sha256": "40803903c57d72ba4290e48953f6f27788a477317580fd291ac5a9075ddfdb3c",
+  "regions": [
+    {
+      "partfield_id": 150,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        10,
+        15
+      ],
+      "justification": "Pelvic surface surrounding short tail above hind foot."
+    },
+    {
+      "partfield_id": 530,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        10,
+        15
+      ],
+      "justification": "Bent front leg just behind jaw."
+    },
+    {
+      "partfield_id": 547,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        10,
+        15
+      ],
+      "justification": "Abdominal underside rising to shoulder."
+    },
+    {
+      "partfield_id": 3316,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        10,
+        15
+      ],
+      "justification": "Broad lateral barrel."
+    },
+    {
+      "partfield_id": 4562,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        10
+      ],
+      "justification": "Mouth and lower jaw."
+    },
+    {
+      "partfield_id": 4901,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24
+      ],
+      "justification": "Rounded upper muzzle tip."
+    },
+    {
+      "partfield_id": 5023,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        15
+      ],
+      "justification": "Hind foot below rump."
+    },
+    {
+      "partfield_id": 5152,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Upper cheek and ear behind muzzle."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_25_hippo_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "3c1634fe3abc56a04ab26c5d8e2ac1e3f2dbd950d286562ca24c3060eb9a107f",
+  "packet_sha256": "b7dbb150b843ba805799dbb3850ebdd5210d5493a789f10909e73d18873a3245",
+  "regions": [
+    {
+      "partfield_id": 11,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        10,
+        13
+      ],
+      "justification": "Broad flank above belly."
+    },
+    {
+      "partfield_id": 309,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        10,
+        13
+      ],
+      "justification": "Rear leg beneath croup."
+    },
+    {
+      "partfield_id": 718,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "neck",
+        "head"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        10
+      ],
+      "justification": "Ringed partial projection extends toward rounded anterior tip."
+    },
+    {
+      "partfield_id": 1322,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Continuous side from cropped belly up to rump."
+    },
+    {
+      "partfield_id": 1845,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        10,
+        13,
+        9
+      ],
+      "justification": "Rounded haunch around tail base."
+    },
+    {
+      "partfield_id": 2088,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Short pendant tail."
+    },
+    {
+      "partfield_id": 2851,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        10,
+        9
+      ],
+      "justification": "Opposite hind foot and shank."
+    },
+    {
+      "partfield_id": 4924,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        10,
+        13
+      ],
+      "justification": "Rounded muzzle-like end of anterior projection."
+    }
+  ]
+}

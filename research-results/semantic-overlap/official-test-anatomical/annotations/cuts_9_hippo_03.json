@@ -1,0 +1,115 @@
+{
+  "mesh": "cuts_9_hippo_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "df295af4fa8efdb73024559684277bd82bd6da7f3c618aa5d800e6ee1745f463",
+  "packet_sha256": "d88f2cd59d143c23354e18ce4c285ed27fa970059c55662dfd9fe59da7df5087",
+  "regions": [
+    {
+      "partfield_id": 361,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        0,
+        14
+      ],
+      "justification": "Hind foot beneath croup."
+    },
+    {
+      "partfield_id": 376,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        0,
+        9
+      ],
+      "justification": "Opposite rear foot under rump."
+    },
+    {
+      "partfield_id": 1473,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        0,
+        9
+      ],
+      "justification": "Bent front leg at anterior edge of barrel."
+    },
+    {
+      "partfield_id": 1781,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        0,
+        14,
+        9
+      ],
+      "justification": "Pelvic surface above rear limbs around tail root."
+    },
+    {
+      "partfield_id": 2053,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        0,
+        9
+      ],
+      "justification": "Broad flank and belly."
+    },
+    {
+      "partfield_id": 2276,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        14
+      ],
+      "justification": "Tiny posterior protrusion has no qualifying view."
+    },
+    {
+      "partfield_id": 3210,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        0,
+        14,
+        9
+      ],
+      "justification": "Back and opposite flank of barrel."
+    },
+    {
+      "partfield_id": 3844,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        14
+      ],
+      "justification": "Small distal foot patch lacks qualifying visibility."
+    }
+  ]
+}

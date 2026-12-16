@@ -1,0 +1,28 @@
+{
+  "name": "cuts_10_hippo_03",
+  "provenance": {
+    "commit": "373025dbd283bb44cc4a6dc78c99994dbc91de32",
+    "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checkpoint": "/home/s23ahigu_hpc/PartField/model/model_objaverse.ckpt",
+    "checkpoint_sha256": "463efc8a3afd3913142aa025e0125c00f16ef452b8de6a132ebe32bbe7877ee4",
+    "config_sha256": "a258a27c48618075b9d9890fc3039220a8732995261761c378a8ba67e78ad500",
+    "torch": "2.4.0+cu124",
+    "python": "3.10.8",
+    "numpy": "2.2.6",
+    "gpu": "NVIDIA A40",
+    "level": 8,
+    "max_levels": 12,
+    "adjacency_option": 0,
+    "preprocess_mesh": false
+  },
+  "geometry": {
+    "vertices": 2696,
+    "faces": 5182,
+    "ordered": true
+  },
+  "files": {
+    "faces.npy": "03b3c270b57ec8529ddf37e3b3521d80513d677d580133a1c2099345b5817bab",
+    "cuts_10_hippo_03.off": "de8084978bf4b659beba9f33f0f33f0d1aef0faaf6546d17db24c1b34be8ef91",
+    "mesh.ply": "36bd348bb4cc00d89eb1907f5efa68e28aa5a3f97e227bedbaea2c86fde28cb9"
+  }
+}

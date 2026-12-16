@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_9_cougar_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "8ababe7121be898268b008c3569550a9931082367f93eafa38a8f824b0465338",
+  "packet_sha256": "c83fb109f924f272917d6cd4a5c45b91a4e17c6f0a4cd57d0104a04c07dc88fd",
+  "regions": [
+    {
+      "partfield_id": 925,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        9
+      ],
+      "justification": "Brow and upper face."
+    },
+    {
+      "partfield_id": 1453,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        9
+      ],
+      "justification": "Chest and cropped trunk above legs."
+    },
+    {
+      "partfield_id": 2207,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        13
+      ],
+      "justification": "Ear and cheek."
+    },
+    {
+      "partfield_id": 2962,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        9,
+        13
+      ],
+      "justification": "Truncated front limb under chest."
+    },
+    {
+      "partfield_id": 3499,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        14,
+        9,
+        13
+      ],
+      "justification": "Broad neck continues over shoulder to trunk cut."
+    },
+    {
+      "partfield_id": 3773,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        13
+      ],
+      "justification": "Upper muzzle."
+    },
+    {
+      "partfield_id": 4144,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        9,
+        13
+      ],
+      "justification": "Extended foreleg and paw."
+    },
+    {
+      "partfield_id": 4708,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        13
+      ],
+      "justification": "Tiny lower lip with no qualifying area."
+    }
+  ]
+}

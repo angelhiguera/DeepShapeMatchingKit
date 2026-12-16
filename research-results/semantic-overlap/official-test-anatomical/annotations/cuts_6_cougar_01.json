@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_6_cougar_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "e1837ba5742d980d9295cddd01b2534c22a474a697836b7e4554c7361d8bb16a",
+  "packet_sha256": "5fd2e68c5a27f706b288435b4b1aca4b296fe9b1769d6354eb4922385da6adb6",
+  "regions": [
+    {
+      "partfield_id": 205,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        6,
+        14
+      ],
+      "justification": "Rounded pelvic surface abutting base of long tail."
+    },
+    {
+      "partfield_id": 473,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        6,
+        14
+      ],
+      "justification": "Side of cropped barrel."
+    },
+    {
+      "partfield_id": 754,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        6,
+        14,
+        15
+      ],
+      "justification": "Shaft of tail from rump."
+    },
+    {
+      "partfield_id": 855,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "neck",
+        "torso"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        6
+      ],
+      "justification": "Isolated anterior cut end, neck boundary unclear."
+    },
+    {
+      "partfield_id": 1882,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        6,
+        15
+      ],
+      "justification": "Belly in front of hindquarters."
+    },
+    {
+      "partfield_id": 2334,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        6,
+        15
+      ],
+      "justification": "Anterior chest and stump of front leg."
+    },
+    {
+      "partfield_id": 4232,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        6,
+        14,
+        15
+      ],
+      "justification": "Hind leg beside tail."
+    },
+    {
+      "partfield_id": 4542,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Distal end of long tail."
+    }
+  ]
+}

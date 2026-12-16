@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_11_horse_07",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "0266144cf7fc4b3d4328ba727dbc3f964ffefb4e2b0a451154c7fca61a6d8153",
+  "packet_sha256": "75f3c1ed88b2c2a926e3df2f6e51fe17ffac0526549da3fd03226a3d3c8af8c6",
+  "regions": [
+    {
+      "partfield_id": 59,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        0,
+        3,
+        19
+      ],
+      "justification": "Shoulder-side body surface behind the neck."
+    },
+    {
+      "partfield_id": 246,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        0,
+        3,
+        19
+      ],
+      "justification": "Chest and proximal portion of the extended front limb."
+    },
+    {
+      "partfield_id": 379,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        0,
+        3,
+        19
+      ],
+      "justification": "Folded limb adjoining the shoulder, partly hidden at attachment."
+    },
+    {
+      "partfield_id": 396,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        0,
+        3,
+        19
+      ],
+      "justification": "Extended distal leg beneath shoulder."
+    },
+    {
+      "partfield_id": 649,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        0,
+        19
+      ],
+      "justification": "Crown and upper muzzle."
+    },
+    {
+      "partfield_id": 1468,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        0,
+        3,
+        19
+      ],
+      "justification": "Cheek, muzzle and lower jaw."
+    },
+    {
+      "partfield_id": 3180,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        0,
+        3,
+        19
+      ],
+      "justification": "Narrow span from skull to shoulder."
+    },
+    {
+      "partfield_id": 5093,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        0,
+        3,
+        19
+      ],
+      "justification": "Turned foot at the end of the folded limb."
+    }
+  ]
+}

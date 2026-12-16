@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_7_horse_10",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "d30248e284d037ab7cbcdc637e019b2e776a5f4cc05bace2c7ab1b106d0af843",
+  "packet_sha256": "db9c36609b495006534ccacc3e119d6874657ff000f40d22d97127acd850514d",
+  "regions": [
+    {
+      "partfield_id": 782,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        12
+      ],
+      "justification": "Ear and torn side of face."
+    },
+    {
+      "partfield_id": 822,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        5,
+        16
+      ],
+      "justification": "Opposite ear and adjacent skull."
+    },
+    {
+      "partfield_id": 1441,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        5,
+        16
+      ],
+      "justification": "Upright curved tail."
+    },
+    {
+      "partfield_id": 1517,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        5,
+        12,
+        16
+      ],
+      "justification": "Croup extends onto proximal rear thigh."
+    },
+    {
+      "partfield_id": 1626,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        5,
+        12,
+        16
+      ],
+      "justification": "Opposite hind leg below tail base."
+    },
+    {
+      "partfield_id": 1791,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        5,
+        12,
+        16
+      ],
+      "justification": "Anterior barrel slopes forward along lower neck."
+    },
+    {
+      "partfield_id": 2261,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        5,
+        12
+      ],
+      "justification": "Rear leg extending from haunch."
+    },
+    {
+      "partfield_id": 3774,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        5,
+        12,
+        16
+      ],
+      "justification": "Nape continues back toward withers."
+    }
+  ]
+}

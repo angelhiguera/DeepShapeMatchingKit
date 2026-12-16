@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_9_cougar_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "a1f2b1abb3e4b19cdc0b67ee237e2a18561aa6567c52df89e98adb00bd0b8a6a",
+  "packet_sha256": "e8a9a1229874f0fb6e64f56d6b9e60e3192d387b3470942a01c7ddb4830e8869",
+  "regions": [
+    {
+      "partfield_id": 868,
+      "primary": "hindquarters",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        14,
+        13
+      ],
+      "justification": "Dorsal rump extends forward across cropped flank."
+    },
+    {
+      "partfield_id": 871,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        13,
+        9
+      ],
+      "justification": "Belly in front of hind thighs."
+    },
+    {
+      "partfield_id": 1250,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        9
+      ],
+      "justification": "Upper and middle hind limb alongside hanging tail."
+    },
+    {
+      "partfield_id": 1454,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        13
+      ],
+      "justification": "Proximal shaft of tail between rear legs."
+    },
+    {
+      "partfield_id": 1713,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        13,
+        9
+      ],
+      "justification": "Opposite broad hind thigh and shank."
+    },
+    {
+      "partfield_id": 1979,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        9
+      ],
+      "justification": "Paw below hind leg."
+    },
+    {
+      "partfield_id": 2495,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        13,
+        9
+      ],
+      "justification": "Curved distal tail tip."
+    },
+    {
+      "partfield_id": 2923,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        13,
+        9
+      ],
+      "justification": "Opposite hind paw."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_20_horse_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "3fd591f136ca603cfd8483bf0e16482b77c1757594c2c0ff79105583ab2690fa",
+  "packet_sha256": "af629302c19730ec4dee8282e5cb0f33795a456b70fa23ee5e1826b238aa21e3",
+  "regions": [
+    {
+      "partfield_id": 967,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        0,
+        10
+      ],
+      "justification": "Broad back and flank between shoulders and rump."
+    },
+    {
+      "partfield_id": 1079,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        0,
+        10,
+        11
+      ],
+      "justification": "Long tapered appendage from croup."
+    },
+    {
+      "partfield_id": 1484,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        0,
+        10,
+        11
+      ],
+      "justification": "Front leg at headless cut end opposite tail."
+    },
+    {
+      "partfield_id": 2771,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        0,
+        10,
+        11
+      ],
+      "justification": "Rear leg alongside tail."
+    },
+    {
+      "partfield_id": 3068,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        0,
+        10,
+        11
+      ],
+      "justification": "Opposite front leg beneath anterior edge."
+    },
+    {
+      "partfield_id": 3509,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        0,
+        10,
+        11
+      ],
+      "justification": "Pelvic patch over hind thighs."
+    },
+    {
+      "partfield_id": 3846,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        0,
+        11
+      ],
+      "justification": "Belly between the two pairs of legs."
+    },
+    {
+      "partfield_id": 3974,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        0,
+        10,
+        11
+      ],
+      "justification": "Sloping hind limb beneath tail base."
+    }
+  ]
+}

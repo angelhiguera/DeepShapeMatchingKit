@@ -1,0 +1,23 @@
+{
+  "original": "../anatomical-expansion-v2/prompt-provenance.json",
+  "visual_instructions": "../anatomical-expansion-v2/annotation-prompt.md",
+  "visual_instruction_sha256": "b6b174338c856120fae3c15d9e03f4b2c29be9d3d61fa1986891c4099f1ac844",
+  "packet_template": "scripts/semantic_overlap/annotation_prompt.md",
+  "packet_template_sha256": "284db1c556fd0d697e37fb87bd61cfb2200a52101ea3a91f6eaa8433cb0c4ac7",
+  "visual_model": {
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "source": "Active native annotation session turn configuration",
+    "sampling_parameters": "Not exposed"
+  },
+  "marvin_scratch": "/lustre/scratch/data/s23ahigu_hpc-echomatch/official-test-anatomical-ieaoqT",
+  "partfield_jobs": [
+    29649483,
+    29649484,
+    29649485,
+    29649486,
+    29649487,
+    29649488,
+    29649489
+  ]
+}

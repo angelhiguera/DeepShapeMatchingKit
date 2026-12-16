@@ -1,0 +1,126 @@
+{
+  "mesh": "cuts_12_hippo_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "0810b28124e73c6423c9531cfdb02a3b612ba54c14a59e119294b50d7da45f4c",
+  "packet_sha256": "a0491c424d7af22394c6ee9dce7286775e96e8703060ad4f95efa07eee88644b",
+  "regions": [
+    {
+      "partfield_id": 1091,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        6,
+        14,
+        18
+      ],
+      "justification": "Lower jaw beneath the open mouth."
+    },
+    {
+      "partfield_id": 1896,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        6,
+        14,
+        18
+      ],
+      "justification": "Chest and proximal forelimb adjoining foot."
+    },
+    {
+      "partfield_id": 3384,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        6,
+        14,
+        18
+      ],
+      "justification": "Crown and cheek continue down side of neck."
+    },
+    {
+      "partfield_id": 3922,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        6,
+        14,
+        18
+      ],
+      "justification": "Rounded upper muzzle."
+    },
+    {
+      "partfield_id": 4670,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        6,
+        14
+      ],
+      "justification": "Distal front foot below chest."
+    },
+    {
+      "partfield_id": 4901,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        6,
+        14,
+        18
+      ],
+      "justification": "Opposite full front leg and toes."
+    },
+    {
+      "partfield_id": 4995,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        6,
+        18
+      ],
+      "justification": "Underjaw passes onto throat."
+    },
+    {
+      "partfield_id": 5384,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        6,
+        18
+      ],
+      "justification": "Lips and cheek around mouth opening."
+    }
+  ]
+}

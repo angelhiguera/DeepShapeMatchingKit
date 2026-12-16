@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_18_horse_10",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "3dc3eed1e1a26a3d61746ca0f48219e8dc8dca876fb3544a79e26b1d84943a82",
+  "packet_sha256": "f37690a3e58c369722e9d6626ca3e4097236e041af392fa38e60497d6398b3ef",
+  "regions": [
+    {
+      "partfield_id": 516,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        17,
+        24,
+        25
+      ],
+      "justification": "Front leg beneath the neck."
+    },
+    {
+      "partfield_id": 659,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        17,
+        24,
+        25
+      ],
+      "justification": "Ear and adjacent upper face."
+    },
+    {
+      "partfield_id": 703,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        17,
+        25
+      ],
+      "justification": "Opposite projecting ear."
+    },
+    {
+      "partfield_id": 1162,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        17,
+        24,
+        25
+      ],
+      "justification": "Broad neck continues into shoulder."
+    },
+    {
+      "partfield_id": 2201,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        17,
+        24,
+        25
+      ],
+      "justification": "Long side of face and nose."
+    },
+    {
+      "partfield_id": 2744,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        17
+      ],
+      "justification": "Opposite side of muzzle."
+    },
+    {
+      "partfield_id": 4349,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        17,
+        24
+      ],
+      "justification": "Chest and shoulder narrow toward throat."
+    },
+    {
+      "partfield_id": 5302,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        17,
+        24
+      ],
+      "justification": "Opposite front foot and shank."
+    }
+  ]
+}

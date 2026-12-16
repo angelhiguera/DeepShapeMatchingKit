@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_14_horse_10",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "12b62d069cee5a199e94e52a0f3b356b15562a6cd61c590d9feae0931ff936e4",
+  "packet_sha256": "8cb7431a1bdf11740c8c2237865a663a9e809f2ecc183c42420aa04d66ccc2fc",
+  "regions": [
+    {
+      "partfield_id": 1460,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        14,
+        17
+      ],
+      "justification": "Curved appendage arising at the rump."
+    },
+    {
+      "partfield_id": 1936,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        4,
+        14,
+        17
+      ],
+      "justification": "Dorsal barrel continues back onto the croup."
+    },
+    {
+      "partfield_id": 2137,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        14
+      ],
+      "justification": "Haunch descends into a rear leg beneath tail."
+    },
+    {
+      "partfield_id": 2276,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        14,
+        17
+      ],
+      "justification": "Broad belly and flank."
+    },
+    {
+      "partfield_id": 2333,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        4,
+        14
+      ],
+      "justification": "Rump-side patch includes the opposite hind limb."
+    },
+    {
+      "partfield_id": 2740,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        17
+      ],
+      "justification": "Ear and face at the end of the neck."
+    },
+    {
+      "partfield_id": 3886,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        14,
+        17
+      ],
+      "justification": "Neck between ears and barrel."
+    },
+    {
+      "partfield_id": 4588,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        14
+      ],
+      "justification": "Tiny ear-like tip has no qualifying view."
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "mesh": "cuts_0_horse_07",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "a10fb884f2d034f4f31475f666036939718656112243e2a6f15422630a64684d",
+  "packet_sha256": "d967236d47748e844f15d0e5641beadd83d5cac0aa485761eb03fd69d36a9361",
+  "regions": [
+    {
+      "partfield_id": 7,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        2,
+        9
+      ],
+      "justification": "Cropped anterior barrel includes top of front limb."
+    },
+    {
+      "partfield_id": 998,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        9,
+        10
+      ],
+      "justification": "Rounded croup beside tail insertion."
+    },
+    {
+      "partfield_id": 1085,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        2,
+        9,
+        10
+      ],
+      "justification": "Haunch and start of hind thigh."
+    },
+    {
+      "partfield_id": 2003,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        9,
+        10
+      ],
+      "justification": "Hanging tail."
+    },
+    {
+      "partfield_id": 2804,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        9,
+        10
+      ],
+      "justification": "Lower hind limb beside tail tip."
+    },
+    {
+      "partfield_id": 3511,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        10
+      ],
+      "justification": "Upper section of flexed rear leg."
+    },
+    {
+      "partfield_id": 3614,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        9,
+        10
+      ],
+      "justification": "Opposite hind shank and hoof."
+    },
+    {
+      "partfield_id": 3860,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        9,
+        10
+      ],
+      "justification": "Foreleg below anterior edge of barrel."
+    }
+  ]
+}

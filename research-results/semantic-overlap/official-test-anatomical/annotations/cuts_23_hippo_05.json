@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_23_hippo_05",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "f843034fb1b9894e7f2a70f149eb138076db1aebc01d6ef177616fc7d672752a",
+  "packet_sha256": "676d4c2d836f8948e4922552a31f137b0fc7395ba4e453c44820880d6111a0af",
+  "regions": [
+    {
+      "partfield_id": 716,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "head",
+        "neck"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        3,
+        23
+      ],
+      "justification": "Ragged patch near the apparent cranial tip lacks clear face boundaries."
+    },
+    {
+      "partfield_id": 974,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        2,
+        23
+      ],
+      "justification": "Broad lateral body between cranial cut and rump."
+    },
+    {
+      "partfield_id": 1121,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        3
+      ],
+      "justification": "Tiny tail-like projection lacks qualifying visibility."
+    },
+    {
+      "partfield_id": 1367,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        2
+      ],
+      "justification": "Hind foot below rear surface."
+    },
+    {
+      "partfield_id": 1541,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        2
+      ],
+      "justification": "Rump beside tail root and above rear leg."
+    },
+    {
+      "partfield_id": 1596,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        23
+      ],
+      "justification": "Opposite flank of barrel."
+    },
+    {
+      "partfield_id": 2993,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        2
+      ],
+      "justification": "Distal rear leg directly under haunch."
+    },
+    {
+      "partfield_id": 3129,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        2,
+        23
+      ],
+      "justification": "Broad pelvic surface between posterior limbs."
+    }
+  ]
+}

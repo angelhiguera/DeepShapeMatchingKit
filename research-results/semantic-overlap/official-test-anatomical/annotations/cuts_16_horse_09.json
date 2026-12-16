@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_16_horse_09",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "8f000964405e3c4f4f3336eba6ef146e37df7786149881fc11b8933c8fd7e883",
+  "packet_sha256": "1dfff402e3435a62fb54f7d8e20e08233f6571d0aa5db978f73ab8f5aab63d7f",
+  "regions": [
+    {
+      "partfield_id": 227,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        18
+      ],
+      "justification": "Small visible ear and cheek."
+    },
+    {
+      "partfield_id": 743,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        6
+      ],
+      "justification": "Pendant tail from rump."
+    },
+    {
+      "partfield_id": 871,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        18
+      ],
+      "justification": "Ear and adjacent side of face."
+    },
+    {
+      "partfield_id": 1687,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        14,
+        18,
+        6
+      ],
+      "justification": "Back and flank extend forward onto neck."
+    },
+    {
+      "partfield_id": 2194,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        18,
+        6
+      ],
+      "justification": "Rounded croup surrounding tail."
+    },
+    {
+      "partfield_id": 3569,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        14,
+        18
+      ],
+      "justification": "Broad side from head base to shoulder and flank."
+    },
+    {
+      "partfield_id": 4377,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        18,
+        6
+      ],
+      "justification": "Hind leg beneath tail-bearing pelvis."
+    },
+    {
+      "partfield_id": 4426,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        6
+      ],
+      "justification": "Opposite hind limb below croup."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "cuts_11_cougar_03",
+  "provenance": {
+    "commit": "373025dbd283bb44cc4a6dc78c99994dbc91de32",
+    "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checkpoint": "/home/s23ahigu_hpc/PartField/model/model_objaverse.ckpt",
+    "checkpoint_sha256": "463efc8a3afd3913142aa025e0125c00f16ef452b8de6a132ebe32bbe7877ee4",
+    "config_sha256": "a258a27c48618075b9d9890fc3039220a8732995261761c378a8ba67e78ad500",
+    "torch": "2.4.0+cu124",
+    "python": "3.10.8",
+    "numpy": "2.2.6",
+    "gpu": "NVIDIA A40",
+    "level": 8,
+    "max_levels": 12,
+    "adjacency_option": 0,
+    "preprocess_mesh": false
+  },
+  "geometry": {
+    "vertices": 2853,
+    "faces": 5653,
+    "ordered": true
+  },
+  "files": {
+    "faces.npy": "c3b2d50f5f43a77e04f5e5e8ad45fff9d84fded6c7929921495e8eea37bc1104",
+    "mesh.ply": "ebe7e11a3cd279816c04a4531f7756333f895f2e41557d4c4861d1540c94bb64",
+    "cuts_11_cougar_03.off": "b02122aa11502a20cc7c4c0be65f927911371e6f28a57ae7de7c8898eb79b327"
+  }
+}

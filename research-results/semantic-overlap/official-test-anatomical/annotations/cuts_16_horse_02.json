@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_16_horse_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "949de17ff68a9fd05808d277e53d64ac21e0be0debe00df7d2f6e8f91de84e50",
+  "packet_sha256": "95994d49206ff15fa269067e013f547cc797cc26e7dee44cd56cc07462f62190",
+  "regions": [
+    {
+      "partfield_id": 134,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        9,
+        13,
+        17
+      ],
+      "justification": "Long neck merges with withers and forward back."
+    },
+    {
+      "partfield_id": 789,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        13,
+        17
+      ],
+      "justification": "Ears and remaining skull."
+    },
+    {
+      "partfield_id": 1301,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        13,
+        17
+      ],
+      "justification": "Anterior barrel and underside."
+    },
+    {
+      "partfield_id": 1473,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        13,
+        17
+      ],
+      "justification": "Curved tail from croup."
+    },
+    {
+      "partfield_id": 1984,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        9,
+        13
+      ],
+      "justification": "Slender limb descends beneath near haunch."
+    },
+    {
+      "partfield_id": 2418,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        13
+      ],
+      "justification": "Upper haunch below tail base."
+    },
+    {
+      "partfield_id": 2419,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        17
+      ],
+      "justification": "Broad opposite croup around root of tail."
+    },
+    {
+      "partfield_id": 2944,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        13,
+        17
+      ],
+      "justification": "Rear leg behind near haunch."
+    }
+  ]
+}

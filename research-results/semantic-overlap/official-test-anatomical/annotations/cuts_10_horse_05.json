@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_10_horse_05",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "7ee43fa5acdc1ca02632c58ff2063cf3ca3dce51ff4c99e44e6333cb6743a010",
+  "packet_sha256": "00807ef79c20d65d83e8398cd75407eb0f311373fc163e2c34399eb702ce4f82",
+  "regions": [
+    {
+      "partfield_id": 115,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24
+      ],
+      "justification": "Throat behind jaw."
+    },
+    {
+      "partfield_id": 317,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        7
+      ],
+      "justification": "Muzzle near nose."
+    },
+    {
+      "partfield_id": 538,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        5,
+        7
+      ],
+      "justification": "Arched upper neck behind ears."
+    },
+    {
+      "partfield_id": 732,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        5,
+        7
+      ],
+      "justification": "Single projecting ear."
+    },
+    {
+      "partfield_id": 1720,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        24,
+        5,
+        7
+      ],
+      "justification": "Broad lower neck surface widens at cut shoulder."
+    },
+    {
+      "partfield_id": 2958,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        5
+      ],
+      "justification": "Opposite ear."
+    },
+    {
+      "partfield_id": 3526,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        5,
+        7
+      ],
+      "justification": "Forehead and side of face."
+    },
+    {
+      "partfield_id": 3852,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        5,
+        7
+      ],
+      "justification": "Nose and lower muzzle."
+    }
+  ]
+}

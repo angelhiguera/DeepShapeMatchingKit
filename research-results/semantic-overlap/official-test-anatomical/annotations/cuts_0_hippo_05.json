@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_0_hippo_05",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "bc0a01c46164ffbc6d69e335d0f15402cb3a71ac2ae82c73eea7b2e2d0ac9dca",
+  "packet_sha256": "52167d058ea9d35217da01b22e35bc63ebb6741404704aca1e770447aa9d89c6",
+  "regions": [
+    {
+      "partfield_id": 394,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        9,
+        22
+      ],
+      "justification": "Foreleg below cranial end of chest."
+    },
+    {
+      "partfield_id": 507,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        9
+      ],
+      "justification": "Jaw hinge and throat junction."
+    },
+    {
+      "partfield_id": 1095,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        9
+      ],
+      "justification": "Cheek beside muzzle."
+    },
+    {
+      "partfield_id": 3443,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        9,
+        22
+      ],
+      "justification": "Cropped shoulder and broad barrel behind mouth."
+    },
+    {
+      "partfield_id": 3560,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        9,
+        22
+      ],
+      "justification": "Upper snout above mouth opening."
+    },
+    {
+      "partfield_id": 3837,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        3,
+        9,
+        22
+      ],
+      "justification": "Brow and ear continue onto neck."
+    },
+    {
+      "partfield_id": 4213,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        22
+      ],
+      "justification": "Lower jaw and lip."
+    },
+    {
+      "partfield_id": 5413,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        22
+      ],
+      "justification": "Inside open mouth."
+    }
+  ]
+}

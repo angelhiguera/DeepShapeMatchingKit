@@ -1,0 +1,134 @@
+{
+  "mesh": "cuts_2_hippo_05",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "1dc819f21c4d1f6c39c86ef62a2c1d20843c5c960fe8401a87232c8461a841da",
+  "packet_sha256": "2c530b4ba990e1be99cbff42bbb4d84aa5c07f621db5e99eca890700cc5d58a4",
+  "regions": [
+    {
+      "partfield_id": 49,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        5,
+        15
+      ],
+      "justification": "Large flank surface across the barrel."
+    },
+    {
+      "partfield_id": 1249,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        5,
+        15
+      ],
+      "justification": "Ventral belly between the limbs."
+    },
+    {
+      "partfield_id": 1986,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        5,
+        11
+      ],
+      "justification": "Foot under cropped body without a clear head or tail landmark."
+    },
+    {
+      "partfield_id": 2589,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        5,
+        15,
+        11
+      ],
+      "justification": "Long lateral trunk between limb roots."
+    },
+    {
+      "partfield_id": 2782,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "torso",
+        "hindquarters"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        5,
+        15,
+        11
+      ],
+      "justification": "Broad proximal attachment with uncertain pelvic extent."
+    },
+    {
+      "partfield_id": 3264,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        5,
+        15
+      ],
+      "justification": "Distal limb with no reliable front/back orientation."
+    },
+    {
+      "partfield_id": 3464,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        5,
+        15,
+        11
+      ],
+      "justification": "Opposite foot at same end of truncated body."
+    },
+    {
+      "partfield_id": 3636,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        5,
+        15,
+        11
+      ],
+      "justification": "Lower limb at other end, lacking a decisive girdle landmark."
+    }
+  ]
+}

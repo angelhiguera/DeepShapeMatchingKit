@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_4_cougar_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "f375a49a54b4d7dc742760268ed22cdba3b4df8270d34b584d3f2e30cb38f64e",
+  "packet_sha256": "ec8507f4105a74f17a6bf9edbd09e8c08407833341a5b666cd536b3c8718b30b",
+  "regions": [
+    {
+      "partfield_id": 416,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        21,
+        1
+      ],
+      "justification": "Limb immediately behind head ends in paw."
+    },
+    {
+      "partfield_id": 1162,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        1
+      ],
+      "justification": "Lower front of muzzle."
+    },
+    {
+      "partfield_id": 1458,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        2,
+        21,
+        1
+      ],
+      "justification": "Cropped shoulder and neck behind skull."
+    },
+    {
+      "partfield_id": 1537,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        2,
+        21,
+        1
+      ],
+      "justification": "Underjaw slopes back onto throat."
+    },
+    {
+      "partfield_id": 1550,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        21,
+        1
+      ],
+      "justification": "Brow and broad side of face."
+    },
+    {
+      "partfield_id": 2169,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        2
+      ],
+      "justification": "Tiny ear patch with no qualifying view."
+    },
+    {
+      "partfield_id": 3140,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        21,
+        1
+      ],
+      "justification": "Foot at end of foreleg."
+    },
+    {
+      "partfield_id": 3486,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2
+      ],
+      "justification": "Nose and front lip."
+    }
+  ]
+}

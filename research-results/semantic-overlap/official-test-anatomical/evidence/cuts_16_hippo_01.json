@@ -1,0 +1,237 @@
+{
+  "selection": {
+    "views": [
+      14,
+      3,
+      18
+    ],
+    "max_views": 3,
+    "min_pixels": 256,
+    "min_foreground_fraction": 0.05,
+    "regions": [
+      {
+        "region_id": 0,
+        "partfield_id": 110,
+        "images": [
+          {
+            "view": 14,
+            "path": "highlights/partfield_110/view_14.png",
+            "qualified": false
+          },
+          {
+            "view": 3,
+            "path": "highlights/partfield_110/view_03.png",
+            "qualified": true
+          },
+          {
+            "view": 18,
+            "path": "highlights/partfield_110/view_18.png",
+            "qualified": false
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 1,
+        "partfield_id": 668,
+        "images": [
+          {
+            "view": 14,
+            "path": "highlights/partfield_668/view_14.png",
+            "qualified": true
+          },
+          {
+            "view": 3,
+            "path": "highlights/partfield_668/view_03.png",
+            "qualified": false
+          },
+          {
+            "view": 18,
+            "path": "highlights/partfield_668/view_18.png",
+            "qualified": false
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 2,
+        "partfield_id": 1994,
+        "images": [
+          {
+            "view": 14,
+            "path": "highlights/partfield_1994/view_14.png",
+            "qualified": true
+          },
+          {
+            "view": 3,
+            "path": "highlights/partfield_1994/view_03.png",
+            "qualified": true
+          },
+          {
+            "view": 18,
+            "path": "highlights/partfield_1994/view_18.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 3,
+        "partfield_id": 2223,
+        "images": [
+          {
+            "view": 14,
+            "path": "highlights/partfield_2223/view_14.png",
+            "qualified": true
+          },
+          {
+            "view": 3,
+            "path": "highlights/partfield_2223/view_03.png",
+            "qualified": true
+          },
+          {
+            "view": 18,
+            "path": "highlights/partfield_2223/view_18.png",
+            "qualified": false
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 4,
+        "partfield_id": 2371,
+        "images": [
+          {
+            "view": 14,
+            "path": "highlights/partfield_2371/view_14.png",
+            "qualified": false
+          },
+          {
+            "view": 3,
+            "path": "highlights/partfield_2371/view_03.png",
+            "qualified": true
+          },
+          {
+            "view": 18,
+            "path": "highlights/partfield_2371/view_18.png",
+            "qualified": false
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 5,
+        "partfield_id": 2390,
+        "images": [
+          {
+            "view": 14,
+            "path": "highlights/partfield_2390/view_14.png",
+            "qualified": true
+          },
+          {
+            "view": 3,
+            "path": "highlights/partfield_2390/view_03.png",
+            "qualified": false
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 6,
+        "partfield_id": 2958,
+        "images": [
+          {
+            "view": 14,
+            "path": "highlights/partfield_2958/view_14.png",
+            "qualified": true
+          },
+          {
+            "view": 3,
+            "path": "highlights/partfield_2958/view_03.png",
+            "qualified": false
+          },
+          {
+            "view": 18,
+            "path": "highlights/partfield_2958/view_18.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 7,
+        "partfield_id": 3145,
+        "images": [
+          {
+            "view": 14,
+            "path": "highlights/partfield_3145/view_14.png",
+            "qualified": true
+          },
+          {
+            "view": 3,
+            "path": "highlights/partfield_3145/view_03.png",
+            "qualified": true
+          },
+          {
+            "view": 18,
+            "path": "highlights/partfield_3145/view_18.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      }
+    ]
+  },
+  "hashes": {
+    "global.png": "88865482900a7a8bb6a2c447c350f1152b5c17f656b0a948e64226f0347de768",
+    "region_110.png": "e8808c7bbf5cc12cfa543b154cf2c35fe8db911d39a18d28154ee53ae337875b",
+    "region_668.png": "14deabd1cc1ced7ed5b77b020f7f72f1856367a75b1761f259772700d4700b2e",
+    "region_1994.png": "83dec4edc386e0560cfc68168adc03bcb7f84e7839b42615a8cf9571b27a6f9d",
+    "region_2223.png": "51a32670d297b605c4e494b2ec12cd9d1664b85a2b3214dd0acc83bafeafa81b",
+    "region_2371.png": "7a860d4110098d27fdf79abdce28854e86804646f2f9b516a3fd70686da68991",
+    "region_2390.png": "5da01a9179391a6fbd434b845a93053e423d8e0835e0c3bd362bc7672cbc0637",
+    "region_2958.png": "44390e8f7824d8ac33ac1ac78e5e63f4b0ffe811e035e847c959a69b8a483cbe",
+    "region_3145.png": "36e23a4670c727292153dc4024faaa9a6e2c2e66d73ec0abe1fc8013da83458e",
+    "prompt.txt": "4ae7b3fb33659cf3a574d98086df28058b687b8818b7afc4fbd445ee0b7782bc"
+  },
+  "geometry": {
+    "vertices": 2757,
+    "faces": 5452,
+    "face_indices_equal": true,
+    "max_normalized_coordinate_error": 4.145079190998047e-08,
+    "tolerance": 1e-06
+  },
+  "qualifying_cameras": {
+    "110": [
+      3
+    ],
+    "668": [
+      14
+    ],
+    "1994": [
+      14,
+      3,
+      18
+    ],
+    "2223": [
+      14,
+      3
+    ],
+    "2371": [
+      3
+    ],
+    "2390": [
+      14
+    ],
+    "2958": [
+      14,
+      18
+    ],
+    "3145": [
+      14,
+      3,
+      18
+    ]
+  },
+  "packet_sha256": "85f3273cc34d576a3aa1b06521bbc6e7beaccb3e4dfce86d863e8527ff947aa1"
+}

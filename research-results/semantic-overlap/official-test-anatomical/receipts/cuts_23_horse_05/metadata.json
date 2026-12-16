@@ -1,0 +1,1100 @@
+{
+  "mesh": "/Users/angel/projects/DeepShapeMatchingKit/results/semantic_overlap/official-test-anatomical/batch-03/partfield/bundles/cuts_23_horse_05/mesh.ply",
+  "labels": "/Users/angel/projects/DeepShapeMatchingKit/results/semantic_overlap/official-test-anatomical/batch-03/partfield/bundles/cuts_23_horse_05/faces.npy",
+  "up_axis": "-y",
+  "mesh_sha256": "8b99fdbf3bb4e9d6ff81a8b6e0d16dda8cd4a65a56480c057f2d7965beae0c14",
+  "labels_sha256": "7e09f38d66d4c92a25b78a14303a5c8debec5e508fc9f4c5dba9ccc6b90b2354",
+  "size": 768,
+  "center": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "radius": 1.2092840659429973,
+  "regions": [
+    {
+      "region_id": 0,
+      "partfield_id": 172,
+      "mask_value": 1,
+      "color_rgb": [
+        31,
+        119,
+        180
+      ],
+      "faces": 572
+    },
+    {
+      "region_id": 1,
+      "partfield_id": 349,
+      "mask_value": 2,
+      "color_rgb": [
+        255,
+        127,
+        14
+      ],
+      "faces": 377
+    },
+    {
+      "region_id": 2,
+      "partfield_id": 496,
+      "mask_value": 3,
+      "color_rgb": [
+        44,
+        160,
+        44
+      ],
+      "faces": 342
+    },
+    {
+      "region_id": 3,
+      "partfield_id": 924,
+      "mask_value": 4,
+      "color_rgb": [
+        214,
+        39,
+        40
+      ],
+      "faces": 388
+    },
+    {
+      "region_id": 4,
+      "partfield_id": 1549,
+      "mask_value": 5,
+      "color_rgb": [
+        148,
+        103,
+        189
+      ],
+      "faces": 659
+    },
+    {
+      "region_id": 5,
+      "partfield_id": 1630,
+      "mask_value": 6,
+      "color_rgb": [
+        140,
+        86,
+        75
+      ],
+      "faces": 670
+    },
+    {
+      "region_id": 6,
+      "partfield_id": 2453,
+      "mask_value": 7,
+      "color_rgb": [
+        227,
+        119,
+        194
+      ],
+      "faces": 374
+    },
+    {
+      "region_id": 7,
+      "partfield_id": 3455,
+      "mask_value": 8,
+      "color_rgb": [
+        127,
+        127,
+        127
+      ],
+      "faces": 1082
+    }
+  ],
+  "views": [
+    {
+      "view": 0,
+      "elevation": -45,
+      "azimuth": 0,
+      "position": [
+        0.0,
+        2.4700831087878576,
+        2.6604746716669436
+      ],
+      "up": [
+        0.0,
+        -0.7071067811865476,
+        0.7071067811865475
+      ],
+      "focal_point": [
+        0.0,
+        -0.09519578143954277,
+        0.09519578143954276
+      ],
+      "parallel_scale": 0.9899999737739564,
+      "visible_pixels": [
+        68048,
+        11362,
+        8423,
+        4865,
+        14890,
+        37430,
+        3009,
+        17568
+      ]
+    },
+    {
+      "view": 1,
+      "elevation": -45,
+      "azimuth": 45,
+      "position": [
+        -1.91318989107824,
+        2.404850971620188,
+        1.9415416450283594
+      ],
+      "up": [
+        -0.4999999999999999,
+        -0.7071067811865477,
+        0.5000000000000001
+      ],
+      "focal_point": [
+        -0.09926379216374376,
+        -0.16042791860721234,
+        0.1276155461138629
+      ],
+      "parallel_scale": 0.6905691803598638,
+      "visible_pixels": [
+        89183,
+        16198,
+        17564,
+        5199,
+        24634,
+        56476,
+        14843,
+        41136
+      ]
+    },
+    {
+      "view": 2,
+      "elevation": -45,
+      "azimuth": 90,
+      "position": [
+        -2.79307456562432,
+        2.337483214830481,
+        1.7102649132858537e-16
+      ],
+      "up": [
+        -0.7071067811865475,
+        -0.7071067811865476,
+        4.329780281177466e-17
+      ],
+      "focal_point": [
+        -0.22779567539691922,
+        -0.22779567539691925,
+        1.394846223672233e-17
+      ],
+      "parallel_scale": 0.7144368156729349,
+      "visible_pixels": [
+        29643,
+        47109,
+        15103,
+        13673,
+        22543,
+        26317,
+        19743,
+        62930
+      ]
+    },
+    {
+      "view": 3,
+      "elevation": -45,
+      "azimuth": 135,
+      "position": [
+        -1.8876252122282735,
+        2.452894407765326,
+        -1.899162644898866
+      ],
+      "up": [
+        -0.5000000000000001,
+        -0.7071067811865477,
+        -0.4999999999999999
+      ],
+      "focal_point": [
+        -0.07369911331377689,
+        -0.11238448246207454,
+        -0.08523654598437012
+      ],
+      "parallel_scale": 1.061005272282771,
+      "visible_pixels": [
+        18058,
+        46487,
+        8258,
+        6066,
+        12497,
+        9446,
+        10649,
+        44171
+      ]
+    },
+    {
+      "view": 4,
+      "elevation": -45,
+      "azimuth": 180,
+      "position": [
+        -3.0735466422410827e-16,
+        2.6208164865723482,
+        -2.509741293882453
+      ],
+      "up": [
+        -8.659560562354932e-17,
+        -0.7071067811865476,
+        -0.7071067811865475
+      ],
+      "focal_point": [
+        6.80139395961781e-18,
+        0.05553759634494784,
+        0.05553759634494783
+      ],
+      "parallel_scale": 0.9899999737739564,
+      "visible_pixels": [
+        33705,
+        56878,
+        13030,
+        6652,
+        11805,
+        5732,
+        12938,
+        57990
+      ]
+    },
+    {
+      "view": 5,
+      "elevation": -45,
+      "azimuth": 225,
+      "position": [
+        1.788687895168548,
+        2.6210188177315175,
+        -1.7603361412184293
+      ],
+      "up": [
+        0.4999999999999999,
+        -0.7071067811865477,
+        -0.5000000000000001
+      ],
+      "focal_point": [
+        -0.02523820374594806,
+        0.0557399275041169,
+        0.05358995769606714
+      ],
+      "parallel_scale": 1.1974799398335425,
+      "visible_pixels": [
+        32411,
+        23444,
+        9006,
+        1336,
+        5544,
+        9134,
+        721,
+        32808
+      ]
+    },
+    {
+      "view": 6,
+      "elevation": -45,
+      "azimuth": 270,
+      "position": [
+        2.5193606490841742,
+        2.611197131370627,
+        -4.627990432198098e-16
+      ],
+      "up": [
+        0.7071067811865475,
+        -0.7071067811865476,
+        -1.2989340843532398e-16
+      ],
+      "focal_point": [
+        -0.04591824114322669,
+        0.0459182411432267,
+        8.43504405577933e-18
+      ],
+      "parallel_scale": 1.1654516408633826,
+      "visible_pixels": [
+        38972,
+        10211,
+        9303,
+        4349,
+        8403,
+        14486,
+        1612,
+        22171
+      ]
+    },
+    {
+      "view": 7,
+      "elevation": -45,
+      "azimuth": 315,
+      "position": [
+        1.8171666675639113,
+        2.5688542309724567,
+        1.805629234893317
+      ],
+      "up": [
+        0.5000000000000002,
+        -0.7071067811865476,
+        0.4999999999999999
+      ],
+      "focal_point": [
+        0.003240568649414697,
+        0.0035753407450564378,
+        -0.00829686402117864
+      ],
+      "parallel_scale": 1.061005272282771,
+      "visible_pixels": [
+        58565,
+        16328,
+        9715,
+        4783,
+        12214,
+        27437,
+        123,
+        15601
+      ]
+    },
+    {
+      "view": 8,
+      "elevation": 0,
+      "azimuth": 0,
+      "position": [
+        0.0,
+        0.0,
+        3.627852197828992
+      ],
+      "up": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "focal_point": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parallel_scale": 0.9899999737739564,
+      "visible_pixels": [
+        81146,
+        376,
+        9289,
+        4738,
+        19732,
+        55983,
+        9635,
+        20759
+      ]
+    },
+    {
+      "view": 9,
+      "elevation": 0,
+      "azimuth": 45,
+      "position": [
+        -2.551103013252341,
+        0.0,
+        2.5794547672024604
+      ],
+      "up": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "focal_point": [
+        0.014175876975059532,
+        0.0,
+        0.01417587697505953
+      ],
+      "parallel_scale": 0.8409036695957185,
+      "visible_pixels": [
+        58544,
+        113,
+        14788,
+        4996,
+        23757,
+        63824,
+        16845,
+        23029
+      ]
+    },
+    {
+      "view": 10,
+      "elevation": 0,
+      "azimuth": 90,
+      "position": [
+        -3.627852197828992,
+        0.0,
+        2.2214187909254826e-16
+      ],
+      "up": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "focal_point": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parallel_scale": 0.8409036695957185,
+      "visible_pixels": [
+        9303,
+        14211,
+        1756,
+        10560,
+        23393,
+        24492,
+        20443,
+        53755
+      ]
+    },
+    {
+      "view": 11,
+      "elevation": 0,
+      "azimuth": 135,
+      "position": [
+        -2.5595101738921042,
+        0.0,
+        -2.571047606562697
+      ],
+      "up": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "focal_point": [
+        0.005768716335296591,
+        0.0,
+        -0.005768716335296592
+      ],
+      "parallel_scale": 1.061005272282771,
+      "visible_pixels": [
+        20107,
+        50515,
+        4473,
+        6236,
+        16065,
+        6812,
+        12732,
+        53217
+      ]
+    },
+    {
+      "view": 12,
+      "elevation": 0,
+      "azimuth": 180,
+      "position": [
+        -4.442837581850965e-16,
+        0.0,
+        -3.627852197828992
+      ],
+      "up": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "focal_point": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parallel_scale": 0.9899999737739564,
+      "visible_pixels": [
+        25521,
+        63070,
+        3823,
+        6577,
+        13689,
+        647,
+        14143,
+        74188
+      ]
+    },
+    {
+      "view": 13,
+      "elevation": 0,
+      "azimuth": 225,
+      "position": [
+        2.57945476720246,
+        0.0,
+        -2.551103013252342
+      ],
+      "up": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "focal_point": [
+        0.014175876975059535,
+        0.0,
+        0.01417587697505953
+      ],
+      "parallel_scale": 0.8409036695957185,
+      "visible_pixels": [
+        49606,
+        43699,
+        16417,
+        4532,
+        7792,
+        4552,
+        197,
+        79101
+      ]
+    },
+    {
+      "view": 14,
+      "elevation": 0,
+      "azimuth": 270,
+      "position": [
+        3.627852197828992,
+        0.0,
+        -6.664256372776448e-16
+      ],
+      "up": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "focal_point": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parallel_scale": 0.8409036695957185,
+      "visible_pixels": [
+        46510,
+        24509,
+        16762,
+        9950,
+        16557,
+        16696,
+        228,
+        26701
+      ]
+    },
+    {
+      "view": 15,
+      "elevation": 0,
+      "azimuth": 315,
+      "position": [
+        2.571047606562698,
+        0.0,
+        2.5595101738921033
+      ],
+      "up": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "focal_point": [
+        0.005768716335296668,
+        0.0,
+        -0.005768716335296671
+      ],
+      "parallel_scale": 1.061005272282771,
+      "visible_pixels": [
+        68113,
+        17839,
+        10325,
+        5281,
+        15073,
+        36519,
+        0,
+        17007
+      ]
+    },
+    {
+      "view": 16,
+      "elevation": 45,
+      "azimuth": 0,
+      "position": [
+        0.0,
+        -2.5097412938824526,
+        2.6208164865723487
+      ],
+      "up": [
+        -0.0,
+        -0.7071067811865476,
+        -0.7071067811865475
+      ],
+      "focal_point": [
+        0.0,
+        0.05553759634494788,
+        0.05553759634494787
+      ],
+      "parallel_scale": 0.9899999737739564,
+      "visible_pixels": [
+        90907,
+        0,
+        7483,
+        2192,
+        14847,
+        55095,
+        10246,
+        17960
+      ]
+    },
+    {
+      "view": 17,
+      "elevation": 45,
+      "azimuth": 45,
+      "position": [
+        -1.839164302660444,
+        -2.5095389627232834,
+        1.8675160566105637
+      ],
+      "up": [
+        0.4999999999999999,
+        -0.7071067811865477,
+        -0.5000000000000001
+      ],
+      "focal_point": [
+        -0.02523820374594806,
+        0.0557399275041169,
+        0.05358995769606714
+      ],
+      "parallel_scale": 1.1974799398335425,
+      "visible_pixels": [
+        44919,
+        3,
+        4528,
+        1994,
+        9500,
+        34020,
+        8072,
+        11368
+      ]
+    },
+    {
+      "view": 18,
+      "elevation": 45,
+      "azimuth": 90,
+      "position": [
+        -2.6111971313706275,
+        -2.519360649084174,
+        1.5988971044378948e-16
+      ],
+      "up": [
+        0.7071067811865475,
+        -0.7071067811865476,
+        -4.329780281177466e-17
+      ],
+      "focal_point": [
+        -0.04591824114322669,
+        0.0459182411432267,
+        2.8116813519264436e-18
+      ],
+      "parallel_scale": 1.1654516408633826,
+      "visible_pixels": [
+        32450,
+        7058,
+        243,
+        2902,
+        9881,
+        21729,
+        8279,
+        26965
+      ]
+    },
+    {
+      "view": 19,
+      "elevation": 45,
+      "azimuth": 135,
+      "position": [
+        -1.810685530265082,
+        -2.561703549482344,
+        -1.8222229629356748
+      ],
+      "up": [
+        0.5000000000000001,
+        -0.7071067811865477,
+        0.4999999999999999
+      ],
+      "focal_point": [
+        0.003240568649414659,
+        0.003575340745056439,
+        -0.008296864021178602
+      ],
+      "parallel_scale": 1.061005272282771,
+      "visible_pixels": [
+        38060,
+        27651,
+        694,
+        3063,
+        11644,
+        12476,
+        8285,
+        42893
+      ]
+    },
+    {
+      "view": 20,
+      "elevation": 45,
+      "azimuth": 180,
+      "position": [
+        -3.024979372804994e-16,
+        -2.660474671666943,
+        -2.470083108787858
+      ],
+      "up": [
+        8.659560562354932e-17,
+        -0.7071067811865476,
+        0.7071067811865475
+      ],
+      "focal_point": [
+        1.16581209032267e-17,
+        -0.09519578143954273,
+        0.09519578143954271
+      ],
+      "parallel_scale": 0.9899999737739564,
+      "visible_pixels": [
+        48957,
+        34816,
+        1105,
+        2656,
+        8449,
+        5616,
+        7860,
+        56136
+      ]
+    },
+    {
+      "view": 21,
+      "elevation": 45,
+      "azimuth": 225,
+      "position": [
+        1.7146623067507523,
+        -2.725706808834613,
+        -1.6863105528006337
+      ],
+      "up": [
+        -0.4999999999999999,
+        -0.7071067811865477,
+        0.5000000000000001
+      ],
+      "focal_point": [
+        -0.09926379216374376,
+        -0.16042791860721234,
+        0.1276155461138629
+      ],
+      "parallel_scale": 0.6905691803598638,
+      "visible_pixels": [
+        117189,
+        34899,
+        364,
+        307,
+        2157,
+        12456,
+        3233,
+        94628
+      ]
+    },
+    {
+      "view": 22,
+      "elevation": 45,
+      "azimuth": 270,
+      "position": [
+        2.3374832148304816,
+        -2.7930745656243197,
+        -4.293887005654221e-16
+      ],
+      "up": [
+        -0.7071067811865475,
+        -0.7071067811865476,
+        1.2989340843532398e-16
+      ],
+      "focal_point": [
+        -0.22779567539691922,
+        -0.22779567539691925,
+        4.1845386710166993e-17
+      ],
+      "parallel_scale": 0.7144368156729349,
+      "visible_pixels": [
+        140063,
+        2295,
+        7207,
+        0,
+        13189,
+        36364,
+        919,
+        37024
+      ]
+    },
+    {
+      "view": 23,
+      "elevation": 45,
+      "azimuth": 315,
+      "position": [
+        1.7402269856007198,
+        -2.6776633726894747,
+        1.7286895529301256
+      ],
+      "up": [
+        -0.5000000000000002,
+        -0.7071067811865476,
+        -0.4999999999999999
+      ],
+      "focal_point": [
+        -0.07369911331377682,
+        -0.11238448246207446,
+        -0.08523654598437012
+      ],
+      "parallel_scale": 1.061005272282771,
+      "visible_pixels": [
+        79787,
+        61,
+        4007,
+        2312,
+        10744,
+        37825,
+        2878,
+        18018
+      ]
+    },
+    {
+      "view": 24,
+      "elevation": -90,
+      "azimuth": 0,
+      "position": [
+        0.0,
+        3.627852197828992,
+        2.2214187909254826e-16
+      ],
+      "up": [
+        0.0,
+        -6.123233995736766e-17,
+        1.0
+      ],
+      "focal_point": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parallel_scale": 0.9899999737739564,
+      "visible_pixels": [
+        60596,
+        23211,
+        10010,
+        3690,
+        6183,
+        14739,
+        5076,
+        25934
+      ]
+    },
+    {
+      "view": 25,
+      "elevation": 90,
+      "azimuth": 0,
+      "position": [
+        0.0,
+        -3.627852197828992,
+        2.2214187909254826e-16
+      ],
+      "up": [
+        0.0,
+        6.123233995736766e-17,
+        1.0
+      ],
+      "focal_point": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parallel_scale": 0.9899999737739564,
+      "visible_pixels": [
+        79847,
+        5731,
+        2438,
+        365,
+        4161,
+        27832,
+        5794,
+        23271
+      ]
+    }
+  ],
+  "selection": {
+    "views": [
+      2,
+      1,
+      21
+    ],
+    "max_views": 3,
+    "min_pixels": 256,
+    "min_foreground_fraction": 0.05,
+    "regions": [
+      {
+        "region_id": 0,
+        "partfield_id": 172,
+        "images": [
+          {
+            "view": 2,
+            "path": "highlights/partfield_172/view_02.png",
+            "qualified": true
+          },
+          {
+            "view": 1,
+            "path": "highlights/partfield_172/view_01.png",
+            "qualified": true
+          },
+          {
+            "view": 21,
+            "path": "highlights/partfield_172/view_21.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 1,
+        "partfield_id": 349,
+        "images": [
+          {
+            "view": 2,
+            "path": "highlights/partfield_349/view_02.png",
+            "qualified": true
+          },
+          {
+            "view": 1,
+            "path": "highlights/partfield_349/view_01.png",
+            "qualified": true
+          },
+          {
+            "view": 21,
+            "path": "highlights/partfield_349/view_21.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 2,
+        "partfield_id": 496,
+        "images": [
+          {
+            "view": 2,
+            "path": "highlights/partfield_496/view_02.png",
+            "qualified": true
+          },
+          {
+            "view": 1,
+            "path": "highlights/partfield_496/view_01.png",
+            "qualified": true
+          },
+          {
+            "view": 21,
+            "path": "highlights/partfield_496/view_21.png",
+            "qualified": false
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 3,
+        "partfield_id": 924,
+        "images": [
+          {
+            "view": 2,
+            "path": "highlights/partfield_924/view_02.png",
+            "qualified": true
+          },
+          {
+            "view": 1,
+            "path": "highlights/partfield_924/view_01.png",
+            "qualified": false
+          },
+          {
+            "view": 21,
+            "path": "highlights/partfield_924/view_21.png",
+            "qualified": false
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 4,
+        "partfield_id": 1549,
+        "images": [
+          {
+            "view": 2,
+            "path": "highlights/partfield_1549/view_02.png",
+            "qualified": true
+          },
+          {
+            "view": 1,
+            "path": "highlights/partfield_1549/view_01.png",
+            "qualified": true
+          },
+          {
+            "view": 21,
+            "path": "highlights/partfield_1549/view_21.png",
+            "qualified": false
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 5,
+        "partfield_id": 1630,
+        "images": [
+          {
+            "view": 2,
+            "path": "highlights/partfield_1630/view_02.png",
+            "qualified": true
+          },
+          {
+            "view": 1,
+            "path": "highlights/partfield_1630/view_01.png",
+            "qualified": true
+          },
+          {
+            "view": 21,
+            "path": "highlights/partfield_1630/view_21.png",
+            "qualified": false
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 6,
+        "partfield_id": 2453,
+        "images": [
+          {
+            "view": 2,
+            "path": "highlights/partfield_2453/view_02.png",
+            "qualified": true
+          },
+          {
+            "view": 1,
+            "path": "highlights/partfield_2453/view_01.png",
+            "qualified": true
+          },
+          {
+            "view": 21,
+            "path": "highlights/partfield_2453/view_21.png",
+            "qualified": false
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 7,
+        "partfield_id": 3455,
+        "images": [
+          {
+            "view": 2,
+            "path": "highlights/partfield_3455/view_02.png",
+            "qualified": true
+          },
+          {
+            "view": 1,
+            "path": "highlights/partfield_3455/view_01.png",
+            "qualified": true
+          },
+          {
+            "view": 21,
+            "path": "highlights/partfield_3455/view_21.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      }
+    ]
+  }
+}

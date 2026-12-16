@@ -1,0 +1,118 @@
+{
+  "mesh": "cuts_3_horse_07",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "8b88cc34abd186664596cb13d10a1ce9132333dcc58ebec7e10a3caa795f6997",
+  "packet_sha256": "8a5163590f40c393966488484c11617344478603ee773d84dc8282ede345d4b6",
+  "regions": [
+    {
+      "partfield_id": 336,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        5,
+        9,
+        10
+      ],
+      "justification": "Rear lower leg directly below tail."
+    },
+    {
+      "partfield_id": 398,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9
+      ],
+      "justification": "Bent upper forelimb at cropped anterior chest."
+    },
+    {
+      "partfield_id": 766,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        5,
+        9,
+        10
+      ],
+      "justification": "Hanging tapered appendage from rump."
+    },
+    {
+      "partfield_id": 1221,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        5,
+        9
+      ],
+      "justification": "Middle barrel between limb girdles."
+    },
+    {
+      "partfield_id": 3349,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        5,
+        9,
+        10
+      ],
+      "justification": "Rear thigh through hoof alongside tail."
+    },
+    {
+      "partfield_id": 3610,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        5,
+        10
+      ],
+      "justification": "Pelvic surface between tail and thighs."
+    },
+    {
+      "partfield_id": 3968,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        5,
+        10
+      ],
+      "justification": "Distal bent foreleg and hoof."
+    },
+    {
+      "partfield_id": 4080,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        5,
+        9,
+        10
+      ],
+      "justification": "Straighter foreleg from front of cropped barrel."
+    }
+  ]
+}

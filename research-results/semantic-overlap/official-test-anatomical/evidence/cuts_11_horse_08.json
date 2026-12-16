@@ -1,0 +1,246 @@
+{
+  "selection": {
+    "views": [
+      5,
+      25,
+      22
+    ],
+    "max_views": 3,
+    "min_pixels": 256,
+    "min_foreground_fraction": 0.05,
+    "regions": [
+      {
+        "region_id": 0,
+        "partfield_id": 3,
+        "images": [
+          {
+            "view": 5,
+            "path": "highlights/partfield_3/view_05.png",
+            "qualified": false
+          },
+          {
+            "view": 25,
+            "path": "highlights/partfield_3/view_25.png",
+            "qualified": true
+          },
+          {
+            "view": 22,
+            "path": "highlights/partfield_3/view_22.png",
+            "qualified": false
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 1,
+        "partfield_id": 55,
+        "images": [
+          {
+            "view": 5,
+            "path": "highlights/partfield_55/view_05.png",
+            "qualified": true
+          },
+          {
+            "view": 25,
+            "path": "highlights/partfield_55/view_25.png",
+            "qualified": true
+          },
+          {
+            "view": 22,
+            "path": "highlights/partfield_55/view_22.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 2,
+        "partfield_id": 389,
+        "images": [
+          {
+            "view": 5,
+            "path": "highlights/partfield_389/view_05.png",
+            "qualified": true
+          },
+          {
+            "view": 25,
+            "path": "highlights/partfield_389/view_25.png",
+            "qualified": true
+          },
+          {
+            "view": 22,
+            "path": "highlights/partfield_389/view_22.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 3,
+        "partfield_id": 639,
+        "images": [
+          {
+            "view": 5,
+            "path": "highlights/partfield_639/view_05.png",
+            "qualified": true
+          },
+          {
+            "view": 25,
+            "path": "highlights/partfield_639/view_25.png",
+            "qualified": true
+          },
+          {
+            "view": 22,
+            "path": "highlights/partfield_639/view_22.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 4,
+        "partfield_id": 1003,
+        "images": [
+          {
+            "view": 5,
+            "path": "highlights/partfield_1003/view_05.png",
+            "qualified": true
+          },
+          {
+            "view": 25,
+            "path": "highlights/partfield_1003/view_25.png",
+            "qualified": true
+          },
+          {
+            "view": 22,
+            "path": "highlights/partfield_1003/view_22.png",
+            "qualified": false
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 5,
+        "partfield_id": 1270,
+        "images": [
+          {
+            "view": 5,
+            "path": "highlights/partfield_1270/view_05.png",
+            "qualified": true
+          },
+          {
+            "view": 25,
+            "path": "highlights/partfield_1270/view_25.png",
+            "qualified": true
+          },
+          {
+            "view": 22,
+            "path": "highlights/partfield_1270/view_22.png",
+            "qualified": false
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 6,
+        "partfield_id": 1574,
+        "images": [
+          {
+            "view": 5,
+            "path": "highlights/partfield_1574/view_05.png",
+            "qualified": true
+          },
+          {
+            "view": 25,
+            "path": "highlights/partfield_1574/view_25.png",
+            "qualified": false
+          },
+          {
+            "view": 22,
+            "path": "highlights/partfield_1574/view_22.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 7,
+        "partfield_id": 2234,
+        "images": [
+          {
+            "view": 5,
+            "path": "highlights/partfield_2234/view_05.png",
+            "qualified": true
+          },
+          {
+            "view": 25,
+            "path": "highlights/partfield_2234/view_25.png",
+            "qualified": false
+          },
+          {
+            "view": 22,
+            "path": "highlights/partfield_2234/view_22.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      }
+    ]
+  },
+  "hashes": {
+    "global.png": "847df6ee54e313ddf0d2ec0ff5f6a66d72a41d9df41b9d996f2ce224a71bb938",
+    "region_3.png": "ae4134f04c8248905cf963cdfddd0220c52666babea4bd9bb99c10781313d98a",
+    "region_55.png": "6c896af6d4cc5fdb18db11ab638efafad2e9336ee677de959e2c7e16e9a097f9",
+    "region_389.png": "afcaf56c9536db356cafc0b002c6d487673423966d33f0de0d8a36c4501b5a1d",
+    "region_639.png": "6e9502d9d2a8f5cdece51cf6453bae09d63345afcff3190a9bda5782995d736b",
+    "region_1003.png": "a8a4731569a3f42a54d9ddb6c495d9f53c6fb133cd8114816385149e002d46ac",
+    "region_1270.png": "7f515241196ccffa35e318f18ca7e304f2e349770c2c1739f964294c9ccebcfa",
+    "region_1574.png": "8090356493b538e9e49af7c9052febd381d452ba4e1312ab39163c676de3e295",
+    "region_2234.png": "732849cac353aa3df461744982fded8141af9c6fa6227c203eacefa68b3feefc",
+    "prompt.txt": "a7ed5da97e713e1882d4e3d4acabdd25d2e70660682b54b81baf4e2d255c4925"
+  },
+  "geometry": {
+    "vertices": 1148,
+    "faces": 2250,
+    "face_indices_equal": true,
+    "max_normalized_coordinate_error": 4.139015064019702e-08,
+    "tolerance": 1e-06
+  },
+  "qualifying_cameras": {
+    "3": [
+      25
+    ],
+    "55": [
+      5,
+      25,
+      22
+    ],
+    "389": [
+      5,
+      25,
+      22
+    ],
+    "639": [
+      5,
+      25,
+      22
+    ],
+    "1003": [
+      5,
+      25
+    ],
+    "1270": [
+      5,
+      25
+    ],
+    "1574": [
+      5,
+      22
+    ],
+    "2234": [
+      5,
+      22
+    ]
+  },
+  "packet_sha256": "f2fc961c22f76355e6d46f0757c453e0032e8e92cfb5a799c0e17dd1bb7cc535"
+}

@@ -1,0 +1,113 @@
+{
+  "mesh": "cuts_15_horse_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "d3a5a76aeb01ecfeb8ecc7b166d7bd625d50344433892405992611b126893663",
+  "packet_sha256": "44890823977e7623d565231d8bf0077f730c072555ecea1bc24b305a60e94e5e",
+  "regions": [
+    {
+      "partfield_id": 548,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        13
+      ],
+      "justification": "Ear protruding from skull."
+    },
+    {
+      "partfield_id": 826,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7
+      ],
+      "justification": "Opposite ear and ear base."
+    },
+    {
+      "partfield_id": 869,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        8
+      ],
+      "justification": "Cheek below ear."
+    },
+    {
+      "partfield_id": 2496,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        13
+      ],
+      "justification": "Broad lateral neck behind jaw."
+    },
+    {
+      "partfield_id": 3201,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        13,
+        8
+      ],
+      "justification": "Opposite side of neck to cropped base."
+    },
+    {
+      "partfield_id": 3369,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        13
+      ],
+      "justification": "Side of face and forehead."
+    },
+    {
+      "partfield_id": 3942,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        13
+      ],
+      "justification": "Lower jaw and cheek."
+    },
+    {
+      "partfield_id": 4215,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        8
+      ],
+      "justification": "Tip of muzzle."
+    }
+  ]
+}

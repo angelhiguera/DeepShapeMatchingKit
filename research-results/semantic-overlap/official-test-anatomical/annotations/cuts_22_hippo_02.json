@@ -1,0 +1,118 @@
+{
+  "mesh": "cuts_22_hippo_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "2df9fc8019800d85165fa9fc84ad268e22d2a14c3dd7c27368aeb730302c09a6",
+  "packet_sha256": "fafa11ef7a377565bed6da024dfc0be6e6b617fba7841a2d4a38ee1c55d55abd",
+  "regions": [
+    {
+      "partfield_id": 273,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        4,
+        9
+      ],
+      "justification": "Bent rear leg under rump next to tail."
+    },
+    {
+      "partfield_id": 316,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        4,
+        9
+      ],
+      "justification": "Front limb at opposite end of trunk from tail."
+    },
+    {
+      "partfield_id": 839,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        1,
+        9
+      ],
+      "justification": "Pelvic strip surrounding tail root."
+    },
+    {
+      "partfield_id": 923,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        4,
+        9
+      ],
+      "justification": "Broad belly and flank."
+    },
+    {
+      "partfield_id": 1743,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        4
+      ],
+      "justification": "Slender hanging tip too small in selected views."
+    },
+    {
+      "partfield_id": 2395,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        1,
+        4
+      ],
+      "justification": "Haunch continues into the upper leg."
+    },
+    {
+      "partfield_id": 2490,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        9
+      ],
+      "justification": "Croup around the tail attachment."
+    },
+    {
+      "partfield_id": 3522,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1
+      ],
+      "justification": "Foot beneath rear thigh."
+    }
+  ]
+}

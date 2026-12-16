@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_8_horse_08",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "e44e6df6fde0843a1bcb9c60b8ffde526bcc745c139f907374c02127c5f0c9e3",
+  "packet_sha256": "44b80a0557ec2ec402dc2672afe0840463e32a9f196d05a546b144e92436be0f",
+  "regions": [
+    {
+      "partfield_id": 354,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        22
+      ],
+      "justification": "Small ear visible only in context views."
+    },
+    {
+      "partfield_id": 533,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        22,
+        24,
+        25
+      ],
+      "justification": "Lower foreleg and hoof below chest."
+    },
+    {
+      "partfield_id": 840,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        25
+      ],
+      "justification": "Opposite ear lacks a qualifying view."
+    },
+    {
+      "partfield_id": 2817,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        22,
+        24
+      ],
+      "justification": "Chest between upper forelegs continues onto their roots."
+    },
+    {
+      "partfield_id": 3481,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        22,
+        25
+      ],
+      "justification": "Nape and dorsal neck immediately behind ears."
+    },
+    {
+      "partfield_id": 3741,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        22,
+        24,
+        25
+      ],
+      "justification": "Broad lower neck and chest above the forelegs."
+    },
+    {
+      "partfield_id": 4338,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        22,
+        24,
+        25
+      ],
+      "justification": "Long skull and muzzle."
+    },
+    {
+      "partfield_id": 5002,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        22,
+        24
+      ],
+      "justification": "Opposite front hoof and shank."
+    }
+  ]
+}

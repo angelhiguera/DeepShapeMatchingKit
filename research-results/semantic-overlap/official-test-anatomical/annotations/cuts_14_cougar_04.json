@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_14_cougar_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "9a49ff7fae6fbbe471bdfed6f99f7e4837ba6ed0f5836795e360acd8e8747554",
+  "packet_sha256": "5e5415b4bd37ad430d0d82ee75a8a460a6b492bb62edbfb0465acab5850e21ff",
+  "regions": [
+    {
+      "partfield_id": 1177,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        5
+      ],
+      "justification": "Cheek wraps below jaw onto throat."
+    },
+    {
+      "partfield_id": 1609,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        5,
+        13
+      ],
+      "justification": "Anterior chest behind the head."
+    },
+    {
+      "partfield_id": 1681,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        5,
+        16,
+        13
+      ],
+      "justification": "Broad truncated flank."
+    },
+    {
+      "partfield_id": 2047,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        13
+      ],
+      "justification": "Tiny lip patch has no qualifying image."
+    },
+    {
+      "partfield_id": 2300,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        5,
+        16,
+        13
+      ],
+      "justification": "Side of neck extends to shoulder above leg."
+    },
+    {
+      "partfield_id": 3030,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        5,
+        16,
+        13
+      ],
+      "justification": "Ear and lateral skull."
+    },
+    {
+      "partfield_id": 3848,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        5,
+        13
+      ],
+      "justification": "Rounded muzzle and cheek."
+    },
+    {
+      "partfield_id": 5324,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        5,
+        16,
+        13
+      ],
+      "justification": "Extended front limb under shoulder."
+    }
+  ]
+}

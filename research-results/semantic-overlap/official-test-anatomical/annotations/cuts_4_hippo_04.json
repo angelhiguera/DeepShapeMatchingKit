@@ -1,0 +1,130 @@
+{
+  "mesh": "cuts_4_hippo_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "7a64a3e5691bbd0c16e39d4bca8985d817bcf000224d37f891489ca41f90fd43",
+  "packet_sha256": "ba7d18d2d011db4934eb924276d1bd48d1c6248756a970fbbe518aaf96573b00",
+  "regions": [
+    {
+      "partfield_id": 157,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "neck",
+        "torso"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        7,
+        14
+      ],
+      "justification": "Narrow torn surface at junction with projecting jaw-like mass."
+    },
+    {
+      "partfield_id": 348,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        7,
+        14,
+        10
+      ],
+      "justification": "Broad foot adjacent to the apparent snout."
+    },
+    {
+      "partfield_id": 1328,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "head",
+        "neck"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        7
+      ],
+      "justification": "Small patch at the base of the projecting rounded surface."
+    },
+    {
+      "partfield_id": 1544,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "hind leg",
+        "foreleg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        7,
+        14,
+        10
+      ],
+      "justification": "Distal foot at opposite end of the oblique cut, attachments unclear."
+    },
+    {
+      "partfield_id": 1582,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        7,
+        14
+      ],
+      "justification": "Lower lip-like projection beside anterior feet."
+    },
+    {
+      "partfield_id": 2101,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        7,
+        14
+      ],
+      "justification": "Rounded upper muzzle above projecting lip."
+    },
+    {
+      "partfield_id": 2953,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        14,
+        10
+      ],
+      "justification": "Elongated belly between feet."
+    },
+    {
+      "partfield_id": 3570,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        7,
+        14,
+        10
+      ],
+      "justification": "Cropped foot underneath central projection lacks clear attachment."
+    }
+  ]
+}

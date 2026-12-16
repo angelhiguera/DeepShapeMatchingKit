@@ -1,0 +1,126 @@
+{
+  "mesh": "cuts_14_horse_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "8305fd56c4a83801d41683e8bfe7ec60d2bd91d9974e63ea167dbd48f6d7cf14",
+  "packet_sha256": "b07ec30de0e7f098b47f9fd50797cf84d4bebbd61e4abd7cadb8c8b06a459923",
+  "regions": [
+    {
+      "partfield_id": 39,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        6,
+        9,
+        13
+      ],
+      "justification": "Underside of long neck continues to chest."
+    },
+    {
+      "partfield_id": 428,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        6,
+        9,
+        13
+      ],
+      "justification": "Rounded haunch and descending rear leg next to tail."
+    },
+    {
+      "partfield_id": 549,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        6,
+        9,
+        13
+      ],
+      "justification": "Distal rear leg under rump."
+    },
+    {
+      "partfield_id": 1094,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        6,
+        9
+      ],
+      "justification": "Midbody and dorsal neck taper toward ears."
+    },
+    {
+      "partfield_id": 1885,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        6,
+        9,
+        13
+      ],
+      "justification": "Rump and upper thigh at tail base."
+    },
+    {
+      "partfield_id": 2407,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        6,
+        9,
+        13
+      ],
+      "justification": "Curved appendage from rump."
+    },
+    {
+      "partfield_id": 3994,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        9
+      ],
+      "justification": "Small head projection below visibility criterion."
+    },
+    {
+      "partfield_id": 4031,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        9
+      ],
+      "justification": "Thin anterior tip lacks qualifying area."
+    }
+  ]
+}

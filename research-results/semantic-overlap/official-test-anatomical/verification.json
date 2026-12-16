@@ -1,0 +1,15 @@
+{
+  "regions": 712,
+  "meshes": 89,
+  "vertices": 227335,
+  "eligible_vertices": 163190,
+  "faces": 445961,
+  "pairs": 50,
+  "all_checks_passed": true,
+  "checks": [
+    "Original OFF hashes, face counts and area-weighted incident-face votes",
+    "All per-vertex region and anatomical IDs reconstructed independently in OFF vertex order",
+    "Evidence and record hashes, qualifying pixel counts and cited camera IDs",
+    "Every review page linked, all embedded images decoded and inspection image hashes matched"
+  ]
+}

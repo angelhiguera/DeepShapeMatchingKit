@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_22_horse_08",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "598985b5bc57d434099fdaf5929ef354b235b1a7d73a2e1f47c219b65e4eab3d",
+  "packet_sha256": "7d978512ca8880f40899f835b3eb554cf6ed1735aec4b302867952a76787e5f6",
+  "regions": [
+    {
+      "partfield_id": 86,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        1
+      ],
+      "justification": "Lower hind limb beside tail."
+    },
+    {
+      "partfield_id": 175,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        1,
+        19
+      ],
+      "justification": "Pelvic surface surrounding tail root."
+    },
+    {
+      "partfield_id": 478,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        1,
+        19
+      ],
+      "justification": "Bent front limb at anterior cut."
+    },
+    {
+      "partfield_id": 757,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        1,
+        19
+      ],
+      "justification": "Broad anterior flank."
+    },
+    {
+      "partfield_id": 1848,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        19
+      ],
+      "justification": "Opposite flank and abdominal underside."
+    },
+    {
+      "partfield_id": 2240,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        1,
+        19
+      ],
+      "justification": "Long tail beside the rear legs."
+    },
+    {
+      "partfield_id": 2398,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        1,
+        19
+      ],
+      "justification": "Hind leg from thigh through hoof."
+    },
+    {
+      "partfield_id": 3341,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        3,
+        1
+      ],
+      "justification": "Opposite upper hind thigh and croup."
+    }
+  ]
+}

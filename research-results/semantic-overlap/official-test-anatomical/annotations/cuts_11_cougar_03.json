@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_11_cougar_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "6af225af1b9eee628ca236712d072832e4a01143dd27862700e54338e31997c7",
+  "packet_sha256": "b78c4c47fe6f445e31bc40801feeea07d1cd0a4ed81b62ffe5ea0e67781cb905",
+  "regions": [
+    {
+      "partfield_id": 682,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        13,
+        15
+      ],
+      "justification": "Extended foreleg under chest."
+    },
+    {
+      "partfield_id": 1489,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        2,
+        13,
+        15
+      ],
+      "justification": "Chest between forelegs joins lower neck."
+    },
+    {
+      "partfield_id": 2819,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        13,
+        15
+      ],
+      "justification": "Forehead and upper face."
+    },
+    {
+      "partfield_id": 3135,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        13,
+        15
+      ],
+      "justification": "Opposite front leg and paw."
+    },
+    {
+      "partfield_id": 3813,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2
+      ],
+      "justification": "Lower jaw under muzzle."
+    },
+    {
+      "partfield_id": 3851,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        2,
+        15
+      ],
+      "justification": "Shoulder and neck below cheek."
+    },
+    {
+      "partfield_id": 3956,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        13,
+        15
+      ],
+      "justification": "Muzzle and lip."
+    },
+    {
+      "partfield_id": 4082,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        13
+      ],
+      "justification": "Ear and cheek continue behind skull onto neck."
+    }
+  ]
+}

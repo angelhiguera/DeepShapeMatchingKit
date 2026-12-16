@@ -1,0 +1,125 @@
+{
+  "mesh": "cuts_8_horse_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "dbfdfda43fcc8175791a6faa3df1cde27208c09da864cbd91ea9846cea60fb83",
+  "packet_sha256": "705ce49337d79a871c1d7e1e596091d5fbad0364782eb018677e56f7e270a382",
+  "regions": [
+    {
+      "partfield_id": 242,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        1,
+        13,
+        9
+      ],
+      "justification": "Croup below tail joins upper thigh."
+    },
+    {
+      "partfield_id": 433,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        9
+      ],
+      "justification": "Middle flank and barrel."
+    },
+    {
+      "partfield_id": 847,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        13,
+        9
+      ],
+      "justification": "Curved tail from rump."
+    },
+    {
+      "partfield_id": 1086,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        1,
+        13
+      ],
+      "justification": "Rounded haunch descending along hind limb."
+    },
+    {
+      "partfield_id": 1196,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        13,
+        9
+      ],
+      "justification": "Single foreleg beneath cropped chest."
+    },
+    {
+      "partfield_id": 1722,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        13,
+        9
+      ],
+      "justification": "Anterior barrel at cut edge."
+    },
+    {
+      "partfield_id": 1841,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        13,
+        9
+      ],
+      "justification": "Straight rear leg below tail."
+    },
+    {
+      "partfield_id": 3428,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        13,
+        9
+      ],
+      "justification": "Lower leg beneath opposite haunch."
+    }
+  ]
+}

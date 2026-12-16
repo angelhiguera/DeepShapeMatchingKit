@@ -1,0 +1,115 @@
+{
+  "mesh": "cuts_13_hippo_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "d3982294c0b7ea534b9a64965474a76fd53f82828ce5558430c180ff6a3ca15b",
+  "packet_sha256": "c5d6ee73225badc52e804896fed1162db4de15cca00b2db4e47192259a677129",
+  "regions": [
+    {
+      "partfield_id": 627,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Brow and side of cropped head."
+    },
+    {
+      "partfield_id": 1137,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        14,
+        15
+      ],
+      "justification": "Broad belly between the two limbs."
+    },
+    {
+      "partfield_id": 1393,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        2
+      ],
+      "justification": "Narrow throat surface immediately behind lower jaw."
+    },
+    {
+      "partfield_id": 1451,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        14,
+        15
+      ],
+      "justification": "Rear foot at opposite end from muzzle."
+    },
+    {
+      "partfield_id": 2549,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2
+      ],
+      "justification": "Rounded upper muzzle tip."
+    },
+    {
+      "partfield_id": 3501,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        15
+      ],
+      "justification": "Lower jaw under projecting snout."
+    },
+    {
+      "partfield_id": 4279,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        14,
+        15
+      ],
+      "justification": "Foreleg directly behind jaw."
+    },
+    {
+      "partfield_id": 4564,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        14
+      ],
+      "justification": "Side of muzzle and cheek between jaws."
+    }
+  ]
+}

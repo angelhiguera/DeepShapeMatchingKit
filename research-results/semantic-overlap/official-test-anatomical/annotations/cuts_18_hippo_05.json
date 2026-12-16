@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_18_hippo_05",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "b0bf04891422f766d045e3496e21a28978264fbb6e0234bb4efc002f9534f2e4",
+  "packet_sha256": "49a037053ca6f2124bc25b4632a5141e9410cdaa7737d7bf5c3fff1327967f53",
+  "regions": [
+    {
+      "partfield_id": 57,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        10,
+        12
+      ],
+      "justification": "Rump wrapping around tail base."
+    },
+    {
+      "partfield_id": 385,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        10
+      ],
+      "justification": "Hind foot below rounded haunch."
+    },
+    {
+      "partfield_id": 603,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        10
+      ],
+      "justification": "Small tail-like patch has no qualifying view."
+    },
+    {
+      "partfield_id": 864,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "head",
+        "neck"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        4,
+        12
+      ],
+      "justification": "Cropped anterior tip could include neck and remaining skull."
+    },
+    {
+      "partfield_id": 1114,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        10,
+        12
+      ],
+      "justification": "Front foot below chest at cranial end."
+    },
+    {
+      "partfield_id": 1347,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        4,
+        10
+      ],
+      "justification": "Haunch and proximal hind thigh."
+    },
+    {
+      "partfield_id": 1360,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        10,
+        12
+      ],
+      "justification": "Broad belly and flank."
+    },
+    {
+      "partfield_id": 2530,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        10,
+        12
+      ],
+      "justification": "Opposite hind foot below croup."
+    }
+  ]
+}

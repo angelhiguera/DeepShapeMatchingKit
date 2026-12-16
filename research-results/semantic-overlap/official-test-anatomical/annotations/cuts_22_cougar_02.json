@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_22_cougar_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "9a1cd9cba308898e14856eac91b71b2b9d6a99b7a455f36304c96eeee3a8d539",
+  "packet_sha256": "447cf7911fabd43bdfc5cf1046aa74c32f7f556012a7f4cbc275b2542aa7c578",
+  "regions": [
+    {
+      "partfield_id": 450,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        3,
+        19,
+        24
+      ],
+      "justification": "Shoulder and lateral neck between head and forelimb."
+    },
+    {
+      "partfield_id": 1275,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        24
+      ],
+      "justification": "Small lower mouth patch has no qualifying view."
+    },
+    {
+      "partfield_id": 1899,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        24
+      ],
+      "justification": "Muzzle and rim of mouth."
+    },
+    {
+      "partfield_id": 1998,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        24
+      ],
+      "justification": "Chest between front legs beneath throat."
+    },
+    {
+      "partfield_id": 2087,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        19,
+        24
+      ],
+      "justification": "Extended front leg and paw."
+    },
+    {
+      "partfield_id": 2117,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        3,
+        19,
+        24
+      ],
+      "justification": "Cheek and throat extend back onto nape."
+    },
+    {
+      "partfield_id": 3425,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        19
+      ],
+      "justification": "Ear and side of upper skull."
+    },
+    {
+      "partfield_id": 4530,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        19,
+        24
+      ],
+      "justification": "Opposite outstretched front leg and paw."
+    }
+  ]
+}

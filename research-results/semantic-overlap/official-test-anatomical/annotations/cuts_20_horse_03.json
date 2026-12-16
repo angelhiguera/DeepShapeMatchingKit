@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_20_horse_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "87296902a19c1a520951896dc5f7e4c0681b57a8c4a030f3ef69925800e7c50a",
+  "packet_sha256": "151c0bb59b2187caffc68dee8eb58e2484c432ece9c2ccb4d5e7559d5eea0cb1",
+  "regions": [
+    {
+      "partfield_id": 775,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        11,
+        9
+      ],
+      "justification": "Hanging tail from croup."
+    },
+    {
+      "partfield_id": 1199,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        9
+      ],
+      "justification": "Long dorsal flank ahead of hip."
+    },
+    {
+      "partfield_id": 1234,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        11
+      ],
+      "justification": "Ventral belly between legs."
+    },
+    {
+      "partfield_id": 1948,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        11,
+        9
+      ],
+      "justification": "Croup around tail attachment."
+    },
+    {
+      "partfield_id": 2012,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        11,
+        9
+      ],
+      "justification": "Hind limb descends beneath tail-bearing haunch."
+    },
+    {
+      "partfield_id": 2121,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        11,
+        9
+      ],
+      "justification": "Opposite hind thigh and leg."
+    },
+    {
+      "partfield_id": 4238,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        11,
+        9
+      ],
+      "justification": "Bent foreleg at anterior cut."
+    },
+    {
+      "partfield_id": 4408,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        11,
+        9
+      ],
+      "justification": "Straighter foreleg beneath chest."
+    }
+  ]
+}

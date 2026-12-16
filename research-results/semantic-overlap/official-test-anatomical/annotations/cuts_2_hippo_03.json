@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_2_hippo_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "bbfa70b3e5933ac7e85babe71d41c95b7b974f9082d8d279471343f4484ecb26",
+  "packet_sha256": "479ff0e8598614f709b3d01b7d7c856bf5eb55d654bb62afad999088bb574dd7",
+  "regions": [
+    {
+      "partfield_id": 604,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        6,
+        12,
+        11
+      ],
+      "justification": "Front foot nearest jaw."
+    },
+    {
+      "partfield_id": 738,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        6,
+        12
+      ],
+      "justification": "Cropped underside of trunk behind limbs."
+    },
+    {
+      "partfield_id": 1774,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        6,
+        12,
+        11
+      ],
+      "justification": "Lower snout beneath rounded upper jaw."
+    },
+    {
+      "partfield_id": 2132,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        6,
+        12,
+        11
+      ],
+      "justification": "Rounded upper muzzle."
+    },
+    {
+      "partfield_id": 2650,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        12
+      ],
+      "justification": "Narrow junction from jaw to chest."
+    },
+    {
+      "partfield_id": 3849,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        6,
+        11
+      ],
+      "justification": "Chest and proximal forelimb adjoining foot."
+    },
+    {
+      "partfield_id": 4002,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        6,
+        12,
+        11
+      ],
+      "justification": "Opposite front foot beside chin."
+    },
+    {
+      "partfield_id": 4341,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        6,
+        12,
+        11
+      ],
+      "justification": "Cheek and jaw behind muzzle tip."
+    }
+  ]
+}

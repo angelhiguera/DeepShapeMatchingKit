@@ -1,0 +1,117 @@
+{
+  "mesh": "cuts_6_hippo_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "4752b222b38f9c3e91688fd4514301cb9bd69ad62b931f712e24c23270c7ab83",
+  "packet_sha256": "2711e14565b8dd443fa45706bff8bd33f4f004c195a5a49b508d87fdce11cc24",
+  "regions": [
+    {
+      "partfield_id": 1,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        15,
+        10
+      ],
+      "justification": "Back and side between neck and croup."
+    },
+    {
+      "partfield_id": 114,
+      "primary": "hindquarters",
+      "secondary": [
+        "tail"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        14,
+        15,
+        10
+      ],
+      "justification": "Rounded rump includes small hanging tail."
+    },
+    {
+      "partfield_id": 427,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15
+      ],
+      "justification": "Middle flank and abdominal wall."
+    },
+    {
+      "partfield_id": 1964,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        15
+      ],
+      "justification": "Lower jaw fragment is below visibility criterion."
+    },
+    {
+      "partfield_id": 2277,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        15
+      ],
+      "justification": "Forehead and side of skull."
+    },
+    {
+      "partfield_id": 4006,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        15,
+        10
+      ],
+      "justification": "Rear leg stump below rump."
+    },
+    {
+      "partfield_id": 4100,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        15
+      ],
+      "justification": "Ear, cheek and lower part of face."
+    },
+    {
+      "partfield_id": 4680,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Upper muzzle."
+    }
+  ]
+}

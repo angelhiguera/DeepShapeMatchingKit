@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_11_hippo_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "3d277f02c709909d6b5effde348e81ea015f148d364fcce99fedc64e1234f680",
+  "packet_sha256": "c5b4c86ca0686420ab4cf9d22f0658abc95529d089ddb1515e4decb9d612f9b1",
+  "regions": [
+    {
+      "partfield_id": 27,
+      "primary": "foreleg",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        4,
+        2,
+        22
+      ],
+      "justification": "Proximal front limbs and intervening chest behind face."
+    },
+    {
+      "partfield_id": 468,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        2,
+        22
+      ],
+      "justification": "Broad toes and distal leg next to head."
+    },
+    {
+      "partfield_id": 1200,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        4,
+        2,
+        22
+      ],
+      "justification": "Ear and crown extend onto cropped nape."
+    },
+    {
+      "partfield_id": 1295,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        2
+      ],
+      "justification": "Lower jaw beneath the broad snout."
+    },
+    {
+      "partfield_id": 2964,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        2,
+        22
+      ],
+      "justification": "Side of face including eye and cheek."
+    },
+    {
+      "partfield_id": 3032,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        2,
+        22
+      ],
+      "justification": "Rounded upper muzzle."
+    },
+    {
+      "partfield_id": 5165,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        2
+      ],
+      "justification": "Distal forefoot beside jaw."
+    },
+    {
+      "partfield_id": 5420,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        22
+      ],
+      "justification": "Side of muzzle behind nose tip."
+    }
+  ]
+}

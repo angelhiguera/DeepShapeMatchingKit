@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_4_horse_06",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "0a8a925000b5cfcbb758b1ff8c68c7549fabd27ade5fc6453ad1193e0fabe975",
+  "packet_sha256": "7a99962219d4aba69d1af338383c71a55480d42906cbac0c1902cc248a5b2a40",
+  "regions": [
+    {
+      "partfield_id": 27,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15,
+        25,
+        10
+      ],
+      "justification": "Ventral strip of belly between limb girdles."
+    },
+    {
+      "partfield_id": 209,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15,
+        25
+      ],
+      "justification": "Broad side of barrel."
+    },
+    {
+      "partfield_id": 800,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        15,
+        25,
+        10
+      ],
+      "justification": "Rounded haunch over the more angled posterior limbs."
+    },
+    {
+      "partfield_id": 986,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        15,
+        25,
+        10
+      ],
+      "justification": "Long limb under apparent anterior chest; head cropped away."
+    },
+    {
+      "partfield_id": 1918,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        15,
+        25,
+        10
+      ],
+      "justification": "Angled limb beneath apparent haunch, without visible tail."
+    },
+    {
+      "partfield_id": 2119,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        15,
+        25,
+        10
+      ],
+      "justification": "Opposite anterior limb arising under chest."
+    },
+    {
+      "partfield_id": 2151,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        15,
+        10
+      ],
+      "justification": "Lower leg under the broad thigh."
+    },
+    {
+      "partfield_id": 2740,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        15,
+        25,
+        10
+      ],
+      "justification": "Rounded haunch extends onto proximal rear thigh."
+    }
+  ]
+}

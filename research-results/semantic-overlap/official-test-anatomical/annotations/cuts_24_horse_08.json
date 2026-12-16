@@ -1,0 +1,118 @@
+{
+  "mesh": "cuts_24_horse_08",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "147049c3cac8cf715745626ffa6586dadef2a3773ab8815ab55c92fcb40599d2",
+  "packet_sha256": "0cf8794c5fddea31e5456235011860bf48165c37784fc143ba8e01ba97a4ba52",
+  "regions": [
+    {
+      "partfield_id": 90,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        22
+      ],
+      "justification": "Broad side of long cropped barrel."
+    },
+    {
+      "partfield_id": 472,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        7,
+        22,
+        2
+      ],
+      "justification": "Strip from behind head along upper back and flank."
+    },
+    {
+      "partfield_id": 623,
+      "primary": "hindquarters",
+      "secondary": [
+        "tail"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        7,
+        2
+      ],
+      "justification": "Posterior surface and short downward taper at rear."
+    },
+    {
+      "partfield_id": 1945,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        7,
+        2
+      ],
+      "justification": "Rounded posterior body beside terminal taper."
+    },
+    {
+      "partfield_id": 2168,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        22
+      ],
+      "justification": "Ear and poll."
+    },
+    {
+      "partfield_id": 2964,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        22,
+        2
+      ],
+      "justification": "Other ear and side of upper face."
+    },
+    {
+      "partfield_id": 4684,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7
+      ],
+      "justification": "Tip of elongated muzzle."
+    },
+    {
+      "partfield_id": 5399,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        22
+      ],
+      "justification": "Broad face from forehead to nose."
+    }
+  ]
+}

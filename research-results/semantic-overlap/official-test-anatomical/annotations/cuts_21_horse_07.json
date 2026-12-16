@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_21_horse_07",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "4e0a62e01b55506fa1467bd1637e659281b4d39d5f730768710cc2a954b817ee",
+  "packet_sha256": "a8170295ba717b433ae821d61b782e64aa0a342b0c8ee19d18fd9dfe86b27828",
+  "regions": [
+    {
+      "partfield_id": 92,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        14,
+        10,
+        21
+      ],
+      "justification": "Rump and upper leg beside tail."
+    },
+    {
+      "partfield_id": 253,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        10
+      ],
+      "justification": "Distal rear leg below haunch."
+    },
+    {
+      "partfield_id": 523,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        10,
+        21
+      ],
+      "justification": "Rounded side of cropped barrel."
+    },
+    {
+      "partfield_id": 1098,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        14,
+        21
+      ],
+      "justification": "Longitudinal underside of cropped trunk."
+    },
+    {
+      "partfield_id": 1913,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        10
+      ],
+      "justification": "Rear leg folded beneath rump."
+    },
+    {
+      "partfield_id": 1977,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        14,
+        10,
+        21
+      ],
+      "justification": "Limb beneath forward cut end opposite tail."
+    },
+    {
+      "partfield_id": 2363,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        10,
+        21
+      ],
+      "justification": "Long taper from croup."
+    },
+    {
+      "partfield_id": 3203,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        14,
+        10,
+        21
+      ],
+      "justification": "Opposite haunch continues onto upper thigh."
+    }
+  ]
+}

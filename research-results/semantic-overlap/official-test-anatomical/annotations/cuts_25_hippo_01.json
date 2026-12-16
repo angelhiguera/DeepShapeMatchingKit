@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_25_hippo_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "36391e3fb6ee04fb961af00d115528daf030b88e868d382e9bb2353d706623be",
+  "packet_sha256": "e2771c753c281cd8c8d6829a1dbbb07498f4063664f44a6d4405163b2ad6e6ea",
+  "regions": [
+    {
+      "partfield_id": 964,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        13
+      ],
+      "justification": "Dorsal barrel surface ahead of rump."
+    },
+    {
+      "partfield_id": 1091,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        10
+      ],
+      "justification": "Small tail-like strip has no qualifying view."
+    },
+    {
+      "partfield_id": 1423,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        14,
+        13,
+        10
+      ],
+      "justification": "Rounded haunch descending to proximal hind limb."
+    },
+    {
+      "partfield_id": 1583,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        13,
+        10
+      ],
+      "justification": "Abdominal underside between legs."
+    },
+    {
+      "partfield_id": 1870,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        10
+      ],
+      "justification": "Distal front leg at anterior end of belly."
+    },
+    {
+      "partfield_id": 3103,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        10
+      ],
+      "justification": "Rump wrapping around tail root."
+    },
+    {
+      "partfield_id": 3561,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        14,
+        13
+      ],
+      "justification": "Cropped anterior trunk extends toward apparent neck."
+    },
+    {
+      "partfield_id": 3718,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        13,
+        10
+      ],
+      "justification": "Rear foot directly under haunch."
+    }
+  ]
+}

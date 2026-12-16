@@ -1,0 +1,118 @@
+{
+  "mesh": "cuts_19_hippo_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "b1532d7d2e27db0cfc74829e60dcd87b9800349b49c96f8d0c83cb6e29d7a1aa",
+  "packet_sha256": "3f9a5918c2e45d479d93fc5149419f41ef233ced044e0254c7642459cd8a67ad",
+  "regions": [
+    {
+      "partfield_id": 326,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        18,
+        23
+      ],
+      "justification": "Chest and shoulder behind face."
+    },
+    {
+      "partfield_id": 1815,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4
+      ],
+      "justification": "Lower jaw beneath open mouth."
+    },
+    {
+      "partfield_id": 2573,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        23
+      ],
+      "justification": "Mouth interior and lips."
+    },
+    {
+      "partfield_id": 3289,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        4,
+        18,
+        23
+      ],
+      "justification": "Cropped barrel and throat extending to head base."
+    },
+    {
+      "partfield_id": 3609,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        4,
+        23
+      ],
+      "justification": "Ear and cheek run onto neck."
+    },
+    {
+      "partfield_id": 4300,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        18
+      ],
+      "justification": "Forehead between ears and muzzle."
+    },
+    {
+      "partfield_id": 4796,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        23
+      ],
+      "justification": "Forefoot beside anterior chest."
+    },
+    {
+      "partfield_id": 5740,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        18
+      ],
+      "justification": "Rounded upper muzzle."
+    }
+  ]
+}

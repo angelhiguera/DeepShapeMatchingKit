@@ -1,0 +1,26 @@
+{
+  "metadata_sha256": "0266144cf7fc4b3d4328ba727dbc3f964ffefb4e2b0a451154c7fca61a6d8153",
+  "images": [
+    "global.png",
+    "region_59.png",
+    "region_246.png",
+    "region_379.png",
+    "region_396.png",
+    "region_649.png",
+    "region_1468.png",
+    "region_3180.png",
+    "region_5093.png"
+  ],
+  "hashes": {
+    "global.png": "9ccc308668055386edeb58d1ce6077ff12d1a2e17234f18a96171dc8e4eb264b",
+    "region_59.png": "9af5de837bc9e683103f1f283386150f51d93924be007999916f60e14edf6c59",
+    "region_246.png": "3158e4d4d467cd34aa7151885cb98031f36a824e0ae73987510727b657c43b2f",
+    "region_379.png": "5c42502b506fca6d8451e5c5a8a6e45dcd2c17c82e34d2ca5240c5703a97f1d7",
+    "region_396.png": "5adebe1e16155ee14622c179921911ae769628332aeadbf2b180892720e9184b",
+    "region_649.png": "d5a8590a7b9d4d761330a2386a4fedf18562e9a8c064a3194780cffa6da8d449",
+    "region_1468.png": "58f95fb36ec824a2a3240e29c7ef7e4bfa65a47353af84789723b62c9bda08d9",
+    "region_3180.png": "57ec0b06e260f00a0a28ff10fd30a2cfee9225d8b528b6e4aba5b82aa26b745b",
+    "region_5093.png": "38867ae211a4641b53a306d1957eb06b938f802cf42275167f31403098ef319a",
+    "prompt.txt": "fa2198c2caf888f38d8393f1589c5049dc8d6a3d831b47003ddeea86419e6e78"
+  }
+}

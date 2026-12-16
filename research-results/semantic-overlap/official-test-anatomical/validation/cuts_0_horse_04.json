@@ -1,0 +1,11 @@
+{
+  "mesh": "cuts_0_horse_04",
+  "annotation_sha256": "4d01069074b2e2c9944468023b21145833c995e3b1ed8d9e1225a28be2335c1b",
+  "packet_sha256": "4145609916a12a58540a28ea1ef22e9703643bff8bea918030e4380e011e5b71",
+  "regions": 8,
+  "primary_assigned": 8,
+  "composition": 3,
+  "uncertainty": 0,
+  "unknown": 0,
+  "valid": true
+}

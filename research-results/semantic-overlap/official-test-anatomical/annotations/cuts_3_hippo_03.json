@@ -1,0 +1,134 @@
+{
+  "mesh": "cuts_3_hippo_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "691d1adcbd6ecfbad196625407f8647db562e7a79d591d6396d4861d3a9c7432",
+  "packet_sha256": "4a5a132f8bf604ce5228cfe806dfb272fdc7cd530be19d6889fb8643f4be0579",
+  "regions": [
+    {
+      "partfield_id": 535,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        14,
+        2,
+        15
+      ],
+      "justification": "Separate distal foot with cropped proximal context."
+    },
+    {
+      "partfield_id": 708,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "hindquarters",
+        "torso"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        14
+      ],
+      "justification": "Small high body patch at torn upper edge."
+    },
+    {
+      "partfield_id": 814,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        2
+      ],
+      "justification": "Broad underside between limbs on the truncated barrel."
+    },
+    {
+      "partfield_id": 1004,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        2,
+        15
+      ],
+      "justification": "Ventral abdominal surface between feet."
+    },
+    {
+      "partfield_id": 2630,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "hind leg",
+        "foreleg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        14,
+        2,
+        15
+      ],
+      "justification": "Whole outer limb on the broad end without reliable front/back orientation."
+    },
+    {
+      "partfield_id": 2972,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "hind leg",
+        "foreleg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        14,
+        15
+      ],
+      "justification": "Proximal limb patch below the cut body surface."
+    },
+    {
+      "partfield_id": 4069,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        14
+      ],
+      "justification": "Distal opposing foot without a decisive front/back landmark."
+    },
+    {
+      "partfield_id": 4702,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "hind leg",
+        "foreleg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        14,
+        2,
+        15
+      ],
+      "justification": "Lower leg below broad body end; longitudinal position uncertain."
+    }
+  ]
+}

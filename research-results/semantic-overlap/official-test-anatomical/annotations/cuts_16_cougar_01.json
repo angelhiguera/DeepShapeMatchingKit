@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_16_cougar_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "95c73187a9f63126734b30ad4c17b49081a9148ae993ddbce2fa530b1498ee96",
+  "packet_sha256": "47764a907d7c26488d16c39044df9266d9e1d3f59c162477f15c83368c0da3bb",
+  "regions": [
+    {
+      "partfield_id": 1443,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        20,
+        14
+      ],
+      "justification": "Ventral flank ahead of hips."
+    },
+    {
+      "partfield_id": 1615,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        20,
+        14
+      ],
+      "justification": "Long curved tail."
+    },
+    {
+      "partfield_id": 1901,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        20,
+        14
+      ],
+      "justification": "Hind leg below croup to ankle."
+    },
+    {
+      "partfield_id": 2409,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        20
+      ],
+      "justification": "Dorsal trunk ahead of haunch."
+    },
+    {
+      "partfield_id": 3109,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        20,
+        14
+      ],
+      "justification": "Opposite hind leg beside tail."
+    },
+    {
+      "partfield_id": 3709,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        20,
+        14
+      ],
+      "justification": "Croup at tail base."
+    },
+    {
+      "partfield_id": 4486,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "neck",
+        "torso"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        20
+      ],
+      "justification": "Isolated anterior cut end lacks a clear head or shoulder boundary."
+    },
+    {
+      "partfield_id": 4939,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7
+      ],
+      "justification": "Paw below hind limb."
+    }
+  ]
+}

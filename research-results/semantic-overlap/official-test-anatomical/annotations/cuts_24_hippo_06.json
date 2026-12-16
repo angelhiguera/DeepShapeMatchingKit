@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_24_hippo_06",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "66e4bded5e9f017a1271b8a1fb2a7feaec9c9d42ad54b632099e6653ff480abb",
+  "packet_sha256": "d13155e25bfc8395c225917cd0a346491fcf33396e4fd3763b6e2a5d6d493eb5",
+  "regions": [
+    {
+      "partfield_id": 54,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        21
+      ],
+      "justification": "Truncated front leg ends under anterior belly."
+    },
+    {
+      "partfield_id": 144,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9
+      ],
+      "justification": "Rear foot and shank below tail."
+    },
+    {
+      "partfield_id": 308,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        9,
+        16
+      ],
+      "justification": "Haunch and upper thigh beside rump."
+    },
+    {
+      "partfield_id": 824,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        21,
+        16
+      ],
+      "justification": "Large cropped barrel surface."
+    },
+    {
+      "partfield_id": 938,
+      "primary": "hindquarters",
+      "secondary": [
+        "tail"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        9,
+        16
+      ],
+      "justification": "Croup continues into short hanging tail."
+    },
+    {
+      "partfield_id": 1880,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        21,
+        16
+      ],
+      "justification": "Dorsal and ventral strips of barrel."
+    },
+    {
+      "partfield_id": 2405,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        16
+      ],
+      "justification": "Rear leg directly below tail region."
+    },
+    {
+      "partfield_id": 2859,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        21
+      ],
+      "justification": "Rump wrapping around tail base."
+    }
+  ]
+}

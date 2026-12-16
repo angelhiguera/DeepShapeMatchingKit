@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_18_hippo_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "4bbf6081e62d8e98494ca91c48dd4e7258ed5a112d66ba4032dd6e30cb670e11",
+  "packet_sha256": "8034e0762926304f02b5f50c55525a2c2984263fd254a7fc752f0583f313c750",
+  "regions": [
+    {
+      "partfield_id": 250,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        11,
+        8
+      ],
+      "justification": "Broad central barrel."
+    },
+    {
+      "partfield_id": 550,
+      "primary": "torso",
+      "secondary": [
+        "foreleg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        3,
+        8
+      ],
+      "justification": "Belly underside joins front foot behind head."
+    },
+    {
+      "partfield_id": 1741,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        8
+      ],
+      "justification": "Hind foot below croup opposite muzzle."
+    },
+    {
+      "partfield_id": 2130,
+      "primary": "neck",
+      "secondary": [
+        "head"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        3,
+        11,
+        8
+      ],
+      "justification": "Lower neck and jaw extend under the snout."
+    },
+    {
+      "partfield_id": 2806,
+      "primary": "head",
+      "secondary": [
+        "neck",
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        3,
+        11,
+        8
+      ],
+      "justification": "Crown and nape continue along narrow dorsal strip."
+    },
+    {
+      "partfield_id": 3567,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        8
+      ],
+      "justification": "Haunch around rear limb root."
+    },
+    {
+      "partfield_id": 4080,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        11
+      ],
+      "justification": "Front foot beneath chest."
+    },
+    {
+      "partfield_id": 4502,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        11
+      ],
+      "justification": "Rounded upper muzzle."
+    }
+  ]
+}

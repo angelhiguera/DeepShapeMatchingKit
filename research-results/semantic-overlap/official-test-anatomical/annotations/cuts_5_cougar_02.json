@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_5_cougar_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "4b2be108ba11308b265747b43f1d7ec4922004a04eb5b7db498abeec833eed40",
+  "packet_sha256": "dde334122b63243c0dbf2dc837854c17cf2b3aba0fc9b5715023330b3aafed6d",
+  "regions": [
+    {
+      "partfield_id": 140,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        2,
+        14
+      ],
+      "justification": "Rear surface branches over both proximal hind limbs beside tail."
+    },
+    {
+      "partfield_id": 1453,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        2,
+        10
+      ],
+      "justification": "Broad shoulder and collar immediately behind head."
+    },
+    {
+      "partfield_id": 1471,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        14,
+        10
+      ],
+      "justification": "Ears and face above muzzle."
+    },
+    {
+      "partfield_id": 1843,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        2
+      ],
+      "justification": "Narrow strip of back and belly between front and rump."
+    },
+    {
+      "partfield_id": 2032,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Tail descends centrally from rump."
+    },
+    {
+      "partfield_id": 2242,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        2,
+        14
+      ],
+      "justification": "Lateral body patch reaches onto croup beside rear limb."
+    },
+    {
+      "partfield_id": 2859,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        2,
+        14,
+        10
+      ],
+      "justification": "Shoulder underside continues up nape behind skull."
+    },
+    {
+      "partfield_id": 5675,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        10
+      ],
+      "justification": "Muzzle and lower jaw."
+    }
+  ]
+}

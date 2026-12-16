@@ -1,0 +1,118 @@
+{
+  "mesh": "cuts_6_horse_08",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "3978dbe92f3975d36c1691fe829a08076746306a0fdfc10eb92987ea7ff02316",
+  "packet_sha256": "461b9df06702525f923882b8039bde18378c3a3ae7d93e7df9c0d0809770335c",
+  "regions": [
+    {
+      "partfield_id": 58,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        9,
+        10,
+        23
+      ],
+      "justification": "Front of neck widens onto the chest."
+    },
+    {
+      "partfield_id": 295,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        10,
+        23
+      ],
+      "justification": "Barrel behind neck base."
+    },
+    {
+      "partfield_id": 742,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Upright ear."
+    },
+    {
+      "partfield_id": 842,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        10
+      ],
+      "justification": "Opposite ear and its base."
+    },
+    {
+      "partfield_id": 906,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        9,
+        10
+      ],
+      "justification": "Poll extends down upper nape."
+    },
+    {
+      "partfield_id": 1785,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        10
+      ],
+      "justification": "Back of neck below ears."
+    },
+    {
+      "partfield_id": 3416,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        23
+      ],
+      "justification": "Cheek and nasal bridge."
+    },
+    {
+      "partfield_id": 4222,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9
+      ],
+      "justification": "Nose and lower muzzle."
+    }
+  ]
+}

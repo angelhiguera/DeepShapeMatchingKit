@@ -1,0 +1,118 @@
+{
+  "mesh": "cuts_7_hippo_05",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "49c0b09c368123c1a59a0eaa5c408c518a0997e9046e2984100c41b63002d199",
+  "packet_sha256": "2ef3cf41714de96e14a9b420d28d932af36494597856ec2b6be78c8d18d361a9",
+  "regions": [
+    {
+      "partfield_id": 447,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        2,
+        14,
+        10
+      ],
+      "justification": "Broad trunk reaching posterior haunch."
+    },
+    {
+      "partfield_id": 869,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        14
+      ],
+      "justification": "Curved flank and belly."
+    },
+    {
+      "partfield_id": 928,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        14
+      ],
+      "justification": "Throat behind cropped jaw."
+    },
+    {
+      "partfield_id": 1397,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        14,
+        10
+      ],
+      "justification": "Rear leg beneath rump and tail."
+    },
+    {
+      "partfield_id": 3858,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        14,
+        10
+      ],
+      "justification": "Rounded upper muzzle."
+    },
+    {
+      "partfield_id": 4700,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Torn lower jaw below muzzle."
+    },
+    {
+      "partfield_id": 5232,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        10
+      ],
+      "justification": "Small rump protrusion has no qualifying image."
+    },
+    {
+      "partfield_id": 5349,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        10
+      ],
+      "justification": "Ear and upper skull behind muzzle."
+    }
+  ]
+}

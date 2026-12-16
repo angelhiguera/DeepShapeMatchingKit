@@ -1,0 +1,116 @@
+{
+  "mesh": "cuts_18_cougar_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "abfb22b843ba83f1f2b1a12ee4cf96b3a401db00cce321177d7b8b22f257db88",
+  "packet_sha256": "7fffcf4c44dc70f25deb4b0b3e3015bc0c9e35e166e0dfa964899c92e0b56ca0",
+  "regions": [
+    {
+      "partfield_id": 636,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        8,
+        19
+      ],
+      "justification": "Cropped barrel behind forelegs."
+    },
+    {
+      "partfield_id": 1128,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        19
+      ],
+      "justification": "Top of muzzle and brow."
+    },
+    {
+      "partfield_id": 1261,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        8
+      ],
+      "justification": "Side of skull in profile."
+    },
+    {
+      "partfield_id": 1650,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        8
+      ],
+      "justification": "Front leg extending from chest."
+    },
+    {
+      "partfield_id": 2055,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4,
+        8,
+        19
+      ],
+      "justification": "Opposite front limb and paw."
+    },
+    {
+      "partfield_id": 2428,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        4,
+        19
+      ],
+      "justification": "Broad nape through shoulder."
+    },
+    {
+      "partfield_id": 4200,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        4
+      ],
+      "justification": "Small nasal tip below visibility criterion."
+    },
+    {
+      "partfield_id": 4726,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        4
+      ],
+      "justification": "Lower muzzle and cheek."
+    }
+  ]
+}

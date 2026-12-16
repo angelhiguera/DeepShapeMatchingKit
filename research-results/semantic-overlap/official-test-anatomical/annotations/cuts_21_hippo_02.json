@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_21_hippo_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "a89ec7d291869b75da8baf44347a19b119200ac7c3675039352a1348156da71b",
+  "packet_sha256": "04ea83e5dc737ddcec985eb4455d232c8e7fcfc38befec528409d4275efe3d31",
+  "regions": [
+    {
+      "partfield_id": 512,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        10
+      ],
+      "justification": "Distal rear limb and outer thigh beside tail."
+    },
+    {
+      "partfield_id": 605,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        9
+      ],
+      "justification": "Front leg at far end from tail."
+    },
+    {
+      "partfield_id": 861,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        10,
+        9
+      ],
+      "justification": "Broad round abdominal flank."
+    },
+    {
+      "partfield_id": 1231,
+      "primary": "hindquarters",
+      "secondary": [
+        "tail"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        14,
+        10,
+        9
+      ],
+      "justification": "Thin tail and surrounding pelvic surface."
+    },
+    {
+      "partfield_id": 1483,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        14
+      ],
+      "justification": "Proximal portion of forward leg crosses beneath belly."
+    },
+    {
+      "partfield_id": 1621,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        10
+      ],
+      "justification": "Dorsal rump over tail."
+    },
+    {
+      "partfield_id": 1950,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        10,
+        9
+      ],
+      "justification": "Rear foot and shank beside tail base."
+    },
+    {
+      "partfield_id": 3801,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        10
+      ],
+      "justification": "Lower foot at anterior end of belly."
+    }
+  ]
+}

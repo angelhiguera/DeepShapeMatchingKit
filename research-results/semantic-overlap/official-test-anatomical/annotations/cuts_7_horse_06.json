@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_7_horse_06",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "5d0e5682674a7b2d1143337a3ad064f5a312a01cb363a1913dc8dc9f4c0a7e85",
+  "packet_sha256": "d3cdc7d473c886b8d8fbaa1e2cb1ebe0919a4a5ec301fd8c02f1cc9c084b7a51",
+  "regions": [
+    {
+      "partfield_id": 3,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15,
+        11,
+        23
+      ],
+      "justification": "Cropped barrel and chest between neck and rear."
+    },
+    {
+      "partfield_id": 609,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15,
+        11,
+        23
+      ],
+      "justification": "Hanging tail at croup."
+    },
+    {
+      "partfield_id": 1217,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15,
+        23
+      ],
+      "justification": "Ear and adjacent forehead."
+    },
+    {
+      "partfield_id": 1696,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        15,
+        11
+      ],
+      "justification": "Haunch and proximal hind limb."
+    },
+    {
+      "partfield_id": 1733,
+      "primary": "hindquarters",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        15,
+        11,
+        23
+      ],
+      "justification": "Dorsal rump extending into back."
+    },
+    {
+      "partfield_id": 4159,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15,
+        11,
+        23
+      ],
+      "justification": "Neck between skull and withers."
+    },
+    {
+      "partfield_id": 4444,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15
+      ],
+      "justification": "Muzzle and lower face."
+    },
+    {
+      "partfield_id": 5002,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        11,
+        23
+      ],
+      "justification": "Ear and upper face."
+    }
+  ]
+}

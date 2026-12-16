@@ -1,0 +1,123 @@
+{
+  "mesh": "cuts_22_horse_06",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "5d4ab09c639a12a4598ee7bb25217c3c332ea2d0b9fec13c24e1f15fd13cbb81",
+  "packet_sha256": "fb16d7049784e2e74dfc46e9340c72e67998d998af2b899765093a4f2c12b0a6",
+  "regions": [
+    {
+      "partfield_id": 390,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        11,
+        15
+      ],
+      "justification": "Rear leg under haunch, in front of tail."
+    },
+    {
+      "partfield_id": 492,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        11,
+        15
+      ],
+      "justification": "Cropped barrel above forelegs."
+    },
+    {
+      "partfield_id": 1036,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        11,
+        15
+      ],
+      "justification": "Straight forelimb at anterior cut."
+    },
+    {
+      "partfield_id": 1096,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        11
+      ],
+      "justification": "Long hanging tail."
+    },
+    {
+      "partfield_id": 1288,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        9,
+        11,
+        15
+      ],
+      "justification": "Tail-side haunch and top of thigh."
+    },
+    {
+      "partfield_id": 1832,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        11,
+        15
+      ],
+      "justification": "Hind limb below tail, extending back."
+    },
+    {
+      "partfield_id": 1945,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        15
+      ],
+      "justification": "Opposite rounded croup."
+    },
+    {
+      "partfield_id": 4679,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        11,
+        15
+      ],
+      "justification": "Bent front leg at anterior edge."
+    }
+  ]
+}

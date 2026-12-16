@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_16_horse_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "8f6db2509a48eb6702ffa994adc7f75459311aeff7245837e704e48fe5063613",
+  "packet_sha256": "8dfb6a3981d4592cf644179d2154c4c2c9716f681aaf811aea6545e08f5997a7",
+  "regions": [
+    {
+      "partfield_id": 557,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15,
+        14,
+        11
+      ],
+      "justification": "Ear and top of skull."
+    },
+    {
+      "partfield_id": 1091,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15
+      ],
+      "justification": "Opposite ear and lateral face."
+    },
+    {
+      "partfield_id": 1222,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15,
+        14,
+        11
+      ],
+      "justification": "Dorsal barrel truncated behind shoulders."
+    },
+    {
+      "partfield_id": 2195,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15,
+        14
+      ],
+      "justification": "Cheek, muzzle and lower face."
+    },
+    {
+      "partfield_id": 2588,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15
+      ],
+      "justification": "Side of neck immediately behind jaw."
+    },
+    {
+      "partfield_id": 3117,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        11
+      ],
+      "justification": "Dorsal neck rising to poll."
+    },
+    {
+      "partfield_id": 3586,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        15,
+        14,
+        11
+      ],
+      "justification": "Broad chest and throat beneath skull."
+    },
+    {
+      "partfield_id": 3622,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        15,
+        14,
+        11
+      ],
+      "justification": "Bridge of nose and opposite cheek."
+    }
+  ]
+}

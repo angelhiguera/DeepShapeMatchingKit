@@ -1,0 +1,28 @@
+{
+  "name": "cuts_18_horse_10",
+  "provenance": {
+    "commit": "373025dbd283bb44cc4a6dc78c99994dbc91de32",
+    "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checkpoint": "/home/s23ahigu_hpc/PartField/model/model_objaverse.ckpt",
+    "checkpoint_sha256": "463efc8a3afd3913142aa025e0125c00f16ef452b8de6a132ebe32bbe7877ee4",
+    "config_sha256": "a258a27c48618075b9d9890fc3039220a8732995261761c378a8ba67e78ad500",
+    "torch": "2.4.0+cu124",
+    "python": "3.10.8",
+    "numpy": "2.2.6",
+    "gpu": "NVIDIA A40",
+    "level": 8,
+    "max_levels": 12,
+    "adjacency_option": 0,
+    "preprocess_mesh": false
+  },
+  "geometry": {
+    "vertices": 3280,
+    "faces": 6499,
+    "ordered": true
+  },
+  "files": {
+    "cuts_18_horse_10.off": "c5c41e5c6aec47874fb92cf8074add2994139d919f2204152535060aee87e00d",
+    "mesh.ply": "4d5561f5499305add8f86fcc30f601ed548cc8aa7d6f57a07af9bbdc8d34461f",
+    "faces.npy": "eceadbf9bfc2a3f3c0597fdada652c0d3d8e713bc6eb7cc562bacc91f538c0c9"
+  }
+}

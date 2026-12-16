@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_23_hippo_06",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "385b19e7a6f6906288b877f8f8effc53092795fce0a6890dac1dfef1d02473de",
+  "packet_sha256": "c448e268dd25d97a8d4fedc31c8f032813117d3a9a5f4de15c452f4779f663de",
+  "regions": [
+    {
+      "partfield_id": 485,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        13,
+        12,
+        9
+      ],
+      "justification": "Rear haunch extends down toward upper leg."
+    },
+    {
+      "partfield_id": 1922,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        13,
+        12
+      ],
+      "justification": "Cropped barrel ahead of the rump."
+    },
+    {
+      "partfield_id": 2102,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        9
+      ],
+      "justification": "Small tip near tail root falls below visibility threshold."
+    },
+    {
+      "partfield_id": 2505,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        13,
+        12,
+        9
+      ],
+      "justification": "Distal hind leg and foot below tail."
+    },
+    {
+      "partfield_id": 2704,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        13,
+        9
+      ],
+      "justification": "Opposite haunch continues into hind thigh."
+    },
+    {
+      "partfield_id": 2929,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        13,
+        9
+      ],
+      "justification": "Lateral margin and underside at anterior belly cut."
+    },
+    {
+      "partfield_id": 2995,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        12
+      ],
+      "justification": "Small ventral belly strip on anterior cut."
+    },
+    {
+      "partfield_id": 3529,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        13,
+        9
+      ],
+      "justification": "Opposite hind foot."
+    }
+  ]
+}

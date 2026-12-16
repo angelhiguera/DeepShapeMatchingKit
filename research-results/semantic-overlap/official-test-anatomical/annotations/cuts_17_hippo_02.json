@@ -1,0 +1,118 @@
+{
+  "mesh": "cuts_17_hippo_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "4f8c85573291cf3bb3f966503cc7e959e8bc95147976e5d5d982b6973991475f",
+  "packet_sha256": "8af72ab26719a166626c5d98b60f2ee3e061b776514c25186f835073b46f4fe9",
+  "regions": [
+    {
+      "partfield_id": 270,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        1,
+        12
+      ],
+      "justification": "Haunch and upper rear limb beside tail."
+    },
+    {
+      "partfield_id": 402,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        12
+      ],
+      "justification": "Broad truncated barrel."
+    },
+    {
+      "partfield_id": 1257,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        9
+      ],
+      "justification": "Foreleg below anterior cut opposite tail."
+    },
+    {
+      "partfield_id": 1536,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        9
+      ],
+      "justification": "Rear flank around tail root."
+    },
+    {
+      "partfield_id": 2104,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        12,
+        9
+      ],
+      "justification": "Far rear shank beneath croup."
+    },
+    {
+      "partfield_id": 2897,
+      "primary": "torso",
+      "secondary": [
+        "hindquarters"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        1,
+        9
+      ],
+      "justification": "Dorsal barrel merging onto rump."
+    },
+    {
+      "partfield_id": 3387,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1
+      ],
+      "justification": "Hind foot below near haunch."
+    },
+    {
+      "partfield_id": 3720,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        12
+      ],
+      "justification": "Short pendant tip below visibility requirement."
+    }
+  ]
+}

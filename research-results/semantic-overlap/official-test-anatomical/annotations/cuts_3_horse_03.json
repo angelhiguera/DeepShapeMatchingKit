@@ -1,0 +1,141 @@
+{
+  "mesh": "cuts_3_horse_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "2cbbd6042690a2dfe173916acf3ff51929decb42bb7cf581ccf6d5164ea2973a",
+  "packet_sha256": "b39b01d3c98d3525d9ca2aae510dcf8937a8f67e3753ab25559df347c8629534",
+  "regions": [
+    {
+      "partfield_id": 381,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        16,
+        4
+      ],
+      "justification": "Distal foot with the longitudinal body landmarks cropped away."
+    },
+    {
+      "partfield_id": 432,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        16,
+        20,
+        4
+      ],
+      "justification": "Thin ventral body surface between limb attachments."
+    },
+    {
+      "partfield_id": 509,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        16,
+        20,
+        4
+      ],
+      "justification": "Straight shank lacks a secure anterior or posterior landmark."
+    },
+    {
+      "partfield_id": 553,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        16,
+        20,
+        4
+      ],
+      "justification": "Upper part of bent leg emerging from cropped underside."
+    },
+    {
+      "partfield_id": 745,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "torso",
+        "hindquarters"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        16,
+        20
+      ],
+      "justification": "Body patch around the two limb attachments."
+    },
+    {
+      "partfield_id": 877,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "torso",
+        "hindquarters"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        16,
+        20,
+        4
+      ],
+      "justification": "Ventral strip across the tops of the legs."
+    },
+    {
+      "partfield_id": 978,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        16,
+        20,
+        4
+      ],
+      "justification": "Bent lower limb leading into hoof-like end."
+    },
+    {
+      "partfield_id": 1204,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        16,
+        4
+      ],
+      "justification": "Opposite broad distal foot with no secure orientation."
+    }
+  ]
+}

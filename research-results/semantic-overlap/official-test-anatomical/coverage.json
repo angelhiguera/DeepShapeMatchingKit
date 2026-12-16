@@ -1,0 +1,1745 @@
+{
+  "by_species": {
+    "cougar": {
+      "head": 11334,
+      "neck": 0,
+      "torso": 3261,
+      "hindquarters": 808,
+      "foreleg": 6226,
+      "hind leg": 6369,
+      "tail": 3042,
+      "meshes": 16,
+      "vertices": 42209,
+      "eligible": 31040
+    },
+    "hippo": {
+      "head": 19864,
+      "neck": 266,
+      "torso": 8506,
+      "hindquarters": 3770,
+      "foreleg": 7415,
+      "hind leg": 11513,
+      "tail": 220,
+      "meshes": 32,
+      "vertices": 80730,
+      "eligible": 51554
+    },
+    "horse": {
+      "head": 38350,
+      "neck": 4645,
+      "torso": 6252,
+      "hindquarters": 2740,
+      "foreleg": 9154,
+      "hind leg": 13259,
+      "tail": 6196,
+      "meshes": 41,
+      "vertices": 104396,
+      "eligible": 80596
+    }
+  },
+  "overall": {
+    "head": 69548,
+    "torso": 18019,
+    "hindquarters": 7318,
+    "foreleg": 22795,
+    "hind leg": 31141,
+    "tail": 9458,
+    "meshes": 89,
+    "vertices": 227335,
+    "eligible": 163190,
+    "neck": 4911
+  },
+  "by_mesh": {
+    "cuts_1_cougar_01": {
+      "vertices": 2581,
+      "eligible": 1367,
+      "categories": {
+        "head": 843,
+        "neck": 0,
+        "torso": 125,
+        "hindquarters": 0,
+        "foreleg": 399,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "352e8307c4143d2e361ec961db49dc1b968ee21b5165c107c2614da8c33909dc",
+      "archive_sha256": "c8b9261368479913361e2ebaa6bc87c111a88b2e12b8d041811c60f9c3e96af4",
+      "annotation_sha256": "49242bcb3a25353cfcf4725abc0642c937e70a4517321369f43413942991fbd5",
+      "metadata_sha256": "12c89ce24a09f69304c6c2873fc2be403711dcbb6addad907fb9228819b5c4a7",
+      "packet_sha256": "5b03ca52720971b1c1f0a0874a87ee555c504f1cbdbe3b27c5e71446cfae78fb",
+      "face_labels_sha256": "8055d8280118e69aa3af12452b3c96c7381edea82e6e0ecad393cc8ebf4edf06"
+    },
+    "cuts_3_hippo_04": {
+      "vertices": 2666,
+      "eligible": 0,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "6f816c9c7167b9ec4682de291d253ea20c76b58489c071467f9baec205d3ebce",
+      "archive_sha256": "e24bb3ac3a58c9a5a97b8038afb48d764c890f2aac96c992c8079bc095543a49",
+      "annotation_sha256": "919a8d94b75c58c2dd552826f07c709673e0345a64d6bf4629f42954defd550f",
+      "metadata_sha256": "538e8f7fe78d1aa3c23563200cfeba20486e3f7a2bcedbf61383d2473707a149",
+      "packet_sha256": "935675a12d03fda7e540d7576fdfeadf32c37be8c18d0402094ab824c36b2ad8",
+      "face_labels_sha256": "31cfba93bea872f879b64c044673aa138267d7f0c7291dac2f97148f221b93a6"
+    },
+    "cuts_11_horse_07": {
+      "vertices": 2789,
+      "eligible": 2092,
+      "categories": {
+        "head": 1510,
+        "neck": 116,
+        "torso": 156,
+        "hindquarters": 0,
+        "foreleg": 310,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "948f1821e39c70b7cdbba5df39d0fa796be8d9f220f1edab8b35818bc2066b72",
+      "archive_sha256": "3757cfe52a7c9effa47b1fe9524c98b3c1bf628a29ab4fee59a72df8a5b732af",
+      "annotation_sha256": "aaa14a32f6f94841853dabbea39d64fc8cbad6fc394133003d1b8f8aa857040a",
+      "metadata_sha256": "0266144cf7fc4b3d4328ba727dbc3f964ffefb4e2b0a451154c7fca61a6d8153",
+      "packet_sha256": "75f3c1ed88b2c2a926e3df2f6e51fe17ffac0526549da3fd03226a3d3c8af8c6",
+      "face_labels_sha256": "2f77c986aa3b87f90c886a9b3842d5316a45ce03113aec0b92b843fbfd395bd1"
+    },
+    "cuts_18_cougar_01": {
+      "vertices": 2712,
+      "eligible": 2058,
+      "categories": {
+        "head": 1046,
+        "neck": 0,
+        "torso": 445,
+        "hindquarters": 0,
+        "foreleg": 567,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "578a7feee2b7a6c9f2874151130240eeeb5b230f62bbeea66614d81bc24ddecc",
+      "archive_sha256": "53a493e3df0239313167f1b0489c6a8bf73fda1aef1f32e789b007d0a3d14085",
+      "annotation_sha256": "96b325a3936abe1871c151ed724abca79763500c9f82462af64da8893c23098f",
+      "metadata_sha256": "17499d0e640b53f67bab5a7f67dbbd352de5be0ac12bb93f5e96a88ece04495b",
+      "packet_sha256": "6d0e23615000aa2b773fea98234b28905f1dfc70d7c3640e11e2fbc78695c85b",
+      "face_labels_sha256": "7ae7d8595a52dec590a6cc145a1d75406b7284da5efdbcb35d8e9f0a11e9f2b5"
+    },
+    "cuts_14_horse_10": {
+      "vertices": 2455,
+      "eligible": 1765,
+      "categories": {
+        "head": 426,
+        "neck": 405,
+        "torso": 161,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 459,
+        "tail": 314
+      },
+      "off_sha256": "1965c831afbaebacbc8e6e61317276c8a619095f3cac9e14218359073ed670c7",
+      "archive_sha256": "142d3100d03a881cdaf405fa691f1a444685d2c7efcf6427f80172eb32c0eb67",
+      "annotation_sha256": "3a9e49b8a12558c98bc27e8b406cbeb96ec2c0fc866e5ea44c729d9f584acfdf",
+      "metadata_sha256": "12b62d069cee5a199e94e52a0f3b356b15562a6cd61c590d9feae0931ff936e4",
+      "packet_sha256": "8cb7431a1bdf11740c8c2237865a663a9e809f2ecc183c42420aa04d66ccc2fc",
+      "face_labels_sha256": "cee5e49c705c117e561f95cbef49506767fa203ee152086278b0cc9f83a6b71a"
+    },
+    "cuts_3_hippo_03": {
+      "vertices": 2450,
+      "eligible": 444,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 444,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "2373719c30bf99555fdce0f85f5612ca988e0bf49625c4a1b94156be4ed1eb2b",
+      "archive_sha256": "4fd5a9fc296f0d50045cfa445c56407fbbe05bd9390f7bb0946b6f7f8e761373",
+      "annotation_sha256": "60f98c5d18140831e2dc0a233c74f784427631e6e5ff5ad84f40823eb7483a13",
+      "metadata_sha256": "691d1adcbd6ecfbad196625407f8647db562e7a79d591d6396d4861d3a9c7432",
+      "packet_sha256": "4a5a132f8bf604ce5228cfe806dfb272fdc7cd530be19d6889fb8643f4be0579",
+      "face_labels_sha256": "ea3b895cd9db773e163970287f2affc8ac610d5f58377907e3e34b527b7a8f6a"
+    },
+    "cuts_4_hippo_01": {
+      "vertices": 2547,
+      "eligible": 1847,
+      "categories": {
+        "head": 1618,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 229,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "ca959459e36affea40ae50ad81ca7d9ea17475c235b76feddcb6cdb5fd4199ff",
+      "archive_sha256": "e1cdc0657de5068523840da9ef9a6d98be59061c1af037569f1d2239454b7229",
+      "annotation_sha256": "0136bfacead19782038b7646ebc9012509b2e373c5243cdc5b45d8fa8633fe0c",
+      "metadata_sha256": "dd8759730a09a11d00113949ba781602ef229e5ed4671c2bacef0374e5d8e26c",
+      "packet_sha256": "ea47a9ca52eced35633eb67f7c75a5a8fecb30726236653fbcdec5ac2a3258a2",
+      "face_labels_sha256": "2d9aad16c46f6fb419df10190f3e9f2cb773dc2385d7e7637df2371f57c88e26"
+    },
+    "cuts_3_horse_07": {
+      "vertices": 2669,
+      "eligible": 2669,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 304,
+        "hindquarters": 219,
+        "foreleg": 852,
+        "hind leg": 960,
+        "tail": 334
+      },
+      "off_sha256": "96ba3b37584de3b414a09f9f4cfb35b99ad52596443f76f55455d400a1277235",
+      "archive_sha256": "57f764be3e86be684bf289763d081c819e05c19ba2931d41ed54dead270229f6",
+      "annotation_sha256": "d7ade691c96aede70b26ec543e56017eec4cfbc58871ddeff0f7cfff3be0c47d",
+      "metadata_sha256": "8b88cc34abd186664596cb13d10a1ce9132333dcc58ebec7e10a3caa795f6997",
+      "packet_sha256": "8a5163590f40c393966488484c11617344478603ee773d84dc8282ede345d4b6",
+      "face_labels_sha256": "1c3de8d582750f72680561f496f9b486a0b27af0434e1908ee35e1dd26c363a3"
+    },
+    "cuts_14_horse_02": {
+      "vertices": 2274,
+      "eligible": 653,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 364,
+        "tail": 289
+      },
+      "off_sha256": "7043ea0b91e4715707a93bc5ae5740f40d036b1a70731f26fc83d4ef83352a3e",
+      "archive_sha256": "9b726a4af2653c142aaa36fcf0e192e16bfa68866a3ca0f3c2495068ee1a58fa",
+      "annotation_sha256": "a73db9aa3fd83bd8cd01b8e4131dc08953610bc747eed4a137770b1071eca693",
+      "metadata_sha256": "8305fd56c4a83801d41683e8bfe7ec60d2bd91d9974e63ea167dbd48f6d7cf14",
+      "packet_sha256": "b07ec30de0e7f098b47f9fd50797cf84d4bebbd61e4abd7cadb8c8b06a459923",
+      "face_labels_sha256": "0c6bfb044b8f42e882cf753fc43d2b4aebdb75c8e6ef1b5f1a6fdb69f447f2ba"
+    },
+    "cuts_10_cougar_03": {
+      "vertices": 2683,
+      "eligible": 2118,
+      "categories": {
+        "head": 1449,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 669,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "70cc96385c020357302252d5dd15c5eb97d856052abceaaf149c39b8c0f7b406",
+      "archive_sha256": "2859ef3a7fc8cb9b5ee2601b81a3ed1f9f1073da3345db7e6a12f1e0088a03ca",
+      "annotation_sha256": "674e7b0a567e428cc6f32d48f6188b08fcc8db38d0d0266e8c6af421a43207ba",
+      "metadata_sha256": "ab10a207067a68344d246401d12c822be00ebcf47dad1f5aa03c69fd90220dcd",
+      "packet_sha256": "8c82f161b52611440587c280e41b23cf5d4ad3f14f274b6c34d7649818199bbb",
+      "face_labels_sha256": "890022008963d933c3f3a94694818ca47366182e88553cacf26835baebbcc8c3"
+    },
+    "cuts_22_hippo_02": {
+      "vertices": 1971,
+      "eligible": 1395,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 229,
+        "hindquarters": 170,
+        "foreleg": 382,
+        "hind leg": 614,
+        "tail": 0
+      },
+      "off_sha256": "223a4d657ceafc792f7719df4ac0b427494c19a8819ce832878cb71a51e6cddc",
+      "archive_sha256": "5995c42f6eb1416cc21840a9dd902c4cb3af3b99889b1eb407e0c271d83deff4",
+      "annotation_sha256": "26de72d17c0dfe319d302de1b607e034154f70d8e469cc95dc6b28b8dd8af00f",
+      "metadata_sha256": "2df9fc8019800d85165fa9fc84ad268e22d2a14c3dd7c27368aeb730302c09a6",
+      "packet_sha256": "fafa11ef7a377565bed6da024dfc0be6e6b617fba7841a2d4a38ee1c55d55abd",
+      "face_labels_sha256": "4544765f728c3321eee76809cde8a921fb37493d8f1d967006110392cb2c3be8"
+    },
+    "cuts_18_horse_06": {
+      "vertices": 2399,
+      "eligible": 2064,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 278,
+        "hindquarters": 0,
+        "foreleg": 464,
+        "hind leg": 1010,
+        "tail": 312
+      },
+      "off_sha256": "c676aafc8ecdd245b3e70111e03d6fb36b22fb6fa3dadcc1f5779eec5d01e31d",
+      "archive_sha256": "a09eb3bcb221f7f1ad221436f5249802babbb8ff4c8c3fa2a05e6e7a64e96bb6",
+      "annotation_sha256": "c8ad10267d8169922bed210630de6d0f0d563958a39b50de166cef01ae929f0d",
+      "metadata_sha256": "943827f584df101eb14835aa33291427043dba52d6a6811a89beaab49f4a89b5",
+      "packet_sha256": "5620dda55e9582bd1cec187a21756c8dfa54291f8216ed122f45ea2c1debffe4",
+      "face_labels_sha256": "f6f363d2a91e983718b38ec822547312a2bc1dd59c3421c914b23a235f825e7e"
+    },
+    "cuts_4_horse_01": {
+      "vertices": 2581,
+      "eligible": 2581,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 357,
+        "hindquarters": 203,
+        "foreleg": 808,
+        "hind leg": 909,
+        "tail": 304
+      },
+      "off_sha256": "0e315070888463913b73b7386b4b28b9fd53d231546fb2a605aeeefc00be3e06",
+      "archive_sha256": "4de6f84baa32cf0bbacd63732acca8880c7c2b768eb5c22abc60d883bb247428",
+      "annotation_sha256": "d1ea9cba361bc853d8b027a15d3650c283be86cd87d6762bf39672bbc570fe55",
+      "metadata_sha256": "6cdaba0028c59a680e4f5fc89e7fd0242548e8aafae97b19a72eb6fb7873fa6c",
+      "packet_sha256": "9a6cf108de4846d4d5b0feb50b7530f9218a9817b804de0a04e5a6ff60728c8c",
+      "face_labels_sha256": "9e0fe002ef28031fdbce9b11a7241ffc8aeee9fcbb7217a3dadc45c0be88ca14"
+    },
+    "cuts_11_hippo_01": {
+      "vertices": 3272,
+      "eligible": 2552,
+      "categories": {
+        "head": 2026,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 526,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "63a2b1ae62424d39e3a3ec3b96200d85324dbd8d91f88adbddfe89ebccdc239e",
+      "archive_sha256": "07fceccad5b07a08925d3e315fe5f2b64c5265b5f590cca330b332e7fdb8a65e",
+      "annotation_sha256": "18b2d8db9eaa65bb666ae5764e28125a1464f12a946be984c0ff278df3c45884",
+      "metadata_sha256": "3d277f02c709909d6b5effde348e81ea015f148d364fcce99fedc64e1234f680",
+      "packet_sha256": "c5b4c86ca0686420ab4cf9d22f0658abc95529d089ddb1515e4decb9d612f9b1",
+      "face_labels_sha256": "1a02b4fbd3039e874be9ad7289c2f3cb94d5cb72a48cca4ca0ac4cb167e17f23"
+    },
+    "cuts_6_horse_08": {
+      "vertices": 2470,
+      "eligible": 2141,
+      "categories": {
+        "head": 1849,
+        "neck": 168,
+        "torso": 124,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "7d0578b9ff920b7c95e64c8d89b505206d0fea342146d288bc30b047a3e1af16",
+      "archive_sha256": "38ce969cc23fabffc2c8fcc3ea84f04b1560962e5e09753cc29f7c86e77bee0d",
+      "annotation_sha256": "bbb9bb0f5756ea575f994896fda99418a48b266c3e247329ce73c8c7554ef323",
+      "metadata_sha256": "3978dbe92f3975d36c1691fe829a08076746306a0fdfc10eb92987ea7ff02316",
+      "packet_sha256": "461b9df06702525f923882b8039bde18378c3a3ae7d93e7df9c0d0809770335c",
+      "face_labels_sha256": "08e4fed423129b1b7e5ec6f70c107b19c54a6e92c5075e58cdf033647a2b1015"
+    },
+    "cuts_19_hippo_06": {
+      "vertices": 2513,
+      "eligible": 1412,
+      "categories": {
+        "head": 582,
+        "neck": 0,
+        "torso": 296,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 534,
+        "tail": 0
+      },
+      "off_sha256": "88f1875b358b8103c713b7448339448d19e0cf41582324252fcb4d6ea5558338",
+      "archive_sha256": "b5ec00c477b156f879b09887bc445272f3dff7922e5e2640e2eec8c3ef350b50",
+      "annotation_sha256": "1e4e37b6d81ce471f62ab9db570946f2a8b41c99a0e9e81fc6e7211499ce530b",
+      "metadata_sha256": "182ff0e00fb13bd45ed07fbf9e49e9d48534fd2e039210cd109955f0f1af429c",
+      "packet_sha256": "ded193a87f10164830a8f351a879fc13d2b10d889836770a8825aa6954bdf378",
+      "face_labels_sha256": "cf0824f3035ced12b4ff1012020341d83fda704ecb3b12af874f077b0201548f"
+    },
+    "cuts_21_hippo_02": {
+      "vertices": 2462,
+      "eligible": 1957,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 262,
+        "hindquarters": 174,
+        "foreleg": 616,
+        "hind leg": 905,
+        "tail": 0
+      },
+      "off_sha256": "524d77a1c63f004df92b9a96335f0a6b2f8c070a9bfedb7aa6a54f99c4976fd8",
+      "archive_sha256": "453928a9031b0b685e79fa3d152fbdac41e7e33b381f1d496c0ca469a12869cc",
+      "annotation_sha256": "90fd3d749359aaf3cb7ceab495e31f0ede5f7d7ddc6d2732ee71af008e49fb1e",
+      "metadata_sha256": "a89ec7d291869b75da8baf44347a19b119200ac7c3675039352a1348156da71b",
+      "packet_sha256": "04ea83e5dc737ddcec985eb4455d232c8e7fcfc38befec528409d4275efe3d31",
+      "face_labels_sha256": "80a8f3f20a3487683486e0fbb1d434e4a86e74083067b07c603cafe4da8e20cd"
+    },
+    "cuts_16_horse_02": {
+      "vertices": 2260,
+      "eligible": 1585,
+      "categories": {
+        "head": 344,
+        "neck": 0,
+        "torso": 205,
+        "hindquarters": 292,
+        "foreleg": 0,
+        "hind leg": 457,
+        "tail": 287
+      },
+      "off_sha256": "34cd47b0297bdc573f542020694465ee45d05546d4512bb56afa8ba2ce9a77c2",
+      "archive_sha256": "4151e8637b56902f4d298704a1edc94d02fed772397f5ba3da7eaf09e25acbc9",
+      "annotation_sha256": "eadc01640b5249fcae0a54361970f388608a3ee5900c59d6a7a42fe0de7b7769",
+      "metadata_sha256": "949de17ff68a9fd05808d277e53d64ac21e0be0debe00df7d2f6e8f91de84e50",
+      "packet_sha256": "95994d49206ff15fa269067e013f547cc797cc26e7dee44cd56cc07462f62190",
+      "face_labels_sha256": "ca19047b7635dbb18aee1bd3d62841f758f3cd68aa249a6664e3466914d2ed22"
+    },
+    "cuts_9_cougar_02": {
+      "vertices": 2297,
+      "eligible": 2150,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 250,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 1405,
+        "tail": 495
+      },
+      "off_sha256": "7ee3cdf7aadb2fdc8dcd4a39c361cc81fee66ffad843e55edd128e31c3008eec",
+      "archive_sha256": "496365ea7b6a49b7623b3a0867bc1708323aeacb16c837b5c42baf67370ca102",
+      "annotation_sha256": "a844f0c1f9c32489b0d3f4351d0c3ebe2954adfb468846ce1877d1e33583e495",
+      "metadata_sha256": "a1f2b1abb3e4b19cdc0b67ee237e2a18561aa6567c52df89e98adb00bd0b8a6a",
+      "packet_sha256": "e8a9a1229874f0fb6e64f56d6b9e60e3192d387b3470942a01c7ddb4830e8869",
+      "face_labels_sha256": "ff364287b1c18fb3f6bedb731d3ce10912aeb353f55320a0c3ee76900c75fe75"
+    },
+    "cuts_16_horse_06": {
+      "vertices": 2437,
+      "eligible": 2437,
+      "categories": {
+        "head": 1943,
+        "neck": 259,
+        "torso": 235,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "67bcee55bf3029bb1473d76625647a854f23733f0f229a1d71dd9fd8a4480af8",
+      "archive_sha256": "b4c0f5e575f34b2ffc396ef26f822f1735e4db22c18ea25df96cad5e439598b9",
+      "annotation_sha256": "9b0ed92178d0db6ed00c006dd324e6f21e2746c98fa5e3cefeb37f96336e01d6",
+      "metadata_sha256": "ef9b8e69fed5f941bedd449532bbbe55abca572af83580a4a2f37aea70faaeb3",
+      "packet_sha256": "67defc71182ac89be874f6796c73b9d9c695a8baebb7a1acf2ecbe7480962b3f",
+      "face_labels_sha256": "90c65f8b406917abf5b4522bc045a116c7b7010dfca6ea877eceae820a425218"
+    },
+    "cuts_6_horse_02": {
+      "vertices": 3061,
+      "eligible": 2376,
+      "categories": {
+        "head": 2043,
+        "neck": 333,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "168b91c3e6f4040653d074f3ebf5fb7f4d8cc251b1e93e4756743bc2fd5e5b6f",
+      "archive_sha256": "51993df536f385ae0479d798e70fe5de4ba43c7a4eedf7d6668335671974d4c9",
+      "annotation_sha256": "3654e3a1f74eed8b03cd1511a38febf6836e319418731b6bc379cf40a8a3389b",
+      "metadata_sha256": "4a69f885fa83086651e1e6da26548a20e92ef56d84379ce76bb62f4743b6a9a9",
+      "packet_sha256": "c2abee27ffeda5da3ceb5f3ce56ebee09500a6d7b66924d8b7a6de9cbb83a55b",
+      "face_labels_sha256": "58dc720ebc42583829fd2f6b445c3a5c4f660adf562bc98c6025a31e0fb9bf24"
+    },
+    "cuts_20_horse_01": {
+      "vertices": 2707,
+      "eligible": 2707,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 406,
+        "hindquarters": 124,
+        "foreleg": 858,
+        "hind leg": 1020,
+        "tail": 299
+      },
+      "off_sha256": "41232d252e55ad53332b92e724887237f8744cac058f936785ce45922b3801fa",
+      "archive_sha256": "feb2bb8d348aaf81c8780b48767eea527350d95f6f322c2e5cb388153bf17fd1",
+      "annotation_sha256": "cbaad2898a8e320ae9e54804c49481e90c3cd5796f5de92b1ab59db951768d35",
+      "metadata_sha256": "3fd591f136ca603cfd8483bf0e16482b77c1757594c2c0ff79105583ab2690fa",
+      "packet_sha256": "af629302c19730ec4dee8282e5cb0f33795a456b70fa23ee5e1826b238aa21e3",
+      "face_labels_sha256": "9b63cf0d3daca76ac7f4f1611791d6e61f33a422e09ca444ede836018e6721ff"
+    },
+    "cuts_0_horse_04": {
+      "vertices": 2843,
+      "eligible": 2290,
+      "categories": {
+        "head": 1984,
+        "neck": 216,
+        "torso": 90,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "f4f79313b6a38d3c491075649aa4b32880972c7217cba528696ca8338ba2710d",
+      "archive_sha256": "8d4c40b603711246ccfb6ed5001d11c9073918ad146f852d3ac8d61926d3fe72",
+      "annotation_sha256": "4d01069074b2e2c9944468023b21145833c995e3b1ed8d9e1225a28be2335c1b",
+      "metadata_sha256": "5db0bbefc38c8abfa505dab63d043fc095665c486c3f395af3e3e4f330fd09dd",
+      "packet_sha256": "4145609916a12a58540a28ea1ef22e9703643bff8bea918030e4380e011e5b71",
+      "face_labels_sha256": "863bf1d9b383b67a09097ce29c7a301662ba868a656d95a999630e04ae001c15"
+    },
+    "cuts_16_cougar_01": {
+      "vertices": 2550,
+      "eligible": 2325,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 450,
+        "hindquarters": 183,
+        "foreleg": 0,
+        "hind leg": 1180,
+        "tail": 512
+      },
+      "off_sha256": "8d0aa51dc0405d9e99ef424027fa8b58467fe1b3c44edeb5c3246ab93de9e452",
+      "archive_sha256": "03b7ca394868e8fa4c27ddc725f10839f7f680f6d4ead9cee69837891f954e85",
+      "annotation_sha256": "17ddc186574875783c6cbeabaf23430e61c5a74e3c2cc66e28e2d9d78287c648",
+      "metadata_sha256": "95c73187a9f63126734b30ad4c17b49081a9148ae993ddbce2fa530b1498ee96",
+      "packet_sha256": "47764a907d7c26488d16c39044df9266d9e1d3f59c162477f15c83368c0da3bb",
+      "face_labels_sha256": "2595e3136138f9ed581e87ac756a50f2638246ba951150d34188cccebf0e53c5"
+    },
+    "cuts_25_hippo_01": {
+      "vertices": 2124,
+      "eligible": 1296,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 386,
+        "hindquarters": 236,
+        "foreleg": 334,
+        "hind leg": 340,
+        "tail": 0
+      },
+      "off_sha256": "c1a5a8aecc294a1ef1be5efe2a7b80255382b283b6dcf3b189dba656a1823b37",
+      "archive_sha256": "d041867893ddf2ca5e11fa1240449c45edb3bcaf8be3ba80861d5f8341f639fb",
+      "annotation_sha256": "bff49d8f41b26401d2b84f9c33561446b61eb3f23e35abde9b793d7ef3769972",
+      "metadata_sha256": "36391e3fb6ee04fb961af00d115528daf030b88e868d382e9bb2353d706623be",
+      "packet_sha256": "e2771c753c281cd8c8d6829a1dbbb07498f4063664f44a6d4405163b2ad6e6ea",
+      "face_labels_sha256": "6b67ae3c59e42e3d249bf69cb93a67a50d5a2bb939c238a2fc43b693e425e1f0"
+    },
+    "cuts_5_cougar_02": {
+      "vertices": 3204,
+      "eligible": 1563,
+      "categories": {
+        "head": 1421,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 142
+      },
+      "off_sha256": "88951014ed10c4d55246291a353299e838b3fd071810565dda1f3cd47b2ed07e",
+      "archive_sha256": "d13ca61b56bfdec52182c0e75c644f8f40fbc2ca2ffb42363eae6359bcf70817",
+      "annotation_sha256": "3f5e058462560c5f0e47e4bc67b23fc3b3eacc6096281ae2883798fcaa13e416",
+      "metadata_sha256": "4b2be108ba11308b265747b43f1d7ec4922004a04eb5b7db498abeec833eed40",
+      "packet_sha256": "dde334122b63243c0dbf2dc837854c17cf2b3aba0fc9b5715023330b3aafed6d",
+      "face_labels_sha256": "ad2a3ac2038a96dba649cb74613cd1e9076f5bad5598fb94909951fd5d27ea73"
+    },
+    "cuts_18_cougar_02": {
+      "vertices": 3042,
+      "eligible": 2358,
+      "categories": {
+        "head": 1162,
+        "neck": 0,
+        "torso": 404,
+        "hindquarters": 0,
+        "foreleg": 792,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "1ce000fd95b3789dee32042fb629e0290b29c468574554579e19e54cfb2145ec",
+      "archive_sha256": "f55a4f8953d771649f621eee1130cbf4a567afe08e92ab59d187c73381649083",
+      "annotation_sha256": "d236d7fafe56c57e70ef4e3790a10c1b367c2d77c816e512d9b2cd05bb1ce58b",
+      "metadata_sha256": "abfb22b843ba83f1f2b1a12ee4cf96b3a401db00cce321177d7b8b22f257db88",
+      "packet_sha256": "7fffcf4c44dc70f25deb4b0b3e3015bc0c9e35e166e0dfa964899c92e0b56ca0",
+      "face_labels_sha256": "3cc2d41d2e8f8c2c5d2d77b2232a47b9d712d3f092f5ff6dcf2afa0674152658"
+    },
+    "cuts_21_horse_07": {
+      "vertices": 2420,
+      "eligible": 1211,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 131,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 721,
+        "tail": 359
+      },
+      "off_sha256": "f62ac37cbc42ee2499b8543ac3751338f6840bc15041c8f84557b1a37a064a79",
+      "archive_sha256": "fc0998ac3bf7a172c7ada956031af0989f462413e291b7151c03997d50ca83ed",
+      "annotation_sha256": "0c5aa1204378f6eb2d22cbb9bee175ccc06e598e5b26274d24ba0bd0d4380ea3",
+      "metadata_sha256": "4e0a62e01b55506fa1467bd1637e659281b4d39d5f730768710cc2a954b817ee",
+      "packet_sha256": "a8170295ba717b433ae821d61b782e64aa0a342b0c8ee19d18fd9dfe86b27828",
+      "face_labels_sha256": "4d972eb76bde8f3166ca37792a7fd87b285ebb317d2a046dd7968876890bfc2c"
+    },
+    "cuts_19_hippo_03": {
+      "vertices": 2974,
+      "eligible": 2129,
+      "categories": {
+        "head": 1515,
+        "neck": 0,
+        "torso": 378,
+        "hindquarters": 0,
+        "foreleg": 236,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "31d131cb94f345655fca40a268da39aa765c376b551a93db04a98dc437346cf1",
+      "archive_sha256": "aaf3d4a35d0bcd33ec965030c22bad6804b591e0a7bcf388a7e191d5727e0fbf",
+      "annotation_sha256": "632b17be22ce1583b699ffc2ec0a5260714c05ca726347d56dd1ea9705cdf52c",
+      "metadata_sha256": "b1532d7d2e27db0cfc74829e60dcd87b9800349b49c96f8d0c83cb6e29d7a1aa",
+      "packet_sha256": "3f9a5918c2e45d479d93fc5149419f41ef233ced044e0254c7642459cd8a67ad",
+      "face_labels_sha256": "5a15e5082796223093ed4a787b9f48a97ab0c1467df3cb3e1f2a9f8a11d92142"
+    },
+    "cuts_25_hippo_02": {
+      "vertices": 2719,
+      "eligible": 1318,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 283,
+        "hindquarters": 186,
+        "foreleg": 0,
+        "hind leg": 629,
+        "tail": 220
+      },
+      "off_sha256": "1e4c7f2ce0bb38a29d80f1e1e8f90cf170d54adc7fb59d26f79695fd9f02b8e1",
+      "archive_sha256": "799782b2ec6398d3c35eed2520c7fb51df0169cf54f912d50c8fd158e7384e7b",
+      "annotation_sha256": "a7b51bfb0867c254b637e50427b3061a77ebd8fbcefa30ddd1cb9dfc08dd2fd0",
+      "metadata_sha256": "3c1634fe3abc56a04ab26c5d8e2ac1e3f2dbd950d286562ca24c3060eb9a107f",
+      "packet_sha256": "b7dbb150b843ba805799dbb3850ebdd5210d5493a789f10909e73d18873a3245",
+      "face_labels_sha256": "6a4dd0b48d83f8dfdf2e5134dcf2bb98afcd786e7816c84edca6cee3ef279ea4"
+    },
+    "cuts_23_horse_05": {
+      "vertices": 2275,
+      "eligible": 2076,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 492,
+        "hindquarters": 334,
+        "foreleg": 0,
+        "hind leg": 870,
+        "tail": 380
+      },
+      "off_sha256": "9c4c8db8622b8fe20d4215708a997c2b997dbce9c59255469df6f2ed3a0330f3",
+      "archive_sha256": "44d3f3b0e3d0e99215b042552464475b32eb4870949fe70f9638a9729e3759c8",
+      "annotation_sha256": "f1304436d786b2de8d76d9d276841c818d8f82e151e3a62b53f285032162bba7",
+      "metadata_sha256": "49b718fb1f50aa0524c5dc042486b562d6e05a23a47643575b6f658ece5e9d62",
+      "packet_sha256": "1a9d3c88a8ed6e804eb1a02b476313dc4893c0aa5fee17ebe7845ec8be25dbfd",
+      "face_labels_sha256": "7e09f38d66d4c92a25b78a14303a5c8debec5e508fc9f4c5dba9ccc6b90b2354"
+    },
+    "cuts_0_hippo_05": {
+      "vertices": 3161,
+      "eligible": 2140,
+      "categories": {
+        "head": 1597,
+        "neck": 0,
+        "torso": 264,
+        "hindquarters": 0,
+        "foreleg": 279,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "a85839e4b50933e984958490d49883ac080dd07af6dee383ad54a8c571feab6f",
+      "archive_sha256": "f95dba0c0c78bf2196b855d50a05faaf3ccbd1b5d23bb1d25733f3a45c40e94c",
+      "annotation_sha256": "b2aa61b3c6a06dafc699b5d52e614211a27aebf8af6b86b9d10dccd6955fa857",
+      "metadata_sha256": "bc0a01c46164ffbc6d69e335d0f15402cb3a71ac2ae82c73eea7b2e2d0ac9dca",
+      "packet_sha256": "52167d058ea9d35217da01b22e35bc63ebb6741404704aca1e770447aa9d89c6",
+      "face_labels_sha256": "8dff971b76db54b12717e17dc9f52139ec3026b927ec507272d607727561ecdd"
+    },
+    "cuts_4_cougar_04": {
+      "vertices": 2029,
+      "eligible": 1558,
+      "categories": {
+        "head": 1160,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 398,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "439641028f2965d37d5a6eb3d28b1ae44fd3044e5ad5984adffe6e8d8a99883d",
+      "archive_sha256": "62e0626780d576a81f6035649bc73041a7027c9faf586a07abd22582fca7b1d7",
+      "annotation_sha256": "833e919124ab440fae61b21fe98aabd51a90de3ebc772236b65f0e65942724b6",
+      "metadata_sha256": "f375a49a54b4d7dc742760268ed22cdba3b4df8270d34b584d3f2e30cb38f64e",
+      "packet_sha256": "ec8507f4105a74f17a6bf9edbd09e8c08407833341a5b666cd536b3c8718b30b",
+      "face_labels_sha256": "3215abdf7a9a6e21af27a780e162ba16c62039c14adb4c0e49b5bc0781983c37"
+    },
+    "cuts_6_horse_10": {
+      "vertices": 2576,
+      "eligible": 2349,
+      "categories": {
+        "head": 2126,
+        "neck": 223,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "4f61e5758640249994ac56b9cae96c7c251b2ee8acc4b1bf84c83d05550d08ae",
+      "archive_sha256": "4ecc6e6c047a39ebf1ec96189883f72a12094a6da298bc4f44b9ad59044403cf",
+      "annotation_sha256": "2830f36ef3c2a1a991bbc6f598c09b717fea3b5f46e015801b59b38df3c3103a",
+      "metadata_sha256": "77fd2ed1dbfc3ccfe17ece5c6ed23401fdfd011ea56cebc06eb86f2acdd2615c",
+      "packet_sha256": "48a6c00b4dc952cb29d457b43c22b2fb5349c1d5ff9d8799e2936637793a6761",
+      "face_labels_sha256": "f31061f694bcd817fe659eae87fc9e7df1cae003c67cdd40af3e8be29e4e4625"
+    },
+    "cuts_17_horse_10": {
+      "vertices": 2879,
+      "eligible": 2637,
+      "categories": {
+        "head": 1967,
+        "neck": 294,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 376,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "a0a6a4e5eb69bcd2799e92193261310b41effd8aaa48d58ea0cc6d79864e78f0",
+      "archive_sha256": "ee62e7843a716dddd02add3a62eec1382418c77d6e40f404f137003bd821d3e8",
+      "annotation_sha256": "b38c91b7ad993833d875178c0c4f4a6dc63ee6f3f6802a37239a7b8a8721b9f7",
+      "metadata_sha256": "6962376fcf06733bc74b5dc46066c24cddb5e5bcf032165d584b638a06e54d7d",
+      "packet_sha256": "526bd24bca42329e9e7fe970ea38a13c9163fe848fb70df398dd05ecb5dbd9d0",
+      "face_labels_sha256": "42fa72b94f98e9e07a5d13a70da21135bad7652689c8f75a9a204b7ac255274f"
+    },
+    "cuts_7_horse_06": {
+      "vertices": 3134,
+      "eligible": 2641,
+      "categories": {
+        "head": 1957,
+        "neck": 253,
+        "torso": 163,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 268
+      },
+      "off_sha256": "4aa1303bc954c3aebe0295d8616a2915d98c45abdc23be50590b22ae47de0c41",
+      "archive_sha256": "4bf4847ec7aaaf0bfdd516a2cb0bc8c2bf342524aeee232d565eb08be5103692",
+      "annotation_sha256": "6a9a06f8855b13af0291f8e1ee307cdf2c22e0f0c4e7116cda27eabbb66b9bb6",
+      "metadata_sha256": "5d0e5682674a7b2d1143337a3ad064f5a312a01cb363a1913dc8dc9f4c0a7e85",
+      "packet_sha256": "d3cdc7d473c886b8d8fbaa1e2cb1ebe0919a4a5ec301fd8c02f1cc9c084b7a51",
+      "face_labels_sha256": "2ca3849953364da709ad0c25ce955727dfa6a1a920491ce65077c6bcfd9be159"
+    },
+    "cuts_10_horse_05": {
+      "vertices": 2513,
+      "eligible": 2238,
+      "categories": {
+        "head": 1802,
+        "neck": 436,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "12a64c2e4a88e6bef52fa3fe9e10daf99612ccc6719d1d79338c7e3d8ac64573",
+      "archive_sha256": "e495855196ca39b4b27453d242448ad7867a1dc7e14de50d072fc436217753c8",
+      "annotation_sha256": "e906be67ae8ed535d3a61aff20cbff10ea3f0f5e60c6b97190a4a60cd9b9b4cd",
+      "metadata_sha256": "7ee43fa5acdc1ca02632c58ff2063cf3ca3dce51ff4c99e44e6333cb6743a010",
+      "packet_sha256": "00807ef79c20d65d83e8398cd75407eb0f311373fc163e2c34399eb702ce4f82",
+      "face_labels_sha256": "6a84f53066c10686ef03e7a68d3c6be18cdeb201731d6b37a973d3e95e5d5cc1"
+    },
+    "cuts_0_hippo_01": {
+      "vertices": 2293,
+      "eligible": 1887,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 360,
+        "hindquarters": 238,
+        "foreleg": 442,
+        "hind leg": 847,
+        "tail": 0
+      },
+      "off_sha256": "1820b65ffde052347a5d72d536860b6b9f03e0b9e78f2bf01b4da728dbaaf80e",
+      "archive_sha256": "b9808354460feb37a00acce9c6484a219af5428776e8eb80ea92628029bf26c7",
+      "annotation_sha256": "24b93f14cdf5ff0e590868bf9dd8912eac8cb71bfe49329efc5f69ca2ea6166a",
+      "metadata_sha256": "3959e53dbdd059140e4683fc7f4bdb4e14f1d268f04a36cf159ea044fa3d03de",
+      "packet_sha256": "c8c3982a9fe6f2ae9409d1c9d0cce281aa8247a9f9b68ffb728b8d5d50d14f72",
+      "face_labels_sha256": "2018ff1f045d3d5e64cb16e763e94c45084073af0600e3123b9dcf8d07e4d68f"
+    },
+    "cuts_23_horse_01": {
+      "vertices": 2281,
+      "eligible": 2281,
+      "categories": {
+        "head": 366,
+        "neck": 246,
+        "torso": 333,
+        "hindquarters": 280,
+        "foreleg": 0,
+        "hind leg": 767,
+        "tail": 289
+      },
+      "off_sha256": "578525fd2d948b6c17f3c2834842be4d24996fbec0949d7d02c664d81a364b07",
+      "archive_sha256": "d7de68d15fce5afff17c81ade82ed13307efa062a3ee3747be6cf652ab2f5917",
+      "annotation_sha256": "dd955335e2f62d3e4fb83cb69f78f8ca7c2481471f3062b723a6ba875efdd4ed",
+      "metadata_sha256": "3b4739f819dda95526b0e8bd7384737b60dfea7cf54042fa7ee6bbf518e45eaa",
+      "packet_sha256": "b0411f5d16ccdcf680b52c99d07bb08fbd89e0bbae3ceb406c42e783c37fa0a7",
+      "face_labels_sha256": "010e762697816d7d35a25af1a69b5dd504f2066631b260ecee96addee052ea58"
+    },
+    "cuts_4_hippo_04": {
+      "vertices": 2481,
+      "eligible": 226,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 226,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "87b4f6f6b526b86ec4d936c95ab6405909665f4d85a72ec77e27f2aeef6eb8f6",
+      "archive_sha256": "a2b6f9c134fc0f4aba8c8438b45bd6d38bd5ec976a0d12503ac19ea3bf84051b",
+      "annotation_sha256": "f71826e37bfd8141fe46de8586ba689c5d9d666cd752a8432c3f94a2cee2fcf2",
+      "metadata_sha256": "7a64a3e5691bbd0c16e39d4bca8985d817bcf000224d37f891489ca41f90fd43",
+      "packet_sha256": "ba7d18d2d011db4934eb924276d1bd48d1c6248756a970fbbe518aaf96573b00",
+      "face_labels_sha256": "3956b470776da664f1446a7939ded6575d27a0a7cfb56f1b16f245dfdc0c84af"
+    },
+    "cuts_0_horse_07": {
+      "vertices": 2334,
+      "eligible": 1758,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 145,
+        "foreleg": 481,
+        "hind leg": 795,
+        "tail": 337
+      },
+      "off_sha256": "4af14e73ace74ed397156ca62388278dd69aaa57530f9e648a8c096555283b01",
+      "archive_sha256": "443b5454ce8c7205a8bd99f33dda437484a3cae8e1368f61cf40e45df7a52962",
+      "annotation_sha256": "76c5925ddde4284ee6d489e7670f24a641415b2c6ab67fab66b99611552eb77e",
+      "metadata_sha256": "a10fb884f2d034f4f31475f666036939718656112243e2a6f15422630a64684d",
+      "packet_sha256": "d967236d47748e844f15d0e5641beadd83d5cac0aa485761eb03fd69d36a9361",
+      "face_labels_sha256": "ad9ce733bdd232abe4325abfa74fd0655bbfb9ac104485660b8c9a478726b88d"
+    },
+    "cuts_14_cougar_04": {
+      "vertices": 2860,
+      "eligible": 1844,
+      "categories": {
+        "head": 977,
+        "neck": 0,
+        "torso": 400,
+        "hindquarters": 0,
+        "foreleg": 467,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "73267b9740f4e35a2415c4964cd454ac8c60ffc9e22e819bb3e4a2f6537458d9",
+      "archive_sha256": "72c3b74ca780b7c127e0edd681f6d656750715dbfdfb8b6c189271950127618f",
+      "annotation_sha256": "8fd9a5f5fbdf2e7755ed7a345b5817cb4d2b03cf027f0219bd136627e9dd5fd5",
+      "metadata_sha256": "9a49ff7fae6fbbe471bdfed6f99f7e4837ba6ed0f5836795e360acd8e8747554",
+      "packet_sha256": "5e5415b4bd37ad430d0d82ee75a8a460a6b492bb62edbfb0465acab5850e21ff",
+      "face_labels_sha256": "9ab3a5e2e2def48790bc1d624268320957fc32616f4af7c2cdaede4a26655d7d"
+    },
+    "cuts_15_horse_01": {
+      "vertices": 2573,
+      "eligible": 2573,
+      "categories": {
+        "head": 2072,
+        "neck": 501,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "ca3bb0d9ab3564f8cc0088856f8c4a0e8ebd63f920dcbaa1965a8c2bee016683",
+      "archive_sha256": "a7e0f4cdc0eaf0a8b34cdc922cc3d7da0398362f8e23186b01eb0d27c6835bba",
+      "annotation_sha256": "ad0e493ef0d0d479f79b5e5393e93bb6f77858c543ab839572349abbaa6fa9a5",
+      "metadata_sha256": "d3a5a76aeb01ecfeb8ecc7b166d7bd625d50344433892405992611b126893663",
+      "packet_sha256": "44890823977e7623d565231d8bf0077f730c072555ecea1bc24b305a60e94e5e",
+      "face_labels_sha256": "bb9e3d501b887d9a2e6601a340e28fe7202164d7f9ce426456ca8e030f52a84c"
+    },
+    "cuts_9_cougar_03": {
+      "vertices": 2620,
+      "eligible": 1944,
+      "categories": {
+        "head": 1068,
+        "neck": 0,
+        "torso": 179,
+        "hindquarters": 0,
+        "foreleg": 697,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "11e93301f0465ccc58f9487c8af973c785ef16aba68d79b6f451c0f47cad69d6",
+      "archive_sha256": "67ffed8fd6c101163621a476bbb08b1f3fc456fe9006fdde1857f141d3460f99",
+      "annotation_sha256": "107d5fe9e58145f117b2cd3c04991494ead10afd086f0350bb19664134cfead9",
+      "metadata_sha256": "8ababe7121be898268b008c3569550a9931082367f93eafa38a8f824b0465338",
+      "packet_sha256": "c83fb109f924f272917d6cd4a5c45b91a4e17c6f0a4cd57d0104a04c07dc88fd",
+      "face_labels_sha256": "62530fdef7a71035721d13572281817a86cad268fe674be55235b83f628c43a4"
+    },
+    "cuts_18_hippo_05": {
+      "vertices": 2373,
+      "eligible": 1559,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 351,
+        "hindquarters": 182,
+        "foreleg": 273,
+        "hind leg": 753,
+        "tail": 0
+      },
+      "off_sha256": "e3569319bbc482a74486c3b2c84c1e30f57ffecd379d65401c8aa8e1fc9e4fc4",
+      "archive_sha256": "299393f0200ae14d9d56f1a55d76c2e1221ccf4ab69cef9be183910de2177159",
+      "annotation_sha256": "a67edc92665b03cb89645762c454154c55b88121e4809b5da30b162b89f1c975",
+      "metadata_sha256": "b0bf04891422f766d045e3496e21a28978264fbb6e0234bb4efc002f9534f2e4",
+      "packet_sha256": "49a037053ca6f2124bc25b4632a5141e9410cdaa7737d7bf5c3fff1327967f53",
+      "face_labels_sha256": "252f7a8d607e514da75dcfe80ef883fa8f1f893649b30689fe57ef25d493b73e"
+    },
+    "cuts_6_cougar_01": {
+      "vertices": 2391,
+      "eligible": 1891,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 410,
+        "hindquarters": 346,
+        "foreleg": 0,
+        "hind leg": 612,
+        "tail": 523
+      },
+      "off_sha256": "ee98fca0bb0a993d2ac3f0abd37020be1fb7166f8c5819b61e0f51f7dc3f4324",
+      "archive_sha256": "cd2fbe6c6af74be816198e44d8e400f664e8ff823639b5034513f584e4fa5693",
+      "annotation_sha256": "438ad0396e1664bb296346af743ebd5469a6758818074ce7ec4761c7255972f1",
+      "metadata_sha256": "e1837ba5742d980d9295cddd01b2534c22a474a697836b7e4554c7361d8bb16a",
+      "packet_sha256": "5fd2e68c5a27f706b288435b4b1aca4b296fe9b1769d6354eb4922385da6adb6",
+      "face_labels_sha256": "37e616759691c131565c45fefcbe13cb5290c4e6cd50c83582f39fbea2207d23"
+    },
+    "cuts_8_horse_02": {
+      "vertices": 2177,
+      "eligible": 1701,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 343,
+        "hindquarters": 0,
+        "foreleg": 342,
+        "hind leg": 725,
+        "tail": 291
+      },
+      "off_sha256": "92fd86c0e8387e219e83956458249b95d38e15acf4ae14f80122807c96afd128",
+      "archive_sha256": "b1cf9247460673a5085b43ad98fa28e9144898e547363241a1eecba71aea435f",
+      "annotation_sha256": "bcefdeaf79fd21891c90c92409cc965d418f9bd7fc6eef466f5d496590885fe0",
+      "metadata_sha256": "dbfdfda43fcc8175791a6faa3df1cde27208c09da864cbd91ea9846cea60fb83",
+      "packet_sha256": "705ce49337d79a871c1d7e1e596091d5fbad0364782eb018677e56f7e270a382",
+      "face_labels_sha256": "680f22579abe27af27232cf5b92cddf0f8e4a2a6fdf202a8e6d7a27ee44779b3"
+    },
+    "cuts_1_horse_05": {
+      "vertices": 2507,
+      "eligible": 2180,
+      "categories": {
+        "head": 1820,
+        "neck": 360,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "6354970889c626276e2c7324110027dd02c5245412d10acf8deaed5f488dcf55",
+      "archive_sha256": "4abe99fe0d29c668a6935591ce2678017184074597730cdf495edae10512c977",
+      "annotation_sha256": "afc2ba49127ac1d1dc7504fb233b4e974a24616b884d66318dfd54af4f7c2d43",
+      "metadata_sha256": "fb15b46ce6924f60fda81aab26b9c58a6efd2c411c72186009557ad4f9034bfa",
+      "packet_sha256": "6d610377c65a3200988145cc523b7a1246fd740d5dab701c69699f3e31ec1a29",
+      "face_labels_sha256": "df4feeeb10cf390f1ca09d7c4a8dd0ff04d45c9fb177757d34c4ea23138001a6"
+    },
+    "cuts_12_hippo_01": {
+      "vertices": 3028,
+      "eligible": 1747,
+      "categories": {
+        "head": 1183,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 564,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "0ff93d11134241226124f2688ddceb388ebe97663e57674cfb9eea1988d2b2a0",
+      "archive_sha256": "1e3b7bc9c6f7dd9fe0b189cdad59b9343d9c3c728b7798a528efa895588080ef",
+      "annotation_sha256": "b9e270a7b9bfbcfbe8c816a85050edd4596d412ec52a7f66f7f51384d4ac9b5a",
+      "metadata_sha256": "0810b28124e73c6423c9531cfdb02a3b612ba54c14a59e119294b50d7da45f4c",
+      "packet_sha256": "a0491c424d7af22394c6ee9dce7286775e96e8703060ad4f95efa07eee88644b",
+      "face_labels_sha256": "b24b0de5df9172156a97d5745959c6dc1c54051aa043760dfa7f9ce3c0492ddd"
+    },
+    "cuts_15_horse_09": {
+      "vertices": 2667,
+      "eligible": 1779,
+      "categories": {
+        "head": 1413,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 120,
+        "hind leg": 246,
+        "tail": 0
+      },
+      "off_sha256": "0a288e15b6ca4c237f5ad3e6b511e5d9929609eeff8b64a0efc27d8cb8bd33f0",
+      "archive_sha256": "5f13afd91a07bfd8c095328e85483464f8c90f1b6c393dd51ebf39cd4498e3b2",
+      "annotation_sha256": "9f156b065830ac16d40b1f795fe1349a0fc3ac31a6f3bd7c069de5cf0b69669a",
+      "metadata_sha256": "26ec7fdabcc8a7aa13f3eb731be1082f202b33dfd174cdb014560f11ab14722a",
+      "packet_sha256": "545547d5a14359993d13b98d86e8e2e76599e4c8a7ee64ac5e3a8ad6a3ae659b",
+      "face_labels_sha256": "86b89d723680a3d2ada0ed1470757f925feb70661248ccf297a3466555a65430"
+    },
+    "cuts_18_horse_10": {
+      "vertices": 3280,
+      "eligible": 2796,
+      "categories": {
+        "head": 2070,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 726,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "c5c41e5c6aec47874fb92cf8074add2994139d919f2204152535060aee87e00d",
+      "archive_sha256": "59d4bb68c37acd2b1764bdbe34b585678d8488c9653a0b41ccf33308579ed15c",
+      "annotation_sha256": "86efbb5cdbc0fb98dd471c586e169e8460fa45b782a1f42dc5c5af7ee8919978",
+      "metadata_sha256": "3dc3eed1e1a26a3d61746ca0f48219e8dc8dca876fb3544a79e26b1d84943a82",
+      "packet_sha256": "f37690a3e58c369722e9d6626ca3e4097236e041af392fa38e60497d6398b3ef",
+      "face_labels_sha256": "eceadbf9bfc2a3f3c0597fdada652c0d3d8e713bc6eb7cc562bacc91f538c0c9"
+    },
+    "cuts_22_horse_06": {
+      "vertices": 2836,
+      "eligible": 2613,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 292,
+        "hindquarters": 189,
+        "foreleg": 955,
+        "hind leg": 870,
+        "tail": 307
+      },
+      "off_sha256": "117bf5ed393ed34029d1933b673f8e164306fff336eb5546a6ac6c25ac9c2406",
+      "archive_sha256": "09aec1b6e01eea6f76ce989113382dcd5fe31b3c9fa652a57c2c0cb94434aeb2",
+      "annotation_sha256": "ed61d0ac06704164e762a98e553ddccd56995d80c79e2cb66690a606bc272559",
+      "metadata_sha256": "5d4ab09c639a12a4598ee7bb25217c3c332ea2d0b9fec13c24e1f15fd13cbb81",
+      "packet_sha256": "fb16d7049784e2e74dfc46e9340c72e67998d998af2b899765093a4f2c12b0a6",
+      "face_labels_sha256": "f8e0fc3b97209544a3bca42d748a11bcb6a5fac6ca39f618cc8ab273e0a8553f"
+    },
+    "cuts_13_hippo_04": {
+      "vertices": 3031,
+      "eligible": 1674,
+      "categories": {
+        "head": 1176,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 498,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "37fca38936f7975ca65a542394ada27f25e1521be4943c40b8fc9b0de5386058",
+      "archive_sha256": "d9d7a2b1e01a521194b4aee8d8f6e8ff68cda2967527adc92682fa808e680a53",
+      "annotation_sha256": "2560017193531b5166218e449203dbf7ca20c617e487d04d99295f9d4aafe411",
+      "metadata_sha256": "7d86a9142cbc2c45ce9e67ea8f1429402c16d537e4faa9edb0c2183832ede3e3",
+      "packet_sha256": "a25969f32acb719df0cc733b19e633d83aaf81728d4cc6d7aaf300f8821b8287",
+      "face_labels_sha256": "9d2b33d5deb32ce52310ae894d70d7af6726e8bc414248e966cf3c2c0091e773"
+    },
+    "cuts_24_hippo_06": {
+      "vertices": 2031,
+      "eligible": 1687,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 367,
+        "hindquarters": 209,
+        "foreleg": 236,
+        "hind leg": 875,
+        "tail": 0
+      },
+      "off_sha256": "2ca8ffcfddd88ab0b844dbee87311df8947a279d83520f52cc438b9bb95c2b98",
+      "archive_sha256": "07f78e00477f959a52998f83752d3de9c9ccdab78e81f01471cc57333f2f5459",
+      "annotation_sha256": "fabd8c3367d91c5df002dbbb459a370b25ffcb8f3356df67fb63a66e8079e155",
+      "metadata_sha256": "66e4bded5e9f017a1271b8a1fb2a7feaec9c9d42ad54b632099e6653ff480abb",
+      "packet_sha256": "d13155e25bfc8395c225917cd0a346491fcf33396e4fd3763b6e2a5d6d493eb5",
+      "face_labels_sha256": "fd55038b1f84ee90106f64ed4e5574ab4ab8fa1fc1da872ef63fa8334cab3e5c"
+    },
+    "cuts_7_horse_10": {
+      "vertices": 2458,
+      "eligible": 1723,
+      "categories": {
+        "head": 747,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 677,
+        "tail": 299
+      },
+      "off_sha256": "b3567f6ad9fa183f964f1e581fdb14e1a6c2184844fe4afea11b49edaaf30fb5",
+      "archive_sha256": "a7ed52183da079bc1d058bdaa3a06501cf08a3d55a45674fe36c804702a9d9a6",
+      "annotation_sha256": "64081a1a7d02abee044339c1a496870c23a26f996e9296bd9f7ae0ce456cc718",
+      "metadata_sha256": "d30248e284d037ab7cbcdc637e019b2e776a5f4cc05bace2c7ab1b106d0af843",
+      "packet_sha256": "db9c36609b495006534ccacc3e119d6874657ff000f40d22d97127acd850514d",
+      "face_labels_sha256": "c7e0a679326e7e92cfbc1e71016996da0473bde0c5f4c917f634b45ef65ebcf8"
+    },
+    "cuts_13_hippo_03": {
+      "vertices": 2794,
+      "eligible": 2554,
+      "categories": {
+        "head": 1489,
+        "neck": 0,
+        "torso": 370,
+        "hindquarters": 0,
+        "foreleg": 240,
+        "hind leg": 455,
+        "tail": 0
+      },
+      "off_sha256": "47193ea2caad971f48cbbce3e112f85e7775e219aed39193060fbe41d24d9547",
+      "archive_sha256": "2f8e5b7f6111019fe5a956aac77f1e5367a943ad55226b2bdedf6300ee4b451f",
+      "annotation_sha256": "f2fc0a602c30da7904c52842dccfd878ced50bdd984f32f29293c29b636d1edc",
+      "metadata_sha256": "d3982294c0b7ea534b9a64965474a76fd53f82828ce5558430c180ff6a3ca15b",
+      "packet_sha256": "c5d6ee73225badc52e804896fed1162db4de15cca00b2db4e47192259a677129",
+      "face_labels_sha256": "189b586f264539390854689e73d640513d99e2b458e52cbccaa2bfb08c500473"
+    },
+    "cuts_20_hippo_05": {
+      "vertices": 2370,
+      "eligible": 2195,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 459,
+        "hindquarters": 358,
+        "foreleg": 539,
+        "hind leg": 839,
+        "tail": 0
+      },
+      "off_sha256": "6fdf7c3c7b2eb427c85f04d4f912964429cce9b7559875205274c8c9432be744",
+      "archive_sha256": "bca27fd483ab7850004c54d34d6b509b7941481bfcf53459fcd130910845322d",
+      "annotation_sha256": "106b6b6dbf7bd9fccdffc2364f8b47eefb1d979c2df1c7021d7ada31321059e2",
+      "metadata_sha256": "efffdf80cd9e33c80d8a1f86005f5b02a6379fdc645513c93231c450590ef2f0",
+      "packet_sha256": "4c221414cc99bf9e52e6805d1b90c645cbff57940d9c42ff881833dbcc1c8322",
+      "face_labels_sha256": "8267608a88bce06492198fd296afe4b71e25357e47c1d8d33688e3d736c25a2f"
+    },
+    "cuts_11_hippo_05": {
+      "vertices": 2965,
+      "eligible": 1795,
+      "categories": {
+        "head": 1258,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 537,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "4e3b7183eb05f8eebd7de80964221ba1ae6f2738725be833a953a708994fb41e",
+      "archive_sha256": "b88a56793ca1c4061c41dd4293cef12b981d695131d7c1249ded28313be1dd30",
+      "annotation_sha256": "0f17d6995458dfef45c2bfc796b1e9cfb3c301b23c4f4186d291ed7b86438ce7",
+      "metadata_sha256": "eac147f7c2f720cc8df380e507d411714457d340d1b4a420f70fbe4007133b68",
+      "packet_sha256": "fae921878000f0d4f688c0ebe5e015812159e9c082604625282f09ce80c7cf6d",
+      "face_labels_sha256": "d52f47a767cd127ea4dfdc2ac8aa41c9d2540b4ad7460b25aa97543eb48b210d"
+    },
+    "cuts_23_hippo_02": {
+      "vertices": 1975,
+      "eligible": 1622,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 370,
+        "hindquarters": 396,
+        "foreleg": 0,
+        "hind leg": 856,
+        "tail": 0
+      },
+      "off_sha256": "981e5324874ebd4c1edbcfdc1700a63b01fefb332dff64bfd70c9f69346ea0f6",
+      "archive_sha256": "1ba6d8bc5034adaabe874462c8182949be464bac8a6cb84e728eda60976796f8",
+      "annotation_sha256": "6e462e33194cd64d8c7cb9128705788745d841381f918a628d55f5719879a92d",
+      "metadata_sha256": "08fb7aec4df7d79606ec9daaab8e5e9b1cb33f34afee826f3ab2da9828456608",
+      "packet_sha256": "23f3cfb09bd0a5db7ef61f2619ba0ded88bdb4d43ee15a5d878000b49fb18859",
+      "face_labels_sha256": "14950ac63ee14464fa297905ad1709eefbf555add390ac6a7b859188a482be90"
+    },
+    "cuts_10_hippo_03": {
+      "vertices": 2696,
+      "eligible": 2696,
+      "categories": {
+        "head": 1199,
+        "neck": 0,
+        "torso": 397,
+        "hindquarters": 431,
+        "foreleg": 305,
+        "hind leg": 364,
+        "tail": 0
+      },
+      "off_sha256": "de8084978bf4b659beba9f33f0f33f0d1aef0faaf6546d17db24c1b34be8ef91",
+      "archive_sha256": "c258f1a5ff366f2f536a39eb5a394a0acebdaaf793353a917b2690f883becaf2",
+      "annotation_sha256": "5ad511f65b54438eba6600838e53bbb1cc506b9b5e8da0a889a98899d6c12c06",
+      "metadata_sha256": "549bcd315fa8a56f7990ff3a34aa12b1dd9289dd1ecd940569ef838be7443676",
+      "packet_sha256": "40803903c57d72ba4290e48953f6f27788a477317580fd291ac5a9075ddfdb3c",
+      "face_labels_sha256": "03b3c270b57ec8529ddf37e3b3521d80513d677d580133a1c2099345b5817bab"
+    },
+    "cuts_20_horse_03": {
+      "vertices": 2640,
+      "eligible": 2640,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 391,
+        "hindquarters": 113,
+        "foreleg": 774,
+        "hind leg": 1073,
+        "tail": 289
+      },
+      "off_sha256": "e1b40b564465373d1851965ba3594585bab9ec3a9cbf7658a1f565bf4ba98733",
+      "archive_sha256": "4becbeef55e209e685d33677aa7a6a259f84edb7b82132d9223a2335c92c1c9d",
+      "annotation_sha256": "a28b6e7852ba152e0d0cb3b6b60f508e9fd7c51c073126714f2b2534d3459984",
+      "metadata_sha256": "87296902a19c1a520951896dc5f7e4c0681b57a8c4a030f3ef69925800e7c50a",
+      "packet_sha256": "151c0bb59b2187caffc68dee8eb58e2484c432ece9c2ccb4d5e7559d5eea0cb1",
+      "face_labels_sha256": "166e63f06287cf659a0c9f878616d46c8f25705400d6ff17fe00be69a02fe114"
+    },
+    "cuts_23_hippo_05": {
+      "vertices": 2244,
+      "eligible": 1449,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 276,
+        "hindquarters": 413,
+        "foreleg": 0,
+        "hind leg": 760,
+        "tail": 0
+      },
+      "off_sha256": "eb9cf64af70ba9e298605b8f448993b318e8aee238e1f998192cb901ff542fc3",
+      "archive_sha256": "e6cf408bc7ff0698df10f4046e484280f3be7e1c5bbde3f2b2739146c0ec0508",
+      "annotation_sha256": "24a7f524096373195f8477f4441c04daae08be0ffa578be05e49382a234c3497",
+      "metadata_sha256": "f843034fb1b9894e7f2a70f149eb138076db1aebc01d6ef177616fc7d672752a",
+      "packet_sha256": "676d4c2d836f8948e4922552a31f137b0fc7395ba4e453c44820880d6111a0af",
+      "face_labels_sha256": "de59305506690eb8c40620786deb1c263148ac680b5912522d000bb36a977457"
+    },
+    "cuts_9_horse_01": {
+      "vertices": 2989,
+      "eligible": 2584,
+      "categories": {
+        "head": 2049,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 535,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "bc2bba24fc2e77b74c3f374b6b4b44ee3313fa231665ba98e0abf19623465b81",
+      "archive_sha256": "125c1c4eb528d80e525ee69b7326e78e2109883db5fb39c286eaeb187d2d3fab",
+      "annotation_sha256": "7327eba448173a8a223e4218c5db7ba477a4cf2259579b8010b4f64403e57316",
+      "metadata_sha256": "1b434fb2297c06b35adc5d5a70d8323549eb9c625ae173642773e8a5383ffbdd",
+      "packet_sha256": "3143a672955424b3a5dad055d781694d796e5b6acb1890d25b054e0facb145dd",
+      "face_labels_sha256": "c20089daeb508d09cbbccd31d9bad47371914f8895fcb1f5dfe23dd5009fc805"
+    },
+    "cuts_9_hippo_03": {
+      "vertices": 2250,
+      "eligible": 1879,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 743,
+        "hindquarters": 277,
+        "foreleg": 224,
+        "hind leg": 635,
+        "tail": 0
+      },
+      "off_sha256": "04592d22f9d6f9b172484f98e2f3e6057868dbe85420e1ca52f40c2d16fb1b65",
+      "archive_sha256": "01bd060c41db9435d66077ab3caab5432b749ebcd55f77a86cd6b025ab1e5bc8",
+      "annotation_sha256": "aa953682ffb8f0da6e918e1f8adb59525639d5f814c07d056c51f5ecee4cf160",
+      "metadata_sha256": "df295af4fa8efdb73024559684277bd82bd6da7f3c618aa5d800e6ee1745f463",
+      "packet_sha256": "d88f2cd59d143c23354e18ce4c285ed27fa970059c55662dfd9fe59da7df5087",
+      "face_labels_sha256": "e59f5ab67f5e5a8a2aa47c99ce30db05dde8eca4cfb16a4d7888895b856ee9fe"
+    },
+    "cuts_24_horse_08": {
+      "vertices": 3072,
+      "eligible": 2060,
+      "categories": {
+        "head": 1840,
+        "neck": 0,
+        "torso": 220,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "704d5db079cc9ee6cf6f1d42e78d5e319081d958be161836652630cfd14d7891",
+      "archive_sha256": "b8bad14d751b050d8dc4ce1cd2149b1a264dd967972f42a7b314dd9e7ab23ff1",
+      "annotation_sha256": "50eaf076e25187e1657a649c0efb3f57c565c862ab68074bc0ad4dffe0fcaefe",
+      "metadata_sha256": "147049c3cac8cf715745626ffa6586dadef2a3773ab8815ab55c92fcb40599d2",
+      "packet_sha256": "0cf8794c5fddea31e5456235011860bf48165c37784fc143ba8e01ba97a4ba52",
+      "face_labels_sha256": "d3bc265b2067654adb6d7d4804b9d50d3cc8767a44bb51ecac52f192c85d6cd8"
+    },
+    "cuts_11_cougar_03": {
+      "vertices": 2853,
+      "eligible": 2103,
+      "categories": {
+        "head": 1283,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 820,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "b02122aa11502a20cc7c4c0be65f927911371e6f28a57ae7de7c8898eb79b327",
+      "archive_sha256": "b2d979ce4905f1734a23d21e12bcc36bdd7cc0202693251eeb6b24e7cbdfaf36",
+      "annotation_sha256": "9b95de5fb404d8b680b3bfc526a9e3e69bf5fae450c792c7019dde6823d0dc8d",
+      "metadata_sha256": "6af225af1b9eee628ca236712d072832e4a01143dd27862700e54338e31997c7",
+      "packet_sha256": "b78c4c47fe6f445e31bc40801feeea07d1cd0a4ed81b62ffe5ea0e67781cb905",
+      "face_labels_sha256": "c3b2d50f5f43a77e04f5e5e8ad45fff9d84fded6c7929921495e8eea37bc1104"
+    },
+    "cuts_3_horse_03": {
+      "vertices": 959,
+      "eligible": 0,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "d5f16dc8a615d069053edd533210defd624c1c22fa7c93afbf774f540f439a58",
+      "archive_sha256": "522d10676dde1aab3a24c67cf106fc80e84bfffb92278d0e21938d877e83b522",
+      "annotation_sha256": "d142147224ebce0910f240d8a4818425744af3c37e49845c0fa25b4d1b25823f",
+      "metadata_sha256": "2cbbd6042690a2dfe173916acf3ff51929decb42bb7cf581ccf6d5164ea2973a",
+      "packet_sha256": "b39b01d3c98d3525d9ca2aae510dcf8937a8f67e3753ab25559df347c8629534",
+      "face_labels_sha256": "eccd288c2e34c77468f9a8a133d02299a3516a65eb1eda0cb534361c614ebeab"
+    },
+    "cuts_11_horse_08": {
+      "vertices": 1148,
+      "eligible": 0,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "b019ee0853d2151e3eddae28161fdb795d466b7ae1823b72079f89d0366b21db",
+      "archive_sha256": "73ce5950ac5bc16f3eab7cc94c10228a30d1ed2160e0fa5c6789288752553bbe",
+      "annotation_sha256": "1d610d4d4b27c4b4c0884b49149aa885292066fc666aed7ff13ebf9b10e1cf64",
+      "metadata_sha256": "7e73b9e9541e75da95230597ffab73e894747aa20b5313c018db135e22706270",
+      "packet_sha256": "f2fc961c22f76355e6d46f0757c453e0032e8e92cfb5a799c0e17dd1bb7cc535",
+      "face_labels_sha256": "7302dfbd2216a897f7f1582e8fe3a039c8e9993cdcec50200d24b1df3b5f4fd4"
+    },
+    "cuts_0_cougar_04": {
+      "vertices": 2976,
+      "eligible": 2785,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 414,
+        "hindquarters": 0,
+        "foreleg": 688,
+        "hind leg": 1218,
+        "tail": 465
+      },
+      "off_sha256": "2c4e5bd2e11c46a6bd0f636c9504b48a29b16a8095ebc9c9ec868980335b5bc5",
+      "archive_sha256": "26ce3fe65f2e87cf2a93557e9905544c5da20b1b1b7fd95f6d13d6764fdd7d9a",
+      "annotation_sha256": "ea4a52e05a6ef1b1aaef4e0b316bef254add9faf60d5b9989c0e6139bf4771bf",
+      "metadata_sha256": "1254307e8fe703fec701ff0a61303b0e460fef98de916174b11b2cf0e91313c9",
+      "packet_sha256": "00e0de652cee63b580c06af9277cc68bdfd424848cb5f2e48a923292ad910598",
+      "face_labels_sha256": "5b5aed37c9279f2fb7f3f2f19c588b7fd64fbca4aaa680cf33611c2aa69097fa"
+    },
+    "cuts_2_hippo_05": {
+      "vertices": 2056,
+      "eligible": 507,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 507,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "7b468958449d1ff6009cfeb721965182eccc13ba5305b2a32bbb26dbc64d2e96",
+      "archive_sha256": "928cabb33d8e070600c4d4aa1bd6288e8e93f1adcee7b40ef141a1869576f45b",
+      "annotation_sha256": "2c61cf6a0182092714ac81494a12bb42d05ad02b880899df0efe800aea441469",
+      "metadata_sha256": "1dc819f21c4d1f6c39c86ef62a2c1d20843c5c960fe8401a87232c8461a841da",
+      "packet_sha256": "2c530b4ba990e1be99cbff42bbb4d84aa5c07f621db5e99eca890700cc5d58a4",
+      "face_labels_sha256": "1fd1c9b433ad175d7df829b7d3e30cabb708ab636175dad30469d6db138c9c7e"
+    },
+    "cuts_22_cougar_04": {
+      "vertices": 2210,
+      "eligible": 1751,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 199,
+        "foreleg": 0,
+        "hind leg": 1095,
+        "tail": 457
+      },
+      "off_sha256": "526b416db8e6672c4731106c56542a766b8324afab36e9dc796f1f55c319760c",
+      "archive_sha256": "40a54e642384c91baf426a53574ae48e57b5107757a4b384912a3a706eed9edb",
+      "annotation_sha256": "542f9d24ffde2f26d6562c90974242bba56483ccd18fee3bb9f49dd3b4e80607",
+      "metadata_sha256": "a74eb58c691060800af183f9eaba2f583819dcd93fcb3667ff5df3a224fac70d",
+      "packet_sha256": "3988205388574b4a0acbcd984867c84663cf0bee9a1f5e045fee23d632a2e4b3",
+      "face_labels_sha256": "9dbe1e3139ceded8c5967a18e15df36c5814888900cf1fcdb1360d8123317b25"
+    },
+    "cuts_7_hippo_05": {
+      "vertices": 2803,
+      "eligible": 2160,
+      "categories": {
+        "head": 1475,
+        "neck": 266,
+        "torso": 130,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 289,
+        "tail": 0
+      },
+      "off_sha256": "099ceaeea9a197b342eaace48fd7eaf696885c57275723bb38f959dc77c088a8",
+      "archive_sha256": "9931eba56c390e55644d49aa148fe47df8d978bd117b8a1e3b3bf8f2ba76b387",
+      "annotation_sha256": "58bfc21849ea6370263d1c372a2c1a0a885e71e9f91fd5a6562fb1cfb5ca4cbb",
+      "metadata_sha256": "49c0b09c368123c1a59a0eaa5c408c518a0997e9046e2984100c41b63002d199",
+      "packet_sha256": "2ef3cf41714de96e14a9b420d28d932af36494597856ec2b6be78c8d18d361a9",
+      "face_labels_sha256": "fca6b211dae1742ac6c6955d7553943049b826f01fca0cf4d10ff3b31dcf560b"
+    },
+    "cuts_17_hippo_02": {
+      "vertices": 1990,
+      "eligible": 1256,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 171,
+        "hindquarters": 247,
+        "foreleg": 241,
+        "hind leg": 597,
+        "tail": 0
+      },
+      "off_sha256": "18519592e95a0cb4988e7cd86b19dcac950f13a37a5cdb37c903e7688ee2bcb7",
+      "archive_sha256": "5fc3c6f35aea0205627db6f147d3601e1443a23935f57f35cbc76b67b44b3483",
+      "annotation_sha256": "4895f5a659417ddd10574d95a61724d285950908d7c3b1f5c225c28681b56c77",
+      "metadata_sha256": "4f8c85573291cf3bb3f966503cc7e959e8bc95147976e5d5d982b6973991475f",
+      "packet_sha256": "8af72ab26719a166626c5d98b60f2ee3e061b776514c25186f835073b46f4fe9",
+      "face_labels_sha256": "8a2da885b8a888a135bcc7ab437e4e9f86e9c98cc5e8a0fc961ac6269f13799c"
+    },
+    "cuts_7_horse_05": {
+      "vertices": 2747,
+      "eligible": 1725,
+      "categories": {
+        "head": 919,
+        "neck": 0,
+        "torso": 190,
+        "hindquarters": 438,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 178
+      },
+      "off_sha256": "526aa359e24476a2503cf71f077f1568115f589827f97793335f22120a88f762",
+      "archive_sha256": "c1615fc2ce7b8501f0d071460d0ed3825aaae6da67d8380e85ee3ef89bb2bf86",
+      "annotation_sha256": "e294d15f90907d946fb53bc4a63ad7879ff62ae69edff8aaef5cda4a79c5d355",
+      "metadata_sha256": "228c1484fc9366a18374fc247bcbab23f5ce7f54fd26c8fb5ff872eeac9cffe2",
+      "packet_sha256": "b380aee42c7da7f80b64f1879447a05df7ce6917edac167e5cef0bb155573c54",
+      "face_labels_sha256": "9fac206ee9f6e3110bae27666c96001c257b97a2f89217c84a89636e64a177cc"
+    },
+    "cuts_2_hippo_03": {
+      "vertices": 2609,
+      "eligible": 2026,
+      "categories": {
+        "head": 1347,
+        "neck": 0,
+        "torso": 214,
+        "hindquarters": 0,
+        "foreleg": 465,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "ba82d6229d9bcbda01fa4ae11171001e34a3e194feadeb9740f21abf56476e0b",
+      "archive_sha256": "0aa042def3dc6b61222010fd88dd0a198c3d7c13cb960184b64782c802139514",
+      "annotation_sha256": "f58d66210ccfa1eafe8f17f385896be8d8d5970df3f95dc27ddee9e85e3713b1",
+      "metadata_sha256": "bbfa70b3e5933ac7e85babe71d41c95b7b974f9082d8d279471343f4484ecb26",
+      "packet_sha256": "479ff0e8598614f709b3d01b7d7c856bf5eb55d654bb62afad999088bb574dd7",
+      "face_labels_sha256": "2d7eb92e281372476f55f718825e2d40166bb0e22dddd9abfbf91c0c39908902"
+    },
+    "cuts_23_horse_08": {
+      "vertices": 2977,
+      "eligible": 2148,
+      "categories": {
+        "head": 1248,
+        "neck": 295,
+        "torso": 238,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 367
+      },
+      "off_sha256": "d8ab153f4490602a01dea120e033a00da371a49665b314c8b6752a0d95d040c8",
+      "archive_sha256": "f544977fe59826e8302d15906b64693e2875353940c9169a80af1cf055169f07",
+      "annotation_sha256": "13d6aab63718082dc6cecc702a328c810dfd229f5af369caf289e5faaefda743",
+      "metadata_sha256": "5cc3cdde74774b80be5975f07d1218761e3cde358fbc636dca549bed37a1c038",
+      "packet_sha256": "65edd752b008e3ec8ec26d9a7b6ad1033e09cc87193399f138ab7aba80864201",
+      "face_labels_sha256": "e1ad3705790a00e63c372c4d589973f1cba68334c059c562688a1c230ebe6f4b"
+    },
+    "cuts_16_hippo_01": {
+      "vertices": 2757,
+      "eligible": 2109,
+      "categories": {
+        "head": 2109,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "38d85c140bbf671166d5bad262f226eca261045ec42ad34629cddaa256dd5b32",
+      "archive_sha256": "2c97e21149eda82180700506045b297c9dd85193ece10d2c6d43cfea75134f5b",
+      "annotation_sha256": "488c81e792040f01b88be8a77b27223946e218019c55743e867e21f2293301ba",
+      "metadata_sha256": "21e8f692251e1fcb13979fd8eba9f5ea57bbf7cc3436fac566fae4eca129b5a4",
+      "packet_sha256": "85f3273cc34d576a3aa1b06521bbc6e7beaccb3e4dfce86d863e8527ff947aa1",
+      "face_labels_sha256": "d792cb4c9e1e97fae06b9523299a57e427545149f58b97ce1d10aaaf9c99cbe3"
+    },
+    "cuts_4_horse_06": {
+      "vertices": 2217,
+      "eligible": 266,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 266,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "bfd98d8b1990132ed6cbe58d861d813d320a66e533ae79985aa65bff3695f4fe",
+      "archive_sha256": "0f1c690c1825fdf4d2d40fdfd4cccbdf99de36da4e8effa547633504dfbc6ab7",
+      "annotation_sha256": "2c05a6b65ab149a32d6bee8f53b35b2d4eae6d9bbb3de44034d17c847f413b4c",
+      "metadata_sha256": "0a8a925000b5cfcbb758b1ff8c68c7549fabd27ade5fc6453ad1193e0fabe975",
+      "packet_sha256": "7a99962219d4aba69d1af338383c71a55480d42906cbac0c1902cc248a5b2a40",
+      "face_labels_sha256": "eca5c25c29c37946bd9dbe8e5f8987361d50870b0b7c03f46149e18a30646a71"
+    },
+    "cuts_16_horse_09": {
+      "vertices": 2507,
+      "eligible": 1814,
+      "categories": {
+        "head": 680,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 211,
+        "foreleg": 0,
+        "hind leg": 597,
+        "tail": 326
+      },
+      "off_sha256": "8b39242f69f4af8ebb64ed9683d288110e5f1d472127345486d8eaa38d8ba39c",
+      "archive_sha256": "bba89fd62e5bf74723927b63168e2485645d520c435ce62eeb536926fbf7eddd",
+      "annotation_sha256": "fdbe047630e4a3f5001fb42d68d78cef1df592d3341aa33fb09d6e7a00a70177",
+      "metadata_sha256": "8f000964405e3c4f4f3336eba6ef146e37df7786149881fc11b8933c8fd7e883",
+      "packet_sha256": "1dfff402e3435a62fb54f7d8e20e08233f6571d0aa5db978f73ab8f5aab63d7f",
+      "face_labels_sha256": "73767f0129d88db85deabaef8840150021cfbcbccf988386db4b6e0ef31babb1"
+    },
+    "cuts_23_hippo_06": {
+      "vertices": 2035,
+      "eligible": 992,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 420,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 572,
+        "tail": 0
+      },
+      "off_sha256": "5d0e0a1a08949a2e7a40c0c828de0932ea2a6cedaa192ce7d7424167b3c01c3a",
+      "archive_sha256": "9f1fc7f432b07b4017e003a7aeaa3e46f656a513a39d624df8867043a368772c",
+      "annotation_sha256": "010ff2e8875789aa4c2a28fbbcfc702c19d6f4f11d5cee06f794d4eabc11105a",
+      "metadata_sha256": "385b19e7a6f6906288b877f8f8effc53092795fce0a6890dac1dfef1d02473de",
+      "packet_sha256": "c448e268dd25d97a8d4fedc31c8f032813117d3a9a5f4de15c452f4779f663de",
+      "face_labels_sha256": "b572975d13f8239a9bb5f4d5efc31ccf7dfa87489a5561d71cc8ca640d5111c7"
+    },
+    "cuts_16_horse_01": {
+      "vertices": 2632,
+      "eligible": 2485,
+      "categories": {
+        "head": 2049,
+        "neck": 278,
+        "torso": 158,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "138ea1c728531f957b8e99ede2799386e1d63a7b9f4b2093244c374f890da24d",
+      "archive_sha256": "453d36334b56af93509b0061b2ae968ef2f473498c57e34de36965d2c29f939c",
+      "annotation_sha256": "1f3a6141cf4d3cab0b4a0c2d150b303a8a0bdadf49a7fb81e907641e4aa9220b",
+      "metadata_sha256": "8f6db2509a48eb6702ffa994adc7f75459311aeff7245837e704e48fe5063613",
+      "packet_sha256": "8dfb6a3981d4592cf644179d2154c4c2c9716f681aaf811aea6545e08f5997a7",
+      "face_labels_sha256": "92e17fbc75322b2d35a1358769a9fbb60dfdd0d80d74775c9bdf0cec57f78e7b"
+    },
+    "cuts_6_hippo_04": {
+      "vertices": 2564,
+      "eligible": 1794,
+      "categories": {
+        "head": 1068,
+        "neck": 0,
+        "torso": 397,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 329,
+        "tail": 0
+      },
+      "off_sha256": "dfeab96527a206c7d8728eb6f02504e70c85cf29f341b3ec9a708fe6045603a4",
+      "archive_sha256": "6bd873b0cb615af53449518619fe7a2fd3b37237b736f6caa978554876624815",
+      "annotation_sha256": "f45e126d24854d38c1f90aad2a1a698727130aab7c4ca1ed26c53fdaf74ce8ab",
+      "metadata_sha256": "4752b222b38f9c3e91688fd4514301cb9bd69ad62b931f712e24c23270c7ab83",
+      "packet_sha256": "2711e14565b8dd443fa45706bff8bd33f4f004c195a5a49b508d87fdce11cc24",
+      "face_labels_sha256": "92483b6ff7eee4caa9a46404282fac6cae33ba6d0508e34a4a9881ff9ca5bc28"
+    },
+    "cuts_21_cougar_04": {
+      "vertices": 2459,
+      "eligible": 1387,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 80,
+        "foreleg": 0,
+        "hind leg": 859,
+        "tail": 448
+      },
+      "off_sha256": "50e60aedcbc106decf8bd31aa91c8f82b3ecc598927439e5bbe32ed6469b5d80",
+      "archive_sha256": "2ae3e46ce6a672498f92de987863e8ca8daffc6b6e2cbd3c02b51c03808b1711",
+      "annotation_sha256": "03ced02f38cca7cd32a86eb9106cb8c45e25a175f714a9039f28cddc14dd35ae",
+      "metadata_sha256": "ac7187e8c3b7a26e8f8f5c915298f1d6a17fbf1598ba833c940919561ef0f92f",
+      "packet_sha256": "7cee2bfb326adb1d2ae6875c75661d62ca62152ff175daff6afb1355b218c317",
+      "face_labels_sha256": "8595aec343663dcb6a10ac25945efa99fb9f2730c09e6c4c7f5fe6b202eca947"
+    },
+    "cuts_22_horse_08": {
+      "vertices": 2334,
+      "eligible": 2040,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 330,
+        "hindquarters": 192,
+        "foreleg": 412,
+        "hind leg": 739,
+        "tail": 367
+      },
+      "off_sha256": "b4a4342dfbd545ac8b948b2bbb80ee8d9378b55a413e42e4a4379d4dc2b7ca4f",
+      "archive_sha256": "eaa884c6a8d44096945a22e76c0a7df0e89353c52d853ce3f4d742850c46e458",
+      "annotation_sha256": "982d8a06ca1508577188d616424e815393ffe98ebe4dbebbf0ed176a0d31ee78",
+      "metadata_sha256": "598985b5bc57d434099fdaf5929ef354b235b1a7d73a2e1f47c219b65e4eab3d",
+      "packet_sha256": "7d978512ca8880f40899f835b3eb554cf6ed1735aec4b302867952a76787e5f6",
+      "face_labels_sha256": "8fc827a87a9dc7236a7c2f3fcc08d8c4a46c60412043ff18a00bd7df2c773f60"
+    },
+    "cuts_18_hippo_03": {
+      "vertices": 2526,
+      "eligible": 1250,
+      "categories": {
+        "head": 222,
+        "neck": 0,
+        "torso": 206,
+        "hindquarters": 253,
+        "foreleg": 249,
+        "hind leg": 320,
+        "tail": 0
+      },
+      "off_sha256": "9bc7285ed113b0b761c3da01ca0cbcddd861bfb888f3bad6ad2c6de25318e38e",
+      "archive_sha256": "14c81437e9d994a1b875cf3a42410a8a90e277ba0323730b2f47f221da09a946",
+      "annotation_sha256": "c97fa363290fd27355b372d4184707faf73f664479ca1fbbff3561930710bb2f",
+      "metadata_sha256": "4bbf6081e62d8e98494ca91c48dd4e7258ed5a112d66ba4032dd6e30cb670e11",
+      "packet_sha256": "8034e0762926304f02b5f50c55525a2c2984263fd254a7fc752f0583f313c750",
+      "face_labels_sha256": "bacac8347014228475abf6527095d617293f5cbcf7721dc9ec610a294bdf3a03"
+    },
+    "cuts_12_horse_10": {
+      "vertices": 2091,
+      "eligible": 389,
+      "categories": {
+        "head": 0,
+        "neck": 0,
+        "torso": 389,
+        "hindquarters": 0,
+        "foreleg": 0,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "8bf896b5a3ad589123d3417cc0cd8173bedf61337a57b4ef9f437473201c49bc",
+      "archive_sha256": "89c008c4011b10420fff5c5210c0e56e6d3e20f086e63fa1cf87b24ce4846219",
+      "annotation_sha256": "73c1861d3605da95595c9933f47c3e875187061b0e0c5d4158a3c908ce94f361",
+      "metadata_sha256": "387f772696b8f789c676d101c004e653881aa53d06faa7ab8734fe32fe5c50e2",
+      "packet_sha256": "ae988c92fb9d7bb5aa1bf34c584236d83175476d94ef433e0f2d285241a7ce0d",
+      "face_labels_sha256": "ee4c7d8968f651581762226d7bda2fd97ffa7f367a9f410d4e7d57365829edac"
+    },
+    "cuts_8_horse_08": {
+      "vertices": 3213,
+      "eligible": 2305,
+      "categories": {
+        "head": 1364,
+        "neck": 262,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 679,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "58585955bac28ed22ae10a14202d34f087fb459bc1093a3da42a82fdb92453a7",
+      "archive_sha256": "16348e305710dddd134c83bd31c9383bbefa925fe8b96185d737a077c1503871",
+      "annotation_sha256": "43492d8096e3c6e2b39cdb0b505dfd846dcda9cdfbe4fc32eeb61714affd37be",
+      "metadata_sha256": "e44e6df6fde0843a1bcb9c60b8ffde526bcc745c139f907374c02127c5f0c9e3",
+      "packet_sha256": "44b80a0557ec2ec402dc2672afe0840463e32a9f196d05a546b144e92436be0f",
+      "face_labels_sha256": "331d1cd223b3f769c83cf14e8df959e5a0e4a671d5f62eb5cdd98c1a723627ae"
+    },
+    "cuts_12_horse_06": {
+      "vertices": 3015,
+      "eligible": 2224,
+      "categories": {
+        "head": 1762,
+        "neck": 0,
+        "torso": 0,
+        "hindquarters": 0,
+        "foreleg": 462,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "4cfb3744f7f548bcdd597f9a804ede7f1be771f524b8962ea7742d9957d7ec81",
+      "archive_sha256": "3d9fc3c1b40cf2ab29f800188691323e7d3b81ff5fe4d770c95f51169ae254ac",
+      "annotation_sha256": "c51f0cbd06aeb8c00792a16c0731e62d21b5fb8a396415d579bcb4f436080e79",
+      "metadata_sha256": "72d5f05d833dbd6ca9783723625d890728c24f6db1049e278fc9edbb67a3feb5",
+      "packet_sha256": "e105bbc2262306ce0e86231aa71a071424bcb45632181ec95045d4b0ca8dd99f",
+      "face_labels_sha256": "de6448c4a1c8d8f2d5227b83af5d03cbbd18b23c7474ae69adbdf144242c61a1"
+    },
+    "cuts_22_cougar_02": {
+      "vertices": 2742,
+      "eligible": 1838,
+      "categories": {
+        "head": 925,
+        "neck": 0,
+        "torso": 184,
+        "hindquarters": 0,
+        "foreleg": 729,
+        "hind leg": 0,
+        "tail": 0
+      },
+      "off_sha256": "185677e21ca1b50aa69eb5eeae98f78052170787994dec4156ca93d5d68e5576",
+      "archive_sha256": "977196fd603ec3b7e10f89476042b46f68f3521dea8656746f3c0f2c5ee77230",
+      "annotation_sha256": "7c68169a316585be4af74457b1e0bec705f3d977ee923554ded5f5cb80896bff",
+      "metadata_sha256": "9a1cd9cba308898e14856eac91b71b2b9d6a99b7a455f36304c96eeee3a8d539",
+      "packet_sha256": "447cf7911fabd43bdfc5cf1046aa74c32f7f556012a7f4cbc275b2542aa7c578",
+      "face_labels_sha256": "ec6b198ba1aeadd3b7a53b97d68737307f961667c6df446c390c2ee115bed5a5"
+    }
+  }
+}

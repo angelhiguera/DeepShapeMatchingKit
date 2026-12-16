@@ -1,0 +1,138 @@
+{
+  "mesh": "cuts_11_horse_08",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "7e73b9e9541e75da95230597ffab73e894747aa20b5313c018db135e22706270",
+  "packet_sha256": "f2fc961c22f76355e6d46f0757c453e0032e8e92cfb5a799c0e17dd1bb7cc535",
+  "regions": [
+    {
+      "partfield_id": 3,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "torso",
+        "hindquarters"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        25
+      ],
+      "justification": "Ventral junction between two limbs at the cut."
+    },
+    {
+      "partfield_id": 55,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "torso",
+        "hindquarters"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        5,
+        25,
+        22
+      ],
+      "justification": "Transverse body remnant above paired legs."
+    },
+    {
+      "partfield_id": 389,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        5,
+        25,
+        22
+      ],
+      "justification": "Long proximal limb beneath torn upper edge."
+    },
+    {
+      "partfield_id": 639,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        5,
+        25,
+        22
+      ],
+      "justification": "Opposite upper leg with both girdles poorly localized."
+    },
+    {
+      "partfield_id": 1003,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "torso",
+        "hindquarters"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        5,
+        25
+      ],
+      "justification": "Cropped lateral surface around a leg root."
+    },
+    {
+      "partfield_id": 1270,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        5,
+        25
+      ],
+      "justification": "Broad underside extending away from paired limbs."
+    },
+    {
+      "partfield_id": 1574,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        5,
+        22
+      ],
+      "justification": "Distal end of one limb, lacking head or tail context."
+    },
+    {
+      "partfield_id": 2234,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        5,
+        22
+      ],
+      "justification": "Opposite foot with uncertain fore/hind position."
+    }
+  ]
+}

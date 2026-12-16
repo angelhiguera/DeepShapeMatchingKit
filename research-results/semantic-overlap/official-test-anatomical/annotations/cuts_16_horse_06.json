@@ -1,0 +1,116 @@
+{
+  "mesh": "cuts_16_horse_06",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "ef9b8e69fed5f941bedd449532bbbe55abca572af83580a4a2f37aea70faaeb3",
+  "packet_sha256": "67defc71182ac89be874f6796c73b9d9c695a8baebb7a1acf2ecbe7480962b3f",
+  "regions": [
+    {
+      "partfield_id": 85,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        14,
+        23
+      ],
+      "justification": "Chest and back behind neck."
+    },
+    {
+      "partfield_id": 461,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        14,
+        23
+      ],
+      "justification": "Ear and poll."
+    },
+    {
+      "partfield_id": 535,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Opposite ear."
+    },
+    {
+      "partfield_id": 1156,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7
+      ],
+      "justification": "Lower cheek and jaw."
+    },
+    {
+      "partfield_id": 1303,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        14,
+        23
+      ],
+      "justification": "Long dorsal neck from poll to withers."
+    },
+    {
+      "partfield_id": 2246,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        14,
+        23
+      ],
+      "justification": "Broad face from forehead to muzzle."
+    },
+    {
+      "partfield_id": 2963,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7,
+        14
+      ],
+      "justification": "Throat above chest."
+    },
+    {
+      "partfield_id": 4100,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        7
+      ],
+      "justification": "Nose and lower muzzle."
+    }
+  ]
+}

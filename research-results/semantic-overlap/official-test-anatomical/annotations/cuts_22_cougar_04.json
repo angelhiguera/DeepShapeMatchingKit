@@ -1,0 +1,121 @@
+{
+  "mesh": "cuts_22_cougar_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "a74eb58c691060800af183f9eaba2f583819dcd93fcb3667ff5df3a224fac70d",
+  "packet_sha256": "3988205388574b4a0acbcd984867c84663cf0bee9a1f5e045fee23d632a2e4b3",
+  "regions": [
+    {
+      "partfield_id": 42,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        10,
+        14
+      ],
+      "justification": "Upper rear limb adjacent to tail."
+    },
+    {
+      "partfield_id": 514,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        10,
+        14
+      ],
+      "justification": "Dorsal rump around tail insertion."
+    },
+    {
+      "partfield_id": 755,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        1,
+        10,
+        14
+      ],
+      "justification": "Cropped barrel ahead of tail-bearing pelvis."
+    },
+    {
+      "partfield_id": 2150,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        10,
+        14
+      ],
+      "justification": "Long taper from rump."
+    },
+    {
+      "partfield_id": 2635,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        1,
+        10,
+        14
+      ],
+      "justification": "Distal front limb below forward cut edge."
+    },
+    {
+      "partfield_id": 2862,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        10,
+        14
+      ],
+      "justification": "Lower hind limb beneath tail-side thigh."
+    },
+    {
+      "partfield_id": 3191,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1
+      ],
+      "justification": "Opposite hind foot immediately beside tail tip."
+    },
+    {
+      "partfield_id": 3402,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        10,
+        14
+      ],
+      "justification": "Upper opposite hind limb next to tail."
+    }
+  ]
+}

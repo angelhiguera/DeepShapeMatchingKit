@@ -1,0 +1,240 @@
+{
+  "selection": {
+    "views": [
+      2,
+      21,
+      1
+    ],
+    "max_views": 3,
+    "min_pixels": 256,
+    "min_foreground_fraction": 0.05,
+    "regions": [
+      {
+        "region_id": 0,
+        "partfield_id": 416,
+        "images": [
+          {
+            "view": 2,
+            "path": "highlights/partfield_416/view_02.png",
+            "qualified": true
+          },
+          {
+            "view": 21,
+            "path": "highlights/partfield_416/view_21.png",
+            "qualified": true
+          },
+          {
+            "view": 1,
+            "path": "highlights/partfield_416/view_01.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 1,
+        "partfield_id": 1162,
+        "images": [
+          {
+            "view": 2,
+            "path": "highlights/partfield_1162/view_02.png",
+            "qualified": true
+          },
+          {
+            "view": 21,
+            "path": "highlights/partfield_1162/view_21.png",
+            "qualified": false
+          },
+          {
+            "view": 1,
+            "path": "highlights/partfield_1162/view_01.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 2,
+        "partfield_id": 1458,
+        "images": [
+          {
+            "view": 2,
+            "path": "highlights/partfield_1458/view_02.png",
+            "qualified": true
+          },
+          {
+            "view": 21,
+            "path": "highlights/partfield_1458/view_21.png",
+            "qualified": true
+          },
+          {
+            "view": 1,
+            "path": "highlights/partfield_1458/view_01.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 3,
+        "partfield_id": 1537,
+        "images": [
+          {
+            "view": 2,
+            "path": "highlights/partfield_1537/view_02.png",
+            "qualified": true
+          },
+          {
+            "view": 21,
+            "path": "highlights/partfield_1537/view_21.png",
+            "qualified": true
+          },
+          {
+            "view": 1,
+            "path": "highlights/partfield_1537/view_01.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 4,
+        "partfield_id": 1550,
+        "images": [
+          {
+            "view": 2,
+            "path": "highlights/partfield_1550/view_02.png",
+            "qualified": true
+          },
+          {
+            "view": 21,
+            "path": "highlights/partfield_1550/view_21.png",
+            "qualified": true
+          },
+          {
+            "view": 1,
+            "path": "highlights/partfield_1550/view_01.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 5,
+        "partfield_id": 2169,
+        "images": [
+          {
+            "view": 2,
+            "path": "highlights/partfield_2169/view_02.png",
+            "qualified": false
+          },
+          {
+            "view": 21,
+            "path": "highlights/partfield_2169/view_21.png",
+            "qualified": false
+          }
+        ],
+        "covered": false
+      },
+      {
+        "region_id": 6,
+        "partfield_id": 3140,
+        "images": [
+          {
+            "view": 2,
+            "path": "highlights/partfield_3140/view_02.png",
+            "qualified": true
+          },
+          {
+            "view": 21,
+            "path": "highlights/partfield_3140/view_21.png",
+            "qualified": true
+          },
+          {
+            "view": 1,
+            "path": "highlights/partfield_3140/view_01.png",
+            "qualified": true
+          }
+        ],
+        "covered": true
+      },
+      {
+        "region_id": 7,
+        "partfield_id": 3486,
+        "images": [
+          {
+            "view": 2,
+            "path": "highlights/partfield_3486/view_02.png",
+            "qualified": true
+          },
+          {
+            "view": 21,
+            "path": "highlights/partfield_3486/view_21.png",
+            "qualified": false
+          },
+          {
+            "view": 1,
+            "path": "highlights/partfield_3486/view_01.png",
+            "qualified": false
+          }
+        ],
+        "covered": true
+      }
+    ]
+  },
+  "hashes": {
+    "global.png": "d54d8ca572374ea0b4bd47b999900d4b78b7b6ee1eccbe56efceef7f2fa4a6ed",
+    "region_416.png": "e4c04e7febb22d521b5e1bea5f12187c35b9119d6f745d48b4041fbca656e421",
+    "region_1162.png": "b278f5dba6a2cdcb08f495bc77a911e5fab18ebb655427e60c3b5e0ba1c9a4f2",
+    "region_1458.png": "ab148c0ac2b76bb0494a9cb86a3630c48dff8e81cc52fe790adc442978c6d5a3",
+    "region_1537.png": "700dd06eca09db541e87267bd8de4ff27458ba453bd5c920a5b1311cabdbf641",
+    "region_1550.png": "3b92d4c7c38e213b2edc972e02043654a57560e1089a27225ecd20ddee632106",
+    "region_2169.png": "60a05042ee27f675155daed2068282796f2e91144f342e982c9b2e4e61d4b63f",
+    "region_3140.png": "b5095192393970d65ed3d0011c696eb0046cc84ecb60537b3c2d60db5eccd595",
+    "region_3486.png": "1ad7b6d7ad3d4164cac74a0e9be7f5ded01d80fd779b7121d583d0a3f15fdc9a",
+    "prompt.txt": "d9e9b5f57325f8aa951bc95eb84b4c616f4ee198e72577db7c1d4d656ba207e3"
+  },
+  "geometry": {
+    "vertices": 2029,
+    "faces": 3975,
+    "face_indices_equal": true,
+    "max_normalized_coordinate_error": 4.5060739473079536e-08,
+    "tolerance": 1e-06
+  },
+  "qualifying_cameras": {
+    "416": [
+      2,
+      21,
+      1
+    ],
+    "1162": [
+      2,
+      1
+    ],
+    "1458": [
+      2,
+      21,
+      1
+    ],
+    "1537": [
+      2,
+      21,
+      1
+    ],
+    "1550": [
+      2,
+      21,
+      1
+    ],
+    "2169": [],
+    "3140": [
+      2,
+      21,
+      1
+    ],
+    "3486": [
+      2
+    ]
+  },
+  "packet_sha256": "ec8507f4105a74f17a6bf9edbd09e8c08407833341a5b666cd536b3c8718b30b"
+}

@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_4_horse_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "6cdaba0028c59a680e4f5fc89e7fd0242548e8aafae97b19a72eb6fb7873fa6c",
+  "packet_sha256": "9a6cf108de4846d4d5b0feb50b7530f9218a9817b804de0a04e5a6ff60728c8c",
+  "regions": [
+    {
+      "partfield_id": 133,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        8,
+        10,
+        24
+      ],
+      "justification": "Long underside of belly."
+    },
+    {
+      "partfield_id": 398,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        8,
+        10,
+        24
+      ],
+      "justification": "Front leg opposite tail."
+    },
+    {
+      "partfield_id": 1287,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        8,
+        10,
+        24
+      ],
+      "justification": "Croup surrounding tail base."
+    },
+    {
+      "partfield_id": 1301,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        8,
+        10,
+        24
+      ],
+      "justification": "Rear leg from thigh through hoof."
+    },
+    {
+      "partfield_id": 2440,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        8,
+        24
+      ],
+      "justification": "Broad anterior trunk at cut edge."
+    },
+    {
+      "partfield_id": 2764,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        8,
+        10,
+        24
+      ],
+      "justification": "Lower hind limb below haunch."
+    },
+    {
+      "partfield_id": 4207,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        8,
+        10,
+        24
+      ],
+      "justification": "Front leg under cut end of chest."
+    },
+    {
+      "partfield_id": 4923,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        8,
+        10,
+        24
+      ],
+      "justification": "Hanging appendage from rump."
+    }
+  ]
+}

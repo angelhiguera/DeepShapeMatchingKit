@@ -1,0 +1,119 @@
+{
+  "mesh": "cuts_1_horse_05",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "fb15b46ce6924f60fda81aab26b9c58a6efd2c411c72186009557ad4f9034bfa",
+  "packet_sha256": "6d610377c65a3200988145cc523b7a1246fd740d5dab701c69699f3e31ec1a29",
+  "regions": [
+    {
+      "partfield_id": 350,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        24,
+        5,
+        9
+      ],
+      "justification": "Wide shoulder tapers up neck behind head."
+    },
+    {
+      "partfield_id": 715,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24
+      ],
+      "justification": "One projecting ear."
+    },
+    {
+      "partfield_id": 2225,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        5
+      ],
+      "justification": "Distal muzzle and lips."
+    },
+    {
+      "partfield_id": 2587,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        5
+      ],
+      "justification": "Opposite ear and its base."
+    },
+    {
+      "partfield_id": 2819,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        5,
+        9
+      ],
+      "justification": "Broad upper neck behind ears."
+    },
+    {
+      "partfield_id": 2910,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        24,
+        5,
+        9
+      ],
+      "justification": "Cropped posterior continuation of shoulder and flank."
+    },
+    {
+      "partfield_id": 3041,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        5
+      ],
+      "justification": "Brow and cheek."
+    },
+    {
+      "partfield_id": 3538,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        9
+      ],
+      "justification": "Nasal bridge and muzzle."
+    }
+  ]
+}

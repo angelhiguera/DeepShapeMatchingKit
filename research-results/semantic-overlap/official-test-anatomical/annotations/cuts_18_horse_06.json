@@ -1,0 +1,124 @@
+{
+  "mesh": "cuts_18_horse_06",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "943827f584df101eb14835aa33291427043dba52d6a6811a89beaab49f4a89b5",
+  "packet_sha256": "5620dda55e9582bd1cec187a21756c8dfa54291f8216ed122f45ea2c1debffe4",
+  "regions": [
+    {
+      "partfield_id": 126,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        13,
+        9,
+        11
+      ],
+      "justification": "Straight distal limb below tail-bearing rump."
+    },
+    {
+      "partfield_id": 134,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        13,
+        9,
+        11
+      ],
+      "justification": "Angled lower hind limb in front of other hind hoof."
+    },
+    {
+      "partfield_id": 266,
+      "primary": "hindquarters",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        13,
+        11
+      ],
+      "justification": "Back above rear legs continues onto flank."
+    },
+    {
+      "partfield_id": 462,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        13,
+        9
+      ],
+      "justification": "Barrel and chest at anterior cut."
+    },
+    {
+      "partfield_id": 783,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        13,
+        9,
+        11
+      ],
+      "justification": "Front leg beneath the chest."
+    },
+    {
+      "partfield_id": 1235,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        13,
+        9
+      ],
+      "justification": "Rounded haunch tapers down thigh."
+    },
+    {
+      "partfield_id": 2414,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        13,
+        9,
+        11
+      ],
+      "justification": "Rear thigh above hock beside tail."
+    },
+    {
+      "partfield_id": 2484,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        13,
+        9,
+        11
+      ],
+      "justification": "Long tapered appendage hanging from croup."
+    }
+  ]
+}

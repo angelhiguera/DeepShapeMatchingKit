@@ -1,0 +1,137 @@
+{
+  "mesh": "cuts_3_hippo_04",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "538e8f7fe78d1aa3c23563200cfeba20486e3f7a2bcedbf61383d2473707a149",
+  "packet_sha256": "935675a12d03fda7e540d7576fdfeadf32c37be8c18d0402094ab824c36b2ad8",
+  "regions": [
+    {
+      "partfield_id": 157,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "torso",
+        "hindquarters"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        6,
+        21
+      ],
+      "justification": "Broad cropped body patch lacks a clear longitudinal landmark."
+    },
+    {
+      "partfield_id": 728,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        6,
+        14,
+        21
+      ],
+      "justification": "Rounded projecting upper snout above the lower lip."
+    },
+    {
+      "partfield_id": 1060,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "neck",
+        "torso"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        6,
+        21
+      ],
+      "justification": "Cropped junction behind the projecting mass."
+    },
+    {
+      "partfield_id": 1330,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        6,
+        14
+      ],
+      "justification": "Short foot-shaped projection lacks a secure attachment landmark."
+    },
+    {
+      "partfield_id": 1347,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        6,
+        14,
+        21
+      ],
+      "justification": "Long partial appendage above a broad foot, with its attachment cropped."
+    },
+    {
+      "partfield_id": 1428,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "foreleg",
+        "hind leg"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        6,
+        14
+      ],
+      "justification": "Broad foot at the base of a cropped limb."
+    },
+    {
+      "partfield_id": 1513,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        6,
+        14,
+        21
+      ],
+      "justification": "Lower lip follows the projecting rounded snout."
+    },
+    {
+      "partfield_id": 3782,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "head",
+        "neck"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        6,
+        14,
+        21
+      ],
+      "justification": "Narrow transition behind the apparent jaw."
+    }
+  ]
+}

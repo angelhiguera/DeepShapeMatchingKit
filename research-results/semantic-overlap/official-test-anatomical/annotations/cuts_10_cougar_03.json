@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_10_cougar_03",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "ab10a207067a68344d246401d12c822be00ebcf47dad1f5aa03c69fd90220dcd",
+  "packet_sha256": "8c82f161b52611440587c280e41b23cf5d4ad3f14f274b6c34d7649818199bbb",
+  "regions": [
+    {
+      "partfield_id": 190,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        14,
+        24,
+        12
+      ],
+      "justification": "Back and shoulder continue along neck to cheek."
+    },
+    {
+      "partfield_id": 561,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        24,
+        12
+      ],
+      "justification": "Opposite front limb under the cropped chest."
+    },
+    {
+      "partfield_id": 2335,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        24
+      ],
+      "justification": "Forehead between ears and nose."
+    },
+    {
+      "partfield_id": 2899,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        24,
+        12
+      ],
+      "justification": "Extended front leg and paw."
+    },
+    {
+      "partfield_id": 3174,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        14,
+        24
+      ],
+      "justification": "Ventral chest extends underneath throat."
+    },
+    {
+      "partfield_id": 3919,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        12
+      ],
+      "justification": "Ear and lateral skull."
+    },
+    {
+      "partfield_id": 4726,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24
+      ],
+      "justification": "Lower lip beneath muzzle."
+    },
+    {
+      "partfield_id": 5068,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Nose and snout."
+    }
+  ]
+}

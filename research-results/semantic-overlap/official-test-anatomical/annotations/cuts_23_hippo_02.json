@@ -1,0 +1,115 @@
+{
+  "mesh": "cuts_23_hippo_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "08fb7aec4df7d79606ec9daaab8e5e9b1cb33f34afee826f3ab2da9828456608",
+  "packet_sha256": "23f3cfb09bd0a5db7ef61f2619ba0ded88bdb4d43ee15a5d878000b49fb18859",
+  "regions": [
+    {
+      "partfield_id": 194,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        22,
+        9
+      ],
+      "justification": "Broad truncated flank anterior to the rump."
+    },
+    {
+      "partfield_id": 818,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        22
+      ],
+      "justification": "Opposite side and underside of belly."
+    },
+    {
+      "partfield_id": 1003,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        22
+      ],
+      "justification": "Tiny disconnected-looking edge lacks qualifying visibility."
+    },
+    {
+      "partfield_id": 1228,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        22,
+        9
+      ],
+      "justification": "Rounded croup around hanging tail."
+    },
+    {
+      "partfield_id": 1264,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2
+      ],
+      "justification": "Rear leg beside tail."
+    },
+    {
+      "partfield_id": 1909,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        9
+      ],
+      "justification": "Opposite hind foot and shank below hip."
+    },
+    {
+      "partfield_id": 2028,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        9
+      ],
+      "justification": "Short tail visible only in context views."
+    },
+    {
+      "partfield_id": 3054,
+      "primary": "hindquarters",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        2,
+        22,
+        9
+      ],
+      "justification": "Opposite pelvic surface above rear leg."
+    }
+  ]
+}

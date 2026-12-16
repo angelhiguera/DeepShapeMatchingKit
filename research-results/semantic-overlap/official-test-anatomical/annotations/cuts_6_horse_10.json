@@ -1,0 +1,116 @@
+{
+  "mesh": "cuts_6_horse_10",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "77fd2ed1dbfc3ccfe17ece5c6ed23401fdfd011ea56cebc06eb86f2acdd2615c",
+  "packet_sha256": "48a6c00b4dc952cb29d457b43c22b2fb5349c1d5ff9d8799e2936637793a6761",
+  "regions": [
+    {
+      "partfield_id": 226,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        9,
+        18,
+        6
+      ],
+      "justification": "Lower neck widens onto cropped chest."
+    },
+    {
+      "partfield_id": 475,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        18
+      ],
+      "justification": "Side of skull around ear root."
+    },
+    {
+      "partfield_id": 602,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        18
+      ],
+      "justification": "Poll between ears."
+    },
+    {
+      "partfield_id": 1031,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        18,
+        6
+      ],
+      "justification": "Dorsal neck behind head."
+    },
+    {
+      "partfield_id": 1100,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9
+      ],
+      "justification": "Upright ear."
+    },
+    {
+      "partfield_id": 1102,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9
+      ],
+      "justification": "Opposite ear."
+    },
+    {
+      "partfield_id": 3905,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        18
+      ],
+      "justification": "Brow and upper face."
+    },
+    {
+      "partfield_id": 4359,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        9,
+        18,
+        6
+      ],
+      "justification": "Long muzzle and lower cheek."
+    }
+  ]
+}

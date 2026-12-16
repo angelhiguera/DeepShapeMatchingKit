@@ -1,0 +1,126 @@
+{
+  "mesh": "cuts_1_cougar_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "12c89ce24a09f69304c6c2873fc2be403711dcbb6addad907fb9228819b5c4a7",
+  "packet_sha256": "5b03ca52720971b1c1f0a0874a87ee555c504f1cbdbe3b27c5e71446cfae78fb",
+  "regions": [
+    {
+      "partfield_id": 537,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        15,
+        10
+      ],
+      "justification": "Straight paw-bearing leg beneath chest."
+    },
+    {
+      "partfield_id": 1099,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        3
+      ],
+      "justification": "Lower jaw extends onto the throat."
+    },
+    {
+      "partfield_id": 1369,
+      "primary": "neck",
+      "secondary": [
+        "torso"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        3,
+        15,
+        10
+      ],
+      "justification": "Broad collar descends onto upper chest at foreleg root."
+    },
+    {
+      "partfield_id": 2053,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        15
+      ],
+      "justification": "Ribcage behind shoulder."
+    },
+    {
+      "partfield_id": 2154,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        15,
+        10
+      ],
+      "justification": "Ear and lateral face."
+    },
+    {
+      "partfield_id": 2938,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        3,
+        15
+      ],
+      "justification": "Posterior haunch narrows into a cropped hind limb."
+    },
+    {
+      "partfield_id": 3561,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3,
+        10
+      ],
+      "justification": "Muzzle at front of face."
+    },
+    {
+      "partfield_id": 3675,
+      "primary": "head",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        3,
+        15,
+        10
+      ],
+      "justification": "Crown continues down nape."
+    }
+  ]
+}

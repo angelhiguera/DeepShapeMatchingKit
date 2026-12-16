@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_6_horse_02",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "4a69f885fa83086651e1e6da26548a20e92ef56d84379ce76bb62f4743b6a9a9",
+  "packet_sha256": "c2abee27ffeda5da3ceb5f3ce56ebee09500a6d7b66924d8b7a6de9cbb83a55b",
+  "regions": [
+    {
+      "partfield_id": 179,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        1,
+        14
+      ],
+      "justification": "Tapering cropped body surface behind base of neck."
+    },
+    {
+      "partfield_id": 689,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        10,
+        14
+      ],
+      "justification": "Ear and poll."
+    },
+    {
+      "partfield_id": 1379,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        1,
+        10
+      ],
+      "justification": "Broadest part of cropped trunk behind neck."
+    },
+    {
+      "partfield_id": 2101,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        10
+      ],
+      "justification": "Lateral face and muzzle."
+    },
+    {
+      "partfield_id": 2699,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [
+        "tail",
+        "torso"
+      ],
+      "relation": "uncertainty",
+      "confidence": "low",
+      "views": [
+        1,
+        14
+      ],
+      "justification": "Narrow posterior tip with poorly defined attachment at cut edge."
+    },
+    {
+      "partfield_id": 4083,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        10,
+        14
+      ],
+      "justification": "Ear and side of poll."
+    },
+    {
+      "partfield_id": 4306,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        10,
+        14
+      ],
+      "justification": "Long segment linking head and cropped chest."
+    },
+    {
+      "partfield_id": 5329,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        1,
+        10
+      ],
+      "justification": "Lower muzzle and jawline."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "mesh": "cuts_16_hippo_01",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "21e8f692251e1fcb13979fd8eba9f5ea57bbf7cc3436fac566fae4eca129b5a4",
+  "packet_sha256": "85f3273cc34d576a3aa1b06521bbc6e7beaccb3e4dfce86d863e8527ff947aa1",
+  "regions": [
+    {
+      "partfield_id": 110,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3
+      ],
+      "justification": "Lower jaw under rounded snout."
+    },
+    {
+      "partfield_id": 668,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Side of skull and ear."
+    },
+    {
+      "partfield_id": 1994,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        14,
+        3,
+        18
+      ],
+      "justification": "Side of truncated barrel extending to neck."
+    },
+    {
+      "partfield_id": 2223,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        3
+      ],
+      "justification": "Rounded projecting upper muzzle."
+    },
+    {
+      "partfield_id": 2371,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        3
+      ],
+      "justification": "Cheek and lip beside muzzle."
+    },
+    {
+      "partfield_id": 2390,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14
+      ],
+      "justification": "Opposite cheek and mouth corner."
+    },
+    {
+      "partfield_id": 2958,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        14,
+        18
+      ],
+      "justification": "Ear and strip across crown."
+    },
+    {
+      "partfield_id": 3145,
+      "primary": "torso",
+      "secondary": [
+        "neck"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        14,
+        3,
+        18
+      ],
+      "justification": "Broad back continues onto nape."
+    }
+  ]
+}

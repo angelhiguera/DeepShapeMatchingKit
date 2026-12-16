@@ -1,0 +1,122 @@
+{
+  "mesh": "cuts_12_horse_10",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "387f772696b8f789c676d101c004e653881aa53d06faa7ab8734fe32fe5c50e2",
+  "packet_sha256": "ae988c92fb9d7bb5aa1bf34c584236d83175476d94ef433e0f2d285241a7ce0d",
+  "regions": [
+    {
+      "partfield_id": 338,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        6,
+        8,
+        24
+      ],
+      "justification": "Bent limb below apparent rear haunch, without tail landmark."
+    },
+    {
+      "partfield_id": 610,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        6,
+        8,
+        24
+      ],
+      "justification": "Straight limb beneath broad chest at opposite end."
+    },
+    {
+      "partfield_id": 1137,
+      "primary": "foreleg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        6,
+        8
+      ],
+      "justification": "Opposite straight limb below apparent chest."
+    },
+    {
+      "partfield_id": 1209,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        6,
+        8,
+        24
+      ],
+      "justification": "Central barrel between girdles."
+    },
+    {
+      "partfield_id": 2652,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        6,
+        8,
+        24
+      ],
+      "justification": "Cropped chest above the straighter limbs."
+    },
+    {
+      "partfield_id": 2732,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        6,
+        24
+      ],
+      "justification": "Ventral abdominal surface."
+    },
+    {
+      "partfield_id": 2872,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "medium",
+      "views": [
+        6,
+        8,
+        24
+      ],
+      "justification": "Rounded haunch extending onto upper bent limb."
+    },
+    {
+      "partfield_id": 3823,
+      "primary": "hind leg",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "medium",
+      "views": [
+        6,
+        8
+      ],
+      "justification": "Distal hoof beneath apparent hind thigh."
+    }
+  ]
+}

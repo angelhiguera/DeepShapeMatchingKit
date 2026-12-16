@@ -1,0 +1,120 @@
+{
+  "mesh": "cuts_23_horse_08",
+  "method": "Independent native visual examination of this partial mesh, its selected global views and all eight highlighted regions.",
+  "annotator": "gpt-6.2-astra",
+  "configuration": "high reasoning effort; native image understanding",
+  "version": "official-test-native-v1",
+  "metadata_sha256": "5cc3cdde74774b80be5975f07d1218761e3cde358fbc636dca549bed37a1c038",
+  "packet_sha256": "65edd752b008e3ec8ec26d9a7b6ad1033e09cc87193399f138ab7aba80864201",
+  "regions": [
+    {
+      "partfield_id": 104,
+      "primary": "neck",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        22
+      ],
+      "justification": "Neck immediately behind ears and skull."
+    },
+    {
+      "partfield_id": 220,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        24,
+        2
+      ],
+      "justification": "Rear haunch continues into proximal limb."
+    },
+    {
+      "partfield_id": 599,
+      "primary": "hindquarters",
+      "secondary": [
+        "hind leg"
+      ],
+      "alternatives": [],
+      "relation": "composition",
+      "confidence": "high",
+      "views": [
+        24,
+        22,
+        2
+      ],
+      "justification": "Opposite haunch and leg alongside tail."
+    },
+    {
+      "partfield_id": 928,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        22
+      ],
+      "justification": "Ear and poll."
+    },
+    {
+      "partfield_id": 1141,
+      "primary": "torso",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        22,
+        2
+      ],
+      "justification": "Broad middle of barrel."
+    },
+    {
+      "partfield_id": 2914,
+      "primary": "tail",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        2
+      ],
+      "justification": "Tail descending centrally from rump."
+    },
+    {
+      "partfield_id": 3143,
+      "primary": "head",
+      "secondary": [],
+      "alternatives": [],
+      "relation": "single_category",
+      "confidence": "high",
+      "views": [
+        24,
+        22
+      ],
+      "justification": "Long face from eyes to muzzle."
+    },
+    {
+      "partfield_id": 3452,
+      "primary": null,
+      "secondary": [],
+      "alternatives": [],
+      "relation": "unknown",
+      "confidence": "low",
+      "views": [
+        2
+      ],
+      "justification": "Ear projection falls below visibility threshold."
+    }
+  ]
+}
