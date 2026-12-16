@@ -1,0 +1,18 @@
+{
+  "annotation_commit": "a9c124d4684de59bd6993e4b24f8da1758534ed7",
+  "annotation_manifest_sha256": "15c2928c254f7a3fee21f8e5df0276a57478c6bb0de743d3d1fc8371cfb5a163",
+  "validation": "All six endpoint reproductions passed",
+  "validation_mapped_queries": 8480,
+  "validation_overlap_groups": 21,
+  "test_aligned_mapped_queries": 79880,
+  "test_eligible_overlap_groups": 88,
+  "checks": [
+    "Validation balanced accuracy by seed",
+    "Exact validation identities, indices, region and within-region flags",
+    "All validation fixed-budget hits, E5 category predictions and ties",
+    "Validation graph distance bins and directed confusions",
+    "All validation intra-region AUROCs and GT class counts",
+    "Validation annotation distances, both-endpoint coverage and mismatches",
+    "Test query identities rederived from raw maps and frozen anatomical IDs"
+  ]
+}

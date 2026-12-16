@@ -1,0 +1,757 @@
+source_species,model,true_category,predicted_category,mean_count,mean_percent,sample_sd
+all,DINO,head,neck,708,19.579646017699115,
+all,DINO,hindquarters,torso,538,14.878318584070797,
+all,DINO,hind leg,torso,390,10.785398230088495,
+all,DINO,foreleg,torso,379,10.481194690265486,
+all,DINO,hind leg,foreleg,370,10.232300884955752,
+all,DINO,tail,torso,234,6.471238938053097,
+all,DINO,foreleg,hind leg,221,6.111725663716814,
+all,DINO,hindquarters,neck,93,2.5719026548672566,
+all,DINO,tail,neck,91,2.5165929203539825,
+all,DINO,hind leg,hindquarters,84,2.3230088495575223,
+all,DINO,torso,hindquarters,83,2.295353982300885,
+all,DINO,neck,head,75,2.0741150442477876,
+all,DINO,tail,foreleg,57,1.5763274336283186,
+all,DINO,tail,hindquarters,51,1.4103982300884956,
+all,DINO,hind leg,tail,47,1.299778761061947,
+all,DINO,foreleg,head,42,1.1615044247787611,
+all,DINO,torso,hind leg,33,0.9126106194690266,
+all,DINO,tail,hind leg,32,0.8849557522123894,
+all,DINO,hindquarters,hind leg,29,0.8019911504424779,
+all,DINO,hindquarters,tail,17,0.47013274336283184,
+all,DINO,torso,tail,14,0.38716814159292035,
+all,DINO,foreleg,hindquarters,11,0.30420353982300885,
+all,DINO,foreleg,neck,8,0.22123893805309736,
+all,DINO,torso,foreleg,6,0.16592920353982302,
+all,DINO,neck,hindquarters,2,0.05530973451327434,
+all,DINO,hindquarters,foreleg,1,0.02765486725663717,
+all,DINO,foreleg,tail,0,0.0,
+all,DINO,head,foreleg,0,0.0,
+all,DINO,head,hind leg,0,0.0,
+all,DINO,head,hindquarters,0,0.0,
+all,DINO,head,tail,0,0.0,
+all,DINO,head,torso,0,0.0,
+all,DINO,hind leg,head,0,0.0,
+all,DINO,hind leg,neck,0,0.0,
+all,DINO,hindquarters,head,0,0.0,
+all,DINO,neck,foreleg,0,0.0,
+all,DINO,neck,hind leg,0,0.0,
+all,DINO,neck,tail,0,0.0,
+all,DINO,neck,torso,0,0.0,
+all,DINO,tail,head,0,0.0,
+all,DINO,torso,head,0,0.0,
+all,DINO,torso,neck,0,0.0,
+all,E2,torso,hind leg,407,13.645897012447843,2.475348380105431
+all,E2,head,neck,365,11.700996818908378,5.496406304649891
+all,E2,hindquarters,tail,334.3333333333333,10.980527882672568,1.1241296088230075
+all,E2,foreleg,hind leg,310.3333333333333,9.816554441669155,4.356445513371527
+all,E2,hind leg,tail,180.66666666666666,5.737271950272274,3.905790281508533
+all,E2,torso,foreleg,168,5.6903312292056905,1.8573471349314181
+all,E2,torso,tail,158.33333333333334,5.07934546203988,2.357659991724537
+all,E2,tail,hindquarters,157.66666666666666,5.177112370372434,1.9603872211776565
+all,E2,hind leg,foreleg,156.66666666666666,4.740825516884657,5.384228519747031
+all,E2,neck,head,141,4.7100747607579,0.7393083712417867
+all,E2,hind leg,hindquarters,138.33333333333334,4.824902660540201,2.5579404088063016
+all,E2,torso,hindquarters,131,4.4368070039210465,1.4389298074696033
+all,E2,foreleg,torso,109,3.867030688863805,3.1559332841041297
+all,E2,hindquarters,torso,71,2.532448744567202,2.237043124125507
+all,E2,foreleg,hindquarters,51.333333333333336,1.544884467547269,1.428415056401475
+all,E2,foreleg,head,41.333333333333336,1.5019433884985793,1.52138669033071
+all,E2,hindquarters,foreleg,39.333333333333336,1.3340207740944017,1.2619112007086974
+all,E2,head,foreleg,13,0.4355924068109594,0.7302021481454609
+all,E2,tail,torso,13,0.4374158815612382,0.757626530901595
+all,E2,hindquarters,hind leg,12.666666666666666,0.42620008972633466,0.7382002095964258
+all,E2,torso,neck,10.666666666666666,0.3842480746074297,0.4029363432263476
+all,E2,foreleg,neck,9,0.3252190495894352,0.3211929454059147
+all,E2,hind leg,torso,8,0.29487018175674173,0.4169482086880861
+all,E2,neck,foreleg,6.333333333333333,0.22559719189415534,0.2058036270253931
+all,E2,torso,head,2.6666666666666665,0.10292036536729705,0.17826330194971077
+all,E2,foreleg,tail,1,0.02817695125387433,0.048803911174101926
+all,E2,neck,torso,0.6666666666666666,0.018784634169249553,0.03253594078273461
+all,E2,head,hind leg,0,0.0,0.0
+all,E2,head,hindquarters,0,0.0,0.0
+all,E2,head,tail,0,0.0,0.0
+all,E2,head,torso,0,0.0,0.0
+all,E2,hind leg,head,0,0.0,0.0
+all,E2,hind leg,neck,0,0.0,0.0
+all,E2,hindquarters,head,0,0.0,0.0
+all,E2,hindquarters,neck,0,0.0,0.0
+all,E2,neck,hind leg,0,0.0,0.0
+all,E2,neck,hindquarters,0,0.0,0.0
+all,E2,neck,tail,0,0.0,0.0
+all,E2,tail,foreleg,0,0.0,0.0
+all,E2,tail,head,0,0.0,0.0
+all,E2,tail,hind leg,0,0.0,0.0
+all,E2,tail,neck,0,0.0,0.0
+all,E5,hindquarters,tail,464,24.149158053397567,7.633714883625539
+all,E5,foreleg,torso,289.3333333333333,14.548515974588838,5.606416165076936
+all,E5,hindquarters,torso,142.66666666666666,7.238340477038931,1.093406455070575
+all,E5,hind leg,hindquarters,139.33333333333334,7.211202449024247,3.8844008118276143
+all,E5,neck,head,131.66666666666666,6.821324467291421,0.7201794158099915
+all,E5,head,neck,122.66666666666667,6.363388200573346,0.7888852359332028
+all,E5,hind leg,torso,122,6.108694222322522,2.4168121691480526
+all,E5,tail,hindquarters,120,6.162551575030524,3.6437736405578485
+all,E5,torso,foreleg,109.66666666666667,5.66461798255188,3.977661335987139
+all,E5,hind leg,tail,74.66666666666667,3.601014474063976,3.914194749315248
+all,E5,head,foreleg,55,2.855506181207346,0.37535694570079803
+all,E5,torso,hind leg,47.666666666666664,2.4317756303427642,0.22251080422064803
+all,E5,hindquarters,hind leg,34.666666666666664,2.001007820766524,2.7066622418578605
+all,E5,hind leg,foreleg,30.333333333333332,1.5609685424527746,0.4259272743406479
+all,E5,torso,hindquarters,27,1.4190939484031166,0.9347923060095592
+all,E5,torso,tail,14,0.7032924121036584,0.1951768276879806
+all,E5,foreleg,neck,11,0.6077363820396956,0.5371173381467175
+all,E5,hindquarters,foreleg,3.3333333333333335,0.16297618431878869,0.14762182696298187
+all,E5,torso,neck,3.3333333333333335,0.15812776723592661,0.2738853269400502
+all,E5,neck,foreleg,2,0.09487666034155597,0.16433119616403008
+all,E5,neck,torso,2,0.10383658840753986,0.013649343480029021
+all,E5,foreleg,hind leg,0.3333333333333333,0.016181229773462782,0.028026712096583774
+all,E5,torso,head,0.3333333333333333,0.015812776723592662,0.027388532694005017
+all,E5,foreleg,head,0,0.0,0.0
+all,E5,foreleg,hindquarters,0,0.0,0.0
+all,E5,foreleg,tail,0,0.0,0.0
+all,E5,head,hind leg,0,0.0,0.0
+all,E5,head,hindquarters,0,0.0,0.0
+all,E5,head,tail,0,0.0,0.0
+all,E5,head,torso,0,0.0,0.0
+all,E5,hind leg,head,0,0.0,0.0
+all,E5,hind leg,neck,0,0.0,0.0
+all,E5,hindquarters,head,0,0.0,0.0
+all,E5,hindquarters,neck,0,0.0,0.0
+all,E5,neck,hind leg,0,0.0,0.0
+all,E5,neck,hindquarters,0,0.0,0.0
+all,E5,neck,tail,0,0.0,0.0
+all,E5,tail,foreleg,0,0.0,0.0
+all,E5,tail,head,0,0.0,0.0
+all,E5,tail,hind leg,0,0.0,0.0
+all,E5,tail,neck,0,0.0,0.0
+all,E5,tail,torso,0,0.0,0.0
+cow,DINO,hind leg,foreleg,245,28.554778554778554,
+cow,DINO,hind leg,torso,137,15.967365967365968,
+cow,DINO,foreleg,torso,122,14.21911421911422,
+cow,DINO,hind leg,hindquarters,79,9.207459207459207,
+cow,DINO,tail,foreleg,57,6.643356643356643,
+cow,DINO,hindquarters,torso,49,5.7109557109557105,
+cow,DINO,tail,hindquarters,46,5.361305361305361,
+cow,DINO,hind leg,tail,43,5.011655011655011,
+cow,DINO,tail,hind leg,32,3.7296037296037294,
+cow,DINO,hindquarters,hind leg,27,3.1468531468531467,
+cow,DINO,foreleg,hindquarters,11,1.2820512820512822,
+cow,DINO,foreleg,head,5,0.5827505827505828,
+cow,DINO,tail,torso,3,0.34965034965034963,
+cow,DINO,hindquarters,tail,2,0.2331002331002331,
+cow,DINO,foreleg,hind leg,0,0.0,
+cow,DINO,foreleg,neck,0,0.0,
+cow,DINO,foreleg,tail,0,0.0,
+cow,DINO,head,foreleg,0,0.0,
+cow,DINO,head,hind leg,0,0.0,
+cow,DINO,head,hindquarters,0,0.0,
+cow,DINO,head,neck,0,0.0,
+cow,DINO,head,tail,0,0.0,
+cow,DINO,head,torso,0,0.0,
+cow,DINO,hind leg,head,0,0.0,
+cow,DINO,hind leg,neck,0,0.0,
+cow,DINO,hindquarters,foreleg,0,0.0,
+cow,DINO,hindquarters,head,0,0.0,
+cow,DINO,hindquarters,neck,0,0.0,
+cow,DINO,neck,foreleg,0,0.0,
+cow,DINO,neck,head,0,0.0,
+cow,DINO,neck,hind leg,0,0.0,
+cow,DINO,neck,hindquarters,0,0.0,
+cow,DINO,neck,tail,0,0.0,
+cow,DINO,neck,torso,0,0.0,
+cow,DINO,tail,head,0,0.0,
+cow,DINO,tail,neck,0,0.0,
+cow,DINO,torso,foreleg,0,0.0,
+cow,DINO,torso,head,0,0.0,
+cow,DINO,torso,hind leg,0,0.0,
+cow,DINO,torso,hindquarters,0,0.0,
+cow,DINO,torso,neck,0,0.0,
+cow,DINO,torso,tail,0,0.0,
+cow,E2,tail,hindquarters,155,21.25620890295887,8.065357437387387
+cow,E2,hind leg,hindquarters,112,16.424035215601823,9.515441575029547
+cow,E2,torso,hind leg,108.33333333333333,15.20966184289885,3.264497612273398
+cow,E2,hind leg,tail,72,9.230140963544846,6.46315329931284
+cow,E2,torso,hindquarters,55.666666666666664,7.447089996033787,1.6249513295869602
+cow,E2,hind leg,foreleg,54,6.214039125431531,10.763031485468282
+cow,E2,foreleg,hindquarters,51.333333333333336,6.4072551920653185,5.864023344307151
+cow,E2,foreleg,hind leg,33.333333333333336,4.687720016019906,1.3422638428738811
+cow,E2,torso,tail,28.666666666666668,4.11426816498248,2.1062846451673494
+cow,E2,hindquarters,tail,18.666666666666668,2.8804273995368463,3.38800588464303
+cow,E2,torso,foreleg,18.333333333333332,2.695110633732474,2.739851882532912
+cow,E2,foreleg,torso,12,1.747079829419363,1.4276425917770297
+cow,E2,foreleg,head,10,1.5718879191548,2.0261271584743605
+cow,E2,foreleg,tail,1,0.11507479861910241,0.19931539787904226
+cow,E2,foreleg,neck,0,0.0,0.0
+cow,E2,head,foreleg,0,0.0,0.0
+cow,E2,head,hind leg,0,0.0,0.0
+cow,E2,head,hindquarters,0,0.0,0.0
+cow,E2,head,neck,0,0.0,0.0
+cow,E2,head,tail,0,0.0,0.0
+cow,E2,head,torso,0,0.0,0.0
+cow,E2,hind leg,head,0,0.0,0.0
+cow,E2,hind leg,neck,0,0.0,0.0
+cow,E2,hind leg,torso,0,0.0,0.0
+cow,E2,hindquarters,foreleg,0,0.0,0.0
+cow,E2,hindquarters,head,0,0.0,0.0
+cow,E2,hindquarters,hind leg,0,0.0,0.0
+cow,E2,hindquarters,neck,0,0.0,0.0
+cow,E2,hindquarters,torso,0,0.0,0.0
+cow,E2,neck,foreleg,0,0.0,0.0
+cow,E2,neck,head,0,0.0,0.0
+cow,E2,neck,hind leg,0,0.0,0.0
+cow,E2,neck,hindquarters,0,0.0,0.0
+cow,E2,neck,tail,0,0.0,0.0
+cow,E2,neck,torso,0,0.0,0.0
+cow,E2,tail,foreleg,0,0.0,0.0
+cow,E2,tail,head,0,0.0,0.0
+cow,E2,tail,hind leg,0,0.0,0.0
+cow,E2,tail,neck,0,0.0,0.0
+cow,E2,tail,torso,0,0.0,0.0
+cow,E2,torso,head,0,0.0,0.0
+cow,E2,torso,neck,0,0.0,0.0
+cow,E5,tail,hindquarters,120,24.47025366547279,15.755901402684001
+cow,E5,hind leg,hindquarters,77.33333333333333,16.137255691040554,11.787288690118727
+cow,E5,hind leg,tail,74.66666666666667,13.946637691657612,14.582386389307413
+cow,E5,foreleg,torso,66.66666666666667,13.455833232725663,2.866211152046101
+cow,E5,hindquarters,tail,61,11.52188552188552,14.2488320470831
+cow,E5,hind leg,torso,45.333333333333336,9.137752022214174,3.141373443639519
+cow,E5,hindquarters,torso,34,6.894388774866862,1.7290914436869853
+cow,E5,hind leg,foreleg,8.666666666666666,1.9259259259259258,3.3358015553178375
+cow,E5,torso,hind leg,6.666666666666667,1.2564422444900532,1.276076651342728
+cow,E5,torso,foreleg,6,1.1795511556467733,0.28315358284899544
+cow,E5,hindquarters,foreleg,0.3333333333333333,0.07407407407407407,0.12830005981991682
+cow,E5,foreleg,head,0,0.0,0.0
+cow,E5,foreleg,hind leg,0,0.0,0.0
+cow,E5,foreleg,hindquarters,0,0.0,0.0
+cow,E5,foreleg,neck,0,0.0,0.0
+cow,E5,foreleg,tail,0,0.0,0.0
+cow,E5,head,foreleg,0,0.0,0.0
+cow,E5,head,hind leg,0,0.0,0.0
+cow,E5,head,hindquarters,0,0.0,0.0
+cow,E5,head,neck,0,0.0,0.0
+cow,E5,head,tail,0,0.0,0.0
+cow,E5,head,torso,0,0.0,0.0
+cow,E5,hind leg,head,0,0.0,0.0
+cow,E5,hind leg,neck,0,0.0,0.0
+cow,E5,hindquarters,head,0,0.0,0.0
+cow,E5,hindquarters,hind leg,0,0.0,0.0
+cow,E5,hindquarters,neck,0,0.0,0.0
+cow,E5,neck,foreleg,0,0.0,0.0
+cow,E5,neck,head,0,0.0,0.0
+cow,E5,neck,hind leg,0,0.0,0.0
+cow,E5,neck,hindquarters,0,0.0,0.0
+cow,E5,neck,tail,0,0.0,0.0
+cow,E5,neck,torso,0,0.0,0.0
+cow,E5,tail,foreleg,0,0.0,0.0
+cow,E5,tail,head,0,0.0,0.0
+cow,E5,tail,hind leg,0,0.0,0.0
+cow,E5,tail,neck,0,0.0,0.0
+cow,E5,tail,torso,0,0.0,0.0
+cow,E5,torso,head,0,0.0,0.0
+cow,E5,torso,hindquarters,0,0.0,0.0
+cow,E5,torso,neck,0,0.0,0.0
+cow,E5,torso,tail,0,0.0,0.0
+dog,DINO,head,neck,610,74.66340269277846,
+dog,DINO,foreleg,torso,118,14.443084455324357,
+dog,DINO,foreleg,hind leg,64,7.833537331701346,
+dog,DINO,foreleg,head,25,3.0599755201958385,
+dog,DINO,foreleg,hindquarters,0,0.0,
+dog,DINO,foreleg,neck,0,0.0,
+dog,DINO,foreleg,tail,0,0.0,
+dog,DINO,head,foreleg,0,0.0,
+dog,DINO,head,hind leg,0,0.0,
+dog,DINO,head,hindquarters,0,0.0,
+dog,DINO,head,tail,0,0.0,
+dog,DINO,head,torso,0,0.0,
+dog,DINO,hind leg,foreleg,0,0.0,
+dog,DINO,hind leg,head,0,0.0,
+dog,DINO,hind leg,hindquarters,0,0.0,
+dog,DINO,hind leg,neck,0,0.0,
+dog,DINO,hind leg,tail,0,0.0,
+dog,DINO,hind leg,torso,0,0.0,
+dog,DINO,hindquarters,foreleg,0,0.0,
+dog,DINO,hindquarters,head,0,0.0,
+dog,DINO,hindquarters,hind leg,0,0.0,
+dog,DINO,hindquarters,neck,0,0.0,
+dog,DINO,hindquarters,tail,0,0.0,
+dog,DINO,hindquarters,torso,0,0.0,
+dog,DINO,neck,foreleg,0,0.0,
+dog,DINO,neck,head,0,0.0,
+dog,DINO,neck,hind leg,0,0.0,
+dog,DINO,neck,hindquarters,0,0.0,
+dog,DINO,neck,tail,0,0.0,
+dog,DINO,neck,torso,0,0.0,
+dog,DINO,tail,foreleg,0,0.0,
+dog,DINO,tail,head,0,0.0,
+dog,DINO,tail,hind leg,0,0.0,
+dog,DINO,tail,hindquarters,0,0.0,
+dog,DINO,tail,neck,0,0.0,
+dog,DINO,tail,torso,0,0.0,
+dog,DINO,torso,foreleg,0,0.0,
+dog,DINO,torso,head,0,0.0,
+dog,DINO,torso,hind leg,0,0.0,
+dog,DINO,torso,hindquarters,0,0.0,
+dog,DINO,torso,neck,0,0.0,
+dog,DINO,torso,tail,0,0.0,
+dog,E2,head,neck,365,62.19004738612602,19.585220299685687
+dog,E2,foreleg,torso,87,16.884357368163844,15.453946828573937
+dog,E2,foreleg,head,31.333333333333332,7.19525647177623,7.965892262746391
+dog,E2,foreleg,hind leg,29.666666666666668,5.177428737638162,8.967569626156491
+dog,E2,torso,hind leg,25.333333333333332,5.177188383905697,5.191314019093794
+dog,E2,head,foreleg,13,1.7745238534409777,2.9237291074453626
+dog,E2,torso,foreleg,5,0.8726003490401396,1.511388139239858
+dog,E2,torso,head,2.6666666666666665,0.7285974499089254,1.2619678015073788
+dog,E2,foreleg,hindquarters,0,0.0,0.0
+dog,E2,foreleg,neck,0,0.0,0.0
+dog,E2,foreleg,tail,0,0.0,0.0
+dog,E2,head,hind leg,0,0.0,0.0
+dog,E2,head,hindquarters,0,0.0,0.0
+dog,E2,head,tail,0,0.0,0.0
+dog,E2,head,torso,0,0.0,0.0
+dog,E2,hind leg,foreleg,0,0.0,0.0
+dog,E2,hind leg,head,0,0.0,0.0
+dog,E2,hind leg,hindquarters,0,0.0,0.0
+dog,E2,hind leg,neck,0,0.0,0.0
+dog,E2,hind leg,tail,0,0.0,0.0
+dog,E2,hind leg,torso,0,0.0,0.0
+dog,E2,hindquarters,foreleg,0,0.0,0.0
+dog,E2,hindquarters,head,0,0.0,0.0
+dog,E2,hindquarters,hind leg,0,0.0,0.0
+dog,E2,hindquarters,neck,0,0.0,0.0
+dog,E2,hindquarters,tail,0,0.0,0.0
+dog,E2,hindquarters,torso,0,0.0,0.0
+dog,E2,neck,foreleg,0,0.0,0.0
+dog,E2,neck,head,0,0.0,0.0
+dog,E2,neck,hind leg,0,0.0,0.0
+dog,E2,neck,hindquarters,0,0.0,0.0
+dog,E2,neck,tail,0,0.0,0.0
+dog,E2,neck,torso,0,0.0,0.0
+dog,E2,tail,foreleg,0,0.0,0.0
+dog,E2,tail,head,0,0.0,0.0
+dog,E2,tail,hind leg,0,0.0,0.0
+dog,E2,tail,hindquarters,0,0.0,0.0
+dog,E2,tail,neck,0,0.0,0.0
+dog,E2,tail,torso,0,0.0,0.0
+dog,E2,torso,hindquarters,0,0.0,0.0
+dog,E2,torso,neck,0,0.0,0.0
+dog,E2,torso,tail,0,0.0,0.0
+dog,E5,foreleg,torso,178.66666666666666,43.127501826688814,13.677858190165093
+dog,E5,head,neck,121.66666666666667,32.84085381646357,10.07021455085956
+dog,E5,head,foreleg,55,14.884468136500656,4.751233100825525
+dog,E5,torso,hind leg,36,8.950459356963423,2.430092242958849
+dog,E5,foreleg,hind leg,0.3333333333333333,0.07326007326007326,0.126890169052665
+dog,E5,torso,foreleg,0.3333333333333333,0.12345679012345678,0.21383343303319471
+dog,E5,foreleg,head,0,0.0,0.0
+dog,E5,foreleg,hindquarters,0,0.0,0.0
+dog,E5,foreleg,neck,0,0.0,0.0
+dog,E5,foreleg,tail,0,0.0,0.0
+dog,E5,head,hind leg,0,0.0,0.0
+dog,E5,head,hindquarters,0,0.0,0.0
+dog,E5,head,tail,0,0.0,0.0
+dog,E5,head,torso,0,0.0,0.0
+dog,E5,hind leg,foreleg,0,0.0,0.0
+dog,E5,hind leg,head,0,0.0,0.0
+dog,E5,hind leg,hindquarters,0,0.0,0.0
+dog,E5,hind leg,neck,0,0.0,0.0
+dog,E5,hind leg,tail,0,0.0,0.0
+dog,E5,hind leg,torso,0,0.0,0.0
+dog,E5,hindquarters,foreleg,0,0.0,0.0
+dog,E5,hindquarters,head,0,0.0,0.0
+dog,E5,hindquarters,hind leg,0,0.0,0.0
+dog,E5,hindquarters,neck,0,0.0,0.0
+dog,E5,hindquarters,tail,0,0.0,0.0
+dog,E5,hindquarters,torso,0,0.0,0.0
+dog,E5,neck,foreleg,0,0.0,0.0
+dog,E5,neck,head,0,0.0,0.0
+dog,E5,neck,hind leg,0,0.0,0.0
+dog,E5,neck,hindquarters,0,0.0,0.0
+dog,E5,neck,tail,0,0.0,0.0
+dog,E5,neck,torso,0,0.0,0.0
+dog,E5,tail,foreleg,0,0.0,0.0
+dog,E5,tail,head,0,0.0,0.0
+dog,E5,tail,hind leg,0,0.0,0.0
+dog,E5,tail,hindquarters,0,0.0,0.0
+dog,E5,tail,neck,0,0.0,0.0
+dog,E5,tail,torso,0,0.0,0.0
+dog,E5,torso,head,0,0.0,0.0
+dog,E5,torso,hindquarters,0,0.0,0.0
+dog,E5,torso,neck,0,0.0,0.0
+dog,E5,torso,tail,0,0.0,0.0
+fox,DINO,hind leg,torso,89,65.44117647058823,
+fox,DINO,torso,hindquarters,34,25.0,
+fox,DINO,torso,hind leg,11,8.088235294117647,
+fox,DINO,hind leg,hindquarters,2,1.4705882352941178,
+fox,DINO,foreleg,head,0,0.0,
+fox,DINO,foreleg,hind leg,0,0.0,
+fox,DINO,foreleg,hindquarters,0,0.0,
+fox,DINO,foreleg,neck,0,0.0,
+fox,DINO,foreleg,tail,0,0.0,
+fox,DINO,foreleg,torso,0,0.0,
+fox,DINO,head,foreleg,0,0.0,
+fox,DINO,head,hind leg,0,0.0,
+fox,DINO,head,hindquarters,0,0.0,
+fox,DINO,head,neck,0,0.0,
+fox,DINO,head,tail,0,0.0,
+fox,DINO,head,torso,0,0.0,
+fox,DINO,hind leg,foreleg,0,0.0,
+fox,DINO,hind leg,head,0,0.0,
+fox,DINO,hind leg,neck,0,0.0,
+fox,DINO,hind leg,tail,0,0.0,
+fox,DINO,hindquarters,foreleg,0,0.0,
+fox,DINO,hindquarters,head,0,0.0,
+fox,DINO,hindquarters,hind leg,0,0.0,
+fox,DINO,hindquarters,neck,0,0.0,
+fox,DINO,hindquarters,tail,0,0.0,
+fox,DINO,hindquarters,torso,0,0.0,
+fox,DINO,neck,foreleg,0,0.0,
+fox,DINO,neck,head,0,0.0,
+fox,DINO,neck,hind leg,0,0.0,
+fox,DINO,neck,hindquarters,0,0.0,
+fox,DINO,neck,tail,0,0.0,
+fox,DINO,neck,torso,0,0.0,
+fox,DINO,tail,foreleg,0,0.0,
+fox,DINO,tail,head,0,0.0,
+fox,DINO,tail,hind leg,0,0.0,
+fox,DINO,tail,hindquarters,0,0.0,
+fox,DINO,tail,neck,0,0.0,
+fox,DINO,tail,torso,0,0.0,
+fox,DINO,torso,foreleg,0,0.0,
+fox,DINO,torso,head,0,0.0,
+fox,DINO,torso,neck,0,0.0,
+fox,DINO,torso,tail,0,0.0,
+fox,E2,torso,hind leg,87.33333333333333,71.44091353016302,15.456399818007526
+fox,E2,hind leg,tail,19,12.509077705156136,20.869618488399027
+fox,E2,torso,tail,10,7.839380963113214,1.6155843297430483
+fox,E2,torso,hindquarters,4.333333333333333,3.905917411664538,3.7202274494834775
+fox,E2,hind leg,torso,3.3333333333333335,2.873563218390805,4.977157493014015
+fox,E2,hind leg,hindquarters,1.6666666666666667,1.431147171512283,1.170865434077685
+fox,E2,foreleg,head,0,0.0,0.0
+fox,E2,foreleg,hind leg,0,0.0,0.0
+fox,E2,foreleg,hindquarters,0,0.0,0.0
+fox,E2,foreleg,neck,0,0.0,0.0
+fox,E2,foreleg,tail,0,0.0,0.0
+fox,E2,foreleg,torso,0,0.0,0.0
+fox,E2,head,foreleg,0,0.0,0.0
+fox,E2,head,hind leg,0,0.0,0.0
+fox,E2,head,hindquarters,0,0.0,0.0
+fox,E2,head,neck,0,0.0,0.0
+fox,E2,head,tail,0,0.0,0.0
+fox,E2,head,torso,0,0.0,0.0
+fox,E2,hind leg,foreleg,0,0.0,0.0
+fox,E2,hind leg,head,0,0.0,0.0
+fox,E2,hind leg,neck,0,0.0,0.0
+fox,E2,hindquarters,foreleg,0,0.0,0.0
+fox,E2,hindquarters,head,0,0.0,0.0
+fox,E2,hindquarters,hind leg,0,0.0,0.0
+fox,E2,hindquarters,neck,0,0.0,0.0
+fox,E2,hindquarters,tail,0,0.0,0.0
+fox,E2,hindquarters,torso,0,0.0,0.0
+fox,E2,neck,foreleg,0,0.0,0.0
+fox,E2,neck,head,0,0.0,0.0
+fox,E2,neck,hind leg,0,0.0,0.0
+fox,E2,neck,hindquarters,0,0.0,0.0
+fox,E2,neck,tail,0,0.0,0.0
+fox,E2,neck,torso,0,0.0,0.0
+fox,E2,tail,foreleg,0,0.0,0.0
+fox,E2,tail,head,0,0.0,0.0
+fox,E2,tail,hind leg,0,0.0,0.0
+fox,E2,tail,hindquarters,0,0.0,0.0
+fox,E2,tail,neck,0,0.0,0.0
+fox,E2,tail,torso,0,0.0,0.0
+fox,E2,torso,foreleg,0,0.0,0.0
+fox,E2,torso,head,0,0.0,0.0
+fox,E2,torso,neck,0,0.0,0.0
+fox,E5,hind leg,hindquarters,45,65.53790412486065,43.72518665997317
+fox,E5,hind leg,torso,5.333333333333333,5.936454849498328,6.869938896871729
+fox,E5,torso,hindquarters,4,28.525641025641026,48.57752197288002
+fox,E5,foreleg,head,0,0.0,0.0
+fox,E5,foreleg,hind leg,0,0.0,0.0
+fox,E5,foreleg,hindquarters,0,0.0,0.0
+fox,E5,foreleg,neck,0,0.0,0.0
+fox,E5,foreleg,tail,0,0.0,0.0
+fox,E5,foreleg,torso,0,0.0,0.0
+fox,E5,head,foreleg,0,0.0,0.0
+fox,E5,head,hind leg,0,0.0,0.0
+fox,E5,head,hindquarters,0,0.0,0.0
+fox,E5,head,neck,0,0.0,0.0
+fox,E5,head,tail,0,0.0,0.0
+fox,E5,head,torso,0,0.0,0.0
+fox,E5,hind leg,foreleg,0,0.0,0.0
+fox,E5,hind leg,head,0,0.0,0.0
+fox,E5,hind leg,neck,0,0.0,0.0
+fox,E5,hind leg,tail,0,0.0,0.0
+fox,E5,hindquarters,foreleg,0,0.0,0.0
+fox,E5,hindquarters,head,0,0.0,0.0
+fox,E5,hindquarters,hind leg,0,0.0,0.0
+fox,E5,hindquarters,neck,0,0.0,0.0
+fox,E5,hindquarters,tail,0,0.0,0.0
+fox,E5,hindquarters,torso,0,0.0,0.0
+fox,E5,neck,foreleg,0,0.0,0.0
+fox,E5,neck,head,0,0.0,0.0
+fox,E5,neck,hind leg,0,0.0,0.0
+fox,E5,neck,hindquarters,0,0.0,0.0
+fox,E5,neck,tail,0,0.0,0.0
+fox,E5,neck,torso,0,0.0,0.0
+fox,E5,tail,foreleg,0,0.0,0.0
+fox,E5,tail,head,0,0.0,0.0
+fox,E5,tail,hind leg,0,0.0,0.0
+fox,E5,tail,hindquarters,0,0.0,0.0
+fox,E5,tail,neck,0,0.0,0.0
+fox,E5,tail,torso,0,0.0,0.0
+fox,E5,torso,foreleg,0,0.0,0.0
+fox,E5,torso,head,0,0.0,0.0
+fox,E5,torso,hind leg,0,0.0,0.0
+fox,E5,torso,neck,0,0.0,0.0
+fox,E5,torso,tail,0,0.0,0.0
+lion,DINO,foreleg,torso,139,17.076167076167078,
+lion,DINO,hindquarters,torso,138,16.953316953316953,
+lion,DINO,hind leg,foreleg,125,15.356265356265355,
+lion,DINO,hind leg,torso,113,13.882063882063882,
+lion,DINO,head,neck,98,12.039312039312039,
+lion,DINO,foreleg,hind leg,97,11.916461916461916,
+lion,DINO,neck,head,75,9.213759213759214,
+lion,DINO,foreleg,head,12,1.4742014742014742,
+lion,DINO,foreleg,neck,8,0.9828009828009828,
+lion,DINO,hind leg,tail,4,0.4914004914004914,
+lion,DINO,hindquarters,hind leg,2,0.2457002457002457,
+lion,DINO,hindquarters,tail,2,0.2457002457002457,
+lion,DINO,hindquarters,foreleg,1,0.12285012285012285,
+lion,DINO,foreleg,hindquarters,0,0.0,
+lion,DINO,foreleg,tail,0,0.0,
+lion,DINO,head,foreleg,0,0.0,
+lion,DINO,head,hind leg,0,0.0,
+lion,DINO,head,hindquarters,0,0.0,
+lion,DINO,head,tail,0,0.0,
+lion,DINO,head,torso,0,0.0,
+lion,DINO,hind leg,head,0,0.0,
+lion,DINO,hind leg,hindquarters,0,0.0,
+lion,DINO,hind leg,neck,0,0.0,
+lion,DINO,hindquarters,head,0,0.0,
+lion,DINO,hindquarters,neck,0,0.0,
+lion,DINO,neck,foreleg,0,0.0,
+lion,DINO,neck,hind leg,0,0.0,
+lion,DINO,neck,hindquarters,0,0.0,
+lion,DINO,neck,tail,0,0.0,
+lion,DINO,neck,torso,0,0.0,
+lion,DINO,tail,foreleg,0,0.0,
+lion,DINO,tail,head,0,0.0,
+lion,DINO,tail,hind leg,0,0.0,
+lion,DINO,tail,hindquarters,0,0.0,
+lion,DINO,tail,neck,0,0.0,
+lion,DINO,tail,torso,0,0.0,
+lion,DINO,torso,foreleg,0,0.0,
+lion,DINO,torso,head,0,0.0,
+lion,DINO,torso,hind leg,0,0.0,
+lion,DINO,torso,hindquarters,0,0.0,
+lion,DINO,torso,neck,0,0.0,
+lion,DINO,torso,tail,0,0.0,
+lion,E2,foreleg,hind leg,181.33333333333334,21.029669162442154,10.960859931352832
+lion,E2,neck,head,141,16.76946834651016,2.787341915853501
+lion,E2,hind leg,foreleg,102.66666666666667,10.955211948016602,10.16936573920445
+lion,E2,torso,hind leg,92,10.743786953505484,5.456863045427144
+lion,E2,torso,tail,66.33333333333333,7.028235827635768,5.251510369510868
+lion,E2,hindquarters,tail,56.666666666666664,6.279007340021002,4.149312681732762
+lion,E2,torso,foreleg,53.666666666666664,6.941763134211414,5.760960574136885
+lion,E2,hindquarters,foreleg,39.333333333333336,4.602682520242227,4.427613710302517
+lion,E2,hind leg,tail,38.333333333333336,4.112337692172257,2.7370947531525167
+lion,E2,torso,hindquarters,22,2.977457791722695,4.6103720570643985
+lion,E2,hind leg,hindquarters,17,2.274764679515912,2.4634979527065948
+lion,E2,hindquarters,hind leg,12.666666666666666,1.632302405498282,2.8272306996399204
+lion,E2,foreleg,torso,10,1.288659793814433,2.2320242365578316
+lion,E2,foreleg,neck,9,1.155189641760118,1.1256224348705206
+lion,E2,hindquarters,torso,7.333333333333333,0.9590243538024801,1.0384230991899557
+lion,E2,neck,foreleg,6.333333333333333,0.7975398584043731,0.7213291738623694
+lion,E2,hind leg,torso,3.3333333333333335,0.4528985507246377,0.7844433005293828
+lion,E2,foreleg,head,0,0.0,0.0
+lion,E2,foreleg,hindquarters,0,0.0,0.0
+lion,E2,foreleg,tail,0,0.0,0.0
+lion,E2,head,foreleg,0,0.0,0.0
+lion,E2,head,hind leg,0,0.0,0.0
+lion,E2,head,hindquarters,0,0.0,0.0
+lion,E2,head,neck,0,0.0,0.0
+lion,E2,head,tail,0,0.0,0.0
+lion,E2,head,torso,0,0.0,0.0
+lion,E2,hind leg,head,0,0.0,0.0
+lion,E2,hind leg,neck,0,0.0,0.0
+lion,E2,hindquarters,head,0,0.0,0.0
+lion,E2,hindquarters,neck,0,0.0,0.0
+lion,E2,neck,hind leg,0,0.0,0.0
+lion,E2,neck,hindquarters,0,0.0,0.0
+lion,E2,neck,tail,0,0.0,0.0
+lion,E2,neck,torso,0,0.0,0.0
+lion,E2,tail,foreleg,0,0.0,0.0
+lion,E2,tail,head,0,0.0,0.0
+lion,E2,tail,hind leg,0,0.0,0.0
+lion,E2,tail,hindquarters,0,0.0,0.0
+lion,E2,tail,neck,0,0.0,0.0
+lion,E2,tail,torso,0,0.0,0.0
+lion,E2,torso,head,0,0.0,0.0
+lion,E2,torso,neck,0,0.0,0.0
+lion,E5,neck,head,131.66666666666666,32.10218832583106,5.636693779396816
+lion,E5,hindquarters,torso,104.66666666666667,24.284630754679366,6.914538381475447
+lion,E5,hind leg,torso,71,15.301784806882006,11.985065852640558
+lion,E5,hindquarters,hind leg,34.666666666666664,9.870550161812298,13.303834761249705
+lion,E5,torso,foreleg,23.333333333333332,4.9081814516189475,5.147917207074696
+lion,E5,hind leg,foreleg,21.666666666666668,4.89195525316617,4.977843345592251
+lion,E5,foreleg,neck,11,2.966696196099417,2.6868375736451386
+lion,E5,foreleg,torso,10,2.6499143346659055,2.299878021564911
+lion,E5,torso,hind leg,5,1.4705882352941178,2.547133540542467
+lion,E5,hindquarters,foreleg,3,0.6211298830364651,0.6989262407394485
+lion,E5,neck,foreleg,2,0.39370078740157477,0.6819097667594004
+lion,E5,head,neck,1,0.2445621624538509,0.04865983055931281
+lion,E5,hind leg,hindquarters,1,0.29411764705882354,0.5094267081084933
+lion,E5,foreleg,head,0,0.0,0.0
+lion,E5,foreleg,hind leg,0,0.0,0.0
+lion,E5,foreleg,hindquarters,0,0.0,0.0
+lion,E5,foreleg,tail,0,0.0,0.0
+lion,E5,head,foreleg,0,0.0,0.0
+lion,E5,head,hind leg,0,0.0,0.0
+lion,E5,head,hindquarters,0,0.0,0.0
+lion,E5,head,tail,0,0.0,0.0
+lion,E5,head,torso,0,0.0,0.0
+lion,E5,hind leg,head,0,0.0,0.0
+lion,E5,hind leg,neck,0,0.0,0.0
+lion,E5,hind leg,tail,0,0.0,0.0
+lion,E5,hindquarters,head,0,0.0,0.0
+lion,E5,hindquarters,neck,0,0.0,0.0
+lion,E5,hindquarters,tail,0,0.0,0.0
+lion,E5,neck,hind leg,0,0.0,0.0
+lion,E5,neck,hindquarters,0,0.0,0.0
+lion,E5,neck,tail,0,0.0,0.0
+lion,E5,neck,torso,0,0.0,0.0
+lion,E5,tail,foreleg,0,0.0,0.0
+lion,E5,tail,head,0,0.0,0.0
+lion,E5,tail,hind leg,0,0.0,0.0
+lion,E5,tail,hindquarters,0,0.0,0.0
+lion,E5,tail,neck,0,0.0,0.0
+lion,E5,tail,torso,0,0.0,0.0
+lion,E5,torso,head,0,0.0,0.0
+lion,E5,torso,hindquarters,0,0.0,0.0
+lion,E5,torso,neck,0,0.0,0.0
+lion,E5,torso,tail,0,0.0,0.0
+wolf,DINO,hindquarters,torso,351,35.418768920282545,
+wolf,DINO,tail,torso,231,23.309788092835518,
+wolf,DINO,hindquarters,neck,93,9.384460141271443,
+wolf,DINO,tail,neck,91,9.182643794147326,
+wolf,DINO,foreleg,hind leg,60,6.054490413723512,
+wolf,DINO,hind leg,torso,51,5.146316851664984,
+wolf,DINO,torso,hindquarters,49,4.944500504540867,
+wolf,DINO,torso,hind leg,22,2.2199798183652875,
+wolf,DINO,torso,tail,14,1.4127144298688195,
+wolf,DINO,hindquarters,tail,13,1.311806256306761,
+wolf,DINO,torso,foreleg,6,0.6054490413723511,
+wolf,DINO,tail,hindquarters,5,0.5045408678102926,
+wolf,DINO,hind leg,hindquarters,3,0.30272452068617556,
+wolf,DINO,neck,hindquarters,2,0.20181634712411706,
+wolf,DINO,foreleg,head,0,0.0,
+wolf,DINO,foreleg,hindquarters,0,0.0,
+wolf,DINO,foreleg,neck,0,0.0,
+wolf,DINO,foreleg,tail,0,0.0,
+wolf,DINO,foreleg,torso,0,0.0,
+wolf,DINO,head,foreleg,0,0.0,
+wolf,DINO,head,hind leg,0,0.0,
+wolf,DINO,head,hindquarters,0,0.0,
+wolf,DINO,head,neck,0,0.0,
+wolf,DINO,head,tail,0,0.0,
+wolf,DINO,head,torso,0,0.0,
+wolf,DINO,hind leg,foreleg,0,0.0,
+wolf,DINO,hind leg,head,0,0.0,
+wolf,DINO,hind leg,neck,0,0.0,
+wolf,DINO,hind leg,tail,0,0.0,
+wolf,DINO,hindquarters,foreleg,0,0.0,
+wolf,DINO,hindquarters,head,0,0.0,
+wolf,DINO,hindquarters,hind leg,0,0.0,
+wolf,DINO,neck,foreleg,0,0.0,
+wolf,DINO,neck,head,0,0.0,
+wolf,DINO,neck,hind leg,0,0.0,
+wolf,DINO,neck,tail,0,0.0,
+wolf,DINO,neck,torso,0,0.0,
+wolf,DINO,tail,foreleg,0,0.0,
+wolf,DINO,tail,head,0,0.0,
+wolf,DINO,tail,hind leg,0,0.0,
+wolf,DINO,torso,head,0,0.0,
+wolf,DINO,torso,neck,0,0.0,
+wolf,E2,hindquarters,tail,259,33.703324547301605,2.2893878177676377
+wolf,E2,torso,hind leg,94,12.393158578213676,1.8231635677479456
+wolf,E2,torso,foreleg,91,11.911066478771481,2.12978249588443
+wolf,E2,foreleg,hind leg,66,8.340831973489742,5.807990971819161
+wolf,E2,hindquarters,torso,63.666666666666664,9.23623203250367,8.567268148177641
+wolf,E2,torso,tail,53.333333333333336,6.495353910936284,5.173467891302875
+wolf,E2,hind leg,tail,51.333333333333336,6.470197447791627,5.674165790239652
+wolf,E2,torso,hindquarters,49,6.552535434760709,1.275795118662682
+wolf,E2,tail,torso,13,2.0,3.4641016151377544
+wolf,E2,torso,neck,10.666666666666666,1.4065758936744603,1.3191639727759616
+wolf,E2,hind leg,hindquarters,7.666666666666667,0.8623922009748782,1.4937071081396394
+wolf,E2,tail,hindquarters,2.6666666666666665,0.40335962306668033,0.587110220514381
+wolf,E2,hind leg,torso,1.3333333333333333,0.14998125234345708,0.2597751492416764
+wolf,E2,neck,torso,0.6666666666666666,0.07499062617172854,0.1298875746208382
+wolf,E2,foreleg,head,0,0.0,0.0
+wolf,E2,foreleg,hindquarters,0,0.0,0.0
+wolf,E2,foreleg,neck,0,0.0,0.0
+wolf,E2,foreleg,tail,0,0.0,0.0
+wolf,E2,foreleg,torso,0,0.0,0.0
+wolf,E2,head,foreleg,0,0.0,0.0
+wolf,E2,head,hind leg,0,0.0,0.0
+wolf,E2,head,hindquarters,0,0.0,0.0
+wolf,E2,head,neck,0,0.0,0.0
+wolf,E2,head,tail,0,0.0,0.0
+wolf,E2,head,torso,0,0.0,0.0
+wolf,E2,hind leg,foreleg,0,0.0,0.0
+wolf,E2,hind leg,head,0,0.0,0.0
+wolf,E2,hind leg,neck,0,0.0,0.0
+wolf,E2,hindquarters,foreleg,0,0.0,0.0
+wolf,E2,hindquarters,head,0,0.0,0.0
+wolf,E2,hindquarters,hind leg,0,0.0,0.0
+wolf,E2,hindquarters,neck,0,0.0,0.0
+wolf,E2,neck,foreleg,0,0.0,0.0
+wolf,E2,neck,head,0,0.0,0.0
+wolf,E2,neck,hind leg,0,0.0,0.0
+wolf,E2,neck,hindquarters,0,0.0,0.0
+wolf,E2,neck,tail,0,0.0,0.0
+wolf,E2,tail,foreleg,0,0.0,0.0
+wolf,E2,tail,head,0,0.0,0.0
+wolf,E2,tail,hind leg,0,0.0,0.0
+wolf,E2,tail,neck,0,0.0,0.0
+wolf,E2,torso,head,0,0.0,0.0
+wolf,E5,hindquarters,tail,403,69.18207674344713,8.393968523555815
+wolf,E5,torso,foreleg,80,14.09981151922905,11.525257596988746
+wolf,E5,foreleg,torso,34,5.6951423785594635,9.864275956003656
+wolf,E5,torso,hindquarters,23,4.068559494834516,3.1164727526843543
+wolf,E5,hind leg,hindquarters,16,2.766086417353804,2.4367994092332377
+wolf,E5,torso,tail,14,2.4372198623565957,0.9664224637855506
+wolf,E5,hindquarters,torso,4,0.6744526808381995,0.4942296248060428
+wolf,E5,torso,neck,3.3333333333333335,0.6138735420503376,1.0632601642534545
+wolf,E5,neck,torso,2,0.3455552779243054,0.019736178633440522
+wolf,E5,hind leg,torso,0.3333333333333333,0.05583472920156338,0.09670858780395743
+wolf,E5,torso,head,0.3333333333333333,0.061387354205033766,0.10632601642534545
+wolf,E5,foreleg,head,0,0.0,0.0
+wolf,E5,foreleg,hind leg,0,0.0,0.0
+wolf,E5,foreleg,hindquarters,0,0.0,0.0
+wolf,E5,foreleg,neck,0,0.0,0.0
+wolf,E5,foreleg,tail,0,0.0,0.0
+wolf,E5,head,foreleg,0,0.0,0.0
+wolf,E5,head,hind leg,0,0.0,0.0
+wolf,E5,head,hindquarters,0,0.0,0.0
+wolf,E5,head,neck,0,0.0,0.0
+wolf,E5,head,tail,0,0.0,0.0
+wolf,E5,head,torso,0,0.0,0.0
+wolf,E5,hind leg,foreleg,0,0.0,0.0
+wolf,E5,hind leg,head,0,0.0,0.0
+wolf,E5,hind leg,neck,0,0.0,0.0
+wolf,E5,hind leg,tail,0,0.0,0.0
+wolf,E5,hindquarters,foreleg,0,0.0,0.0
+wolf,E5,hindquarters,head,0,0.0,0.0
+wolf,E5,hindquarters,hind leg,0,0.0,0.0
+wolf,E5,hindquarters,neck,0,0.0,0.0
+wolf,E5,neck,foreleg,0,0.0,0.0
+wolf,E5,neck,head,0,0.0,0.0
+wolf,E5,neck,hind leg,0,0.0,0.0
+wolf,E5,neck,hindquarters,0,0.0,0.0
+wolf,E5,neck,tail,0,0.0,0.0
+wolf,E5,tail,foreleg,0,0.0,0.0
+wolf,E5,tail,head,0,0.0,0.0
+wolf,E5,tail,hind leg,0,0.0,0.0
+wolf,E5,tail,hindquarters,0,0.0,0.0
+wolf,E5,tail,neck,0,0.0,0.0
+wolf,E5,tail,torso,0,0.0,0.0
+wolf,E5,torso,hind leg,0,0.0,0.0

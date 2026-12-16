@@ -1,0 +1,53 @@
+source,target,source_category,target_category,count
+cuts_12_fox_03,cuts_23_cow_03,torso,torso,175
+cuts_23_cow_03,cuts_12_fox_03,torso,torso,211
+cuts_23_cow_03,cuts_12_fox_03,hindquarters,torso,1
+cuts_13_dog_07,cuts_9_lion_05,torso,torso,130
+cuts_13_dog_07,cuts_9_lion_05,torso,foreleg,9
+cuts_13_dog_07,cuts_9_lion_05,hindquarters,torso,3
+cuts_13_dog_07,cuts_9_lion_05,foreleg,torso,1
+cuts_13_dog_07,cuts_9_lion_05,foreleg,foreleg,230
+cuts_13_dog_07,cuts_9_lion_05,hind leg,torso,1
+cuts_13_dog_07,cuts_9_lion_05,hind leg,hind leg,137
+cuts_9_lion_05,cuts_13_dog_07,torso,torso,199
+cuts_9_lion_05,cuts_13_dog_07,torso,hindquarters,3
+cuts_9_lion_05,cuts_13_dog_07,torso,foreleg,3
+cuts_9_lion_05,cuts_13_dog_07,torso,hind leg,1
+cuts_9_lion_05,cuts_13_dog_07,foreleg,torso,10
+cuts_9_lion_05,cuts_13_dog_07,foreleg,foreleg,267
+cuts_9_lion_05,cuts_13_dog_07,hind leg,hind leg,130
+cuts_14_lion_05,cuts_22_dog_07,head,head,806
+cuts_14_lion_05,cuts_22_dog_07,head,neck,97
+cuts_14_lion_05,cuts_22_dog_07,neck,neck,30
+cuts_22_dog_07,cuts_14_lion_05,head,head,916
+cuts_22_dog_07,cuts_14_lion_05,neck,head,42
+cuts_22_dog_07,cuts_14_lion_05,neck,neck,25
+cuts_18_wolf_03,cuts_20_cow_03,foreleg,torso,28
+cuts_18_wolf_03,cuts_20_cow_03,foreleg,foreleg,351
+cuts_20_cow_03,cuts_18_wolf_03,torso,foreleg,17
+cuts_20_cow_03,cuts_18_wolf_03,foreleg,foreleg,536
+cuts_24_cow_03,cuts_3_wolf_03,torso,torso,69
+cuts_24_cow_03,cuts_3_wolf_03,torso,foreleg,41
+cuts_24_cow_03,cuts_3_wolf_03,torso,hind leg,11
+cuts_24_cow_03,cuts_3_wolf_03,hind leg,hind leg,214
+cuts_3_wolf_03,cuts_24_cow_03,torso,torso,58
+cuts_3_wolf_03,cuts_24_cow_03,foreleg,torso,58
+cuts_3_wolf_03,cuts_24_cow_03,hind leg,torso,12
+cuts_3_wolf_03,cuts_24_cow_03,hind leg,hind leg,178
+cuts_4_wolf_03,cuts_7_cow_03,torso,torso,102
+cuts_4_wolf_03,cuts_7_cow_03,torso,hindquarters,10
+cuts_4_wolf_03,cuts_7_cow_03,hindquarters,hindquarters,80
+cuts_4_wolf_03,cuts_7_cow_03,hindquarters,tail,27
+cuts_4_wolf_03,cuts_7_cow_03,foreleg,neck,2
+cuts_4_wolf_03,cuts_7_cow_03,foreleg,torso,16
+cuts_4_wolf_03,cuts_7_cow_03,tail,hindquarters,8
+cuts_4_wolf_03,cuts_7_cow_03,tail,tail,144
+cuts_7_cow_03,cuts_4_wolf_03,neck,foreleg,4
+cuts_7_cow_03,cuts_4_wolf_03,torso,torso,97
+cuts_7_cow_03,cuts_4_wolf_03,torso,hindquarters,2
+cuts_7_cow_03,cuts_4_wolf_03,torso,foreleg,15
+cuts_7_cow_03,cuts_4_wolf_03,hindquarters,torso,9
+cuts_7_cow_03,cuts_4_wolf_03,hindquarters,hindquarters,52
+cuts_7_cow_03,cuts_4_wolf_03,hindquarters,tail,5
+cuts_7_cow_03,cuts_4_wolf_03,tail,hindquarters,15
+cuts_7_cow_03,cuts_4_wolf_03,tail,tail,75

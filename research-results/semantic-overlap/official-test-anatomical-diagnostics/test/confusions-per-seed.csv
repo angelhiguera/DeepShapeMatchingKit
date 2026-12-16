@@ -1,0 +1,1177 @@
+split,source_species,model,seed,true_category,predicted_category,count,unique_errors,percent
+test,all,DINO,,head,neck,4769,27409,17.399394359516947
+test,all,DINO,,head,torso,2368,27409,8.639497975117662
+test,all,DINO,,head,hindquarters,326,27409,1.1893903462366375
+test,all,DINO,,head,foreleg,1315,27409,4.797694188040425
+test,all,DINO,,head,hind leg,617,27409,2.251085409901857
+test,all,DINO,,head,tail,2,27409,0.007296873289795323
+test,all,DINO,,neck,head,70,27409,0.2553905651428363
+test,all,DINO,,neck,torso,48,27409,0.17512495895508776
+test,all,DINO,,neck,hindquarters,0,27409,0.0
+test,all,DINO,,neck,foreleg,0,27409,0.0
+test,all,DINO,,neck,hind leg,0,27409,0.0
+test,all,DINO,,neck,tail,0,27409,0.0
+test,all,DINO,,torso,head,73,27409,0.26633587507752926
+test,all,DINO,,torso,neck,246,27409,0.8975154146448246
+test,all,DINO,,torso,hindquarters,484,27409,1.7658433361304682
+test,all,DINO,,torso,foreleg,190,27409,0.6932029625305557
+test,all,DINO,,torso,hind leg,351,27409,1.2806012623590792
+test,all,DINO,,torso,tail,17,27409,0.062023422963260244
+test,all,DINO,,hindquarters,head,52,27409,0.1897187055346784
+test,all,DINO,,hindquarters,neck,82,27409,0.2991718048816082
+test,all,DINO,,hindquarters,torso,1171,27409,4.272319311175162
+test,all,DINO,,hindquarters,foreleg,269,27409,0.9814294574774709
+test,all,DINO,,hindquarters,hind leg,192,27409,0.700499835820351
+test,all,DINO,,hindquarters,tail,3,27409,0.010945309934692985
+test,all,DINO,,foreleg,head,181,27409,0.6603670327264767
+test,all,DINO,,foreleg,neck,72,27409,0.2626874384326316
+test,all,DINO,,foreleg,torso,1318,27409,4.8086394979751175
+test,all,DINO,,foreleg,hindquarters,221,27409,0.8063044985223832
+test,all,DINO,,foreleg,hind leg,1045,27409,3.812616293918056
+test,all,DINO,,foreleg,tail,18,27409,0.0656718596081579
+test,all,DINO,,hind leg,head,464,27409,1.6928746032325148
+test,all,DINO,,hind leg,neck,254,27409,0.926702907804006
+test,all,DINO,,hind leg,torso,2479,27409,9.044474442701302
+test,all,DINO,,hind leg,hindquarters,2159,27409,7.87697471633405
+test,all,DINO,,hind leg,foreleg,3363,27409,12.269692436790836
+test,all,DINO,,hind leg,tail,843,27409,3.0756320916487283
+test,all,DINO,,tail,head,143,27409,0.5217264402203656
+test,all,DINO,,tail,neck,28,27409,0.10215622605713452
+test,all,DINO,,tail,torso,238,27409,0.8683279214856434
+test,all,DINO,,tail,hindquarters,463,27409,1.6892261665876172
+test,all,DINO,,tail,foreleg,712,27409,2.5976868911671347
+test,all,DINO,,tail,hind leg,763,27409,2.7837571600569158
+test,all,E2,1234,head,neck,3228,24422,13.21759069691262
+test,all,E2,1234,head,torso,1337,24422,5.4745721071165345
+test,all,E2,1234,head,hindquarters,382,24422,1.5641634591761526
+test,all,E2,1234,head,foreleg,1386,24422,5.675210875440177
+test,all,E2,1234,head,hind leg,221,24422,0.9049217918270412
+test,all,E2,1234,head,tail,0,24422,0.0
+test,all,E2,1234,neck,head,266,24422,1.0891818851854884
+test,all,E2,1234,neck,torso,90,24422,0.3685201867168946
+test,all,E2,1234,neck,hindquarters,0,24422,0.0
+test,all,E2,1234,neck,foreleg,2,24422,0.008189337482597658
+test,all,E2,1234,neck,hind leg,0,24422,0.0
+test,all,E2,1234,neck,tail,1,24422,0.004094668741298829
+test,all,E2,1234,torso,head,141,24422,0.5773482925231349
+test,all,E2,1234,torso,neck,329,24422,1.3471460158873148
+test,all,E2,1234,torso,hindquarters,1214,24422,4.9709278519367786
+test,all,E2,1234,torso,foreleg,1548,24422,6.338547211530587
+test,all,E2,1234,torso,hind leg,1390,24422,5.691589550405372
+test,all,E2,1234,torso,tail,832,24422,3.4067643927606257
+test,all,E2,1234,hindquarters,head,139,24422,0.5691589550405373
+test,all,E2,1234,hindquarters,neck,0,24422,0.0
+test,all,E2,1234,hindquarters,torso,308,24422,1.2611579723200392
+test,all,E2,1234,hindquarters,foreleg,294,24422,1.2038326099418557
+test,all,E2,1234,hindquarters,hind leg,482,24422,1.9736303333060354
+test,all,E2,1234,hindquarters,tail,651,24422,2.6656293505855375
+test,all,E2,1234,foreleg,head,90,24422,0.3685201867168946
+test,all,E2,1234,foreleg,neck,0,24422,0.0
+test,all,E2,1234,foreleg,torso,1045,24422,4.278928834657276
+test,all,E2,1234,foreleg,hindquarters,38,24422,0.1555974121693555
+test,all,E2,1234,foreleg,hind leg,1579,24422,6.465481942510851
+test,all,E2,1234,foreleg,tail,13,24422,0.05323069363688478
+test,all,E2,1234,hind leg,head,293,24422,1.1997379412005569
+test,all,E2,1234,hind leg,neck,0,24422,0.0
+test,all,E2,1234,hind leg,torso,572,24422,2.3421505200229302
+test,all,E2,1234,hind leg,hindquarters,1929,24422,7.898616001965441
+test,all,E2,1234,hind leg,foreleg,1186,24422,4.8562771271804115
+test,all,E2,1234,hind leg,tail,1916,24422,7.845385308328556
+test,all,E2,1234,tail,head,16,24422,0.06551469986078126
+test,all,E2,1234,tail,neck,1,24422,0.004094668741298829
+test,all,E2,1234,tail,torso,13,24422,0.05323069363688478
+test,all,E2,1234,tail,hindquarters,958,24422,3.922692654164278
+test,all,E2,1234,tail,foreleg,52,24422,0.2129227745475391
+test,all,E2,1234,tail,hind leg,480,24422,1.9654409958234378
+test,all,E2,42,head,neck,1550,21072,7.355732725892179
+test,all,E2,42,head,torso,335,21072,1.5897873955960515
+test,all,E2,42,head,hindquarters,427,21072,2.0263857251328776
+test,all,E2,42,head,foreleg,455,21072,2.1592634776006077
+test,all,E2,42,head,hind leg,3,21072,0.014236902050113895
+test,all,E2,42,head,tail,0,21072,0.0
+test,all,E2,42,neck,head,783,21072,3.7158314350797266
+test,all,E2,42,neck,torso,58,21072,0.2752467729688686
+test,all,E2,42,neck,hindquarters,0,21072,0.0
+test,all,E2,42,neck,foreleg,2,21072,0.009491268033409264
+test,all,E2,42,neck,hind leg,0,21072,0.0
+test,all,E2,42,neck,tail,0,21072,0.0
+test,all,E2,42,torso,head,415,21072,1.9694381169324222
+test,all,E2,42,torso,neck,233,21072,1.1057327258921792
+test,all,E2,42,torso,hindquarters,1196,21072,5.675778283978739
+test,all,E2,42,torso,foreleg,1625,21072,7.711655277145026
+test,all,E2,42,torso,hind leg,1109,21072,5.2629081245254365
+test,all,E2,42,torso,tail,1016,21072,4.8215641609719055
+test,all,E2,42,hindquarters,head,80,21072,0.37965072133637057
+test,all,E2,42,hindquarters,neck,0,21072,0.0
+test,all,E2,42,hindquarters,torso,224,21072,1.0630220197418374
+test,all,E2,42,hindquarters,foreleg,100,21072,0.4745634016704632
+test,all,E2,42,hindquarters,hind leg,435,21072,2.0643507972665147
+test,all,E2,42,hindquarters,tail,852,21072,4.043280182232346
+test,all,E2,42,foreleg,head,231,21072,1.09624145785877
+test,all,E2,42,foreleg,neck,0,21072,0.0
+test,all,E2,42,foreleg,torso,379,21072,1.7985952923310555
+test,all,E2,42,foreleg,hindquarters,21,21072,0.09965831435079726
+test,all,E2,42,foreleg,hind leg,734,21072,3.4832953682612
+test,all,E2,42,foreleg,tail,0,21072,0.0
+test,all,E2,42,hind leg,head,289,21072,1.3714882308276386
+test,all,E2,42,hind leg,neck,70,21072,0.3321943811693242
+test,all,E2,42,hind leg,torso,587,21072,2.785687167805619
+test,all,E2,42,hind leg,hindquarters,1779,21072,8.44248291571754
+test,all,E2,42,hind leg,foreleg,1052,21072,4.992406985573273
+test,all,E2,42,hind leg,tail,3824,21072,18.14730447987851
+test,all,E2,42,tail,head,0,21072,0.0
+test,all,E2,42,tail,neck,3,21072,0.014236902050113895
+test,all,E2,42,tail,torso,91,21072,0.4318526955201215
+test,all,E2,42,tail,hindquarters,760,21072,3.60668185269552
+test,all,E2,42,tail,foreleg,0,21072,0.0
+test,all,E2,42,tail,hind leg,354,21072,1.6799544419134396
+test,all,E2,2027,head,neck,1781,20551,8.666244951583865
+test,all,E2,2027,head,torso,127,20551,0.6179747944138971
+test,all,E2,2027,head,hindquarters,316,20551,1.5376380711400905
+test,all,E2,2027,head,foreleg,671,20551,3.2650479295411414
+test,all,E2,2027,head,hind leg,72,20551,0.35034791494331174
+test,all,E2,2027,head,tail,0,20551,0.0
+test,all,E2,2027,neck,head,391,20551,1.9025838158727069
+test,all,E2,2027,neck,torso,48,20551,0.2335652766288745
+test,all,E2,2027,neck,hindquarters,0,20551,0.0
+test,all,E2,2027,neck,foreleg,4,20551,0.019463773052406208
+test,all,E2,2027,neck,hind leg,0,20551,0.0
+test,all,E2,2027,neck,tail,0,20551,0.0
+test,all,E2,2027,torso,head,176,20551,0.8564060143058732
+test,all,E2,2027,torso,neck,186,20551,0.9050654469368887
+test,all,E2,2027,torso,hindquarters,898,20551,4.369617050265194
+test,all,E2,2027,torso,foreleg,1957,20551,9.522650965889738
+test,all,E2,2027,torso,hind leg,1362,20551,6.627414724344314
+test,all,E2,2027,torso,tail,867,20551,4.218772809109046
+test,all,E2,2027,hindquarters,head,95,20551,0.46226460999464747
+test,all,E2,2027,hindquarters,neck,3,20551,0.014597829789304656
+test,all,E2,2027,hindquarters,torso,89,20551,0.43306895041603816
+test,all,E2,2027,hindquarters,foreleg,99,20551,0.4817283830470537
+test,all,E2,2027,hindquarters,hind leg,480,20551,2.335652766288745
+test,all,E2,2027,hindquarters,tail,682,20551,3.3185733054352586
+test,all,E2,2027,foreleg,head,93,20551,0.45253272346844436
+test,all,E2,2027,foreleg,neck,0,20551,0.0
+test,all,E2,2027,foreleg,torso,196,20551,0.9537248795679042
+test,all,E2,2027,foreleg,hindquarters,41,20551,0.19950367378716363
+test,all,E2,2027,foreleg,hind leg,1110,20551,5.401197022042723
+test,all,E2,2027,foreleg,tail,23,20551,0.1119166950513357
+test,all,E2,2027,hind leg,head,339,20551,1.6495547661914263
+test,all,E2,2027,hind leg,neck,36,20551,0.17517395747165587
+test,all,E2,2027,hind leg,torso,347,20551,1.6884823122962387
+test,all,E2,2027,hind leg,hindquarters,2068,20551,10.06277066809401
+test,all,E2,2027,hind leg,foreleg,1500,20551,7.298914894652328
+test,all,E2,2027,hind leg,tail,2972,20551,14.461583377937814
+test,all,E2,2027,tail,head,53,20551,0.2578949929443823
+test,all,E2,2027,tail,neck,8,20551,0.038927546104812416
+test,all,E2,2027,tail,torso,92,20551,0.4476667802053428
+test,all,E2,2027,tail,hindquarters,766,20551,3.727312539535789
+test,all,E2,2027,tail,foreleg,75,20551,0.36494574473261643
+test,all,E2,2027,tail,hind leg,528,20551,2.5692180429176195
+test,all,E5,1234,head,neck,2423,15291,15.845922438035446
+test,all,E5,1234,head,torso,628,15291,4.106991040481329
+test,all,E5,1234,head,hindquarters,54,15291,0.3531489111241907
+test,all,E5,1234,head,foreleg,254,15291,1.6611078412137859
+test,all,E5,1234,head,hind leg,31,15291,0.20273363416388726
+test,all,E5,1234,head,tail,0,15291,0.0
+test,all,E5,1234,neck,head,194,15291,1.2687201621869073
+test,all,E5,1234,neck,torso,35,15291,0.22889281276567916
+test,all,E5,1234,neck,hindquarters,0,15291,0.0
+test,all,E5,1234,neck,foreleg,0,15291,0.0
+test,all,E5,1234,neck,hind leg,0,15291,0.0
+test,all,E5,1234,neck,tail,0,15291,0.0
+test,all,E5,1234,torso,head,127,15291,0.8305539206068929
+test,all,E5,1234,torso,neck,197,15291,1.2883395461382512
+test,all,E5,1234,torso,hindquarters,433,15291,2.8317310836439735
+test,all,E5,1234,torso,foreleg,1058,15291,6.919102740173958
+test,all,E5,1234,torso,hind leg,142,15291,0.9286508403636126
+test,all,E5,1234,torso,tail,60,15291,0.39238767902687854
+test,all,E5,1234,hindquarters,head,163,15291,1.06598652802302
+test,all,E5,1234,hindquarters,neck,3,15291,0.019619383951343928
+test,all,E5,1234,hindquarters,torso,901,15291,5.892354980053626
+test,all,E5,1234,hindquarters,foreleg,4,15291,0.026159178601791903
+test,all,E5,1234,hindquarters,hind leg,638,15291,4.172388986985808
+test,all,E5,1234,hindquarters,tail,115,15291,0.7520763848015173
+test,all,E5,1234,foreleg,head,32,15291,0.20927342881433522
+test,all,E5,1234,foreleg,neck,0,15291,0.0
+test,all,E5,1234,foreleg,torso,727,15291,4.7544307108756785
+test,all,E5,1234,foreleg,hindquarters,13,15291,0.08501733045582369
+test,all,E5,1234,foreleg,hind leg,69,15291,0.45124583088091036
+test,all,E5,1234,foreleg,tail,0,15291,0.0
+test,all,E5,1234,hind leg,head,603,15291,3.9434961742201295
+test,all,E5,1234,hind leg,neck,25,15291,0.1634948662611994
+test,all,E5,1234,hind leg,torso,2180,15291,14.256752337976588
+test,all,E5,1234,hind leg,hindquarters,2200,15291,14.387548230985548
+test,all,E5,1234,hind leg,foreleg,301,15291,1.9684781897848407
+test,all,E5,1234,hind leg,tail,409,15291,2.674776012033222
+test,all,E5,1234,tail,head,81,15291,0.5297233666862861
+test,all,E5,1234,tail,neck,37,15291,0.2419724020665751
+test,all,E5,1234,tail,torso,559,15291,3.6557452096004184
+test,all,E5,1234,tail,hindquarters,460,15291,3.008305539206069
+test,all,E5,1234,tail,foreleg,107,15291,0.6997580275979334
+test,all,E5,1234,tail,hind leg,28,15291,0.18311425021254332
+test,all,E5,42,head,neck,1848,14298,12.924884599244649
+test,all,E5,42,head,torso,752,14298,5.2594768499090785
+test,all,E5,42,head,hindquarters,0,14298,0.0
+test,all,E5,42,head,foreleg,398,14298,2.7836060987550706
+test,all,E5,42,head,hind leg,117,14298,0.8182962652119178
+test,all,E5,42,head,tail,0,14298,0.0
+test,all,E5,42,neck,head,301,14298,2.1051895369981817
+test,all,E5,42,neck,torso,114,14298,0.7973143096936635
+test,all,E5,42,neck,hindquarters,0,14298,0.0
+test,all,E5,42,neck,foreleg,9,14298,0.0629458665547629
+test,all,E5,42,neck,hind leg,0,14298,0.0
+test,all,E5,42,neck,tail,0,14298,0.0
+test,all,E5,42,torso,head,70,14298,0.4895789620926004
+test,all,E5,42,torso,neck,119,14298,0.8322842355574206
+test,all,E5,42,torso,hindquarters,282,14298,1.9723038187159043
+test,all,E5,42,torso,foreleg,1025,14298,7.1688348020702195
+test,all,E5,42,torso,hind leg,42,14298,0.2937473772555602
+test,all,E5,42,torso,tail,52,14298,0.36368722898307454
+test,all,E5,42,hindquarters,head,0,14298,0.0
+test,all,E5,42,hindquarters,neck,0,14298,0.0
+test,all,E5,42,hindquarters,torso,640,14298,4.476150510560918
+test,all,E5,42,hindquarters,foreleg,76,14298,0.531542873129109
+test,all,E5,42,hindquarters,hind leg,922,14298,6.448454329276822
+test,all,E5,42,hindquarters,tail,173,14298,1.209959434885998
+test,all,E5,42,foreleg,head,31,14298,0.21681354035529446
+test,all,E5,42,foreleg,neck,0,14298,0.0
+test,all,E5,42,foreleg,torso,1055,14298,7.3786543572527625
+test,all,E5,42,foreleg,hindquarters,3,14298,0.0209819555182543
+test,all,E5,42,foreleg,hind leg,117,14298,0.8182962652119178
+test,all,E5,42,foreleg,tail,0,14298,0.0
+test,all,E5,42,hind leg,head,483,14298,3.3780948384389426
+test,all,E5,42,hind leg,neck,0,14298,0.0
+test,all,E5,42,hind leg,torso,1998,14298,13.973982375157364
+test,all,E5,42,hind leg,hindquarters,1632,14298,11.41418380193034
+test,all,E5,42,hind leg,foreleg,662,14298,4.630018184361449
+test,all,E5,42,hind leg,tail,252,14298,1.7624842635333613
+test,all,E5,42,tail,head,5,14298,0.03496992586375717
+test,all,E5,42,tail,neck,0,14298,0.0
+test,all,E5,42,tail,torso,455,14298,3.1822632536019024
+test,all,E5,42,tail,hindquarters,278,14298,1.9443278780248985
+test,all,E5,42,tail,foreleg,3,14298,0.0209819555182543
+test,all,E5,42,tail,hind leg,384,14298,2.6856903063365505
+test,all,E5,2027,head,neck,2115,14648,14.438831239759693
+test,all,E5,2027,head,torso,505,14648,3.4475696340797377
+test,all,E5,2027,head,hindquarters,0,14648,0.0
+test,all,E5,2027,head,foreleg,763,14648,5.208902239213544
+test,all,E5,2027,head,hind leg,6,14648,0.0409612233752048
+test,all,E5,2027,head,tail,0,14648,0.0
+test,all,E5,2027,neck,head,140,14648,0.9557618787547788
+test,all,E5,2027,neck,torso,104,14648,0.70999453850355
+test,all,E5,2027,neck,hindquarters,0,14648,0.0
+test,all,E5,2027,neck,foreleg,3,14648,0.0204806116876024
+test,all,E5,2027,neck,hind leg,0,14648,0.0
+test,all,E5,2027,neck,tail,0,14648,0.0
+test,all,E5,2027,torso,head,104,14648,0.70999453850355
+test,all,E5,2027,torso,neck,222,14648,1.515565264882578
+test,all,E5,2027,torso,hindquarters,353,14648,2.4098853085745495
+test,all,E5,2027,torso,foreleg,781,14648,5.331785909339159
+test,all,E5,2027,torso,hind leg,144,14648,0.9830693610049154
+test,all,E5,2027,torso,tail,25,14648,0.17067176406335335
+test,all,E5,2027,hindquarters,head,37,14648,0.252594210813763
+test,all,E5,2027,hindquarters,neck,0,14648,0.0
+test,all,E5,2027,hindquarters,torso,918,14648,6.267067176406336
+test,all,E5,2027,hindquarters,foreleg,3,14648,0.0204806116876024
+test,all,E5,2027,hindquarters,hind leg,864,14648,5.8984161660294925
+test,all,E5,2027,hindquarters,tail,71,14648,0.4847078099399235
+test,all,E5,2027,foreleg,head,37,14648,0.252594210813763
+test,all,E5,2027,foreleg,neck,0,14648,0.0
+test,all,E5,2027,foreleg,torso,776,14648,5.297651556526488
+test,all,E5,2027,foreleg,hindquarters,28,14648,0.19115237575095576
+test,all,E5,2027,foreleg,hind leg,0,14648,0.0
+test,all,E5,2027,foreleg,tail,0,14648,0.0
+test,all,E5,2027,hind leg,head,310,14648,2.1163298743855816
+test,all,E5,2027,hind leg,neck,0,14648,0.0
+test,all,E5,2027,hind leg,torso,2594,14648,17.708902239213543
+test,all,E5,2027,hind leg,hindquarters,1653,14648,11.284817039868924
+test,all,E5,2027,hind leg,foreleg,134,14648,0.914800655379574
+test,all,E5,2027,hind leg,tail,365,14648,2.491807755324959
+test,all,E5,2027,tail,head,136,14648,0.9284543965046422
+test,all,E5,2027,tail,neck,57,14648,0.3891316220644457
+test,all,E5,2027,tail,torso,454,14648,3.099399235390497
+test,all,E5,2027,tail,hindquarters,626,14648,4.273620972146368
+test,all,E5,2027,tail,foreleg,19,14648,0.12971054068814855
+test,all,E5,2027,tail,hind leg,301,14648,2.0548880393227744
+test,cougar,DINO,,head,neck,627,5551,11.295262114934246
+test,cougar,DINO,,head,torso,172,5551,3.098540803458836
+test,cougar,DINO,,head,hindquarters,326,5551,5.872815708881283
+test,cougar,DINO,,head,foreleg,56,5551,1.008827238335435
+test,cougar,DINO,,head,hind leg,230,5551,4.143397586020537
+test,cougar,DINO,,head,tail,2,5551,0.03602954422626554
+test,cougar,DINO,,neck,head,0,5551,0.0
+test,cougar,DINO,,neck,torso,21,5551,0.37831021437578816
+test,cougar,DINO,,neck,hindquarters,0,5551,0.0
+test,cougar,DINO,,neck,foreleg,0,5551,0.0
+test,cougar,DINO,,neck,hind leg,0,5551,0.0
+test,cougar,DINO,,neck,tail,0,5551,0.0
+test,cougar,DINO,,torso,head,0,5551,0.0
+test,cougar,DINO,,torso,neck,44,5551,0.7926499729778418
+test,cougar,DINO,,torso,hindquarters,175,5551,3.1525851197982346
+test,cougar,DINO,,torso,foreleg,96,5551,1.729418122860746
+test,cougar,DINO,,torso,hind leg,7,5551,0.12610340479192939
+test,cougar,DINO,,torso,tail,12,5551,0.21617726535759324
+test,cougar,DINO,,hindquarters,head,1,5551,0.01801477211313277
+test,cougar,DINO,,hindquarters,neck,0,5551,0.0
+test,cougar,DINO,,hindquarters,torso,0,5551,0.0
+test,cougar,DINO,,hindquarters,foreleg,0,5551,0.0
+test,cougar,DINO,,hindquarters,hind leg,1,5551,0.01801477211313277
+test,cougar,DINO,,hindquarters,tail,3,5551,0.05404431633939831
+test,cougar,DINO,,foreleg,head,8,5551,0.14411817690506215
+test,cougar,DINO,,foreleg,neck,0,5551,0.0
+test,cougar,DINO,,foreleg,torso,312,5551,5.620608899297424
+test,cougar,DINO,,foreleg,hindquarters,133,5551,2.3959646910466583
+test,cougar,DINO,,foreleg,hind leg,417,5551,7.512159971176365
+test,cougar,DINO,,foreleg,tail,14,5551,0.25220680958385877
+test,cougar,DINO,,hind leg,head,0,5551,0.0
+test,cougar,DINO,,hind leg,neck,0,5551,0.0
+test,cougar,DINO,,hind leg,torso,292,5551,5.260313457034768
+test,cougar,DINO,,hind leg,hindquarters,799,5551,14.393802918393082
+test,cougar,DINO,,hind leg,foreleg,664,5551,11.961808683120159
+test,cougar,DINO,,hind leg,tail,289,5551,5.20626914069537
+test,cougar,DINO,,tail,head,2,5551,0.03602954422626554
+test,cougar,DINO,,tail,neck,0,5551,0.0
+test,cougar,DINO,,tail,torso,0,5551,0.0
+test,cougar,DINO,,tail,hindquarters,184,5551,3.3147180688164295
+test,cougar,DINO,,tail,foreleg,415,5551,7.476130426950099
+test,cougar,DINO,,tail,hind leg,249,5551,4.485678256170059
+test,cougar,E2,1234,head,neck,877,5956,14.724647414372061
+test,cougar,E2,1234,head,torso,28,5956,0.47011417058428473
+test,cougar,E2,1234,head,hindquarters,382,5956,6.41370047011417
+test,cougar,E2,1234,head,foreleg,433,5956,7.269979852249832
+test,cougar,E2,1234,head,hind leg,3,5956,0.050369375419744795
+test,cougar,E2,1234,head,tail,0,5956,0.0
+test,cougar,E2,1234,neck,head,10,5956,0.16789791806581597
+test,cougar,E2,1234,neck,torso,4,5956,0.0671591672263264
+test,cougar,E2,1234,neck,hindquarters,0,5956,0.0
+test,cougar,E2,1234,neck,foreleg,0,5956,0.0
+test,cougar,E2,1234,neck,hind leg,0,5956,0.0
+test,cougar,E2,1234,neck,tail,0,5956,0.0
+test,cougar,E2,1234,torso,head,0,5956,0.0
+test,cougar,E2,1234,torso,neck,88,5956,1.4775016789791806
+test,cougar,E2,1234,torso,hindquarters,181,5956,3.0389523169912693
+test,cougar,E2,1234,torso,foreleg,456,5956,7.656145063801209
+test,cougar,E2,1234,torso,hind leg,231,5956,3.878441907320349
+test,cougar,E2,1234,torso,tail,256,5956,4.298186702484889
+test,cougar,E2,1234,hindquarters,head,0,5956,0.0
+test,cougar,E2,1234,hindquarters,neck,0,5956,0.0
+test,cougar,E2,1234,hindquarters,torso,0,5956,0.0
+test,cougar,E2,1234,hindquarters,foreleg,0,5956,0.0
+test,cougar,E2,1234,hindquarters,hind leg,9,5956,0.1511081262592344
+test,cougar,E2,1234,hindquarters,tail,243,5956,4.079919408999328
+test,cougar,E2,1234,foreleg,head,0,5956,0.0
+test,cougar,E2,1234,foreleg,neck,0,5956,0.0
+test,cougar,E2,1234,foreleg,torso,148,5956,2.4848891873740766
+test,cougar,E2,1234,foreleg,hindquarters,2,5956,0.0335795836131632
+test,cougar,E2,1234,foreleg,hind leg,612,5956,10.275352585627939
+test,cougar,E2,1234,foreleg,tail,0,5956,0.0
+test,cougar,E2,1234,hind leg,head,0,5956,0.0
+test,cougar,E2,1234,hind leg,neck,0,5956,0.0
+test,cougar,E2,1234,hind leg,torso,0,5956,0.0
+test,cougar,E2,1234,hind leg,hindquarters,607,5956,10.19140362659503
+test,cougar,E2,1234,hind leg,foreleg,0,5956,0.0
+test,cougar,E2,1234,hind leg,tail,923,5956,15.496977837474816
+test,cougar,E2,1234,tail,head,0,5956,0.0
+test,cougar,E2,1234,tail,neck,0,5956,0.0
+test,cougar,E2,1234,tail,torso,0,5956,0.0
+test,cougar,E2,1234,tail,hindquarters,409,5956,6.867024848891874
+test,cougar,E2,1234,tail,foreleg,4,5956,0.0671591672263264
+test,cougar,E2,1234,tail,hind leg,50,5956,0.8394895903290799
+test,cougar,E2,42,head,neck,827,5442,15.196618890113928
+test,cougar,E2,42,head,torso,0,5442,0.0
+test,cougar,E2,42,head,hindquarters,427,5442,7.8463800073502386
+test,cougar,E2,42,head,foreleg,0,5442,0.0
+test,cougar,E2,42,head,hind leg,0,5442,0.0
+test,cougar,E2,42,head,tail,0,5442,0.0
+test,cougar,E2,42,neck,head,55,5442,1.0106578463800073
+test,cougar,E2,42,neck,torso,1,5442,0.018375597206909223
+test,cougar,E2,42,neck,hindquarters,0,5442,0.0
+test,cougar,E2,42,neck,foreleg,0,5442,0.0
+test,cougar,E2,42,neck,hind leg,0,5442,0.0
+test,cougar,E2,42,neck,tail,0,5442,0.0
+test,cougar,E2,42,torso,head,0,5442,0.0
+test,cougar,E2,42,torso,neck,65,5442,1.1944138184490996
+test,cougar,E2,42,torso,hindquarters,266,5442,4.8879088570378535
+test,cougar,E2,42,torso,foreleg,585,5442,10.749724366041896
+test,cougar,E2,42,torso,hind leg,60,5442,1.1025358324145536
+test,cougar,E2,42,torso,tail,324,5442,5.953693495038589
+test,cougar,E2,42,hindquarters,head,0,5442,0.0
+test,cougar,E2,42,hindquarters,neck,0,5442,0.0
+test,cougar,E2,42,hindquarters,torso,0,5442,0.0
+test,cougar,E2,42,hindquarters,foreleg,0,5442,0.0
+test,cougar,E2,42,hindquarters,hind leg,0,5442,0.0
+test,cougar,E2,42,hindquarters,tail,277,5442,5.0900404263138554
+test,cougar,E2,42,foreleg,head,13,5442,0.23888276368981992
+test,cougar,E2,42,foreleg,neck,0,5442,0.0
+test,cougar,E2,42,foreleg,torso,66,5442,1.2127894156560088
+test,cougar,E2,42,foreleg,hindquarters,16,5442,0.29400955531054757
+test,cougar,E2,42,foreleg,hind leg,213,5442,3.914002205071665
+test,cougar,E2,42,foreleg,tail,0,5442,0.0
+test,cougar,E2,42,hind leg,head,0,5442,0.0
+test,cougar,E2,42,hind leg,neck,0,5442,0.0
+test,cougar,E2,42,hind leg,torso,2,5442,0.036751194413818446
+test,cougar,E2,42,hind leg,hindquarters,477,5442,8.7651598676957
+test,cougar,E2,42,hind leg,foreleg,1,5442,0.018375597206909223
+test,cougar,E2,42,hind leg,tail,1331,5442,24.45791988239618
+test,cougar,E2,42,tail,head,0,5442,0.0
+test,cougar,E2,42,tail,neck,0,5442,0.0
+test,cougar,E2,42,tail,torso,0,5442,0.0
+test,cougar,E2,42,tail,hindquarters,283,5442,5.200294009555311
+test,cougar,E2,42,tail,foreleg,0,5442,0.0
+test,cougar,E2,42,tail,hind leg,153,5442,2.811466372657111
+test,cougar,E2,2027,head,neck,467,5237,8.917319075806759
+test,cougar,E2,2027,head,torso,2,5237,0.038189803322512886
+test,cougar,E2,2027,head,hindquarters,316,5237,6.033988924957036
+test,cougar,E2,2027,head,foreleg,4,5237,0.07637960664502577
+test,cougar,E2,2027,head,hind leg,0,5237,0.0
+test,cougar,E2,2027,head,tail,0,5237,0.0
+test,cougar,E2,2027,neck,head,32,5237,0.6110368531602062
+test,cougar,E2,2027,neck,torso,2,5237,0.038189803322512886
+test,cougar,E2,2027,neck,hindquarters,0,5237,0.0
+test,cougar,E2,2027,neck,foreleg,0,5237,0.0
+test,cougar,E2,2027,neck,hind leg,0,5237,0.0
+test,cougar,E2,2027,neck,tail,0,5237,0.0
+test,cougar,E2,2027,torso,head,6,5237,0.11456940996753867
+test,cougar,E2,2027,torso,neck,54,5237,1.031124689707848
+test,cougar,E2,2027,torso,hindquarters,287,5237,5.4802367767805995
+test,cougar,E2,2027,torso,foreleg,690,5237,13.175482146266948
+test,cougar,E2,2027,torso,hind leg,165,5237,3.1506587741073133
+test,cougar,E2,2027,torso,tail,268,5237,5.117433645216727
+test,cougar,E2,2027,hindquarters,head,0,5237,0.0
+test,cougar,E2,2027,hindquarters,neck,0,5237,0.0
+test,cougar,E2,2027,hindquarters,torso,0,5237,0.0
+test,cougar,E2,2027,hindquarters,foreleg,0,5237,0.0
+test,cougar,E2,2027,hindquarters,hind leg,0,5237,0.0
+test,cougar,E2,2027,hindquarters,tail,288,5237,5.499331678441856
+test,cougar,E2,2027,foreleg,head,24,5237,0.4582776398701547
+test,cougar,E2,2027,foreleg,neck,0,5237,0.0
+test,cougar,E2,2027,foreleg,torso,24,5237,0.4582776398701547
+test,cougar,E2,2027,foreleg,hindquarters,14,5237,0.2673286232575902
+test,cougar,E2,2027,foreleg,hind leg,245,5237,4.678250907007829
+test,cougar,E2,2027,foreleg,tail,12,5237,0.22913881993507734
+test,cougar,E2,2027,hind leg,head,0,5237,0.0
+test,cougar,E2,2027,hind leg,neck,0,5237,0.0
+test,cougar,E2,2027,hind leg,torso,15,5237,0.28642352491884665
+test,cougar,E2,2027,hind leg,hindquarters,566,5237,10.807714340271147
+test,cougar,E2,2027,hind leg,foreleg,0,5237,0.0
+test,cougar,E2,2027,hind leg,tail,1287,5237,24.575138438037044
+test,cougar,E2,2027,tail,head,0,5237,0.0
+test,cougar,E2,2027,tail,neck,0,5237,0.0
+test,cougar,E2,2027,tail,torso,0,5237,0.0
+test,cougar,E2,2027,tail,hindquarters,280,5237,5.346572465151804
+test,cougar,E2,2027,tail,foreleg,0,5237,0.0
+test,cougar,E2,2027,tail,hind leg,189,5237,3.6089364139774682
+test,cougar,E5,1234,head,neck,0,1884,0.0
+test,cougar,E5,1234,head,torso,1,1884,0.05307855626326964
+test,cougar,E5,1234,head,hindquarters,54,1884,2.8662420382165603
+test,cougar,E5,1234,head,foreleg,0,1884,0.0
+test,cougar,E5,1234,head,hind leg,0,1884,0.0
+test,cougar,E5,1234,head,tail,0,1884,0.0
+test,cougar,E5,1234,neck,head,118,1884,6.263269639065817
+test,cougar,E5,1234,neck,torso,2,1884,0.10615711252653928
+test,cougar,E5,1234,neck,hindquarters,0,1884,0.0
+test,cougar,E5,1234,neck,foreleg,0,1884,0.0
+test,cougar,E5,1234,neck,hind leg,0,1884,0.0
+test,cougar,E5,1234,neck,tail,0,1884,0.0
+test,cougar,E5,1234,torso,head,9,1884,0.47770700636942676
+test,cougar,E5,1234,torso,neck,69,1884,3.662420382165605
+test,cougar,E5,1234,torso,hindquarters,85,1884,4.511677282377919
+test,cougar,E5,1234,torso,foreleg,466,1884,24.734607218683653
+test,cougar,E5,1234,torso,hind leg,1,1884,0.05307855626326964
+test,cougar,E5,1234,torso,tail,1,1884,0.05307855626326964
+test,cougar,E5,1234,hindquarters,head,0,1884,0.0
+test,cougar,E5,1234,hindquarters,neck,0,1884,0.0
+test,cougar,E5,1234,hindquarters,torso,3,1884,0.1592356687898089
+test,cougar,E5,1234,hindquarters,foreleg,0,1884,0.0
+test,cougar,E5,1234,hindquarters,hind leg,84,1884,4.45859872611465
+test,cougar,E5,1234,hindquarters,tail,114,1884,6.050955414012739
+test,cougar,E5,1234,foreleg,head,21,1884,1.1146496815286624
+test,cougar,E5,1234,foreleg,neck,0,1884,0.0
+test,cougar,E5,1234,foreleg,torso,102,1884,5.414012738853503
+test,cougar,E5,1234,foreleg,hindquarters,0,1884,0.0
+test,cougar,E5,1234,foreleg,hind leg,0,1884,0.0
+test,cougar,E5,1234,foreleg,tail,0,1884,0.0
+test,cougar,E5,1234,hind leg,head,0,1884,0.0
+test,cougar,E5,1234,hind leg,neck,0,1884,0.0
+test,cougar,E5,1234,hind leg,torso,107,1884,5.679405520169851
+test,cougar,E5,1234,hind leg,hindquarters,360,1884,19.10828025477707
+test,cougar,E5,1234,hind leg,foreleg,0,1884,0.0
+test,cougar,E5,1234,hind leg,tail,286,1884,15.180467091295117
+test,cougar,E5,1234,tail,head,0,1884,0.0
+test,cougar,E5,1234,tail,neck,0,1884,0.0
+test,cougar,E5,1234,tail,torso,0,1884,0.0
+test,cougar,E5,1234,tail,hindquarters,1,1884,0.05307855626326964
+test,cougar,E5,1234,tail,foreleg,0,1884,0.0
+test,cougar,E5,1234,tail,hind leg,0,1884,0.0
+test,cougar,E5,42,head,neck,0,1858,0.0
+test,cougar,E5,42,head,torso,3,1858,0.16146393972012918
+test,cougar,E5,42,head,hindquarters,0,1858,0.0
+test,cougar,E5,42,head,foreleg,0,1858,0.0
+test,cougar,E5,42,head,hind leg,0,1858,0.0
+test,cougar,E5,42,head,tail,0,1858,0.0
+test,cougar,E5,42,neck,head,204,1858,10.979547900968784
+test,cougar,E5,42,neck,torso,8,1858,0.43057050592034446
+test,cougar,E5,42,neck,hindquarters,0,1858,0.0
+test,cougar,E5,42,neck,foreleg,0,1858,0.0
+test,cougar,E5,42,neck,hind leg,0,1858,0.0
+test,cougar,E5,42,neck,tail,0,1858,0.0
+test,cougar,E5,42,torso,head,41,1858,2.206673842841765
+test,cougar,E5,42,torso,neck,36,1858,1.9375672766415502
+test,cougar,E5,42,torso,hindquarters,44,1858,2.3681377825618943
+test,cougar,E5,42,torso,foreleg,488,1858,26.264800861141012
+test,cougar,E5,42,torso,hind leg,0,1858,0.0
+test,cougar,E5,42,torso,tail,0,1858,0.0
+test,cougar,E5,42,hindquarters,head,0,1858,0.0
+test,cougar,E5,42,hindquarters,neck,0,1858,0.0
+test,cougar,E5,42,hindquarters,torso,4,1858,0.21528525296017223
+test,cougar,E5,42,hindquarters,foreleg,0,1858,0.0
+test,cougar,E5,42,hindquarters,hind leg,130,1858,6.996770721205597
+test,cougar,E5,42,hindquarters,tail,87,1858,4.682454251883746
+test,cougar,E5,42,foreleg,head,20,1858,1.0764262648008611
+test,cougar,E5,42,foreleg,neck,0,1858,0.0
+test,cougar,E5,42,foreleg,torso,124,1858,6.673842841765339
+test,cougar,E5,42,foreleg,hindquarters,0,1858,0.0
+test,cougar,E5,42,foreleg,hind leg,0,1858,0.0
+test,cougar,E5,42,foreleg,tail,0,1858,0.0
+test,cougar,E5,42,hind leg,head,0,1858,0.0
+test,cougar,E5,42,hind leg,neck,0,1858,0.0
+test,cougar,E5,42,hind leg,torso,149,1858,8.019375672766415
+test,cougar,E5,42,hind leg,hindquarters,331,1858,17.814854682454254
+test,cougar,E5,42,hind leg,foreleg,1,1858,0.05382131324004306
+test,cougar,E5,42,hind leg,tail,166,1858,8.934337997847148
+test,cougar,E5,42,tail,head,0,1858,0.0
+test,cougar,E5,42,tail,neck,0,1858,0.0
+test,cougar,E5,42,tail,torso,0,1858,0.0
+test,cougar,E5,42,tail,hindquarters,22,1858,1.1840688912809472
+test,cougar,E5,42,tail,foreleg,0,1858,0.0
+test,cougar,E5,42,tail,hind leg,0,1858,0.0
+test,cougar,E5,2027,head,neck,0,2000,0.0
+test,cougar,E5,2027,head,torso,1,2000,0.05
+test,cougar,E5,2027,head,hindquarters,0,2000,0.0
+test,cougar,E5,2027,head,foreleg,0,2000,0.0
+test,cougar,E5,2027,head,hind leg,0,2000,0.0
+test,cougar,E5,2027,head,tail,0,2000,0.0
+test,cougar,E5,2027,neck,head,125,2000,6.25
+test,cougar,E5,2027,neck,torso,5,2000,0.25
+test,cougar,E5,2027,neck,hindquarters,0,2000,0.0
+test,cougar,E5,2027,neck,foreleg,0,2000,0.0
+test,cougar,E5,2027,neck,hind leg,0,2000,0.0
+test,cougar,E5,2027,neck,tail,0,2000,0.0
+test,cougar,E5,2027,torso,head,85,2000,4.25
+test,cougar,E5,2027,torso,neck,94,2000,4.7
+test,cougar,E5,2027,torso,hindquarters,11,2000,0.55
+test,cougar,E5,2027,torso,foreleg,395,2000,19.75
+test,cougar,E5,2027,torso,hind leg,0,2000,0.0
+test,cougar,E5,2027,torso,tail,1,2000,0.05
+test,cougar,E5,2027,hindquarters,head,0,2000,0.0
+test,cougar,E5,2027,hindquarters,neck,0,2000,0.0
+test,cougar,E5,2027,hindquarters,torso,23,2000,1.15
+test,cougar,E5,2027,hindquarters,foreleg,0,2000,0.0
+test,cougar,E5,2027,hindquarters,hind leg,91,2000,4.55
+test,cougar,E5,2027,hindquarters,tail,52,2000,2.6
+test,cougar,E5,2027,foreleg,head,23,2000,1.15
+test,cougar,E5,2027,foreleg,neck,0,2000,0.0
+test,cougar,E5,2027,foreleg,torso,234,2000,11.7
+test,cougar,E5,2027,foreleg,hindquarters,0,2000,0.0
+test,cougar,E5,2027,foreleg,hind leg,0,2000,0.0
+test,cougar,E5,2027,foreleg,tail,0,2000,0.0
+test,cougar,E5,2027,hind leg,head,0,2000,0.0
+test,cougar,E5,2027,hind leg,neck,0,2000,0.0
+test,cougar,E5,2027,hind leg,torso,160,2000,8.0
+test,cougar,E5,2027,hind leg,hindquarters,314,2000,15.7
+test,cougar,E5,2027,hind leg,foreleg,0,2000,0.0
+test,cougar,E5,2027,hind leg,tail,178,2000,8.9
+test,cougar,E5,2027,tail,head,0,2000,0.0
+test,cougar,E5,2027,tail,neck,0,2000,0.0
+test,cougar,E5,2027,tail,torso,0,2000,0.0
+test,cougar,E5,2027,tail,hindquarters,208,2000,10.4
+test,cougar,E5,2027,tail,foreleg,0,2000,0.0
+test,cougar,E5,2027,tail,hind leg,0,2000,0.0
+test,hippo,DINO,,head,neck,4142,12440,33.29581993569132
+test,hippo,DINO,,head,torso,1648,12440,13.2475884244373
+test,hippo,DINO,,head,hindquarters,0,12440,0.0
+test,hippo,DINO,,head,foreleg,256,12440,2.057877813504823
+test,hippo,DINO,,head,hind leg,288,12440,2.315112540192926
+test,hippo,DINO,,head,tail,0,12440,0.0
+test,hippo,DINO,,neck,head,70,12440,0.5627009646302251
+test,hippo,DINO,,neck,torso,27,12440,0.2170418006430868
+test,hippo,DINO,,neck,hindquarters,0,12440,0.0
+test,hippo,DINO,,neck,foreleg,0,12440,0.0
+test,hippo,DINO,,neck,hind leg,0,12440,0.0
+test,hippo,DINO,,neck,tail,0,12440,0.0
+test,hippo,DINO,,torso,head,15,12440,0.12057877813504823
+test,hippo,DINO,,torso,neck,202,12440,1.6237942122186495
+test,hippo,DINO,,torso,hindquarters,1,12440,0.008038585209003215
+test,hippo,DINO,,torso,foreleg,9,12440,0.07234726688102894
+test,hippo,DINO,,torso,hind leg,8,12440,0.06430868167202572
+test,hippo,DINO,,torso,tail,0,12440,0.0
+test,hippo,DINO,,hindquarters,head,48,12440,0.3858520900321543
+test,hippo,DINO,,hindquarters,neck,82,12440,0.6591639871382636
+test,hippo,DINO,,hindquarters,torso,345,12440,2.7733118971061095
+test,hippo,DINO,,hindquarters,foreleg,0,12440,0.0
+test,hippo,DINO,,hindquarters,hind leg,3,12440,0.024115755627009645
+test,hippo,DINO,,hindquarters,tail,0,12440,0.0
+test,hippo,DINO,,foreleg,head,131,12440,1.0530546623794212
+test,hippo,DINO,,foreleg,neck,72,12440,0.5787781350482315
+test,hippo,DINO,,foreleg,torso,598,12440,4.807073954983923
+test,hippo,DINO,,foreleg,hindquarters,60,12440,0.48231511254019294
+test,hippo,DINO,,foreleg,hind leg,180,12440,1.4469453376205788
+test,hippo,DINO,,foreleg,tail,4,12440,0.03215434083601286
+test,hippo,DINO,,hind leg,head,434,12440,3.4887459807073955
+test,hippo,DINO,,hind leg,neck,254,12440,2.0418006430868165
+test,hippo,DINO,,hind leg,torso,1188,12440,9.54983922829582
+test,hippo,DINO,,hind leg,hindquarters,271,12440,2.1784565916398715
+test,hippo,DINO,,hind leg,foreleg,1038,12440,8.344051446945338
+test,hippo,DINO,,hind leg,tail,169,12440,1.3585209003215435
+test,hippo,DINO,,tail,head,141,12440,1.1334405144694535
+test,hippo,DINO,,tail,neck,28,12440,0.22508038585209003
+test,hippo,DINO,,tail,torso,210,12440,1.6881028938906752
+test,hippo,DINO,,tail,hindquarters,82,12440,0.6591639871382636
+test,hippo,DINO,,tail,foreleg,279,12440,2.242765273311897
+test,hippo,DINO,,tail,hind leg,157,12440,1.2620578778135048
+test,hippo,E2,1234,head,neck,2351,9224,25.487857762359063
+test,hippo,E2,1234,head,torso,213,9224,2.3091934084995662
+test,hippo,E2,1234,head,hindquarters,0,9224,0.0
+test,hippo,E2,1234,head,foreleg,638,9224,6.91673894189072
+test,hippo,E2,1234,head,hind leg,29,9224,0.31439722463139635
+test,hippo,E2,1234,head,tail,0,9224,0.0
+test,hippo,E2,1234,neck,head,256,9224,2.7753686036426712
+test,hippo,E2,1234,neck,torso,86,9224,0.9323503902862099
+test,hippo,E2,1234,neck,hindquarters,0,9224,0.0
+test,hippo,E2,1234,neck,foreleg,2,9224,0.02168256721595837
+test,hippo,E2,1234,neck,hind leg,0,9224,0.0
+test,hippo,E2,1234,neck,tail,1,9224,0.010841283607979185
+test,hippo,E2,1234,torso,head,121,9224,1.3117953165654814
+test,hippo,E2,1234,torso,neck,241,9224,2.6127493495229834
+test,hippo,E2,1234,torso,hindquarters,78,9224,0.8456201214223764
+test,hippo,E2,1234,torso,foreleg,508,9224,5.507372072853426
+test,hippo,E2,1234,torso,hind leg,591,9224,6.407198612315698
+test,hippo,E2,1234,torso,tail,335,9224,3.631830008673027
+test,hippo,E2,1234,hindquarters,head,131,9224,1.4202081526452732
+test,hippo,E2,1234,hindquarters,neck,0,9224,0.0
+test,hippo,E2,1234,hindquarters,torso,7,9224,0.07588898525585429
+test,hippo,E2,1234,hindquarters,foreleg,12,9224,0.13009540329575023
+test,hippo,E2,1234,hindquarters,hind leg,166,9224,1.7996530789245446
+test,hippo,E2,1234,hindquarters,tail,235,9224,2.547701647875108
+test,hippo,E2,1234,foreleg,head,10,9224,0.10841283607979185
+test,hippo,E2,1234,foreleg,neck,0,9224,0.0
+test,hippo,E2,1234,foreleg,torso,306,9224,3.3174327840416304
+test,hippo,E2,1234,foreleg,hindquarters,16,9224,0.17346053772766695
+test,hippo,E2,1234,foreleg,hind leg,690,9224,7.480485689505637
+test,hippo,E2,1234,foreleg,tail,13,9224,0.1409366869037294
+test,hippo,E2,1234,hind leg,head,287,9224,3.111448395490026
+test,hippo,E2,1234,hind leg,neck,0,9224,0.0
+test,hippo,E2,1234,hind leg,torso,428,9224,4.640069384215091
+test,hippo,E2,1234,hind leg,hindquarters,406,9224,4.401561144839549
+test,hippo,E2,1234,hind leg,foreleg,237,9224,2.5693842150910666
+test,hippo,E2,1234,hind leg,tail,500,9224,5.420641803989592
+test,hippo,E2,1234,tail,head,16,9224,0.17346053772766695
+test,hippo,E2,1234,tail,neck,1,9224,0.010841283607979185
+test,hippo,E2,1234,tail,torso,13,9224,0.1409366869037294
+test,hippo,E2,1234,tail,hindquarters,225,9224,2.4392888117953166
+test,hippo,E2,1234,tail,foreleg,48,9224,0.5203816131830009
+test,hippo,E2,1234,tail,hind leg,27,9224,0.292714657415438
+test,hippo,E2,42,head,neck,723,7420,9.743935309973045
+test,hippo,E2,42,head,torso,66,7420,0.889487870619946
+test,hippo,E2,42,head,hindquarters,0,7420,0.0
+test,hippo,E2,42,head,foreleg,31,7420,0.41778975741239893
+test,hippo,E2,42,head,hind leg,0,7420,0.0
+test,hippo,E2,42,head,tail,0,7420,0.0
+test,hippo,E2,42,neck,head,728,7420,9.81132075471698
+test,hippo,E2,42,neck,torso,57,7420,0.7681940700808625
+test,hippo,E2,42,neck,hindquarters,0,7420,0.0
+test,hippo,E2,42,neck,foreleg,2,7420,0.026954177897574125
+test,hippo,E2,42,neck,hind leg,0,7420,0.0
+test,hippo,E2,42,neck,tail,0,7420,0.0
+test,hippo,E2,42,torso,head,123,7420,1.6576819407008085
+test,hippo,E2,42,torso,neck,168,7420,2.2641509433962264
+test,hippo,E2,42,torso,hindquarters,45,7420,0.6064690026954178
+test,hippo,E2,42,torso,foreleg,448,7420,6.037735849056604
+test,hippo,E2,42,torso,hind leg,420,7420,5.660377358490566
+test,hippo,E2,42,torso,tail,373,7420,5.026954177897574
+test,hippo,E2,42,hindquarters,head,80,7420,1.0781671159029649
+test,hippo,E2,42,hindquarters,neck,0,7420,0.0
+test,hippo,E2,42,hindquarters,torso,71,7420,0.9568733153638814
+test,hippo,E2,42,hindquarters,foreleg,6,7420,0.08086253369272237
+test,hippo,E2,42,hindquarters,hind leg,29,7420,0.3908355795148248
+test,hippo,E2,42,hindquarters,tail,230,7420,3.0997304582210243
+test,hippo,E2,42,foreleg,head,109,7420,1.4690026954177897
+test,hippo,E2,42,foreleg,neck,0,7420,0.0
+test,hippo,E2,42,foreleg,torso,210,7420,2.830188679245283
+test,hippo,E2,42,foreleg,hindquarters,0,7420,0.0
+test,hippo,E2,42,foreleg,hind leg,378,7420,5.09433962264151
+test,hippo,E2,42,foreleg,tail,0,7420,0.0
+test,hippo,E2,42,hind leg,head,285,7420,3.8409703504043127
+test,hippo,E2,42,hind leg,neck,70,7420,0.9433962264150944
+test,hippo,E2,42,hind leg,torso,514,7420,6.92722371967655
+test,hippo,E2,42,hind leg,hindquarters,310,7420,4.177897574123989
+test,hippo,E2,42,hind leg,foreleg,411,7420,5.539083557951482
+test,hippo,E2,42,hind leg,tail,1142,7420,15.390835579514825
+test,hippo,E2,42,tail,head,0,7420,0.0
+test,hippo,E2,42,tail,neck,3,7420,0.04043126684636118
+test,hippo,E2,42,tail,torso,91,7420,1.2264150943396226
+test,hippo,E2,42,tail,hindquarters,277,7420,3.733153638814016
+test,hippo,E2,42,tail,foreleg,0,7420,0.0
+test,hippo,E2,42,tail,hind leg,20,7420,0.2695417789757412
+test,hippo,E2,2027,head,neck,1314,8037,16.349384098544235
+test,hippo,E2,2027,head,torso,16,8037,0.19907925842976235
+test,hippo,E2,2027,head,hindquarters,0,8037,0.0
+test,hippo,E2,2027,head,foreleg,601,8037,7.4779146447679485
+test,hippo,E2,2027,head,hind leg,41,8037,0.510140599726266
+test,hippo,E2,2027,head,tail,0,8037,0.0
+test,hippo,E2,2027,neck,head,359,8037,4.4668408610177925
+test,hippo,E2,2027,neck,torso,46,8037,0.5723528679855667
+test,hippo,E2,2027,neck,hindquarters,0,8037,0.0
+test,hippo,E2,2027,neck,foreleg,4,8037,0.049769814607440586
+test,hippo,E2,2027,neck,hind leg,0,8037,0.0
+test,hippo,E2,2027,neck,tail,0,8037,0.0
+test,hippo,E2,2027,torso,head,74,8037,0.9207415702376509
+test,hippo,E2,2027,torso,neck,132,8037,1.6424038820455393
+test,hippo,E2,2027,torso,hindquarters,63,8037,0.7838745800671892
+test,hippo,E2,2027,torso,foreleg,439,8037,5.462237153166605
+test,hippo,E2,2027,torso,hind leg,625,8037,7.776533532412592
+test,hippo,E2,2027,torso,tail,380,8037,4.7281323877068555
+test,hippo,E2,2027,hindquarters,head,79,8037,0.9829538384969516
+test,hippo,E2,2027,hindquarters,neck,3,8037,0.03732736095558044
+test,hippo,E2,2027,hindquarters,torso,5,8037,0.062212268259300735
+test,hippo,E2,2027,hindquarters,foreleg,4,8037,0.049769814607440586
+test,hippo,E2,2027,hindquarters,hind leg,139,8037,1.7295010576085603
+test,hippo,E2,2027,hindquarters,tail,248,8037,3.0857285056613164
+test,hippo,E2,2027,foreleg,head,40,8037,0.4976981460744059
+test,hippo,E2,2027,foreleg,neck,0,8037,0.0
+test,hippo,E2,2027,foreleg,torso,133,8037,1.6548463356973995
+test,hippo,E2,2027,foreleg,hindquarters,3,8037,0.03732736095558044
+test,hippo,E2,2027,foreleg,hind leg,847,8037,10.538758243125544
+test,hippo,E2,2027,foreleg,tail,11,8037,0.1368669901704616
+test,hippo,E2,2027,hind leg,head,270,8037,3.3594624860022395
+test,hippo,E2,2027,hind leg,neck,36,8037,0.4479283314669653
+test,hippo,E2,2027,hind leg,torso,277,8037,3.4465596615652605
+test,hippo,E2,2027,hind leg,hindquarters,164,8037,2.040562398905064
+test,hippo,E2,2027,hind leg,foreleg,245,8037,3.048401144705736
+test,hippo,E2,2027,hind leg,tail,784,8037,9.754883663058354
+test,hippo,E2,2027,tail,head,53,8037,0.6594500435485878
+test,hippo,E2,2027,tail,neck,8,8037,0.09953962921488117
+test,hippo,E2,2027,tail,torso,92,8037,1.1447057359711335
+test,hippo,E2,2027,tail,hindquarters,328,8037,4.081124797810128
+test,hippo,E2,2027,tail,foreleg,75,8037,0.933184023889511
+test,hippo,E2,2027,tail,hind leg,99,8037,1.2318029115341544
+test,hippo,E5,1234,head,neck,2423,8435,28.725548310610552
+test,hippo,E5,1234,head,torso,368,8435,4.362774155305275
+test,hippo,E5,1234,head,hindquarters,0,8435,0.0
+test,hippo,E5,1234,head,foreleg,163,8435,1.932424422050978
+test,hippo,E5,1234,head,hind leg,31,8435,0.36751630112625966
+test,hippo,E5,1234,head,tail,0,8435,0.0
+test,hippo,E5,1234,neck,head,76,8435,0.9010077059869591
+test,hippo,E5,1234,neck,torso,33,8435,0.3912270302311796
+test,hippo,E5,1234,neck,hindquarters,0,8435,0.0
+test,hippo,E5,1234,neck,foreleg,0,8435,0.0
+test,hippo,E5,1234,neck,hind leg,0,8435,0.0
+test,hippo,E5,1234,neck,tail,0,8435,0.0
+test,hippo,E5,1234,torso,head,79,8435,0.9365737996443391
+test,hippo,E5,1234,torso,neck,128,8435,1.5174866627148784
+test,hippo,E5,1234,torso,hindquarters,8,8435,0.0948429164196799
+test,hippo,E5,1234,torso,foreleg,39,8435,0.46235921754593956
+test,hippo,E5,1234,torso,hind leg,10,8435,0.11855364552459988
+test,hippo,E5,1234,torso,tail,20,8435,0.23710729104919975
+test,hippo,E5,1234,hindquarters,head,163,8435,1.932424422050978
+test,hippo,E5,1234,hindquarters,neck,3,8435,0.03556609365737996
+test,hippo,E5,1234,hindquarters,torso,261,8435,3.094250148192057
+test,hippo,E5,1234,hindquarters,foreleg,0,8435,0.0
+test,hippo,E5,1234,hindquarters,hind leg,44,8435,0.5216360403082395
+test,hippo,E5,1234,hindquarters,tail,0,8435,0.0
+test,hippo,E5,1234,foreleg,head,11,8435,0.13040901007705988
+test,hippo,E5,1234,foreleg,neck,0,8435,0.0
+test,hippo,E5,1234,foreleg,torso,538,8435,6.378186129223474
+test,hippo,E5,1234,foreleg,hindquarters,2,8435,0.023710729104919975
+test,hippo,E5,1234,foreleg,hind leg,69,8435,0.8180201541197392
+test,hippo,E5,1234,foreleg,tail,0,8435,0.0
+test,hippo,E5,1234,hind leg,head,603,8435,7.148784825133373
+test,hippo,E5,1234,hind leg,neck,25,8435,0.2963841138114997
+test,hippo,E5,1234,hind leg,torso,1720,8435,20.391227030231178
+test,hippo,E5,1234,hind leg,hindquarters,281,8435,3.331357439241257
+test,hippo,E5,1234,hind leg,foreleg,225,8435,2.667457024303497
+test,hippo,E5,1234,hind leg,tail,47,8435,0.5572021339656195
+test,hippo,E5,1234,tail,head,81,8435,0.9602845287492591
+test,hippo,E5,1234,tail,neck,37,8435,0.43864848844101956
+test,hippo,E5,1234,tail,torso,555,8435,6.579727326615293
+test,hippo,E5,1234,tail,hindquarters,274,8435,3.2483698873740368
+test,hippo,E5,1234,tail,foreleg,107,8435,1.2685240071132187
+test,hippo,E5,1234,tail,hind leg,11,8435,0.13040901007705988
+test,hippo,E5,42,head,neck,1848,7924,23.32155477031802
+test,hippo,E5,42,head,torso,543,7924,6.852599697122665
+test,hippo,E5,42,head,hindquarters,0,7924,0.0
+test,hippo,E5,42,head,foreleg,370,7924,4.669358909641595
+test,hippo,E5,42,head,hind leg,117,7924,1.4765270065623421
+test,hippo,E5,42,head,tail,0,7924,0.0
+test,hippo,E5,42,neck,head,97,7924,1.2241292276627966
+test,hippo,E5,42,neck,torso,106,7924,1.337708228167592
+test,hippo,E5,42,neck,hindquarters,0,7924,0.0
+test,hippo,E5,42,neck,foreleg,9,7924,0.11357900050479555
+test,hippo,E5,42,neck,hind leg,0,7924,0.0
+test,hippo,E5,42,neck,tail,0,7924,0.0
+test,hippo,E5,42,torso,head,27,7924,0.3407370015143867
+test,hippo,E5,42,torso,neck,83,7924,1.0474507824331145
+test,hippo,E5,42,torso,hindquarters,26,7924,0.3281171125694094
+test,hippo,E5,42,torso,foreleg,4,7924,0.05047955577990914
+test,hippo,E5,42,torso,hind leg,2,7924,0.02523977788995457
+test,hippo,E5,42,torso,tail,22,7924,0.27763755678950025
+test,hippo,E5,42,hindquarters,head,0,7924,0.0
+test,hippo,E5,42,hindquarters,neck,0,7924,0.0
+test,hippo,E5,42,hindquarters,torso,143,7924,1.8046441191317517
+test,hippo,E5,42,hindquarters,foreleg,0,7924,0.0
+test,hippo,E5,42,hindquarters,hind leg,140,7924,1.7667844522968197
+test,hippo,E5,42,hindquarters,tail,0,7924,0.0
+test,hippo,E5,42,foreleg,head,11,7924,0.13881877839475013
+test,hippo,E5,42,foreleg,neck,0,7924,0.0
+test,hippo,E5,42,foreleg,torso,886,7924,11.181221605249874
+test,hippo,E5,42,foreleg,hindquarters,2,7924,0.02523977788995457
+test,hippo,E5,42,foreleg,hind leg,117,7924,1.4765270065623421
+test,hippo,E5,42,foreleg,tail,0,7924,0.0
+test,hippo,E5,42,hind leg,head,19,7924,0.2397778899545684
+test,hippo,E5,42,hind leg,neck,0,7924,0.0
+test,hippo,E5,42,hind leg,torso,1650,7924,20.822816759212518
+test,hippo,E5,42,hind leg,hindquarters,564,7924,7.117617364967188
+test,hippo,E5,42,hind leg,foreleg,205,7924,2.5870772337203434
+test,hippo,E5,42,hind leg,tail,1,7924,0.012619888944977285
+test,hippo,E5,42,tail,head,5,7924,0.06309944472488642
+test,hippo,E5,42,tail,neck,0,7924,0.0
+test,hippo,E5,42,tail,torso,451,7924,5.691569914184755
+test,hippo,E5,42,tail,hindquarters,133,7924,1.6784452296819787
+test,hippo,E5,42,tail,foreleg,3,7924,0.03785966683493185
+test,hippo,E5,42,tail,hind leg,340,7924,4.290762241292277
+test,hippo,E5,2027,head,neck,2115,7539,28.054118583366495
+test,hippo,E5,2027,head,torso,288,7539,3.820135296458416
+test,hippo,E5,2027,head,hindquarters,0,7539,0.0
+test,hippo,E5,2027,head,foreleg,352,7539,4.669054251226953
+test,hippo,E5,2027,head,hind leg,6,7539,0.07958615200955034
+test,hippo,E5,2027,head,tail,0,7539,0.0
+test,hippo,E5,2027,neck,head,15,7539,0.19896538002387584
+test,hippo,E5,2027,neck,torso,99,7539,1.3131715081575805
+test,hippo,E5,2027,neck,hindquarters,0,7539,0.0
+test,hippo,E5,2027,neck,foreleg,3,7539,0.03979307600477517
+test,hippo,E5,2027,neck,hind leg,0,7539,0.0
+test,hippo,E5,2027,neck,tail,0,7539,0.0
+test,hippo,E5,2027,torso,head,8,7539,0.10611486934606712
+test,hippo,E5,2027,torso,neck,128,7539,1.697837909537074
+test,hippo,E5,2027,torso,hindquarters,54,7539,0.716275368085953
+test,hippo,E5,2027,torso,foreleg,29,7539,0.3846664013794933
+test,hippo,E5,2027,torso,hind leg,0,7539,0.0
+test,hippo,E5,2027,torso,tail,1,7539,0.01326435866825839
+test,hippo,E5,2027,hindquarters,head,37,7539,0.49078127072556044
+test,hippo,E5,2027,hindquarters,neck,0,7539,0.0
+test,hippo,E5,2027,hindquarters,torso,181,7539,2.4008489189547686
+test,hippo,E5,2027,hindquarters,foreleg,0,7539,0.0
+test,hippo,E5,2027,hindquarters,hind leg,197,7539,2.613078657646903
+test,hippo,E5,2027,hindquarters,tail,0,7539,0.0
+test,hippo,E5,2027,foreleg,head,14,7539,0.18570102135561745
+test,hippo,E5,2027,foreleg,neck,0,7539,0.0
+test,hippo,E5,2027,foreleg,torso,388,7539,5.146571163284255
+test,hippo,E5,2027,foreleg,hindquarters,0,7539,0.0
+test,hippo,E5,2027,foreleg,hind leg,0,7539,0.0
+test,hippo,E5,2027,foreleg,tail,0,7539,0.0
+test,hippo,E5,2027,hind leg,head,310,7539,4.111951187160101
+test,hippo,E5,2027,hind leg,neck,0,7539,0.0
+test,hippo,E5,2027,hind leg,torso,1594,7539,21.143387717203872
+test,hippo,E5,2027,hind leg,hindquarters,466,7539,6.181191139408409
+test,hippo,E5,2027,hind leg,foreleg,50,7539,0.6632179334129195
+test,hippo,E5,2027,hind leg,tail,122,7539,1.6182517575275235
+test,hippo,E5,2027,tail,head,136,7539,1.803952778883141
+test,hippo,E5,2027,tail,neck,57,7539,0.7560684440907283
+test,hippo,E5,2027,tail,torso,447,7539,5.9291683247115
+test,hippo,E5,2027,tail,hindquarters,356,7539,4.7221116858999865
+test,hippo,E5,2027,tail,foreleg,19,7539,0.2520228146969094
+test,hippo,E5,2027,tail,hind leg,67,7539,0.8887120307733121
+test,horse,DINO,,head,neck,0,9418,0.0
+test,horse,DINO,,head,torso,548,9418,5.818645147589722
+test,horse,DINO,,head,hindquarters,0,9418,0.0
+test,horse,DINO,,head,foreleg,1003,9418,10.649819494584838
+test,horse,DINO,,head,hind leg,99,9418,1.051178594181355
+test,horse,DINO,,head,tail,0,9418,0.0
+test,horse,DINO,,neck,head,0,9418,0.0
+test,horse,DINO,,neck,torso,0,9418,0.0
+test,horse,DINO,,neck,hindquarters,0,9418,0.0
+test,horse,DINO,,neck,foreleg,0,9418,0.0
+test,horse,DINO,,neck,hind leg,0,9418,0.0
+test,horse,DINO,,neck,tail,0,9418,0.0
+test,horse,DINO,,torso,head,58,9418,0.6158420046719049
+test,horse,DINO,,torso,neck,0,9418,0.0
+test,horse,DINO,,torso,hindquarters,308,9418,3.2703334041197705
+test,horse,DINO,,torso,foreleg,85,9418,0.9025270758122743
+test,horse,DINO,,torso,hind leg,336,9418,3.5676364408579317
+test,horse,DINO,,torso,tail,5,9418,0.05308982798895732
+test,horse,DINO,,hindquarters,head,3,9418,0.03185389679337439
+test,horse,DINO,,hindquarters,neck,0,9418,0.0
+test,horse,DINO,,hindquarters,torso,826,9418,8.77043958377575
+test,horse,DINO,,hindquarters,foreleg,269,9418,2.8562327458059036
+test,horse,DINO,,hindquarters,hind leg,188,9418,1.996177532384795
+test,horse,DINO,,hindquarters,tail,0,9418,0.0
+test,horse,DINO,,foreleg,head,42,9418,0.44595455510724147
+test,horse,DINO,,foreleg,neck,0,9418,0.0
+test,horse,DINO,,foreleg,torso,408,9418,4.332129963898917
+test,horse,DINO,,foreleg,hindquarters,28,9418,0.29730303673816094
+test,horse,DINO,,foreleg,hind leg,448,9418,4.756848587810575
+test,horse,DINO,,foreleg,tail,0,9418,0.0
+test,horse,DINO,,hind leg,head,30,9418,0.3185389679337439
+test,horse,DINO,,hind leg,neck,0,9418,0.0
+test,horse,DINO,,hind leg,torso,999,9418,10.607347632193672
+test,horse,DINO,,hind leg,hindquarters,1089,9418,11.562964535994903
+test,horse,DINO,,hind leg,foreleg,1661,9418,17.63644085793162
+test,horse,DINO,,hind leg,tail,385,9418,4.087916755149713
+test,horse,DINO,,tail,head,0,9418,0.0
+test,horse,DINO,,tail,neck,0,9418,0.0
+test,horse,DINO,,tail,torso,28,9418,0.29730303673816094
+test,horse,DINO,,tail,hindquarters,197,9418,2.091739222764918
+test,horse,DINO,,tail,foreleg,18,9418,0.19112338076024635
+test,horse,DINO,,tail,hind leg,357,9418,3.7906137184115525
+test,horse,E2,1234,head,neck,0,9242,0.0
+test,horse,E2,1234,head,torso,1096,9242,11.858904998917984
+test,horse,E2,1234,head,hindquarters,0,9242,0.0
+test,horse,E2,1234,head,foreleg,315,9242,3.4083531703094567
+test,horse,E2,1234,head,hind leg,189,9242,2.0450119021856743
+test,horse,E2,1234,head,tail,0,9242,0.0
+test,horse,E2,1234,neck,head,0,9242,0.0
+test,horse,E2,1234,neck,torso,0,9242,0.0
+test,horse,E2,1234,neck,hindquarters,0,9242,0.0
+test,horse,E2,1234,neck,foreleg,0,9242,0.0
+test,horse,E2,1234,neck,hind leg,0,9242,0.0
+test,horse,E2,1234,neck,tail,0,9242,0.0
+test,horse,E2,1234,torso,head,20,9242,0.21640337589266392
+test,horse,E2,1234,torso,neck,0,9242,0.0
+test,horse,E2,1234,torso,hindquarters,955,9242,10.333261198874702
+test,horse,E2,1234,torso,foreleg,584,9242,6.318978576065787
+test,horse,E2,1234,torso,hind leg,568,9242,6.145855875351655
+test,horse,E2,1234,torso,tail,241,9242,2.6076606795066004
+test,horse,E2,1234,hindquarters,head,8,9242,0.08656135035706557
+test,horse,E2,1234,hindquarters,neck,0,9242,0.0
+test,horse,E2,1234,hindquarters,torso,301,9242,3.256870807184592
+test,horse,E2,1234,hindquarters,foreleg,282,9242,3.051287600086561
+test,horse,E2,1234,hindquarters,hind leg,307,9242,3.3217918199523915
+test,horse,E2,1234,hindquarters,tail,173,9242,1.871889201471543
+test,horse,E2,1234,foreleg,head,80,9242,0.8656135035706557
+test,horse,E2,1234,foreleg,neck,0,9242,0.0
+test,horse,E2,1234,foreleg,torso,591,9242,6.394719757628219
+test,horse,E2,1234,foreleg,hindquarters,20,9242,0.21640337589266392
+test,horse,E2,1234,foreleg,hind leg,277,9242,2.9971867561133956
+test,horse,E2,1234,foreleg,tail,0,9242,0.0
+test,horse,E2,1234,hind leg,head,6,9242,0.06492101276779917
+test,horse,E2,1234,hind leg,neck,0,9242,0.0
+test,horse,E2,1234,hind leg,torso,144,9242,1.5581043064271802
+test,horse,E2,1234,hind leg,hindquarters,916,9242,9.911274615884007
+test,horse,E2,1234,hind leg,foreleg,949,9242,10.268340186106903
+test,horse,E2,1234,hind leg,tail,493,9242,5.334343215754166
+test,horse,E2,1234,tail,head,0,9242,0.0
+test,horse,E2,1234,tail,neck,0,9242,0.0
+test,horse,E2,1234,tail,torso,0,9242,0.0
+test,horse,E2,1234,tail,hindquarters,324,9242,3.5057346894611556
+test,horse,E2,1234,tail,foreleg,0,9242,0.0
+test,horse,E2,1234,tail,hind leg,403,9242,4.360528024237178
+test,horse,E2,42,head,neck,0,8210,0.0
+test,horse,E2,42,head,torso,269,8210,3.2764920828258224
+test,horse,E2,42,head,hindquarters,0,8210,0.0
+test,horse,E2,42,head,foreleg,424,8210,5.1644336175395855
+test,horse,E2,42,head,hind leg,3,8210,0.03654080389768575
+test,horse,E2,42,head,tail,0,8210,0.0
+test,horse,E2,42,neck,head,0,8210,0.0
+test,horse,E2,42,neck,torso,0,8210,0.0
+test,horse,E2,42,neck,hindquarters,0,8210,0.0
+test,horse,E2,42,neck,foreleg,0,8210,0.0
+test,horse,E2,42,neck,hind leg,0,8210,0.0
+test,horse,E2,42,neck,tail,0,8210,0.0
+test,horse,E2,42,torso,head,292,8210,3.556638246041413
+test,horse,E2,42,torso,neck,0,8210,0.0
+test,horse,E2,42,torso,hindquarters,885,8210,10.779537149817296
+test,horse,E2,42,torso,foreleg,592,8210,7.210718635809988
+test,horse,E2,42,torso,hind leg,629,8210,7.661388550548112
+test,horse,E2,42,torso,tail,319,8210,3.8855054811205845
+test,horse,E2,42,hindquarters,head,0,8210,0.0
+test,horse,E2,42,hindquarters,neck,0,8210,0.0
+test,horse,E2,42,hindquarters,torso,153,8210,1.8635809987819731
+test,horse,E2,42,hindquarters,foreleg,94,8210,1.1449451887941535
+test,horse,E2,42,hindquarters,hind leg,406,8210,4.945188794153472
+test,horse,E2,42,hindquarters,tail,345,8210,4.202192448233861
+test,horse,E2,42,foreleg,head,109,8210,1.3276492082825821
+test,horse,E2,42,foreleg,neck,0,8210,0.0
+test,horse,E2,42,foreleg,torso,103,8210,1.2545676004872106
+test,horse,E2,42,foreleg,hindquarters,5,8210,0.06090133982947625
+test,horse,E2,42,foreleg,hind leg,143,8210,1.7417783191230207
+test,horse,E2,42,foreleg,tail,0,8210,0.0
+test,horse,E2,42,hind leg,head,4,8210,0.048721071863580996
+test,horse,E2,42,hind leg,neck,0,8210,0.0
+test,horse,E2,42,hind leg,torso,71,8210,0.8647990255785627
+test,horse,E2,42,hind leg,hindquarters,992,8210,12.082825822168088
+test,horse,E2,42,hind leg,foreleg,640,8210,7.79537149817296
+test,horse,E2,42,hind leg,tail,1351,8210,16.455542021924483
+test,horse,E2,42,tail,head,0,8210,0.0
+test,horse,E2,42,tail,neck,0,8210,0.0
+test,horse,E2,42,tail,torso,0,8210,0.0
+test,horse,E2,42,tail,hindquarters,200,8210,2.43605359317905
+test,horse,E2,42,tail,foreleg,0,8210,0.0
+test,horse,E2,42,tail,hind leg,181,8210,2.2046285018270404
+test,horse,E2,2027,head,neck,0,7277,0.0
+test,horse,E2,2027,head,torso,109,7277,1.4978700013741926
+test,horse,E2,2027,head,hindquarters,0,7277,0.0
+test,horse,E2,2027,head,foreleg,66,7277,0.9069671567953828
+test,horse,E2,2027,head,hind leg,31,7277,0.4259997251614676
+test,horse,E2,2027,head,tail,0,7277,0.0
+test,horse,E2,2027,neck,head,0,7277,0.0
+test,horse,E2,2027,neck,torso,0,7277,0.0
+test,horse,E2,2027,neck,hindquarters,0,7277,0.0
+test,horse,E2,2027,neck,foreleg,0,7277,0.0
+test,horse,E2,2027,neck,hind leg,0,7277,0.0
+test,horse,E2,2027,neck,tail,0,7277,0.0
+test,horse,E2,2027,torso,head,96,7277,1.3192249553387385
+test,horse,E2,2027,torso,neck,0,7277,0.0
+test,horse,E2,2027,torso,hindquarters,548,7277,7.530575786725299
+test,horse,E2,2027,torso,foreleg,828,7277,11.378315239796619
+test,horse,E2,2027,torso,hind leg,572,7277,7.860382025559984
+test,horse,E2,2027,torso,tail,219,7277,3.009481929366497
+test,horse,E2,2027,hindquarters,head,16,7277,0.21987082588978976
+test,horse,E2,2027,hindquarters,neck,0,7277,0.0
+test,horse,E2,2027,hindquarters,torso,84,7277,1.1543218359213963
+test,horse,E2,2027,hindquarters,foreleg,95,7277,1.3054830287206267
+test,horse,E2,2027,hindquarters,hind leg,341,7277,4.685996976776144
+test,horse,E2,2027,hindquarters,tail,146,7277,2.0063212862443316
+test,horse,E2,2027,foreleg,head,29,7277,0.3985158719252439
+test,horse,E2,2027,foreleg,neck,0,7277,0.0
+test,horse,E2,2027,foreleg,torso,39,7277,0.5359351381063625
+test,horse,E2,2027,foreleg,hindquarters,24,7277,0.32980623883468463
+test,horse,E2,2027,foreleg,hind leg,18,7277,0.24735467912601347
+test,horse,E2,2027,foreleg,tail,0,7277,0.0
+test,horse,E2,2027,hind leg,head,69,7277,0.9481929366497183
+test,horse,E2,2027,hind leg,neck,0,7277,0.0
+test,horse,E2,2027,hind leg,torso,55,7277,0.7558059639961523
+test,horse,E2,2027,hind leg,hindquarters,1338,7277,18.386697815033667
+test,horse,E2,2027,hind leg,foreleg,1255,7277,17.246117905730383
+test,horse,E2,2027,hind leg,tail,901,7277,12.381475882918785
+test,horse,E2,2027,tail,head,0,7277,0.0
+test,horse,E2,2027,tail,neck,0,7277,0.0
+test,horse,E2,2027,tail,torso,0,7277,0.0
+test,horse,E2,2027,tail,hindquarters,158,7277,2.1712244056616736
+test,horse,E2,2027,tail,foreleg,0,7277,0.0
+test,horse,E2,2027,tail,hind leg,240,7277,3.298062388346846
+test,horse,E5,1234,head,neck,0,4972,0.0
+test,horse,E5,1234,head,torso,259,4972,5.209171359613838
+test,horse,E5,1234,head,hindquarters,0,4972,0.0
+test,horse,E5,1234,head,foreleg,91,4972,1.830249396621078
+test,horse,E5,1234,head,hind leg,0,4972,0.0
+test,horse,E5,1234,head,tail,0,4972,0.0
+test,horse,E5,1234,neck,head,0,4972,0.0
+test,horse,E5,1234,neck,torso,0,4972,0.0
+test,horse,E5,1234,neck,hindquarters,0,4972,0.0
+test,horse,E5,1234,neck,foreleg,0,4972,0.0
+test,horse,E5,1234,neck,hind leg,0,4972,0.0
+test,horse,E5,1234,neck,tail,0,4972,0.0
+test,horse,E5,1234,torso,head,39,4972,0.7843925985518906
+test,horse,E5,1234,torso,neck,0,4972,0.0
+test,horse,E5,1234,torso,hindquarters,340,4972,6.838294448913918
+test,horse,E5,1234,torso,foreleg,553,4972,11.122284794851167
+test,horse,E5,1234,torso,hind leg,131,4972,2.6347546259050683
+test,horse,E5,1234,torso,tail,39,4972,0.7843925985518906
+test,horse,E5,1234,hindquarters,head,0,4972,0.0
+test,horse,E5,1234,hindquarters,neck,0,4972,0.0
+test,horse,E5,1234,hindquarters,torso,637,4972,12.811745776347546
+test,horse,E5,1234,hindquarters,foreleg,4,4972,0.08045052292839903
+test,horse,E5,1234,hindquarters,hind leg,510,4972,10.257441673370877
+test,horse,E5,1234,hindquarters,tail,1,4972,0.02011263073209976
+test,horse,E5,1234,foreleg,head,0,4972,0.0
+test,horse,E5,1234,foreleg,neck,0,4972,0.0
+test,horse,E5,1234,foreleg,torso,87,4972,1.749798873692679
+test,horse,E5,1234,foreleg,hindquarters,11,4972,0.22123893805309736
+test,horse,E5,1234,foreleg,hind leg,0,4972,0.0
+test,horse,E5,1234,foreleg,tail,0,4972,0.0
+test,horse,E5,1234,hind leg,head,0,4972,0.0
+test,horse,E5,1234,hind leg,neck,0,4972,0.0
+test,horse,E5,1234,hind leg,torso,353,4972,7.099758648431215
+test,horse,E5,1234,hind leg,hindquarters,1559,4972,31.355591311343524
+test,horse,E5,1234,hind leg,foreleg,76,4972,1.5285599356395816
+test,horse,E5,1234,hind leg,tail,76,4972,1.5285599356395816
+test,horse,E5,1234,tail,head,0,4972,0.0
+test,horse,E5,1234,tail,neck,0,4972,0.0
+test,horse,E5,1234,tail,torso,4,4972,0.08045052292839903
+test,horse,E5,1234,tail,hindquarters,185,4972,3.720836685438455
+test,horse,E5,1234,tail,foreleg,0,4972,0.0
+test,horse,E5,1234,tail,hind leg,17,4972,0.3419147224456959
+test,horse,E5,42,head,neck,0,4516,0.0
+test,horse,E5,42,head,torso,206,4516,4.561558901682905
+test,horse,E5,42,head,hindquarters,0,4516,0.0
+test,horse,E5,42,head,foreleg,28,4516,0.6200177147918512
+test,horse,E5,42,head,hind leg,0,4516,0.0
+test,horse,E5,42,head,tail,0,4516,0.0
+test,horse,E5,42,neck,head,0,4516,0.0
+test,horse,E5,42,neck,torso,0,4516,0.0
+test,horse,E5,42,neck,hindquarters,0,4516,0.0
+test,horse,E5,42,neck,foreleg,0,4516,0.0
+test,horse,E5,42,neck,hind leg,0,4516,0.0
+test,horse,E5,42,neck,tail,0,4516,0.0
+test,horse,E5,42,torso,head,2,4516,0.04428697962798937
+test,horse,E5,42,torso,neck,0,4516,0.0
+test,horse,E5,42,torso,hindquarters,212,4516,4.694419840566874
+test,horse,E5,42,torso,foreleg,533,4516,11.802480070859167
+test,horse,E5,42,torso,hind leg,40,4516,0.8857395925597874
+test,horse,E5,42,torso,tail,30,4516,0.6643046944198405
+test,horse,E5,42,hindquarters,head,0,4516,0.0
+test,horse,E5,42,hindquarters,neck,0,4516,0.0
+test,horse,E5,42,hindquarters,torso,493,4516,10.91674047829938
+test,horse,E5,42,hindquarters,foreleg,76,4516,1.6829052258635961
+test,horse,E5,42,hindquarters,hind leg,652,4516,14.437555358724534
+test,horse,E5,42,hindquarters,tail,86,4516,1.904340124003543
+test,horse,E5,42,foreleg,head,0,4516,0.0
+test,horse,E5,42,foreleg,neck,0,4516,0.0
+test,horse,E5,42,foreleg,torso,45,4516,0.9964570416297609
+test,horse,E5,42,foreleg,hindquarters,1,4516,0.022143489813994686
+test,horse,E5,42,foreleg,hind leg,0,4516,0.0
+test,horse,E5,42,foreleg,tail,0,4516,0.0
+test,horse,E5,42,hind leg,head,464,4516,10.274579273693535
+test,horse,E5,42,hind leg,neck,0,4516,0.0
+test,horse,E5,42,hind leg,torso,199,4516,4.406554472984943
+test,horse,E5,42,hind leg,hindquarters,737,4516,16.31975199291408
+test,horse,E5,42,hind leg,foreleg,456,4516,10.097431355181577
+test,horse,E5,42,hind leg,tail,85,4516,1.8821966341895482
+test,horse,E5,42,tail,head,0,4516,0.0
+test,horse,E5,42,tail,neck,0,4516,0.0
+test,horse,E5,42,tail,torso,4,4516,0.08857395925597875
+test,horse,E5,42,tail,hindquarters,123,4516,2.7236492471213465
+test,horse,E5,42,tail,foreleg,0,4516,0.0
+test,horse,E5,42,tail,hind leg,44,4516,0.9743135518157662
+test,horse,E5,2027,head,neck,0,5109,0.0
+test,horse,E5,2027,head,torso,216,5109,4.227833235466823
+test,horse,E5,2027,head,hindquarters,0,5109,0.0
+test,horse,E5,2027,head,foreleg,411,5109,8.044627128596595
+test,horse,E5,2027,head,hind leg,0,5109,0.0
+test,horse,E5,2027,head,tail,0,5109,0.0
+test,horse,E5,2027,neck,head,0,5109,0.0
+test,horse,E5,2027,neck,torso,0,5109,0.0
+test,horse,E5,2027,neck,hindquarters,0,5109,0.0
+test,horse,E5,2027,neck,foreleg,0,5109,0.0
+test,horse,E5,2027,neck,hind leg,0,5109,0.0
+test,horse,E5,2027,neck,tail,0,5109,0.0
+test,horse,E5,2027,torso,head,11,5109,0.21530632217655118
+test,horse,E5,2027,torso,neck,0,5109,0.0
+test,horse,E5,2027,torso,hindquarters,288,5109,5.637110980622431
+test,horse,E5,2027,torso,foreleg,357,5109,6.987668819729889
+test,horse,E5,2027,torso,hind leg,144,5109,2.8185554903112156
+test,horse,E5,2027,torso,tail,23,5109,0.4501859463691525
+test,horse,E5,2027,hindquarters,head,0,5109,0.0
+test,horse,E5,2027,hindquarters,neck,0,5109,0.0
+test,horse,E5,2027,hindquarters,torso,714,5109,13.975337639459777
+test,horse,E5,2027,hindquarters,foreleg,3,5109,0.058719906048150326
+test,horse,E5,2027,hindquarters,hind leg,576,5109,11.274221961244862
+test,horse,E5,2027,hindquarters,tail,19,5109,0.37189273830495206
+test,horse,E5,2027,foreleg,head,0,5109,0.0
+test,horse,E5,2027,foreleg,neck,0,5109,0.0
+test,horse,E5,2027,foreleg,torso,154,5109,3.0142885104717165
+test,horse,E5,2027,foreleg,hindquarters,28,5109,0.548052456449403
+test,horse,E5,2027,foreleg,hind leg,0,5109,0.0
+test,horse,E5,2027,foreleg,tail,0,5109,0.0
+test,horse,E5,2027,hind leg,head,0,5109,0.0
+test,horse,E5,2027,hind leg,neck,0,5109,0.0
+test,horse,E5,2027,hind leg,torso,840,5109,16.44157369348209
+test,horse,E5,2027,hind leg,hindquarters,873,5109,17.087492660011744
+test,horse,E5,2027,hind leg,foreleg,84,5109,1.644157369348209
+test,horse,E5,2027,hind leg,tail,65,5109,1.272264631043257
+test,horse,E5,2027,tail,head,0,5109,0.0
+test,horse,E5,2027,tail,neck,0,5109,0.0
+test,horse,E5,2027,tail,torso,7,5109,0.13701311411235076
+test,horse,E5,2027,tail,hindquarters,62,5109,1.2135447249951066
+test,horse,E5,2027,tail,foreleg,0,5109,0.0
+test,horse,E5,2027,tail,hind leg,234,5109,4.580152671755725

@@ -1,0 +1,49 @@
+source_species,category,groups,positive,negative
+all,all,21,5379,3270
+all,head,1,903,54
+all,neck,2,138,143
+all,torso,8,1331,1337
+all,hindquarters,2,457,50
+all,foreleg,4,1456,718
+all,hind leg,3,942,772
+all,tail,1,152,196
+cow,all,6,1638,1106
+cow,head,0,0,0
+cow,neck,0,0,0
+cow,torso,3,529,627
+cow,hindquarters,1,350,18
+cow,foreleg,1,545,81
+cow,hind leg,1,214,380
+cow,tail,0,0,0
+dog,all,4,943,867
+dog,head,0,0,0
+dog,neck,1,102,10
+dog,torso,1,177,225
+dog,hindquarters,0,0,0
+dog,foreleg,1,255,357
+dog,hind leg,1,409,275
+dog,tail,0,0,0
+fox,all,1,186,122
+fox,head,0,0,0
+fox,neck,0,0,0
+fox,torso,1,186,122
+fox,hindquarters,0,0,0
+fox,foreleg,0,0,0
+fox,hind leg,0,0,0
+fox,tail,0,0,0
+lion,all,4,1422,371
+lion,head,1,903,54
+lion,neck,1,36,133
+lion,torso,1,206,8
+lion,hindquarters,0,0,0
+lion,foreleg,1,277,176
+lion,hind leg,0,0,0
+lion,tail,0,0,0
+wolf,all,6,1190,804
+wolf,head,0,0,0
+wolf,neck,0,0,0
+wolf,torso,2,233,355
+wolf,hindquarters,1,107,32
+wolf,foreleg,1,379,104
+wolf,hind leg,1,319,117
+wolf,tail,1,152,196

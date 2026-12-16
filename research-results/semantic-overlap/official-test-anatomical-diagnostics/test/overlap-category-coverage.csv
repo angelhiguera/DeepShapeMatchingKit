@@ -1,0 +1,33 @@
+source_species,category,groups,positive,negative
+all,all,88,37347,16693
+all,head,14,16187,4628
+all,neck,0,0,0
+all,torso,44,7068,6167
+all,hindquarters,3,485,118
+all,foreleg,14,5447,3198
+all,hind leg,12,8065,2365
+all,tail,1,95,217
+cougar,all,20,8897,3323
+cougar,head,2,1435,704
+cougar,neck,0,0,0
+cougar,torso,9,1985,1141
+cougar,hindquarters,1,161,22
+cougar,foreleg,5,2314,965
+cougar,hind leg,3,3002,491
+cougar,tail,0,0,0
+hippo,all,28,11741,5027
+hippo,head,6,7018,1506
+hippo,neck,0,0,0
+hippo,torso,16,2656,2552
+hippo,hindquarters,1,169,40
+hippo,foreleg,2,376,397
+hippo,hind leg,3,1522,532
+hippo,tail,0,0,0
+horse,all,40,16709,8343
+horse,head,6,7734,2418
+horse,neck,0,0,0
+horse,torso,19,2427,2474
+horse,hindquarters,1,155,56
+horse,foreleg,7,2757,1836
+horse,hind leg,6,3541,1342
+horse,tail,1,95,217

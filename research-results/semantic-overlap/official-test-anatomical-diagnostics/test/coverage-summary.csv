@@ -1,0 +1,5 @@
+split,source_species,source_meshes,unique_source_vertices,unique_reliable_vertices,pairs,directions,mapped,both_reliable,similarity_pairs,similarity_directions,similarity_category_directions,similarity_queries,mapped_annotated_gt,retrieval_directions,retrieval_queries,retrieval_without_source_label,guaranteed_queries,overlap_groups,overlap_positive,overlap_negative
+test,all,89,227335,163190,50,100,120931,58426,40,73,125,79533,82974,87,79880,23476,0,88,37347,16693
+test,cougar,16,42209,31040,17,17,26221,15355,14,14,30,19099,19249,14,17470,3398,0,20,8897,3323
+test,hippo,32,80730,51554,38,38,40374,17721,28,28,41,24000,29097,34,28660,11070,0,28,11741,5027
+test,horse,41,104396,80596,45,45,54336,25350,31,31,54,36434,34628,39,33750,9008,0,40,16709,8343

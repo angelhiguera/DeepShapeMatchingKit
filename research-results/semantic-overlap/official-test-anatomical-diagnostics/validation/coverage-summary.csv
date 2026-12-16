@@ -1,0 +1,7 @@
+split,source_species,source_meshes,unique_source_vertices,unique_reliable_vertices,pairs,directions,mapped,both_reliable,similarity_pairs,similarity_directions,similarity_category_directions,similarity_queries,mapped_annotated_gt,retrieval_directions,retrieval_queries,retrieval_without_source_label,guaranteed_queries,overlap_groups,overlap_positive,overlap_negative
+validation,all,18,44698,30822,9,18,13594,5663,6,11,23,9811,8797,15,8480,3029,0,21,5379,3270
+validation,cow,5,12268,9691,5,5,3469,1374,3,3,6,2413,2166,4,1940,778,0,6,1638,1106
+validation,dog,5,12004,9301,4,5,3372,1494,2,2,5,3173,1647,3,1556,62,0,4,943,867
+validation,fox,2,5238,2337,2,2,846,175,1,1,1,308,582,2,582,407,0,1,186,122
+validation,lion,2,4932,2327,2,2,2681,1546,2,2,5,1923,2585,2,2585,1039,0,4,1422,371
+validation,wolf,4,10256,7166,4,4,3226,1074,3,3,6,1994,1817,4,1817,743,0,6,1190,804

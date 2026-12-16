@@ -1,0 +1,701 @@
+source,target,category,positive,negative,target_annotated,eligible
+cuts_14_horse_02,cuts_0_cougar_04,head,0,0,0,False
+cuts_14_horse_02,cuts_0_cougar_04,neck,0,0,0,False
+cuts_14_horse_02,cuts_0_cougar_04,torso,0,0,414,False
+cuts_14_horse_02,cuts_0_cougar_04,hindquarters,0,0,0,False
+cuts_14_horse_02,cuts_0_cougar_04,foreleg,0,0,688,False
+cuts_14_horse_02,cuts_0_cougar_04,hind leg,364,0,1218,False
+cuts_14_horse_02,cuts_0_cougar_04,tail,289,0,465,False
+cuts_0_cougar_04,cuts_14_horse_02,head,0,0,0,False
+cuts_0_cougar_04,cuts_14_horse_02,neck,0,0,0,False
+cuts_0_cougar_04,cuts_14_horse_02,torso,376,38,0,False
+cuts_0_cougar_04,cuts_14_horse_02,hindquarters,0,0,0,False
+cuts_0_cougar_04,cuts_14_horse_02,foreleg,0,688,0,False
+cuts_0_cougar_04,cuts_14_horse_02,hind leg,1066,152,364,True
+cuts_0_cougar_04,cuts_14_horse_02,tail,465,0,289,False
+cuts_23_horse_05,cuts_0_hippo_01,head,0,0,0,False
+cuts_23_horse_05,cuts_0_hippo_01,neck,0,0,0,False
+cuts_23_horse_05,cuts_0_hippo_01,torso,234,258,360,True
+cuts_23_horse_05,cuts_0_hippo_01,hindquarters,334,0,238,False
+cuts_23_horse_05,cuts_0_hippo_01,foreleg,0,0,442,False
+cuts_23_horse_05,cuts_0_hippo_01,hind leg,700,170,847,True
+cuts_23_horse_05,cuts_0_hippo_01,tail,380,0,0,False
+cuts_0_hippo_01,cuts_23_horse_05,head,0,0,0,False
+cuts_0_hippo_01,cuts_23_horse_05,neck,0,0,0,False
+cuts_0_hippo_01,cuts_23_horse_05,torso,275,85,492,True
+cuts_0_hippo_01,cuts_23_horse_05,hindquarters,238,0,334,False
+cuts_0_hippo_01,cuts_23_horse_05,foreleg,38,404,0,False
+cuts_0_hippo_01,cuts_23_horse_05,hind leg,847,0,870,False
+cuts_0_hippo_01,cuts_23_horse_05,tail,0,0,380,False
+cuts_22_horse_06,cuts_0_hippo_05,head,0,0,1597,False
+cuts_22_horse_06,cuts_0_hippo_05,neck,0,0,0,False
+cuts_22_horse_06,cuts_0_hippo_05,torso,70,222,264,True
+cuts_22_horse_06,cuts_0_hippo_05,hindquarters,0,189,0,False
+cuts_22_horse_06,cuts_0_hippo_05,foreleg,486,469,279,True
+cuts_22_horse_06,cuts_0_hippo_05,hind leg,0,870,0,False
+cuts_22_horse_06,cuts_0_hippo_05,tail,0,307,0,False
+cuts_0_hippo_05,cuts_22_horse_06,head,0,1597,0,False
+cuts_0_hippo_05,cuts_22_horse_06,neck,0,0,0,False
+cuts_0_hippo_05,cuts_22_horse_06,torso,88,176,292,True
+cuts_0_hippo_05,cuts_22_horse_06,hindquarters,0,0,189,False
+cuts_0_hippo_05,cuts_22_horse_06,foreleg,279,0,955,False
+cuts_0_hippo_05,cuts_22_horse_06,hind leg,0,0,870,False
+cuts_0_hippo_05,cuts_22_horse_06,tail,0,0,307,False
+cuts_9_cougar_03,cuts_0_horse_04,head,1068,0,1984,False
+cuts_9_cougar_03,cuts_0_horse_04,neck,0,0,216,False
+cuts_9_cougar_03,cuts_0_horse_04,torso,176,3,90,True
+cuts_9_cougar_03,cuts_0_horse_04,hindquarters,0,0,0,False
+cuts_9_cougar_03,cuts_0_horse_04,foreleg,152,545,0,False
+cuts_9_cougar_03,cuts_0_horse_04,hind leg,0,0,0,False
+cuts_9_cougar_03,cuts_0_horse_04,tail,0,0,0,False
+cuts_0_horse_04,cuts_9_cougar_03,head,1984,0,1068,False
+cuts_0_horse_04,cuts_9_cougar_03,neck,216,0,0,False
+cuts_0_horse_04,cuts_9_cougar_03,torso,59,31,179,True
+cuts_0_horse_04,cuts_9_cougar_03,hindquarters,0,0,0,False
+cuts_0_horse_04,cuts_9_cougar_03,foreleg,0,0,697,False
+cuts_0_horse_04,cuts_9_cougar_03,hind leg,0,0,0,False
+cuts_0_horse_04,cuts_9_cougar_03,tail,0,0,0,False
+cuts_11_hippo_05,cuts_0_horse_07,head,0,1258,0,False
+cuts_11_hippo_05,cuts_0_horse_07,neck,0,0,0,False
+cuts_11_hippo_05,cuts_0_horse_07,torso,0,0,0,False
+cuts_11_hippo_05,cuts_0_horse_07,hindquarters,0,0,145,False
+cuts_11_hippo_05,cuts_0_horse_07,foreleg,277,260,481,True
+cuts_11_hippo_05,cuts_0_horse_07,hind leg,0,0,795,False
+cuts_11_hippo_05,cuts_0_horse_07,tail,0,0,337,False
+cuts_0_horse_07,cuts_11_hippo_05,head,0,0,1258,False
+cuts_0_horse_07,cuts_11_hippo_05,neck,0,0,0,False
+cuts_0_horse_07,cuts_11_hippo_05,torso,0,0,0,False
+cuts_0_horse_07,cuts_11_hippo_05,hindquarters,0,145,0,False
+cuts_0_horse_07,cuts_11_hippo_05,foreleg,481,0,537,False
+cuts_0_horse_07,cuts_11_hippo_05,hind leg,0,795,0,False
+cuts_0_horse_07,cuts_11_hippo_05,tail,0,337,0,False
+cuts_24_hippo_06,cuts_0_horse_07,head,0,0,0,False
+cuts_24_hippo_06,cuts_0_horse_07,neck,0,0,0,False
+cuts_24_hippo_06,cuts_0_horse_07,torso,171,196,0,False
+cuts_24_hippo_06,cuts_0_horse_07,hindquarters,169,40,145,True
+cuts_24_hippo_06,cuts_0_horse_07,foreleg,99,137,481,True
+cuts_24_hippo_06,cuts_0_horse_07,hind leg,861,14,795,True
+cuts_24_hippo_06,cuts_0_horse_07,tail,0,0,337,False
+cuts_0_horse_07,cuts_24_hippo_06,head,0,0,0,False
+cuts_0_horse_07,cuts_24_hippo_06,neck,0,0,0,False
+cuts_0_horse_07,cuts_24_hippo_06,torso,0,0,367,False
+cuts_0_horse_07,cuts_24_hippo_06,hindquarters,145,0,209,False
+cuts_0_horse_07,cuts_24_hippo_06,foreleg,93,388,236,True
+cuts_0_horse_07,cuts_24_hippo_06,hind leg,795,0,875,False
+cuts_0_horse_07,cuts_24_hippo_06,tail,337,0,0,False
+cuts_7_horse_06,cuts_10_cougar_03,head,1957,0,1449,False
+cuts_7_horse_06,cuts_10_cougar_03,neck,253,0,0,False
+cuts_7_horse_06,cuts_10_cougar_03,torso,122,41,0,False
+cuts_7_horse_06,cuts_10_cougar_03,hindquarters,0,0,0,False
+cuts_7_horse_06,cuts_10_cougar_03,foreleg,0,0,669,False
+cuts_7_horse_06,cuts_10_cougar_03,hind leg,0,0,0,False
+cuts_7_horse_06,cuts_10_cougar_03,tail,0,268,0,False
+cuts_10_cougar_03,cuts_7_horse_06,head,1449,0,1957,False
+cuts_10_cougar_03,cuts_7_horse_06,neck,0,0,253,False
+cuts_10_cougar_03,cuts_7_horse_06,torso,0,0,163,False
+cuts_10_cougar_03,cuts_7_horse_06,hindquarters,0,0,0,False
+cuts_10_cougar_03,cuts_7_horse_06,foreleg,44,625,0,False
+cuts_10_cougar_03,cuts_7_horse_06,hind leg,0,0,0,False
+cuts_10_cougar_03,cuts_7_horse_06,tail,0,0,268,False
+cuts_18_cougar_02,cuts_10_hippo_03,head,676,486,1199,True
+cuts_18_cougar_02,cuts_10_hippo_03,neck,0,0,0,False
+cuts_18_cougar_02,cuts_10_hippo_03,torso,137,267,397,True
+cuts_18_cougar_02,cuts_10_hippo_03,hindquarters,0,0,431,False
+cuts_18_cougar_02,cuts_10_hippo_03,foreleg,348,444,305,True
+cuts_18_cougar_02,cuts_10_hippo_03,hind leg,0,0,364,False
+cuts_18_cougar_02,cuts_10_hippo_03,tail,0,0,0,False
+cuts_10_hippo_03,cuts_18_cougar_02,head,1198,1,1162,True
+cuts_10_hippo_03,cuts_18_cougar_02,neck,0,0,0,False
+cuts_10_hippo_03,cuts_18_cougar_02,torso,242,155,404,True
+cuts_10_hippo_03,cuts_18_cougar_02,hindquarters,0,431,0,False
+cuts_10_hippo_03,cuts_18_cougar_02,foreleg,305,0,792,False
+cuts_10_hippo_03,cuts_18_cougar_02,hind leg,0,364,0,False
+cuts_10_hippo_03,cuts_18_cougar_02,tail,0,0,0,False
+cuts_13_hippo_03,cuts_10_horse_05,head,1489,0,1802,False
+cuts_13_hippo_03,cuts_10_horse_05,neck,0,0,436,False
+cuts_13_hippo_03,cuts_10_horse_05,torso,120,250,0,False
+cuts_13_hippo_03,cuts_10_horse_05,hindquarters,0,0,0,False
+cuts_13_hippo_03,cuts_10_horse_05,foreleg,0,240,0,False
+cuts_13_hippo_03,cuts_10_horse_05,hind leg,0,455,0,False
+cuts_13_hippo_03,cuts_10_horse_05,tail,0,0,0,False
+cuts_10_horse_05,cuts_13_hippo_03,head,1253,549,1489,True
+cuts_10_horse_05,cuts_13_hippo_03,neck,169,267,0,False
+cuts_10_horse_05,cuts_13_hippo_03,torso,0,0,370,False
+cuts_10_horse_05,cuts_13_hippo_03,hindquarters,0,0,0,False
+cuts_10_horse_05,cuts_13_hippo_03,foreleg,0,0,240,False
+cuts_10_horse_05,cuts_13_hippo_03,hind leg,0,0,455,False
+cuts_10_horse_05,cuts_13_hippo_03,tail,0,0,0,False
+cuts_12_horse_10,cuts_11_cougar_03,head,0,0,1283,False
+cuts_12_horse_10,cuts_11_cougar_03,neck,0,0,0,False
+cuts_12_horse_10,cuts_11_cougar_03,torso,273,116,0,False
+cuts_12_horse_10,cuts_11_cougar_03,hindquarters,0,0,0,False
+cuts_12_horse_10,cuts_11_cougar_03,foreleg,0,0,820,False
+cuts_12_horse_10,cuts_11_cougar_03,hind leg,0,0,0,False
+cuts_12_horse_10,cuts_11_cougar_03,tail,0,0,0,False
+cuts_11_cougar_03,cuts_12_horse_10,head,0,1283,0,False
+cuts_11_cougar_03,cuts_12_horse_10,neck,0,0,0,False
+cuts_11_cougar_03,cuts_12_horse_10,torso,0,0,389,False
+cuts_11_cougar_03,cuts_12_horse_10,hindquarters,0,0,0,False
+cuts_11_cougar_03,cuts_12_horse_10,foreleg,820,0,0,False
+cuts_11_cougar_03,cuts_12_horse_10,hind leg,0,0,0,False
+cuts_11_cougar_03,cuts_12_horse_10,tail,0,0,0,False
+cuts_20_horse_01,cuts_11_hippo_01,head,0,0,2026,False
+cuts_20_horse_01,cuts_11_hippo_01,neck,0,0,0,False
+cuts_20_horse_01,cuts_11_hippo_01,torso,99,307,0,False
+cuts_20_horse_01,cuts_11_hippo_01,hindquarters,0,124,0,False
+cuts_20_horse_01,cuts_11_hippo_01,foreleg,830,28,526,True
+cuts_20_horse_01,cuts_11_hippo_01,hind leg,0,1020,0,False
+cuts_20_horse_01,cuts_11_hippo_01,tail,0,299,0,False
+cuts_11_hippo_01,cuts_20_horse_01,head,0,2026,0,False
+cuts_11_hippo_01,cuts_20_horse_01,neck,0,0,0,False
+cuts_11_hippo_01,cuts_20_horse_01,torso,0,0,406,False
+cuts_11_hippo_01,cuts_20_horse_01,hindquarters,0,0,124,False
+cuts_11_hippo_01,cuts_20_horse_01,foreleg,526,0,858,False
+cuts_11_hippo_01,cuts_20_horse_01,hind leg,0,0,1020,False
+cuts_11_hippo_01,cuts_20_horse_01,tail,0,0,299,False
+cuts_3_hippo_03,cuts_11_horse_07,head,0,0,1510,False
+cuts_3_hippo_03,cuts_11_horse_07,neck,0,0,116,False
+cuts_3_hippo_03,cuts_11_horse_07,torso,209,235,156,True
+cuts_3_hippo_03,cuts_11_horse_07,hindquarters,0,0,0,False
+cuts_3_hippo_03,cuts_11_horse_07,foreleg,0,0,310,False
+cuts_3_hippo_03,cuts_11_horse_07,hind leg,0,0,0,False
+cuts_3_hippo_03,cuts_11_horse_07,tail,0,0,0,False
+cuts_11_horse_07,cuts_3_hippo_03,head,0,1510,0,False
+cuts_11_horse_07,cuts_3_hippo_03,neck,57,59,0,False
+cuts_11_horse_07,cuts_3_hippo_03,torso,103,53,444,True
+cuts_11_horse_07,cuts_3_hippo_03,hindquarters,0,0,0,False
+cuts_11_horse_07,cuts_3_hippo_03,foreleg,310,0,0,False
+cuts_11_horse_07,cuts_3_hippo_03,hind leg,0,0,0,False
+cuts_11_horse_07,cuts_3_hippo_03,tail,0,0,0,False
+cuts_19_hippo_03,cuts_11_horse_08,head,0,1515,0,False
+cuts_19_hippo_03,cuts_11_horse_08,neck,0,0,0,False
+cuts_19_hippo_03,cuts_11_horse_08,torso,310,68,0,False
+cuts_19_hippo_03,cuts_11_horse_08,hindquarters,0,0,0,False
+cuts_19_hippo_03,cuts_11_horse_08,foreleg,236,0,0,False
+cuts_19_hippo_03,cuts_11_horse_08,hind leg,0,0,0,False
+cuts_19_hippo_03,cuts_11_horse_08,tail,0,0,0,False
+cuts_11_horse_08,cuts_19_hippo_03,head,0,0,1515,False
+cuts_11_horse_08,cuts_19_hippo_03,neck,0,0,0,False
+cuts_11_horse_08,cuts_19_hippo_03,torso,0,0,378,False
+cuts_11_horse_08,cuts_19_hippo_03,hindquarters,0,0,0,False
+cuts_11_horse_08,cuts_19_hippo_03,foreleg,0,0,236,False
+cuts_11_horse_08,cuts_19_hippo_03,hind leg,0,0,0,False
+cuts_11_horse_08,cuts_19_hippo_03,tail,0,0,0,False
+cuts_7_horse_10,cuts_12_hippo_01,head,481,266,1183,True
+cuts_7_horse_10,cuts_12_hippo_01,neck,0,0,0,False
+cuts_7_horse_10,cuts_12_hippo_01,torso,0,0,0,False
+cuts_7_horse_10,cuts_12_hippo_01,hindquarters,0,0,0,False
+cuts_7_horse_10,cuts_12_hippo_01,foreleg,0,0,564,False
+cuts_7_horse_10,cuts_12_hippo_01,hind leg,0,677,0,False
+cuts_7_horse_10,cuts_12_hippo_01,tail,0,299,0,False
+cuts_12_hippo_01,cuts_7_horse_10,head,22,1161,747,True
+cuts_12_hippo_01,cuts_7_horse_10,neck,0,0,0,False
+cuts_12_hippo_01,cuts_7_horse_10,torso,0,0,0,False
+cuts_12_hippo_01,cuts_7_horse_10,hindquarters,0,0,0,False
+cuts_12_hippo_01,cuts_7_horse_10,foreleg,0,564,0,False
+cuts_12_hippo_01,cuts_7_horse_10,hind leg,0,0,677,False
+cuts_12_hippo_01,cuts_7_horse_10,tail,0,0,299,False
+cuts_6_hippo_04,cuts_12_horse_06,head,971,97,1762,True
+cuts_6_hippo_04,cuts_12_horse_06,neck,0,0,0,False
+cuts_6_hippo_04,cuts_12_horse_06,torso,155,242,0,False
+cuts_6_hippo_04,cuts_12_horse_06,hindquarters,0,0,0,False
+cuts_6_hippo_04,cuts_12_horse_06,foreleg,0,0,462,False
+cuts_6_hippo_04,cuts_12_horse_06,hind leg,0,329,0,False
+cuts_6_hippo_04,cuts_12_horse_06,tail,0,0,0,False
+cuts_12_horse_06,cuts_6_hippo_04,head,1412,350,1068,True
+cuts_12_horse_06,cuts_6_hippo_04,neck,0,0,0,False
+cuts_12_horse_06,cuts_6_hippo_04,torso,0,0,397,False
+cuts_12_horse_06,cuts_6_hippo_04,hindquarters,0,0,0,False
+cuts_12_horse_06,cuts_6_hippo_04,foreleg,0,462,0,False
+cuts_12_horse_06,cuts_6_hippo_04,hind leg,0,0,329,False
+cuts_12_horse_06,cuts_6_hippo_04,tail,0,0,0,False
+cuts_13_hippo_04,cuts_12_horse_10,head,0,1176,0,False
+cuts_13_hippo_04,cuts_12_horse_10,neck,0,0,0,False
+cuts_13_hippo_04,cuts_12_horse_10,torso,0,0,389,False
+cuts_13_hippo_04,cuts_12_horse_10,hindquarters,0,0,0,False
+cuts_13_hippo_04,cuts_12_horse_10,foreleg,498,0,0,False
+cuts_13_hippo_04,cuts_12_horse_10,hind leg,0,0,0,False
+cuts_13_hippo_04,cuts_12_horse_10,tail,0,0,0,False
+cuts_12_horse_10,cuts_13_hippo_04,head,0,0,1176,False
+cuts_12_horse_10,cuts_13_hippo_04,neck,0,0,0,False
+cuts_12_horse_10,cuts_13_hippo_04,torso,226,163,0,False
+cuts_12_horse_10,cuts_13_hippo_04,hindquarters,0,0,0,False
+cuts_12_horse_10,cuts_13_hippo_04,foreleg,0,0,498,False
+cuts_12_horse_10,cuts_13_hippo_04,hind leg,0,0,0,False
+cuts_12_horse_10,cuts_13_hippo_04,tail,0,0,0,False
+cuts_16_horse_01,cuts_13_hippo_04,head,1872,177,1176,True
+cuts_16_horse_01,cuts_13_hippo_04,neck,109,169,0,False
+cuts_16_horse_01,cuts_13_hippo_04,torso,7,151,0,False
+cuts_16_horse_01,cuts_13_hippo_04,hindquarters,0,0,0,False
+cuts_16_horse_01,cuts_13_hippo_04,foreleg,0,0,498,False
+cuts_16_horse_01,cuts_13_hippo_04,hind leg,0,0,0,False
+cuts_16_horse_01,cuts_13_hippo_04,tail,0,0,0,False
+cuts_13_hippo_04,cuts_16_horse_01,head,1176,0,2049,False
+cuts_13_hippo_04,cuts_16_horse_01,neck,0,0,278,False
+cuts_13_hippo_04,cuts_16_horse_01,torso,0,0,158,False
+cuts_13_hippo_04,cuts_16_horse_01,hindquarters,0,0,0,False
+cuts_13_hippo_04,cuts_16_horse_01,foreleg,0,498,0,False
+cuts_13_hippo_04,cuts_16_horse_01,hind leg,0,0,0,False
+cuts_13_hippo_04,cuts_16_horse_01,tail,0,0,0,False
+cuts_7_horse_05,cuts_14_cougar_04,head,919,0,977,False
+cuts_7_horse_05,cuts_14_cougar_04,neck,0,0,0,False
+cuts_7_horse_05,cuts_14_cougar_04,torso,180,10,400,True
+cuts_7_horse_05,cuts_14_cougar_04,hindquarters,2,436,0,False
+cuts_7_horse_05,cuts_14_cougar_04,foreleg,0,0,467,False
+cuts_7_horse_05,cuts_14_cougar_04,hind leg,0,0,0,False
+cuts_7_horse_05,cuts_14_cougar_04,tail,0,178,0,False
+cuts_14_cougar_04,cuts_7_horse_05,head,759,218,919,True
+cuts_14_cougar_04,cuts_7_horse_05,neck,0,0,0,False
+cuts_14_cougar_04,cuts_7_horse_05,torso,362,38,190,True
+cuts_14_cougar_04,cuts_7_horse_05,hindquarters,0,0,438,False
+cuts_14_cougar_04,cuts_7_horse_05,foreleg,3,464,0,False
+cuts_14_cougar_04,cuts_7_horse_05,hind leg,0,0,0,False
+cuts_14_cougar_04,cuts_7_horse_05,tail,0,0,178,False
+cuts_18_hippo_03,cuts_14_horse_02,head,0,222,0,False
+cuts_18_hippo_03,cuts_14_horse_02,neck,0,0,0,False
+cuts_18_hippo_03,cuts_14_horse_02,torso,119,87,0,False
+cuts_18_hippo_03,cuts_14_horse_02,hindquarters,253,0,0,False
+cuts_18_hippo_03,cuts_14_horse_02,foreleg,0,249,0,False
+cuts_18_hippo_03,cuts_14_horse_02,hind leg,320,0,364,False
+cuts_18_hippo_03,cuts_14_horse_02,tail,0,0,289,False
+cuts_14_horse_02,cuts_18_hippo_03,head,0,0,222,False
+cuts_14_horse_02,cuts_18_hippo_03,neck,0,0,0,False
+cuts_14_horse_02,cuts_18_hippo_03,torso,0,0,206,False
+cuts_14_horse_02,cuts_18_hippo_03,hindquarters,0,0,253,False
+cuts_14_horse_02,cuts_18_hippo_03,foreleg,0,0,249,False
+cuts_14_horse_02,cuts_18_hippo_03,hind leg,364,0,320,False
+cuts_14_horse_02,cuts_18_hippo_03,tail,4,285,0,False
+cuts_20_hippo_05,cuts_14_horse_10,head,0,0,426,False
+cuts_20_hippo_05,cuts_14_horse_10,neck,0,0,405,False
+cuts_20_hippo_05,cuts_14_horse_10,torso,241,218,161,True
+cuts_20_hippo_05,cuts_14_horse_10,hindquarters,358,0,0,False
+cuts_20_hippo_05,cuts_14_horse_10,foreleg,0,539,0,False
+cuts_20_hippo_05,cuts_14_horse_10,hind leg,517,322,459,True
+cuts_20_hippo_05,cuts_14_horse_10,tail,0,0,314,False
+cuts_14_horse_10,cuts_20_hippo_05,head,0,426,0,False
+cuts_14_horse_10,cuts_20_hippo_05,neck,3,402,0,False
+cuts_14_horse_10,cuts_20_hippo_05,torso,120,41,459,True
+cuts_14_horse_10,cuts_20_hippo_05,hindquarters,0,0,358,False
+cuts_14_horse_10,cuts_20_hippo_05,foreleg,0,0,539,False
+cuts_14_horse_10,cuts_20_hippo_05,hind leg,459,0,839,False
+cuts_14_horse_10,cuts_20_hippo_05,tail,314,0,0,False
+cuts_23_hippo_02,cuts_15_horse_01,head,0,0,2072,False
+cuts_23_hippo_02,cuts_15_horse_01,neck,0,0,501,False
+cuts_23_hippo_02,cuts_15_horse_01,torso,123,247,0,False
+cuts_23_hippo_02,cuts_15_horse_01,hindquarters,0,396,0,False
+cuts_23_hippo_02,cuts_15_horse_01,foreleg,0,0,0,False
+cuts_23_hippo_02,cuts_15_horse_01,hind leg,0,856,0,False
+cuts_23_hippo_02,cuts_15_horse_01,tail,0,0,0,False
+cuts_15_horse_01,cuts_23_hippo_02,head,194,1878,0,False
+cuts_15_horse_01,cuts_23_hippo_02,neck,198,303,0,False
+cuts_15_horse_01,cuts_23_hippo_02,torso,0,0,370,False
+cuts_15_horse_01,cuts_23_hippo_02,hindquarters,0,0,396,False
+cuts_15_horse_01,cuts_23_hippo_02,foreleg,0,0,0,False
+cuts_15_horse_01,cuts_23_hippo_02,hind leg,0,0,856,False
+cuts_15_horse_01,cuts_23_hippo_02,tail,0,0,0,False
+cuts_25_hippo_01,cuts_15_horse_09,head,0,0,1413,False
+cuts_25_hippo_01,cuts_15_horse_09,neck,0,0,0,False
+cuts_25_hippo_01,cuts_15_horse_09,torso,239,147,0,False
+cuts_25_hippo_01,cuts_15_horse_09,hindquarters,174,62,0,False
+cuts_25_hippo_01,cuts_15_horse_09,foreleg,0,334,120,False
+cuts_25_hippo_01,cuts_15_horse_09,hind leg,144,196,246,True
+cuts_25_hippo_01,cuts_15_horse_09,tail,0,0,0,False
+cuts_15_horse_09,cuts_25_hippo_01,head,334,1079,0,False
+cuts_15_horse_09,cuts_25_hippo_01,neck,0,0,0,False
+cuts_15_horse_09,cuts_25_hippo_01,torso,0,0,386,False
+cuts_15_horse_09,cuts_25_hippo_01,hindquarters,0,0,236,False
+cuts_15_horse_09,cuts_25_hippo_01,foreleg,69,51,334,True
+cuts_15_horse_09,cuts_25_hippo_01,hind leg,246,0,340,False
+cuts_15_horse_09,cuts_25_hippo_01,tail,0,0,0,False
+cuts_3_horse_07,cuts_16_cougar_01,head,0,0,0,False
+cuts_3_horse_07,cuts_16_cougar_01,neck,0,0,0,False
+cuts_3_horse_07,cuts_16_cougar_01,torso,166,138,450,True
+cuts_3_horse_07,cuts_16_cougar_01,hindquarters,219,0,183,False
+cuts_3_horse_07,cuts_16_cougar_01,foreleg,4,848,0,False
+cuts_3_horse_07,cuts_16_cougar_01,hind leg,938,22,1180,True
+cuts_3_horse_07,cuts_16_cougar_01,tail,334,0,512,False
+cuts_16_cougar_01,cuts_3_horse_07,head,0,0,0,False
+cuts_16_cougar_01,cuts_3_horse_07,neck,0,0,0,False
+cuts_16_cougar_01,cuts_3_horse_07,torso,229,221,304,True
+cuts_16_cougar_01,cuts_3_horse_07,hindquarters,161,22,219,True
+cuts_16_cougar_01,cuts_3_horse_07,foreleg,0,0,852,False
+cuts_16_cougar_01,cuts_3_horse_07,hind leg,1130,50,960,True
+cuts_16_cougar_01,cuts_3_horse_07,tail,512,0,334,False
+cuts_4_cougar_04,cuts_16_hippo_01,head,1160,0,2109,False
+cuts_4_cougar_04,cuts_16_hippo_01,neck,0,0,0,False
+cuts_4_cougar_04,cuts_16_hippo_01,torso,0,0,0,False
+cuts_4_cougar_04,cuts_16_hippo_01,hindquarters,0,0,0,False
+cuts_4_cougar_04,cuts_16_hippo_01,foreleg,104,294,0,False
+cuts_4_cougar_04,cuts_16_hippo_01,hind leg,0,0,0,False
+cuts_4_cougar_04,cuts_16_hippo_01,tail,0,0,0,False
+cuts_16_hippo_01,cuts_4_cougar_04,head,1864,245,1160,True
+cuts_16_hippo_01,cuts_4_cougar_04,neck,0,0,0,False
+cuts_16_hippo_01,cuts_4_cougar_04,torso,0,0,0,False
+cuts_16_hippo_01,cuts_4_cougar_04,hindquarters,0,0,0,False
+cuts_16_hippo_01,cuts_4_cougar_04,foreleg,0,0,398,False
+cuts_16_hippo_01,cuts_4_cougar_04,hind leg,0,0,0,False
+cuts_16_hippo_01,cuts_4_cougar_04,tail,0,0,0,False
+cuts_4_hippo_04,cuts_16_horse_02,head,0,0,344,False
+cuts_4_hippo_04,cuts_16_horse_02,neck,0,0,0,False
+cuts_4_hippo_04,cuts_16_horse_02,torso,83,143,205,True
+cuts_4_hippo_04,cuts_16_horse_02,hindquarters,0,0,292,False
+cuts_4_hippo_04,cuts_16_horse_02,foreleg,0,0,0,False
+cuts_4_hippo_04,cuts_16_horse_02,hind leg,0,0,457,False
+cuts_4_hippo_04,cuts_16_horse_02,tail,0,0,287,False
+cuts_16_horse_02,cuts_4_hippo_04,head,0,344,0,False
+cuts_16_horse_02,cuts_4_hippo_04,neck,0,0,0,False
+cuts_16_horse_02,cuts_4_hippo_04,torso,83,122,226,True
+cuts_16_horse_02,cuts_4_hippo_04,hindquarters,43,249,0,False
+cuts_16_horse_02,cuts_4_hippo_04,foreleg,0,0,0,False
+cuts_16_horse_02,cuts_4_hippo_04,hind leg,438,19,0,False
+cuts_16_horse_02,cuts_4_hippo_04,tail,0,287,0,False
+cuts_4_hippo_01,cuts_16_horse_06,head,1617,1,1943,True
+cuts_4_hippo_01,cuts_16_horse_06,neck,0,0,259,False
+cuts_4_hippo_01,cuts_16_horse_06,torso,0,0,235,False
+cuts_4_hippo_01,cuts_16_horse_06,hindquarters,0,0,0,False
+cuts_4_hippo_01,cuts_16_horse_06,foreleg,0,229,0,False
+cuts_4_hippo_01,cuts_16_horse_06,hind leg,0,0,0,False
+cuts_4_hippo_01,cuts_16_horse_06,tail,0,0,0,False
+cuts_16_horse_06,cuts_4_hippo_01,head,1576,367,1618,True
+cuts_16_horse_06,cuts_4_hippo_01,neck,89,170,0,False
+cuts_16_horse_06,cuts_4_hippo_01,torso,150,85,0,False
+cuts_16_horse_06,cuts_4_hippo_01,hindquarters,0,0,0,False
+cuts_16_horse_06,cuts_4_hippo_01,foreleg,0,0,229,False
+cuts_16_horse_06,cuts_4_hippo_01,hind leg,0,0,0,False
+cuts_16_horse_06,cuts_4_hippo_01,tail,0,0,0,False
+cuts_22_cougar_04,cuts_16_horse_09,head,0,0,680,False
+cuts_22_cougar_04,cuts_16_horse_09,neck,0,0,0,False
+cuts_22_cougar_04,cuts_16_horse_09,torso,0,0,0,False
+cuts_22_cougar_04,cuts_16_horse_09,hindquarters,199,0,211,False
+cuts_22_cougar_04,cuts_16_horse_09,foreleg,0,0,0,False
+cuts_22_cougar_04,cuts_16_horse_09,hind leg,806,289,597,True
+cuts_22_cougar_04,cuts_16_horse_09,tail,457,0,326,False
+cuts_16_horse_09,cuts_22_cougar_04,head,0,680,0,False
+cuts_16_horse_09,cuts_22_cougar_04,neck,0,0,0,False
+cuts_16_horse_09,cuts_22_cougar_04,torso,0,0,0,False
+cuts_16_horse_09,cuts_22_cougar_04,hindquarters,155,56,199,True
+cuts_16_horse_09,cuts_22_cougar_04,foreleg,0,0,0,False
+cuts_16_horse_09,cuts_22_cougar_04,hind leg,575,22,1095,True
+cuts_16_horse_09,cuts_22_cougar_04,tail,326,0,457,False
+cuts_24_horse_08,cuts_17_hippo_02,head,0,1840,0,False
+cuts_24_horse_08,cuts_17_hippo_02,neck,0,0,0,False
+cuts_24_horse_08,cuts_17_hippo_02,torso,107,113,171,True
+cuts_24_horse_08,cuts_17_hippo_02,hindquarters,0,0,247,False
+cuts_24_horse_08,cuts_17_hippo_02,foreleg,0,0,241,False
+cuts_24_horse_08,cuts_17_hippo_02,hind leg,0,0,597,False
+cuts_24_horse_08,cuts_17_hippo_02,tail,0,0,0,False
+cuts_17_hippo_02,cuts_24_horse_08,head,0,0,1840,False
+cuts_17_hippo_02,cuts_24_horse_08,neck,0,0,0,False
+cuts_17_hippo_02,cuts_24_horse_08,torso,69,102,220,True
+cuts_17_hippo_02,cuts_24_horse_08,hindquarters,227,20,0,False
+cuts_17_hippo_02,cuts_24_horse_08,foreleg,0,241,0,False
+cuts_17_hippo_02,cuts_24_horse_08,hind leg,205,392,0,False
+cuts_17_hippo_02,cuts_24_horse_08,tail,0,0,0,False
+cuts_2_hippo_05,cuts_17_horse_10,head,0,0,1967,False
+cuts_2_hippo_05,cuts_17_horse_10,neck,0,0,294,False
+cuts_2_hippo_05,cuts_17_horse_10,torso,187,320,0,False
+cuts_2_hippo_05,cuts_17_horse_10,hindquarters,0,0,0,False
+cuts_2_hippo_05,cuts_17_horse_10,foreleg,0,0,376,False
+cuts_2_hippo_05,cuts_17_horse_10,hind leg,0,0,0,False
+cuts_2_hippo_05,cuts_17_horse_10,tail,0,0,0,False
+cuts_17_horse_10,cuts_2_hippo_05,head,12,1955,0,False
+cuts_17_horse_10,cuts_2_hippo_05,neck,10,284,0,False
+cuts_17_horse_10,cuts_2_hippo_05,torso,0,0,507,False
+cuts_17_horse_10,cuts_2_hippo_05,hindquarters,0,0,0,False
+cuts_17_horse_10,cuts_2_hippo_05,foreleg,376,0,0,False
+cuts_17_horse_10,cuts_2_hippo_05,hind leg,0,0,0,False
+cuts_17_horse_10,cuts_2_hippo_05,tail,0,0,0,False
+cuts_20_horse_03,cuts_18_cougar_01,head,0,0,1046,False
+cuts_20_horse_03,cuts_18_cougar_01,neck,0,0,0,False
+cuts_20_horse_03,cuts_18_cougar_01,torso,122,269,445,True
+cuts_20_horse_03,cuts_18_cougar_01,hindquarters,0,113,0,False
+cuts_20_horse_03,cuts_18_cougar_01,foreleg,577,197,567,True
+cuts_20_horse_03,cuts_18_cougar_01,hind leg,0,1073,0,False
+cuts_20_horse_03,cuts_18_cougar_01,tail,0,289,0,False
+cuts_18_cougar_01,cuts_20_horse_03,head,0,1046,0,False
+cuts_18_cougar_01,cuts_20_horse_03,neck,0,0,0,False
+cuts_18_cougar_01,cuts_20_horse_03,torso,169,276,391,True
+cuts_18_cougar_01,cuts_20_horse_03,hindquarters,0,0,113,False
+cuts_18_cougar_01,cuts_20_horse_03,foreleg,545,22,774,True
+cuts_18_cougar_01,cuts_20_horse_03,hind leg,0,0,1073,False
+cuts_18_cougar_01,cuts_20_horse_03,tail,0,0,289,False
+cuts_9_hippo_03,cuts_18_cougar_02,head,0,0,1162,False
+cuts_9_hippo_03,cuts_18_cougar_02,neck,0,0,0,False
+cuts_9_hippo_03,cuts_18_cougar_02,torso,258,485,404,True
+cuts_9_hippo_03,cuts_18_cougar_02,hindquarters,0,277,0,False
+cuts_9_hippo_03,cuts_18_cougar_02,foreleg,224,0,792,False
+cuts_9_hippo_03,cuts_18_cougar_02,hind leg,0,635,0,False
+cuts_9_hippo_03,cuts_18_cougar_02,tail,0,0,0,False
+cuts_18_cougar_02,cuts_9_hippo_03,head,0,1162,0,False
+cuts_18_cougar_02,cuts_9_hippo_03,neck,0,0,0,False
+cuts_18_cougar_02,cuts_9_hippo_03,torso,280,124,743,True
+cuts_18_cougar_02,cuts_9_hippo_03,hindquarters,0,0,277,False
+cuts_18_cougar_02,cuts_9_hippo_03,foreleg,370,422,224,True
+cuts_18_cougar_02,cuts_9_hippo_03,hind leg,0,0,635,False
+cuts_18_cougar_02,cuts_9_hippo_03,tail,0,0,0,False
+cuts_3_horse_03,cuts_18_hippo_05,head,0,0,0,False
+cuts_3_horse_03,cuts_18_hippo_05,neck,0,0,0,False
+cuts_3_horse_03,cuts_18_hippo_05,torso,0,0,351,False
+cuts_3_horse_03,cuts_18_hippo_05,hindquarters,0,0,182,False
+cuts_3_horse_03,cuts_18_hippo_05,foreleg,0,0,273,False
+cuts_3_horse_03,cuts_18_hippo_05,hind leg,0,0,753,False
+cuts_3_horse_03,cuts_18_hippo_05,tail,0,0,0,False
+cuts_18_hippo_05,cuts_3_horse_03,head,0,0,0,False
+cuts_18_hippo_05,cuts_3_horse_03,neck,0,0,0,False
+cuts_18_hippo_05,cuts_3_horse_03,torso,144,207,0,False
+cuts_18_hippo_05,cuts_3_horse_03,hindquarters,0,182,0,False
+cuts_18_hippo_05,cuts_3_horse_03,foreleg,273,0,0,False
+cuts_18_hippo_05,cuts_3_horse_03,hind leg,0,753,0,False
+cuts_18_hippo_05,cuts_3_horse_03,tail,0,0,0,False
+cuts_6_horse_02,cuts_18_hippo_05,head,332,1711,0,False
+cuts_6_horse_02,cuts_18_hippo_05,neck,152,181,0,False
+cuts_6_horse_02,cuts_18_hippo_05,torso,0,0,351,False
+cuts_6_horse_02,cuts_18_hippo_05,hindquarters,0,0,182,False
+cuts_6_horse_02,cuts_18_hippo_05,foreleg,0,0,273,False
+cuts_6_horse_02,cuts_18_hippo_05,hind leg,0,0,753,False
+cuts_6_horse_02,cuts_18_hippo_05,tail,0,0,0,False
+cuts_18_hippo_05,cuts_6_horse_02,head,0,0,2043,False
+cuts_18_hippo_05,cuts_6_horse_02,neck,0,0,333,False
+cuts_18_hippo_05,cuts_6_horse_02,torso,114,237,0,False
+cuts_18_hippo_05,cuts_6_horse_02,hindquarters,167,15,0,False
+cuts_18_hippo_05,cuts_6_horse_02,foreleg,0,273,0,False
+cuts_18_hippo_05,cuts_6_horse_02,hind leg,4,749,0,False
+cuts_18_hippo_05,cuts_6_horse_02,tail,0,0,0,False
+cuts_5_cougar_02,cuts_18_horse_06,head,0,1421,0,False
+cuts_5_cougar_02,cuts_18_horse_06,neck,0,0,0,False
+cuts_5_cougar_02,cuts_18_horse_06,torso,0,0,278,False
+cuts_5_cougar_02,cuts_18_horse_06,hindquarters,0,0,0,False
+cuts_5_cougar_02,cuts_18_horse_06,foreleg,0,0,464,False
+cuts_5_cougar_02,cuts_18_horse_06,hind leg,0,0,1010,False
+cuts_5_cougar_02,cuts_18_horse_06,tail,142,0,312,False
+cuts_18_horse_06,cuts_5_cougar_02,head,0,0,1421,False
+cuts_18_horse_06,cuts_5_cougar_02,neck,0,0,0,False
+cuts_18_horse_06,cuts_5_cougar_02,torso,258,20,0,False
+cuts_18_horse_06,cuts_5_cougar_02,hindquarters,0,0,0,False
+cuts_18_horse_06,cuts_5_cougar_02,foreleg,13,451,0,False
+cuts_18_horse_06,cuts_5_cougar_02,hind leg,212,798,0,False
+cuts_18_horse_06,cuts_5_cougar_02,tail,95,217,142,True
+cuts_6_cougar_01,cuts_18_horse_06,head,0,0,0,False
+cuts_6_cougar_01,cuts_18_horse_06,neck,0,0,0,False
+cuts_6_cougar_01,cuts_18_horse_06,torso,326,84,278,True
+cuts_6_cougar_01,cuts_18_horse_06,hindquarters,346,0,0,False
+cuts_6_cougar_01,cuts_18_horse_06,foreleg,0,0,464,False
+cuts_6_cougar_01,cuts_18_horse_06,hind leg,612,0,1010,False
+cuts_6_cougar_01,cuts_18_horse_06,tail,523,0,312,False
+cuts_18_horse_06,cuts_6_cougar_01,head,0,0,0,False
+cuts_18_horse_06,cuts_6_cougar_01,neck,0,0,0,False
+cuts_18_horse_06,cuts_6_cougar_01,torso,111,167,410,True
+cuts_18_horse_06,cuts_6_cougar_01,hindquarters,0,0,346,False
+cuts_18_horse_06,cuts_6_cougar_01,foreleg,0,464,0,False
+cuts_18_horse_06,cuts_6_cougar_01,hind leg,584,426,612,True
+cuts_18_horse_06,cuts_6_cougar_01,tail,312,0,523,False
+cuts_1_cougar_01,cuts_18_horse_10,head,843,0,2070,False
+cuts_1_cougar_01,cuts_18_horse_10,neck,0,0,0,False
+cuts_1_cougar_01,cuts_18_horse_10,torso,0,125,0,False
+cuts_1_cougar_01,cuts_18_horse_10,hindquarters,0,0,0,False
+cuts_1_cougar_01,cuts_18_horse_10,foreleg,352,47,726,True
+cuts_1_cougar_01,cuts_18_horse_10,hind leg,0,0,0,False
+cuts_1_cougar_01,cuts_18_horse_10,tail,0,0,0,False
+cuts_18_horse_10,cuts_1_cougar_01,head,2070,0,843,False
+cuts_18_horse_10,cuts_1_cougar_01,neck,0,0,0,False
+cuts_18_horse_10,cuts_1_cougar_01,torso,0,0,125,False
+cuts_18_horse_10,cuts_1_cougar_01,hindquarters,0,0,0,False
+cuts_18_horse_10,cuts_1_cougar_01,foreleg,357,369,399,True
+cuts_18_horse_10,cuts_1_cougar_01,hind leg,0,0,0,False
+cuts_18_horse_10,cuts_1_cougar_01,tail,0,0,0,False
+cuts_8_horse_02,cuts_19_hippo_06,head,0,0,582,False
+cuts_8_horse_02,cuts_19_hippo_06,neck,0,0,0,False
+cuts_8_horse_02,cuts_19_hippo_06,torso,154,189,296,True
+cuts_8_horse_02,cuts_19_hippo_06,hindquarters,0,0,0,False
+cuts_8_horse_02,cuts_19_hippo_06,foreleg,0,342,0,False
+cuts_8_horse_02,cuts_19_hippo_06,hind leg,434,291,534,True
+cuts_8_horse_02,cuts_19_hippo_06,tail,291,0,0,False
+cuts_19_hippo_06,cuts_8_horse_02,head,0,582,0,False
+cuts_19_hippo_06,cuts_8_horse_02,neck,0,0,0,False
+cuts_19_hippo_06,cuts_8_horse_02,torso,158,138,343,True
+cuts_19_hippo_06,cuts_8_horse_02,hindquarters,0,0,0,False
+cuts_19_hippo_06,cuts_8_horse_02,foreleg,0,0,342,False
+cuts_19_hippo_06,cuts_8_horse_02,hind leg,534,0,725,False
+cuts_19_hippo_06,cuts_8_horse_02,tail,0,0,291,False
+cuts_23_hippo_06,cuts_1_horse_05,head,0,0,1820,False
+cuts_23_hippo_06,cuts_1_horse_05,neck,0,0,360,False
+cuts_23_hippo_06,cuts_1_horse_05,torso,327,93,0,False
+cuts_23_hippo_06,cuts_1_horse_05,hindquarters,0,0,0,False
+cuts_23_hippo_06,cuts_1_horse_05,foreleg,0,0,0,False
+cuts_23_hippo_06,cuts_1_horse_05,hind leg,17,555,0,False
+cuts_23_hippo_06,cuts_1_horse_05,tail,0,0,0,False
+cuts_1_horse_05,cuts_23_hippo_06,head,154,1666,0,False
+cuts_1_horse_05,cuts_23_hippo_06,neck,213,147,0,False
+cuts_1_horse_05,cuts_23_hippo_06,torso,0,0,420,False
+cuts_1_horse_05,cuts_23_hippo_06,hindquarters,0,0,0,False
+cuts_1_horse_05,cuts_23_hippo_06,foreleg,0,0,0,False
+cuts_1_horse_05,cuts_23_hippo_06,hind leg,0,0,572,False
+cuts_1_horse_05,cuts_23_hippo_06,tail,0,0,0,False
+cuts_23_hippo_06,cuts_21_cougar_04,head,0,0,0,False
+cuts_23_hippo_06,cuts_21_cougar_04,neck,0,0,0,False
+cuts_23_hippo_06,cuts_21_cougar_04,torso,33,387,0,False
+cuts_23_hippo_06,cuts_21_cougar_04,hindquarters,0,0,80,False
+cuts_23_hippo_06,cuts_21_cougar_04,foreleg,0,0,0,False
+cuts_23_hippo_06,cuts_21_cougar_04,hind leg,572,0,859,False
+cuts_23_hippo_06,cuts_21_cougar_04,tail,0,0,448,False
+cuts_21_cougar_04,cuts_23_hippo_06,head,0,0,0,False
+cuts_21_cougar_04,cuts_23_hippo_06,neck,0,0,0,False
+cuts_21_cougar_04,cuts_23_hippo_06,torso,0,0,420,False
+cuts_21_cougar_04,cuts_23_hippo_06,hindquarters,80,0,0,False
+cuts_21_cougar_04,cuts_23_hippo_06,foreleg,0,0,0,False
+cuts_21_cougar_04,cuts_23_hippo_06,hind leg,859,0,572,False
+cuts_21_cougar_04,cuts_23_hippo_06,tail,448,0,0,False
+cuts_23_horse_08,cuts_21_hippo_02,head,0,1248,0,False
+cuts_23_horse_08,cuts_21_hippo_02,neck,5,290,0,False
+cuts_23_horse_08,cuts_21_hippo_02,torso,195,43,262,True
+cuts_23_horse_08,cuts_21_hippo_02,hindquarters,0,0,174,False
+cuts_23_horse_08,cuts_21_hippo_02,foreleg,0,0,616,False
+cuts_23_horse_08,cuts_21_hippo_02,hind leg,0,0,905,False
+cuts_23_horse_08,cuts_21_hippo_02,tail,367,0,0,False
+cuts_21_hippo_02,cuts_23_horse_08,head,0,0,1248,False
+cuts_21_hippo_02,cuts_23_horse_08,neck,0,0,295,False
+cuts_21_hippo_02,cuts_23_horse_08,torso,197,65,238,True
+cuts_21_hippo_02,cuts_23_horse_08,hindquarters,163,11,0,False
+cuts_21_hippo_02,cuts_23_horse_08,foreleg,7,609,0,False
+cuts_21_hippo_02,cuts_23_horse_08,hind leg,381,524,0,False
+cuts_21_hippo_02,cuts_23_horse_08,tail,0,0,367,False
+cuts_7_hippo_05,cuts_21_horse_07,head,0,1475,0,False
+cuts_7_hippo_05,cuts_21_horse_07,neck,0,266,0,False
+cuts_7_hippo_05,cuts_21_horse_07,torso,68,62,131,True
+cuts_7_hippo_05,cuts_21_horse_07,hindquarters,0,0,0,False
+cuts_7_hippo_05,cuts_21_horse_07,foreleg,0,0,0,False
+cuts_7_hippo_05,cuts_21_horse_07,hind leg,289,0,721,False
+cuts_7_hippo_05,cuts_21_horse_07,tail,0,0,359,False
+cuts_21_horse_07,cuts_7_hippo_05,head,0,0,1475,False
+cuts_21_horse_07,cuts_7_hippo_05,neck,0,0,266,False
+cuts_21_horse_07,cuts_7_hippo_05,torso,98,33,130,True
+cuts_21_horse_07,cuts_7_hippo_05,hindquarters,0,0,0,False
+cuts_21_horse_07,cuts_7_hippo_05,foreleg,0,0,0,False
+cuts_21_horse_07,cuts_7_hippo_05,hind leg,310,411,289,True
+cuts_21_horse_07,cuts_7_hippo_05,tail,359,0,0,False
+cuts_4_horse_01,cuts_22_cougar_02,head,0,0,925,False
+cuts_4_horse_01,cuts_22_cougar_02,neck,0,0,0,False
+cuts_4_horse_01,cuts_22_cougar_02,torso,134,223,184,True
+cuts_4_horse_01,cuts_22_cougar_02,hindquarters,0,203,0,False
+cuts_4_horse_01,cuts_22_cougar_02,foreleg,808,0,729,False
+cuts_4_horse_01,cuts_22_cougar_02,hind leg,0,909,0,False
+cuts_4_horse_01,cuts_22_cougar_02,tail,0,304,0,False
+cuts_22_cougar_02,cuts_4_horse_01,head,0,925,0,False
+cuts_22_cougar_02,cuts_4_horse_01,neck,0,0,0,False
+cuts_22_cougar_02,cuts_4_horse_01,torso,113,71,357,True
+cuts_22_cougar_02,cuts_4_horse_01,hindquarters,0,0,203,False
+cuts_22_cougar_02,cuts_4_horse_01,foreleg,699,30,808,True
+cuts_22_cougar_02,cuts_4_horse_01,hind leg,0,0,909,False
+cuts_22_cougar_02,cuts_4_horse_01,tail,0,0,304,False
+cuts_8_horse_08,cuts_22_hippo_02,head,0,1364,0,False
+cuts_8_horse_08,cuts_22_hippo_02,neck,0,262,0,False
+cuts_8_horse_08,cuts_22_hippo_02,torso,0,0,229,False
+cuts_8_horse_08,cuts_22_hippo_02,hindquarters,0,0,170,False
+cuts_8_horse_08,cuts_22_hippo_02,foreleg,345,334,382,True
+cuts_8_horse_08,cuts_22_hippo_02,hind leg,0,0,614,False
+cuts_8_horse_08,cuts_22_hippo_02,tail,0,0,0,False
+cuts_22_hippo_02,cuts_8_horse_08,head,0,0,1364,False
+cuts_22_hippo_02,cuts_8_horse_08,neck,0,0,262,False
+cuts_22_hippo_02,cuts_8_horse_08,torso,26,203,0,False
+cuts_22_hippo_02,cuts_8_horse_08,hindquarters,0,170,0,False
+cuts_22_hippo_02,cuts_8_horse_08,foreleg,382,0,679,False
+cuts_22_hippo_02,cuts_8_horse_08,hind leg,0,614,0,False
+cuts_22_hippo_02,cuts_8_horse_08,tail,0,0,0,False
+cuts_4_hippo_04,cuts_22_horse_08,head,0,0,0,False
+cuts_4_hippo_04,cuts_22_horse_08,neck,0,0,0,False
+cuts_4_hippo_04,cuts_22_horse_08,torso,224,2,330,True
+cuts_4_hippo_04,cuts_22_horse_08,hindquarters,0,0,192,False
+cuts_4_hippo_04,cuts_22_horse_08,foreleg,0,0,412,False
+cuts_4_hippo_04,cuts_22_horse_08,hind leg,0,0,739,False
+cuts_4_hippo_04,cuts_22_horse_08,tail,0,0,367,False
+cuts_22_horse_08,cuts_4_hippo_04,head,0,0,0,False
+cuts_22_horse_08,cuts_4_hippo_04,neck,0,0,0,False
+cuts_22_horse_08,cuts_4_hippo_04,torso,201,129,226,True
+cuts_22_horse_08,cuts_4_hippo_04,hindquarters,15,177,0,False
+cuts_22_horse_08,cuts_4_hippo_04,foreleg,412,0,0,False
+cuts_22_horse_08,cuts_4_hippo_04,hind leg,500,239,0,False
+cuts_22_horse_08,cuts_4_hippo_04,tail,0,367,0,False
+cuts_9_horse_01,cuts_23_hippo_05,head,546,1503,0,False
+cuts_9_horse_01,cuts_23_hippo_05,neck,0,0,0,False
+cuts_9_horse_01,cuts_23_hippo_05,torso,0,0,276,False
+cuts_9_horse_01,cuts_23_hippo_05,hindquarters,0,0,413,False
+cuts_9_horse_01,cuts_23_hippo_05,foreleg,13,522,0,False
+cuts_9_horse_01,cuts_23_hippo_05,hind leg,0,0,760,False
+cuts_9_horse_01,cuts_23_hippo_05,tail,0,0,0,False
+cuts_23_hippo_05,cuts_9_horse_01,head,0,0,2049,False
+cuts_23_hippo_05,cuts_9_horse_01,neck,0,0,0,False
+cuts_23_hippo_05,cuts_9_horse_01,torso,33,243,0,False
+cuts_23_hippo_05,cuts_9_horse_01,hindquarters,0,413,0,False
+cuts_23_hippo_05,cuts_9_horse_01,foreleg,0,0,535,False
+cuts_23_hippo_05,cuts_9_horse_01,hind leg,0,760,0,False
+cuts_23_hippo_05,cuts_9_horse_01,tail,0,0,0,False
+cuts_2_hippo_05,cuts_23_horse_01,head,0,0,366,False
+cuts_2_hippo_05,cuts_23_horse_01,neck,0,0,246,False
+cuts_2_hippo_05,cuts_23_horse_01,torso,220,287,333,True
+cuts_2_hippo_05,cuts_23_horse_01,hindquarters,0,0,280,False
+cuts_2_hippo_05,cuts_23_horse_01,foreleg,0,0,0,False
+cuts_2_hippo_05,cuts_23_horse_01,hind leg,0,0,767,False
+cuts_2_hippo_05,cuts_23_horse_01,tail,0,0,289,False
+cuts_23_horse_01,cuts_2_hippo_05,head,0,366,0,False
+cuts_23_horse_01,cuts_2_hippo_05,neck,8,238,0,False
+cuts_23_horse_01,cuts_2_hippo_05,torso,194,139,507,True
+cuts_23_horse_01,cuts_2_hippo_05,hindquarters,174,106,0,False
+cuts_23_horse_01,cuts_2_hippo_05,foreleg,0,0,0,False
+cuts_23_horse_01,cuts_2_hippo_05,hind leg,743,24,0,False
+cuts_23_horse_01,cuts_2_hippo_05,tail,0,289,0,False
+cuts_4_horse_06,cuts_25_hippo_02,head,0,0,0,False
+cuts_4_horse_06,cuts_25_hippo_02,neck,0,0,0,False
+cuts_4_horse_06,cuts_25_hippo_02,torso,91,175,283,True
+cuts_4_horse_06,cuts_25_hippo_02,hindquarters,0,0,186,False
+cuts_4_horse_06,cuts_25_hippo_02,foreleg,0,0,0,False
+cuts_4_horse_06,cuts_25_hippo_02,hind leg,0,0,629,False
+cuts_4_horse_06,cuts_25_hippo_02,tail,0,0,220,False
+cuts_25_hippo_02,cuts_4_horse_06,head,0,0,0,False
+cuts_25_hippo_02,cuts_4_horse_06,neck,0,0,0,False
+cuts_25_hippo_02,cuts_4_horse_06,torso,154,129,266,True
+cuts_25_hippo_02,cuts_4_horse_06,hindquarters,135,51,0,False
+cuts_25_hippo_02,cuts_4_horse_06,foreleg,0,0,0,False
+cuts_25_hippo_02,cuts_4_horse_06,hind leg,600,29,0,False
+cuts_25_hippo_02,cuts_4_horse_06,tail,13,207,0,False
+cuts_6_horse_08,cuts_2_hippo_03,head,1140,709,1347,True
+cuts_6_horse_08,cuts_2_hippo_03,neck,37,131,0,False
+cuts_6_horse_08,cuts_2_hippo_03,torso,5,119,214,True
+cuts_6_horse_08,cuts_2_hippo_03,hindquarters,0,0,0,False
+cuts_6_horse_08,cuts_2_hippo_03,foreleg,0,0,465,False
+cuts_6_horse_08,cuts_2_hippo_03,hind leg,0,0,0,False
+cuts_6_horse_08,cuts_2_hippo_03,tail,0,0,0,False
+cuts_2_hippo_03,cuts_6_horse_08,head,1346,1,1849,True
+cuts_2_hippo_03,cuts_6_horse_08,neck,0,0,168,False
+cuts_2_hippo_03,cuts_6_horse_08,torso,22,192,124,True
+cuts_2_hippo_03,cuts_6_horse_08,hindquarters,0,0,0,False
+cuts_2_hippo_03,cuts_6_horse_08,foreleg,0,465,0,False
+cuts_2_hippo_03,cuts_6_horse_08,hind leg,0,0,0,False
+cuts_2_hippo_03,cuts_6_horse_08,tail,0,0,0,False
+cuts_6_horse_10,cuts_3_hippo_04,head,1299,827,0,False
+cuts_6_horse_10,cuts_3_hippo_04,neck,0,223,0,False
+cuts_6_horse_10,cuts_3_hippo_04,torso,0,0,0,False
+cuts_6_horse_10,cuts_3_hippo_04,hindquarters,0,0,0,False
+cuts_6_horse_10,cuts_3_hippo_04,foreleg,0,0,0,False
+cuts_6_horse_10,cuts_3_hippo_04,hind leg,0,0,0,False
+cuts_6_horse_10,cuts_3_hippo_04,tail,0,0,0,False
+cuts_3_hippo_04,cuts_6_horse_10,head,0,0,2126,False
+cuts_3_hippo_04,cuts_6_horse_10,neck,0,0,223,False
+cuts_3_hippo_04,cuts_6_horse_10,torso,0,0,0,False
+cuts_3_hippo_04,cuts_6_horse_10,hindquarters,0,0,0,False
+cuts_3_hippo_04,cuts_6_horse_10,foreleg,0,0,0,False
+cuts_3_hippo_04,cuts_6_horse_10,hind leg,0,0,0,False
+cuts_3_hippo_04,cuts_6_horse_10,tail,0,0,0,False
+cuts_9_cougar_02,cuts_4_hippo_04,head,0,0,0,False
+cuts_9_cougar_02,cuts_4_hippo_04,neck,0,0,0,False
+cuts_9_cougar_02,cuts_4_hippo_04,torso,193,57,226,True
+cuts_9_cougar_02,cuts_4_hippo_04,hindquarters,0,0,0,False
+cuts_9_cougar_02,cuts_4_hippo_04,foreleg,0,0,0,False
+cuts_9_cougar_02,cuts_4_hippo_04,hind leg,693,712,0,False
+cuts_9_cougar_02,cuts_4_hippo_04,tail,0,495,0,False
+cuts_4_hippo_04,cuts_9_cougar_02,head,0,0,0,False
+cuts_4_hippo_04,cuts_9_cougar_02,neck,0,0,0,False
+cuts_4_hippo_04,cuts_9_cougar_02,torso,148,78,250,True
+cuts_4_hippo_04,cuts_9_cougar_02,hindquarters,0,0,0,False
+cuts_4_hippo_04,cuts_9_cougar_02,foreleg,0,0,0,False
+cuts_4_hippo_04,cuts_9_cougar_02,hind leg,0,0,1405,False
+cuts_4_hippo_04,cuts_9_cougar_02,tail,0,0,495,False

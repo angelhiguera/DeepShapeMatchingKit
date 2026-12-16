@@ -1,0 +1,85 @@
+split,source_species,category_a,category_b,distance,a_to_b,b_to_a,total,percent_of_mismatches
+test,all,hindquarters,hind leg,1,756,720,1476,30.116302795347888
+test,all,neck,torso,1,608,518,1126,22.974903081003877
+test,all,torso,foreleg,1,376,495,871,17.77188328912467
+test,all,torso,hindquarters,1,168,206,374,7.631095694756172
+test,all,hindquarters,tail,1,120,189,309,6.30483574780657
+test,all,head,torso,2,166,60,226,4.611303815547847
+test,all,torso,hind leg,2,100,125,225,4.590899816364007
+test,all,head,neck,1,65,85,150,3.060599877576005
+test,all,hind leg,tail,2,51,74,125,2.550499897980004
+test,all,head,foreleg,3,8,4,12,0.2448479902060804
+test,all,neck,foreleg,2,4,3,7,0.14282799428688023
+test,all,head,hindquarters,3,0,0,0,0.0
+test,all,head,hind leg,4,0,0,0,0.0
+test,all,head,tail,4,0,0,0,0.0
+test,all,neck,hindquarters,2,0,0,0,0.0
+test,all,neck,hind leg,3,0,0,0,0.0
+test,all,neck,tail,3,0,0,0,0.0
+test,all,torso,tail,2,0,0,0,0.0
+test,all,hindquarters,foreleg,2,0,0,0,0.0
+test,all,foreleg,hind leg,3,0,0,0,0.0
+test,all,foreleg,tail,3,0,0,0,0.0
+test,cougar,hindquarters,hind leg,1,209,228,437,44.36548223350254
+test,cougar,torso,foreleg,1,66,307,373,37.868020304568525
+test,cougar,hindquarters,tail,1,19,22,41,4.16243654822335
+test,cougar,neck,torso,1,0,35,35,3.553299492385787
+test,cougar,torso,hindquarters,1,30,3,33,3.350253807106599
+test,cougar,torso,hind leg,2,6,18,24,2.436548223350254
+test,cougar,hind leg,tail,2,1,20,21,2.1319796954314723
+test,cougar,head,neck,1,17,0,17,1.7258883248730965
+test,cougar,head,foreleg,3,4,0,4,0.40609137055837563
+test,cougar,head,torso,2,0,0,0,0.0
+test,cougar,head,hindquarters,3,0,0,0,0.0
+test,cougar,head,hind leg,4,0,0,0,0.0
+test,cougar,head,tail,4,0,0,0,0.0
+test,cougar,neck,hindquarters,2,0,0,0,0.0
+test,cougar,neck,foreleg,2,0,0,0,0.0
+test,cougar,neck,hind leg,3,0,0,0,0.0
+test,cougar,neck,tail,3,0,0,0,0.0
+test,cougar,torso,tail,2,0,0,0,0.0
+test,cougar,hindquarters,foreleg,2,0,0,0,0.0
+test,cougar,foreleg,hind leg,3,0,0,0,0.0
+test,cougar,foreleg,tail,3,0,0,0,0.0
+test,hippo,neck,torso,1,0,483,483,31.221719457013574
+test,hippo,hindquarters,hind leg,1,198,160,358,23.141564318034906
+test,hippo,torso,foreleg,1,143,52,195,12.605042016806722
+test,hippo,torso,hindquarters,1,25,158,183,11.829347123464771
+test,hippo,torso,hind leg,2,61,50,111,7.175177763413058
+test,hippo,hindquarters,tail,1,82,0,82,5.300581771170006
+test,hippo,head,torso,2,0,60,60,3.878474466709761
+test,hippo,head,neck,1,48,0,48,3.1027795733678087
+test,hippo,hind leg,tail,2,16,0,16,1.0342598577892697
+test,hippo,head,foreleg,3,4,4,8,0.5171299288946348
+test,hippo,neck,foreleg,2,0,3,3,0.19392372333548805
+test,hippo,head,hindquarters,3,0,0,0,0.0
+test,hippo,head,hind leg,4,0,0,0,0.0
+test,hippo,head,tail,4,0,0,0,0.0
+test,hippo,neck,hindquarters,2,0,0,0,0.0
+test,hippo,neck,hind leg,3,0,0,0,0.0
+test,hippo,neck,tail,3,0,0,0,0.0
+test,hippo,torso,tail,2,0,0,0,0.0
+test,hippo,hindquarters,foreleg,2,0,0,0,0.0
+test,hippo,foreleg,hind leg,3,0,0,0,0.0
+test,hippo,foreleg,tail,3,0,0,0,0.0
+test,horse,hindquarters,hind leg,1,349,332,681,28.746306458421273
+test,horse,neck,torso,1,608,0,608,25.664837484170537
+test,horse,torso,foreleg,1,167,136,303,12.790206838328409
+test,horse,hindquarters,tail,1,19,167,186,7.851414098775855
+test,horse,head,torso,2,166,0,166,7.007176023638666
+test,horse,torso,hindquarters,1,113,45,158,6.669480793583791
+test,horse,torso,hind leg,2,33,57,90,3.799071338117349
+test,horse,hind leg,tail,2,34,54,88,3.71464753060363
+test,horse,head,neck,1,0,85,85,3.588011819333052
+test,horse,neck,foreleg,2,4,0,4,0.16884761502743773
+test,horse,head,hindquarters,3,0,0,0,0.0
+test,horse,head,foreleg,3,0,0,0,0.0
+test,horse,head,hind leg,4,0,0,0,0.0
+test,horse,head,tail,4,0,0,0,0.0
+test,horse,neck,hindquarters,2,0,0,0,0.0
+test,horse,neck,hind leg,3,0,0,0,0.0
+test,horse,neck,tail,3,0,0,0,0.0
+test,horse,torso,tail,2,0,0,0,0.0
+test,horse,hindquarters,foreleg,2,0,0,0,0.0
+test,horse,foreleg,hind leg,3,0,0,0,0.0
+test,horse,foreleg,tail,3,0,0,0,0.0
