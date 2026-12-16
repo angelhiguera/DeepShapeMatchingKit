@@ -1,0 +1,169 @@
+group,source,target,category,model,seed,subset,comparisons,wins,ties,losses,auroc
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E2,1234,original,48752,19829,0,28923,0.40673203150639975
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E2,1234,same,41496,16724,0,24772,0.40302679776363987
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E2,1234,opposite,0,0,0,0,
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E2,1234,unresolved,7256,3105,0,4151,0.42792171995589856
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E2,42,original,48752,33597,0,15155,0.6891409583196587
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E2,42,same,41496,29031,0,12465,0.6996096009253904
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E2,42,opposite,0,0,0,0,
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E2,42,unresolved,7256,4566,0,2690,0.6292723263506064
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E2,2027,original,48752,32060,0,16692,0.6576140466032163
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E2,2027,same,41496,28272,0,13224,0.6813186813186813
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E2,2027,opposite,0,0,0,0,
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E2,2027,unresolved,7256,3788,0,3468,0.5220507166482911
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E5,1234,original,48752,19961,0,28791,0.40943961273383656
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E5,1234,same,41496,17464,0,24032,0.4208598419124735
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E5,1234,opposite,0,0,0,0,
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E5,1234,unresolved,7256,2497,0,4759,0.3441289966923925
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E5,42,original,48752,19267,0,29485,0.3952042993107975
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E5,42,same,41496,16785,0,24711,0.40449681897050316
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E5,42,opposite,0,0,0,0,
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E5,42,unresolved,7256,2482,0,4774,0.3420617420066152
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E5,2027,original,48752,18957,0,29795,0.38884558582212014
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E5,2027,same,41496,15841,0,25655,0.3817476383265857
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E5,2027,opposite,0,0,0,0,
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,E5,2027,unresolved,7256,3116,0,4140,0.4294377067254686
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E2,1234,original,91035,7763,0,83272,0.08527489427143406
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E2,1234,same,0,0,0,0,
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E2,1234,opposite,78496,6880,0,71616,0.08764777823073787
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E2,1234,unresolved,12539,883,0,11656,0.07042028869925832
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E2,42,original,91035,67648,0,23387,0.7430988081507113
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E2,42,same,0,0,0,0,
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E2,42,opposite,78496,57210,0,21286,0.7288269465960049
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E2,42,unresolved,12539,10438,0,2101,0.8324427785309834
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E2,2027,original,91035,4417,0,86618,0.0485198000768935
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E2,2027,same,0,0,0,0,
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E2,2027,opposite,78496,1786,0,76710,0.022752751732572362
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E2,2027,unresolved,12539,2631,0,9908,0.20982534492383761
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E5,1234,original,91035,45051,0,45984,0.4948755972977426
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E5,1234,same,0,0,0,0,
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E5,1234,opposite,78496,34200,0,44296,0.43569099062372607
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E5,1234,unresolved,12539,10851,0,1688,0.8653800143552117
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E5,42,original,91035,38369,0,52666,0.4214752567693744
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E5,42,same,0,0,0,0,
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E5,42,opposite,78496,35663,0,42833,0.4543288830004077
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E5,42,unresolved,12539,2706,0,9833,0.21580668314857643
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E5,2027,original,91035,83535,0,7500,0.9176141044653155
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E5,2027,same,0,0,0,0,
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E5,2027,opposite,78496,77951,0,545,0.99305697105585
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,E5,2027,unresolved,12539,5584,0,6955,0.4453305686258872
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E2,1234,original,112475,40802,0,71673,0.36276505890197824
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E2,1234,same,0,0,0,0,
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E2,1234,opposite,93500,29287,0,64213,0.31322994652406416
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E2,1234,unresolved,18975,11515,0,7460,0.6068511198945982
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E2,42,original,112475,37419,0,75056,0.33268726383640806
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E2,42,same,0,0,0,0,
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E2,42,opposite,93500,24026,0,69474,0.2569625668449198
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E2,42,unresolved,18975,13393,0,5582,0.7058234519104084
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E2,2027,original,112475,20974,0,91501,0.18647699488775282
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E2,2027,same,0,0,0,0,
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E2,2027,opposite,93500,19578,0,73922,0.2093903743315508
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E2,2027,unresolved,18975,1396,0,17579,0.07357048748353096
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E5,1234,original,112475,54087,0,58388,0.480880195599022
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E5,1234,same,0,0,0,0,
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E5,1234,opposite,93500,47080,0,46420,0.5035294117647059
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E5,1234,unresolved,18975,7007,0,11968,0.36927536231884056
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E5,42,original,112475,39203,0,73272,0.34854856634807735
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E5,42,same,0,0,0,0,
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E5,42,opposite,93500,31605,0,61895,0.33802139037433154
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E5,42,unresolved,18975,7598,0,11377,0.4004216073781291
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E5,2027,original,112475,37529,0,74946,0.33366525894643256
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E5,2027,same,0,0,0,0,
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E5,2027,opposite,93500,33832,0,59668,0.3618395721925134
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,E5,2027,unresolved,18975,3697,0,15278,0.1948353096179183
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E2,1234,original,44145,29140,0,15005,0.6600974062747763
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E2,1234,same,15470,4986,0,10484,0.32230122818358115
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E2,1234,opposite,19565,19432,0,133,0.9932021466905188
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E2,1234,unresolved,9110,4722,0,4388,0.5183315038419319
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E2,42,original,44145,16890,0,27255,0.38260278627251104
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E2,42,same,15470,7168,0,8302,0.4633484162895928
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E2,42,opposite,19565,7620,0,11945,0.3894709941221569
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E2,42,unresolved,9110,2102,0,7008,0.23073545554335895
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E2,2027,original,44145,12867,0,31278,0.291471287801563
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E2,2027,same,15470,8993,0,6477,0.5813186813186814
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E2,2027,opposite,19565,1257,0,18308,0.06424738052645029
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E2,2027,unresolved,9110,2617,0,6493,0.2872667398463227
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E5,1234,original,44145,12723,0,31422,0.28820931022765883
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E5,1234,same,15470,9769,0,5701,0.6314802844214609
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E5,1234,opposite,19565,39,0,19526,0.0019933554817275745
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E5,1234,unresolved,9110,2915,0,6195,0.3199780461031833
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E5,42,original,44145,24505,0,19640,0.5551025031147355
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E5,42,same,15470,14708,0,762,0.950743374272786
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E5,42,opposite,19565,3958,0,15607,0.2023000255558395
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E5,42,unresolved,9110,5839,0,3271,0.6409440175631175
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E5,2027,original,44145,5336,0,38809,0.12087439121078265
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E5,2027,same,15470,3843,0,11627,0.2484162895927602
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E5,2027,opposite,19565,0,0,19565,0.0
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,E5,2027,unresolved,9110,1493,0,7617,0.16388583973655324
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E2,1234,original,39416,20187,0,19229,0.5121524254110006
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E2,1234,same,23175,20072,0,3103,0.8661057173678532
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E2,1234,opposite,15862,0,0,15862,0.0
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E2,1234,unresolved,379,115,0,264,0.3034300791556728
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E2,42,original,39416,20971,0,18445,0.53204282524863
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E2,42,same,23175,11633,0,11542,0.5019633225458469
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E2,42,opposite,15862,9293,0,6569,0.5858655907199597
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E2,42,unresolved,379,45,0,334,0.11873350923482849
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E2,2027,original,39416,9730,0,29686,0.24685406941343616
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E2,2027,same,23175,9606,0,13569,0.41449838187702265
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E2,2027,opposite,15862,58,0,15804,0.0036565376371201614
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E2,2027,unresolved,379,66,0,313,0.1741424802110818
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E5,1234,original,39416,12304,0,27112,0.31215749949259186
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E5,1234,same,23175,12215,0,10960,0.5270765911542611
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E5,1234,opposite,15862,76,0,15786,0.004791325179674694
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E5,1234,unresolved,379,13,0,366,0.03430079155672823
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E5,42,original,39416,18424,0,20992,0.46742439618429066
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E5,42,same,23175,18021,0,5154,0.7776051779935275
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E5,42,opposite,15862,218,0,15644,0.013743538015382676
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E5,42,unresolved,379,185,0,194,0.48812664907651715
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E5,2027,original,39416,7078,0,32338,0.17957174751370003
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E5,2027,same,23175,7077,0,16098,0.30537216828478964
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E5,2027,opposite,15862,0,0,15862,0.0
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,E5,2027,unresolved,379,1,0,378,0.002638522427440633
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E2,1234,original,37323,9454,0,27869,0.2533022533022533
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E2,1234,same,31824,8935,0,22889,0.2807629462041227
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E2,1234,opposite,0,0,0,0,
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E2,1234,unresolved,5499,519,0,4980,0.09438079650845609
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E2,42,original,37323,35149,0,2174,0.9417517348551832
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E2,42,same,31824,30099,0,1725,0.9457956259426847
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E2,42,opposite,0,0,0,0,
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E2,42,unresolved,5499,5050,0,449,0.9183487906892163
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E2,2027,original,37323,33960,0,3363,0.9098947029981512
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E2,2027,same,31824,28473,0,3351,0.8947021116138764
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E2,2027,opposite,0,0,0,0,
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E2,2027,unresolved,5499,5487,0,12,0.9978177850518276
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E5,1234,original,37323,34267,0,3056,0.918120193982263
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E5,1234,same,31824,28768,0,3056,0.9039718451483157
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E5,1234,opposite,0,0,0,0,
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E5,1234,unresolved,5499,5499,0,0,1.0
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E5,42,original,37323,37133,0,190,0.9949093052541328
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E5,42,same,31824,31652,0,172,0.9945952740070387
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E5,42,opposite,0,0,0,0,
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E5,42,unresolved,5499,5481,0,18,0.9967266775777414
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E5,2027,original,37323,34943,0,2380,0.9362323500254535
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E5,2027,same,31824,29448,0,2376,0.9253393665158371
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E5,2027,opposite,0,0,0,0,
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,E5,2027,unresolved,5499,5495,0,4,0.9992725950172758
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E2,1234,original,81320,24803,0,56517,0.305004918839154
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E2,1234,same,0,0,0,0,
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E2,1234,opposite,61852,16157,0,45695,0.2612203324063894
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E2,1234,unresolved,19468,8646,0,10822,0.44411341688925415
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E2,42,original,81320,264,0,81056,0.003246433841613379
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E2,42,same,0,0,0,0,
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E2,42,opposite,61852,36,0,61816,0.0005820345340490202
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E2,42,unresolved,19468,228,0,19240,0.011711526607766592
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E2,2027,original,81320,23528,0,57792,0.28932611903590755
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E2,2027,same,0,0,0,0,
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E2,2027,opposite,61852,12468,0,49384,0.20157796029231068
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E2,2027,unresolved,19468,11060,0,8408,0.5681117731662215
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E5,1234,original,81320,42837,0,38483,0.5267707820954255
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E5,1234,same,0,0,0,0,
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E5,1234,opposite,61852,29500,0,32352,0.47694496540128045
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E5,1234,unresolved,19468,13337,0,6131,0.6850729402095747
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E5,42,original,81320,50906,0,30414,0.6259960649286769
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E5,42,same,0,0,0,0,
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E5,42,opposite,61852,36329,0,25523,0.5873536829851904
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E5,42,unresolved,19468,14577,0,4891,0.7487672077254982
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E5,2027,original,81320,50632,0,30688,0.6226266601082144
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E5,2027,same,0,0,0,0,
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E5,2027,opposite,61852,35918,0,25934,0.5807087887214641
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,E5,2027,unresolved,19468,14714,0,4754,0.7558043969591124

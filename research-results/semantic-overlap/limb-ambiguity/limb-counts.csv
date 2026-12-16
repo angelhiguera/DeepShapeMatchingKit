@@ -1,0 +1,29 @@
+group,source,target,category,assignment,positive,negative
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,A,247,168
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,B,0,0
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,attachment,30,8
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,mislabeled,0,0
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,A,0,352
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,B,223,0
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,attachment,32,5
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,mislabeled,0,0
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,A,340,0
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,B,0,275
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,attachment,69,0
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,mislabeled,0,0
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,A,238,65
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,B,301,0
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,attachment,6,16
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,mislabeled,0,0
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,A,225,103
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,B,154,0
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,attachment,0,1
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,mislabeled,0,0
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,A,272,117
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,B,0,0
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,attachment,47,0
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,mislabeled,0,0
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,A,0,329
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,B,188,0
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,attachment,26,51
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,mislabeled,0,0

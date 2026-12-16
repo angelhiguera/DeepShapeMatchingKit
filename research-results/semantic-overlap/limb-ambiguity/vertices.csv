@@ -1,0 +1,3889 @@
+group,source,target,category,source_vertex,assignment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,13,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,14,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,15,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,16,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,17,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,25,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,26,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,27,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,28,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,29,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,30,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,31,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,32,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,33,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,34,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,35,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,36,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,37,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,56,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,57,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,187,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,188,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,189,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,190,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,191,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,192,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,193,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,194,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,195,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,196,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,197,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,198,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,199,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,200,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,237,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,238,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,239,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,240,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,241,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,242,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,243,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,245,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,246,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,272,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,273,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,274,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,275,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,276,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,277,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,278,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,279,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,288,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,289,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,291,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,292,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,293,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,294,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,302,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,303,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,304,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,305,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,306,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,307,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,308,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,310,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,311,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,312,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,313,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,314,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,320,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,321,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,322,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,323,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,324,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,325,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,326,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,327,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,328,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,329,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,330,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,331,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,332,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,333,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,334,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,335,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,341,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,342,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,343,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,344,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,345,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,346,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,347,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,348,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,349,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,350,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,351,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,352,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,353,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,354,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,355,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,356,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,357,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,358,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,359,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,360,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,361,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,362,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,363,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,364,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,365,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,366,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,367,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,368,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,369,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,493,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,494,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,495,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,496,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,497,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,498,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,499,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,500,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,501,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,502,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,503,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,504,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,519,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,520,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,521,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,522,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,523,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,524,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,525,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,526,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,527,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,711,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,712,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,713,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,714,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,715,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,716,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,717,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,718,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,719,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,720,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,721,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,722,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,723,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,724,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,725,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,726,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,727,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,728,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,729,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,730,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,731,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,732,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,733,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,734,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,735,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,736,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,737,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,738,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,739,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,740,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,741,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,742,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,784,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,785,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,786,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,787,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,788,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,789,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,790,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,791,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,794,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,795,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,796,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,797,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,805,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,806,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,813,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,814,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,815,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,816,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,817,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,818,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,893,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,894,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,895,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,896,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,897,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,899,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,900,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,901,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,902,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,903,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,904,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,905,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,906,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,907,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,908,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1028,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1030,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1031,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1069,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1070,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1071,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1072,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1073,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1074,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1075,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1213,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1214,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1215,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1220,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1223,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1224,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1231,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1232,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1233,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1234,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1235,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1328,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1329,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1330,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1331,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1332,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1333,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1334,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1335,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1336,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1337,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1338,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1339,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1340,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1341,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1342,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1343,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1344,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1345,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1346,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1347,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1348,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1349,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1350,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1351,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1352,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1353,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1354,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1355,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1356,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1357,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1358,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1359,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1360,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1361,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1362,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1363,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1365,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1366,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1367,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1368,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1369,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1370,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1371,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1372,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1373,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1374,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1375,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1376,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1377,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1378,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1379,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1380,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1381,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1382,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1408,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1409,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1410,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1411,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1412,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1596,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1597,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1598,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1599,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1600,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1601,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1607,attachment
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1817,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1818,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1819,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1820,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1821,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1822,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1823,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1824,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1883,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1884,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1885,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1886,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1887,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1888,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1889,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1890,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1891,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1892,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1893,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,1894,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2037,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2038,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2039,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2040,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2041,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2094,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2095,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2096,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2097,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2098,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2099,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2100,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2101,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2102,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2103,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2104,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2105,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2106,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2107,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2108,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2109,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2110,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2111,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2112,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2113,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2114,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2115,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2116,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2117,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2118,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2119,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2120,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2121,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2122,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2123,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2124,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2125,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2126,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2127,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2128,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2129,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2130,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2131,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2132,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2133,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2134,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2135,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2136,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2137,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2138,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2139,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2140,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2141,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2142,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2143,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2144,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2145,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2146,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2147,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2148,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2149,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2150,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2151,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2152,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2153,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2154,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2155,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2156,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2157,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2158,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2159,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2160,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2161,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2162,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2163,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2164,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2165,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2166,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2167,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2168,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2169,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2170,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2171,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2172,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2173,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2174,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2175,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2176,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2177,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2178,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2179,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2180,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2181,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2182,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2183,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2184,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2185,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2186,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2187,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2188,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2189,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2190,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2191,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2192,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2193,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2194,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2195,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2196,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2197,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2198,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2199,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2200,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2201,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2202,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2203,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2204,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2205,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2206,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2207,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2208,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2209,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2210,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2211,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2212,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2213,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2214,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2215,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2216,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2217,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2218,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2219,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2220,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2221,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2375,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2376,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2395,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2396,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2407,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2462,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2512,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2513,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2514,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2515,A
+1,cuts_9_lion_05,cuts_13_dog_07,foreleg,2516,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,33,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,34,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,35,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,36,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,38,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,41,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,43,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,46,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,47,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,48,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,49,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,109,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,110,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,165,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,221,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,222,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,223,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,224,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,225,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,226,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,227,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,228,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,229,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,230,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,231,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,232,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,233,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,234,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,235,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,236,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,237,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,238,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,269,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,270,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,271,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,272,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,275,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,279,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,296,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,297,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,298,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,299,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,300,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,301,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,302,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,303,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,315,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,316,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,317,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,320,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,322,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,323,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,324,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,325,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,326,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,327,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,328,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,329,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,330,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,331,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,332,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,333,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,334,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,335,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,336,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,337,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,338,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,339,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,340,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,341,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,342,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,343,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,344,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,345,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,346,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,347,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,348,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,349,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,350,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,351,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,352,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,353,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,354,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,355,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,356,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,357,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,358,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,359,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,360,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,361,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,362,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,363,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,364,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,365,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,439,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,440,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,441,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,442,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,443,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,444,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,445,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,446,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,447,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,448,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,449,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,450,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,451,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,452,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,453,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,454,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,455,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,456,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,457,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,458,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,459,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,460,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,461,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,462,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,463,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,464,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,465,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,466,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,467,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,468,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,469,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,470,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,471,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,472,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,571,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,572,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,573,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,574,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,575,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,576,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,577,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,578,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,579,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,580,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,581,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,582,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,583,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,584,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,585,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,586,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,587,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,727,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,728,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,758,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,759,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,778,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,853,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,854,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,855,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,856,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,857,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,858,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,859,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,860,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,861,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,862,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,863,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,864,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,865,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,866,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,867,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,868,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,869,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,870,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,871,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,872,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,873,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,874,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,875,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,876,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,877,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,878,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,879,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,880,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,881,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,882,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,883,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,884,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,885,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,886,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,887,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,888,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,889,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,890,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,891,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,892,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,893,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,894,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,895,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,896,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,897,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,898,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,899,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,900,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,901,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,902,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,903,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,904,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,905,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,906,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,907,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1047,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1048,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1049,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1050,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1051,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1052,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1053,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1054,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1055,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1056,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1057,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1058,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1059,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1060,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1061,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1062,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1063,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1064,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1065,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1066,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1067,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1068,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1069,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1070,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1071,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1072,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1242,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1243,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1244,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1245,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1246,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1247,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1248,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1249,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1250,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1251,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1252,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1253,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1254,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1255,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1256,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1257,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1258,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1259,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1260,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1284,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1293,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1297,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1298,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1299,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1300,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1301,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1302,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1303,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1304,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1305,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1306,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1307,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1308,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1310,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1311,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1312,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1576,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1577,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1578,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1579,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1580,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1582,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1583,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1585,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1586,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1587,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1588,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1589,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1591,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1592,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1593,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1596,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1598,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1599,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1600,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1601,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1602,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1740,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1741,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1742,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1743,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1744,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1745,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1746,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1747,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1748,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1749,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1750,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1751,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1752,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1754,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1755,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1756,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1757,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1758,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1759,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1760,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1761,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1763,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1764,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1765,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1766,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1767,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1768,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1769,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1770,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1771,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1772,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1773,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1774,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1775,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1776,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1777,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1778,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1780,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1781,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1782,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1783,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1784,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1785,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1786,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1787,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1788,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1789,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1790,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1791,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1792,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1793,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1794,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1795,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1796,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1797,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1798,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1801,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1802,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1805,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1806,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1807,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1808,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1810,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1812,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1813,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1814,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1815,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1816,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1817,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1820,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1823,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1824,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1825,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1826,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1827,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1828,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1829,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1830,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1831,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1832,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1833,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1834,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1882,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1883,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1884,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,1885,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2016,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2017,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2043,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2044,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2045,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2046,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2047,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2048,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2049,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2050,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2051,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2052,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2053,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2054,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2086,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2087,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2104,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2105,attachment
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2107,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2108,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2109,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2110,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2111,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2112,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2113,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2117,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2118,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2327,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2328,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2329,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2330,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2331,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2332,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2333,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2334,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2335,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2349,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2350,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2351,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2352,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2353,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2354,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2355,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2356,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2357,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2358,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2359,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2360,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2361,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2362,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2363,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2364,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2365,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2366,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2367,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2368,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2369,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2370,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2371,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2372,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2373,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2374,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2375,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2376,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2377,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2378,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2379,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2380,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2381,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2382,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2383,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2384,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2385,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2386,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2387,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2388,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2389,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2390,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2391,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2392,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2393,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2394,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2395,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2396,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2397,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2398,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2399,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2400,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2401,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2402,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2403,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2404,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2405,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2406,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2407,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2408,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2409,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2410,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2411,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2412,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2413,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2414,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2415,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2416,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2417,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2418,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2419,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2420,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2421,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2422,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2423,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2424,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2425,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2426,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2427,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2428,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2429,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2430,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2431,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2432,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2433,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2434,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2435,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2436,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2437,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2438,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2439,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2440,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2441,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2442,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2443,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2444,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2445,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2446,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2447,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2448,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2449,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2450,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2451,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2452,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2453,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2454,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2455,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2456,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2457,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2458,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2459,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2460,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2461,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2462,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2463,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2464,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2465,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2466,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2467,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2468,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2469,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2470,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2471,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2472,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2473,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2474,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2475,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2476,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2477,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2478,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2479,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2480,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2481,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2482,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2483,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2484,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2485,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2486,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2487,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2488,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2489,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2490,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2491,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2492,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2493,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2494,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2495,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2496,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2497,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2498,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2499,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2500,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2501,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2502,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2503,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2504,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2505,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2506,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2507,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2508,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2509,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2510,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2511,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2512,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2513,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2514,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2515,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2516,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2517,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2518,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2617,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2618,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2619,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2621,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2622,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2623,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2624,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2625,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2626,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2627,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2628,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2629,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2630,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2631,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2632,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2633,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2634,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2635,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2636,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2637,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2640,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2656,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2657,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2658,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2659,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2660,B
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2734,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2735,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2736,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2737,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2738,A
+2,cuts_13_dog_07,cuts_9_lion_05,foreleg,2739,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,50,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,51,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,54,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,55,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,58,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,59,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,60,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,68,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,69,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,70,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,76,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,77,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,78,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,79,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,80,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,81,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,82,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,83,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,84,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,85,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,86,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,87,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,144,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,145,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,146,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,147,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,168,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,169,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,170,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,174,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,175,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,178,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,179,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,180,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,181,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,182,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,183,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,184,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,185,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,186,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,187,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,188,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,189,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,190,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,191,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,192,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,193,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,194,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,195,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,196,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,197,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,200,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,204,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,205,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,206,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,207,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,208,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,211,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,212,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,214,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,215,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,216,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,217,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,218,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,219,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,220,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,283,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,289,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,290,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,291,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,292,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,293,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,294,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,295,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,473,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,474,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,475,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,476,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,477,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,478,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,479,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,480,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,481,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,482,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,483,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,484,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,485,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,747,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,753,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,791,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,794,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,797,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,798,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,800,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,801,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,802,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,803,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,804,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,805,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,806,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,808,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,810,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,811,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,812,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,813,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,814,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,815,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,838,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,953,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,954,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,959,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,960,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,964,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,965,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,968,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,969,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,973,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,974,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,975,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,976,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,979,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,980,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,984,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,987,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,992,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1073,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1096,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1097,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1098,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1100,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1101,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1102,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1104,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1130,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1131,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1132,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1135,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1136,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1137,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1140,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1141,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1142,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1168,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1169,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1183,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1218,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1219,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1220,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1221,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1222,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1223,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1224,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1227,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1228,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1229,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1230,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1231,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1232,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1233,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1234,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1235,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1236,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1237,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1238,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1239,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1240,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1241,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1261,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1262,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1263,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1264,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1265,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1266,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1267,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1268,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1269,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1270,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1271,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1272,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1273,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1274,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1275,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1276,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1277,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1278,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1279,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1280,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1281,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1282,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1283,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1321,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1322,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1323,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1324,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1325,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1326,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1327,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1328,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1329,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1330,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1331,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1332,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1333,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1334,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1335,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1336,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1337,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1338,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1339,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1340,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1341,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1342,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1619,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1620,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1621,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1635,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1636,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1637,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1638,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1639,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1640,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1641,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1642,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1643,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1644,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1645,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1646,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1650,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1667,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1668,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1669,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1670,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1671,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1672,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1673,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1674,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1675,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1676,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1677,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1678,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1679,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1680,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1681,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1682,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1683,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1684,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1685,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1686,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1687,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1688,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1689,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1690,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1691,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1692,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1693,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1694,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1695,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1696,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1697,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1698,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1699,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1700,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1701,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1702,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1703,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1704,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1705,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1706,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1707,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1708,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1709,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1710,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1711,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1712,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1713,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1714,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1715,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1716,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1717,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1718,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1719,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1720,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1721,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1722,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1723,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1724,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1725,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1726,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1727,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1728,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1729,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1730,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1731,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1732,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1733,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1734,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1735,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1736,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1737,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1738,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1739,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1835,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1836,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1837,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1838,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1839,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1840,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1841,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1842,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1843,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1844,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1845,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1846,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1847,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1848,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1849,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1850,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1851,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1852,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1853,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1854,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1855,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1856,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1857,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1858,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1859,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1860,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1861,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1862,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1863,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1864,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1865,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1866,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1867,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1868,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1869,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1870,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1871,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1872,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1873,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1874,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1875,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1876,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1877,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1878,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1879,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1880,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1881,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1886,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1887,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1891,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1892,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1895,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1902,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1903,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1904,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1911,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1912,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1913,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1914,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1915,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1919,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1921,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1925,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1926,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1927,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1928,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1936,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1937,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1945,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1946,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1950,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1957,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1962,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1963,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1964,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1969,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1970,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1971,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,1972,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2018,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2019,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2020,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2024,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2025,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2026,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2027,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2038,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2039,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2040,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2041,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2042,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2065,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2066,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2071,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2072,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2073,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2074,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2114,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2115,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2116,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2119,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2120,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2121,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2122,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2123,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2124,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2125,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2126,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2127,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2128,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2129,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2130,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2133,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2134,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2135,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2137,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2138,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2140,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2141,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2171,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2215,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2216,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2217,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2221,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2222,attachment
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2234,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2239,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2240,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2243,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2247,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2251,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2253,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2254,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2255,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2256,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2257,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2258,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2259,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2260,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2261,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2262,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2263,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2264,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2265,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2266,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2267,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2268,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2269,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2270,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2271,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2272,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2273,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2274,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2275,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2276,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2277,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2278,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2279,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2280,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2282,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2283,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2284,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2285,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2286,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2287,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2288,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2289,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2290,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2291,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2292,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2293,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2294,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2295,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2297,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2298,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2299,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2300,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2301,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2302,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2303,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2304,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2305,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2306,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2307,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2308,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2309,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2310,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2311,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2312,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2313,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2314,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2315,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2316,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2317,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2318,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2319,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2320,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2321,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2322,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2323,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2324,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2325,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2326,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2336,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2337,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2338,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2339,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2340,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2341,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2342,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2343,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2344,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2345,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2346,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2347,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2348,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2519,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2520,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2521,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2522,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2523,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2524,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2525,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2526,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2527,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2528,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2529,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2530,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2531,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2532,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2533,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2534,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2535,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2536,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2537,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2538,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2539,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2540,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2541,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2542,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2543,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2544,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2545,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2546,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2547,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2548,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2549,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2550,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2551,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2552,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2553,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2554,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2555,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2556,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2557,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2558,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2559,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2560,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2561,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2562,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2563,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2564,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2565,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2566,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2567,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2568,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2569,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2570,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2571,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2572,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2573,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2574,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2575,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2576,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2577,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2578,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2579,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2580,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2581,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2582,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2583,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2584,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2585,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2586,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2587,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2588,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2589,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2590,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2591,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2592,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2593,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2594,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2595,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2596,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2597,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2598,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2599,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2600,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2601,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2602,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2603,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2604,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2605,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2606,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2607,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2608,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2609,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2610,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2611,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2612,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2613,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2614,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2615,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2616,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2620,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2638,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2639,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2641,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2642,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2643,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2644,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2645,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2646,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2647,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2648,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2649,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2650,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2651,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2652,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2653,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2654,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2655,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2661,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2662,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2663,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2664,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2665,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2688,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2689,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2690,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2691,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2692,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2693,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2694,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2695,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2696,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2697,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2698,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2699,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2700,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2701,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2702,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2703,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2704,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2705,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2706,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2707,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2708,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2709,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2710,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2711,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2712,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2713,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2714,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2715,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2716,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2717,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2718,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2719,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2720,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2721,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2722,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2723,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2724,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2725,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2726,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2727,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2728,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2729,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2730,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2731,B
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2732,A
+3,cuts_13_dog_07,cuts_9_lion_05,hind leg,2733,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,203,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,204,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,205,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,206,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,207,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,208,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,209,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,210,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,211,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,212,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,213,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,216,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,219,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,259,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,260,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,278,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,279,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,280,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,281,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,282,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,283,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,284,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,285,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,286,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,287,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,288,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,289,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,290,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,291,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,325,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,326,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,327,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,328,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,329,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,330,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,331,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,332,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,334,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,335,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,336,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,337,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,338,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,339,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,340,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,341,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,342,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,343,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,344,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,345,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,346,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,347,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,351,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,352,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,420,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,421,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,422,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,423,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,425,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,427,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,429,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,431,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,432,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,434,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,503,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,504,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,505,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,506,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,507,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,508,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,509,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,510,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,511,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,512,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,513,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,514,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,515,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,516,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,517,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,518,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,519,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,520,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,521,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,522,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,523,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,524,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,525,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,526,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,527,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,528,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,529,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,530,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,531,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,532,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,533,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,534,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,535,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,536,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,537,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,538,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,539,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,540,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,541,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,542,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,543,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,544,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,545,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,748,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,749,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,750,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,751,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,752,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,753,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,756,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,757,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,758,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,759,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,760,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,761,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,762,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,763,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,764,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,765,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,766,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,767,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,768,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,769,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,770,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,771,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,772,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,773,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,774,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,775,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,776,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,777,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,778,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,779,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,780,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,781,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,782,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,783,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,784,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,913,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,914,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,915,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,916,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,917,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1064,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1065,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1066,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1067,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1068,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1069,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1070,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1093,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1094,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1095,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1096,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1097,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1098,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1099,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1100,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1101,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1102,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1103,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1104,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1105,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1106,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1107,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1282,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1283,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1284,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1285,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1286,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1287,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1293,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1294,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1295,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1296,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1297,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1528,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1529,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1530,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1531,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1532,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1533,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1534,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1535,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1536,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1537,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1538,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1539,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1540,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1541,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1542,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1543,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1544,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1545,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1546,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1547,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1615,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1616,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1617,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1618,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1619,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1620,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1621,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1622,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1623,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1624,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1625,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1734,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1735,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1736,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1755,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1756,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1757,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1758,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1759,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1760,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1761,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1762,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1807,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1808,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1809,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1810,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1811,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1853,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1854,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1855,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1856,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1857,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1858,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1859,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1860,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1861,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1862,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1863,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1864,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1865,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1866,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1867,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1868,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1869,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1870,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1871,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1872,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1873,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1874,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1875,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1876,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1879,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1880,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1881,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,1882,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2056,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2057,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2058,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2059,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2060,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2061,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2062,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2063,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2064,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2065,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2066,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2067,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2068,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2069,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2070,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2071,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2072,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2073,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2074,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2075,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2076,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2077,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2078,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2090,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2091,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2092,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2093,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2094,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2095,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2096,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2097,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2098,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2099,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2100,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2101,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2102,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2103,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2104,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2105,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2106,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2107,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2108,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2109,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2110,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2111,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2112,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2113,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2114,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2115,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2116,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2117,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2118,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2119,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2120,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2121,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2122,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2123,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2124,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2125,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2126,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2127,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2128,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2129,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2130,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2131,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2132,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2133,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2134,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2135,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2136,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2137,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2138,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2139,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2140,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2141,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2142,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2143,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2144,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2145,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2146,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2147,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2148,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2149,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2150,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2151,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2152,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2153,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2154,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2155,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2156,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2157,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2158,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2159,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2160,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2161,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2162,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2163,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2164,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2165,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2166,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2167,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2168,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2169,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2170,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2171,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2172,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2173,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2174,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2175,attachment
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2176,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2177,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2178,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2179,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2180,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2181,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2182,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2183,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2184,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2185,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2186,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2187,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2188,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2189,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2190,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2191,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2192,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2193,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2194,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2195,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2196,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2197,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2198,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2199,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2200,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2201,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2202,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2203,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2204,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2205,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2206,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2207,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2208,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2209,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2210,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2211,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2212,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2213,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2214,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2215,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2216,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2217,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2218,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2219,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2220,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2221,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2222,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2223,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2224,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2225,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2226,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2227,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2228,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2229,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2230,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2231,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2232,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2233,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2234,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2235,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2236,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2237,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2238,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2239,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2240,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2241,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2242,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2243,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2244,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2245,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2246,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2247,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2248,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2249,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2250,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2251,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2252,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2253,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2254,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2255,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2256,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2257,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2258,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2259,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2260,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2261,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2262,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2263,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2264,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2265,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2266,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2267,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2268,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2269,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2270,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2271,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2272,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2273,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2274,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2275,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2276,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2277,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2278,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2279,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2280,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2281,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2282,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2283,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2284,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2285,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2286,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2287,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2288,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2289,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2290,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2291,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2292,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2293,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2294,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2295,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2296,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2297,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2298,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2299,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2300,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2301,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2302,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2303,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2304,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2305,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2306,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2307,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2308,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2309,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2310,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2311,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2312,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2313,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2314,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2315,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2316,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2317,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2318,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2319,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2320,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2321,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2322,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2323,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2324,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2325,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2326,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2327,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2328,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2329,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2330,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2331,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2332,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2333,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2334,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2335,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2336,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2337,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2338,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2339,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2340,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2341,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2342,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2343,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2344,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2345,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2346,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2347,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2348,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2349,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2350,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2351,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2352,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2353,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2354,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2355,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2356,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2357,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2358,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2359,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2360,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2361,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2362,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2363,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2364,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2365,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2366,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2367,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2368,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2369,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2370,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2371,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2372,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2373,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2374,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2375,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2376,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2377,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2378,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2379,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2380,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2381,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2382,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2383,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2384,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2385,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2386,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2387,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2388,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2389,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2390,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2391,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2392,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2393,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2394,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2395,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2513,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2514,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2515,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2517,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2518,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2519,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2520,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2521,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2522,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2523,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2524,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2525,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2526,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2527,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2528,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2529,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2530,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2531,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2532,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2533,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2534,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2537,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2538,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2539,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2540,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2541,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2542,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2543,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2544,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2545,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2571,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2572,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2573,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2574,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2575,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2678,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2679,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2680,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2681,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2685,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2686,A
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2687,B
+4,cuts_20_cow_03,cuts_18_wolf_03,foreleg,2688,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,12,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,14,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,15,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,17,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,21,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,23,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,26,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,28,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,172,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,173,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,174,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,175,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,178,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,179,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,181,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,182,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,184,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,185,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,186,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,187,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,194,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,199,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,202,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,203,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,247,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,248,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,249,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,251,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,252,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,253,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,254,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,255,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,276,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,281,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,282,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,284,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,288,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,289,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,290,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,291,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,292,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,293,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,294,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,300,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,301,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,302,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,304,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,305,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,307,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,308,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,310,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,311,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,312,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,315,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,316,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,319,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,326,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,327,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,328,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,330,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,332,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,333,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,334,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,335,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,336,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,337,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,338,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,340,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,342,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,343,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,346,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,348,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,349,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,350,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,351,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,354,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,356,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,357,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,358,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,582,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,583,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,584,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,585,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,586,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,587,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,588,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,589,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,590,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,591,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,592,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,593,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,594,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,595,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,596,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,635,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,636,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,637,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,638,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,639,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,640,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,641,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,642,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,848,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,849,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,850,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,851,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,853,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,855,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,856,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,857,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,858,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,859,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,860,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,861,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,862,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,863,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,864,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,865,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,866,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,867,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,868,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,871,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,872,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,874,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,876,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,878,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,879,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,882,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,883,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,884,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,885,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,886,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,889,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,892,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,893,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,894,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,895,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,908,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,911,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,912,attachment
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,923,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,924,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,935,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,936,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,938,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,939,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,940,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,952,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,956,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,957,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,959,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,960,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,961,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,962,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,963,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,964,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,965,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1177,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1178,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1179,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1180,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1181,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1182,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1183,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1430,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1431,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1437,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1438,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1445,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1446,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1447,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1448,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1599,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1601,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1602,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1605,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1607,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1608,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1609,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1610,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1611,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1612,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1613,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1614,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1616,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1619,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1620,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1621,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1622,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1625,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1626,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1628,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1631,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1632,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1634,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1639,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1643,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1644,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1645,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1650,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1651,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1653,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1657,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1658,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1659,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1660,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1661,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1662,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1663,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1664,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1665,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1666,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1681,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1682,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1683,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1684,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1685,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1796,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1812,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1813,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1814,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1815,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1816,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1817,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,1823,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2268,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2269,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2270,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2271,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2272,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2273,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2274,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2275,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2276,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2277,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2278,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2279,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2280,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2317,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2318,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2319,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2320,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2321,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2322,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2323,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2324,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2325,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2326,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2327,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2328,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2329,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2459,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2460,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2461,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2462,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2463,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2464,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2465,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2466,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2467,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2468,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2469,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2470,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2471,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2472,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2473,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2474,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2475,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2476,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2477,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2478,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2479,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2480,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2481,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2482,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2483,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2484,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2485,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2486,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2487,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2488,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2489,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2490,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2491,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2492,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2493,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2494,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2495,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2496,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2497,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2498,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2499,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2500,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2501,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2502,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2503,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2504,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2505,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2506,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2507,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2508,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2509,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2510,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2511,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2512,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2513,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2514,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2515,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2516,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2517,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2518,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2519,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2520,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2521,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2522,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2523,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2524,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2525,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2526,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2527,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2528,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2529,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2530,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2531,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2532,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2533,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2534,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2535,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2536,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2537,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2538,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2539,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2540,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2541,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2542,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2543,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2544,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2545,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2546,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2547,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2548,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2549,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2550,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2551,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2552,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2553,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2554,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2555,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2556,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2557,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2558,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2559,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2560,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2561,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2562,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2563,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2564,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2565,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2566,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2567,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2568,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2569,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2570,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2571,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2572,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2573,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2574,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2575,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2576,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2577,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2578,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2579,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2580,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2581,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2582,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2583,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2584,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2585,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2586,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2587,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2588,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2589,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2590,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2591,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2592,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2593,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2594,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2595,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2596,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2597,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2598,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2599,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2600,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2601,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2602,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2603,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2604,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2605,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2606,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2607,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2608,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2609,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2610,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2611,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2612,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2613,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2614,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2615,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2616,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2617,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2618,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2619,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2620,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2621,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2622,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2623,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2624,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2625,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2626,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2627,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2628,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2629,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2630,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2631,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2632,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2633,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2634,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2635,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2636,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2637,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2638,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2639,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2640,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2641,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2642,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2643,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2644,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2645,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2646,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2647,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2648,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2649,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2650,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2651,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2652,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2653,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2654,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2655,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2656,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2657,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2658,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2873,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2874,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2907,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2908,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2909,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2910,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2911,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2912,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2913,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2914,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2915,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2945,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,2946,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,3007,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,3008,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,3009,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,3010,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,3036,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,3037,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,3038,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,3039,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,3040,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,3041,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,3042,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,3098,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,3099,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,3100,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,3136,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,3137,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,3138,A
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,3145,B
+5,cuts_18_wolf_03,cuts_20_cow_03,foreleg,3146,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,38,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,39,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,40,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,41,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,42,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,43,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,44,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,45,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,46,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,47,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,48,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,49,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,50,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,51,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,52,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,70,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,71,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,72,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,73,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,91,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,92,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,93,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,94,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,103,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,104,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,105,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,106,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,110,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,111,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,112,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,113,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,114,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,115,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,116,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,117,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,118,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,119,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,120,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,121,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,122,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,123,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,124,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,125,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,126,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,127,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,193,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,194,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,195,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,199,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,200,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,201,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,368,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,369,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,370,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,371,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,385,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,391,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,469,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,470,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,471,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,472,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,485,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,486,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,497,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,498,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,499,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,500,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,501,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,502,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,503,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,504,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,505,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,506,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,511,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,512,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,577,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,578,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,579,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,580,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,581,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,582,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,583,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,584,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,585,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,586,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,587,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,588,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,589,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,590,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,591,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,592,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,593,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,647,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,648,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,649,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,650,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,651,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,652,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,653,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,654,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,655,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,656,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,657,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,658,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,659,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,660,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,661,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,662,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,663,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,664,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,665,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,666,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,667,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,668,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,669,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,670,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,671,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,672,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,673,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,675,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,678,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,679,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,680,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,681,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,682,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,683,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,684,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,685,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,686,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,687,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,688,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,689,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,690,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,691,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,692,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,693,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,694,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,695,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,696,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,697,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,698,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,699,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,700,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,701,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,702,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,703,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,704,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,705,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,706,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,734,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,735,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,736,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,737,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,738,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,739,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,740,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,741,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,742,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,743,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,823,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,824,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,825,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,826,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,827,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,828,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,829,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,830,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,831,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,832,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,833,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,834,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,835,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,881,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,882,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,883,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,884,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,885,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,886,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,887,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,888,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,889,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,890,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,891,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,892,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,893,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,894,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,895,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,896,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,897,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,898,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,899,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,900,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,901,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,902,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,903,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,904,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,905,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,906,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,907,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,908,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,909,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,910,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,911,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,912,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,913,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,914,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,915,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,916,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1008,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1009,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1010,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1011,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1012,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1013,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1014,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1015,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1016,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1017,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1018,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1019,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1020,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1021,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1022,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1023,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1024,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1025,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1047,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1048,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1049,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1050,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1051,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1052,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1053,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1054,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1055,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1056,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1057,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1058,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1059,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1060,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1061,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1062,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1063,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1064,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1065,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1066,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1067,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1068,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1069,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1070,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1071,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1072,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1073,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1074,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1075,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1076,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1077,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1078,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1079,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1080,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1081,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1082,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1083,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1095,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1096,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1097,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1098,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1099,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1100,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1101,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1102,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1103,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1104,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1129,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1130,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1131,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1132,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1133,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1252,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1253,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1256,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1257,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1258,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1259,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1260,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1261,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1262,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1263,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1264,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1265,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1266,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1267,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1268,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1273,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1274,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1275,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1276,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1277,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1278,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1282,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1283,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1284,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1285,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1286,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1287,attachment
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1288,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1289,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1291,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1292,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1293,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1294,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1295,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1296,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1297,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1298,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1299,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1300,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1301,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1302,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1303,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1304,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1305,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1306,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1307,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1308,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1309,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1310,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1311,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1312,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1313,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1314,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1315,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1316,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1317,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1318,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1319,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1320,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1321,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1322,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1323,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1324,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1325,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1326,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1327,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1328,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1329,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1330,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1331,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1332,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1333,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1334,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1351,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1352,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1353,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1590,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1591,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1592,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1593,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1594,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1595,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1596,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1597,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1598,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1599,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1600,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1601,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1602,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1603,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1604,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1605,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1606,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1607,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1608,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1609,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1610,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1611,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1612,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1613,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1614,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1615,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1616,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1617,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1618,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1619,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1620,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1621,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1622,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1623,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1624,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1625,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1626,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1627,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1628,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1629,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1630,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1631,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1632,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1651,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1652,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1667,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1668,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1669,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1670,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1671,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1674,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1675,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1676,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1679,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1680,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1681,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1682,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1683,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1684,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1685,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1686,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1687,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1688,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1689,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1690,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1691,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1692,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1693,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1694,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1695,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1696,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1697,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1698,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1699,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1700,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1701,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1702,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1712,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1713,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1714,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1718,A
+6,cuts_3_wolf_03,cuts_24_cow_03,hind leg,1724,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,49,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,50,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,51,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,52,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,53,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,54,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,55,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,56,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,57,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,58,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,59,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,60,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,61,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,62,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,132,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,133,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,140,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,141,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,143,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,144,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,149,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,150,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,151,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,152,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,174,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,175,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,176,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,177,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,178,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,179,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,180,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,181,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,182,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,183,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,184,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,185,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,186,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,187,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,188,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,189,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,190,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,191,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,192,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,193,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,194,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,201,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,204,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,205,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,206,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,207,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,208,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,209,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,210,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,211,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,263,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,264,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,265,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,266,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,267,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,268,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,269,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,270,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,271,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,272,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,369,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,370,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,371,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,570,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,585,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,587,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,588,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,589,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,590,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,591,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,592,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,593,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,594,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,595,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,597,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,598,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,599,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,600,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,601,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,602,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,603,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,673,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,692,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,693,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,751,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,752,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,753,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,754,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,755,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,756,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,757,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,758,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,759,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,760,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,761,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,762,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,763,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,766,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,767,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,768,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,769,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,770,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,774,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,775,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,778,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,779,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,780,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,781,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,782,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,783,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,811,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,815,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,829,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,830,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,831,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,832,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,833,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,834,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,840,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,841,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,842,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,843,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,844,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,845,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,846,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,847,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,848,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,849,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,850,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,851,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,852,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,853,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,854,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,855,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,856,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,857,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,858,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,859,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,860,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,861,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,862,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,863,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,864,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,865,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,866,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,867,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,868,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,869,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,870,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,871,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,872,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,873,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,874,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,875,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,876,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,877,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,878,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,879,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,880,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,881,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,882,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,883,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,884,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,885,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,886,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,887,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,888,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,889,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,890,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,924,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,925,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,926,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,927,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,928,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,929,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,930,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,931,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,932,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,933,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,934,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,935,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,936,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,937,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,938,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,939,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,940,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,941,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,942,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,943,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,944,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,945,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,946,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,947,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,948,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,949,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,950,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,951,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,952,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,953,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1136,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1137,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1138,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1139,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1140,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1141,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1142,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1143,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1144,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1145,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1146,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1176,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1177,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1178,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1179,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1180,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1181,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1182,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1183,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1184,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1185,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1186,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1187,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1188,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1189,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1190,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1191,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1192,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1193,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1194,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1195,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1196,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1197,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1198,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1199,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1200,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1201,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1202,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1203,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1204,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1205,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1206,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1207,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1208,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1209,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1210,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1211,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1212,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1213,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1214,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1215,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1216,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1217,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1218,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1219,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1220,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1221,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1222,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1223,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1224,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1225,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1226,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1227,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1228,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1229,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1230,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1231,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1232,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1233,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1234,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1235,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1236,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1237,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1238,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1239,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1240,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1241,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1242,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1243,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1244,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1245,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1246,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1247,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1248,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1249,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1250,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1251,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1252,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1253,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1254,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1255,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1256,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1257,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1258,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1259,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1260,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1261,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1262,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1263,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1264,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1265,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1266,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1267,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1268,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1269,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1270,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1271,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1272,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1273,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1274,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1281,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1282,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1283,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1284,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1285,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1286,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1287,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1288,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1289,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1290,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1291,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1292,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1293,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1294,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1295,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1296,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1297,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1298,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1299,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1300,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1301,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1302,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1303,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1304,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1305,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1306,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1307,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1308,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1309,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1310,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1311,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1312,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1313,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1314,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1315,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1316,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1317,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1318,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1319,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1320,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1321,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1322,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1323,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1324,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1325,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1326,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1327,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1328,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1329,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1330,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1331,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1332,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1333,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1334,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1335,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1336,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1337,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1338,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1339,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1340,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1341,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1342,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1344,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1357,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1358,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1359,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1363,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1364,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1365,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1380,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1381,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1382,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1383,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1384,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1385,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1386,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1387,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1388,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1389,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1390,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1391,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1394,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1470,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1471,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1472,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1473,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1474,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1475,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1515,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1516,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1517,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1518,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1519,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1520,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1521,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1522,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1523,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1524,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1525,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1526,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1527,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1528,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1613,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1614,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1615,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1616,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1623,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1624,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1625,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1626,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1627,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1628,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1629,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1630,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1631,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1632,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1633,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1634,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1635,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1636,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1637,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1638,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1639,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1640,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1641,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1642,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1643,attachment
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1644,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1645,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1647,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1649,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1650,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1651,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1652,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1653,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1654,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1655,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1656,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1657,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1658,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1659,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1660,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1661,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1662,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1663,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1664,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1665,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1666,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1667,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1668,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1669,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1670,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1671,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1672,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1673,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1674,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1675,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1676,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1678,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1679,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1680,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1681,B
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1682,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1683,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1684,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1685,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1686,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1687,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1688,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1689,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1690,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1691,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1692,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1693,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1694,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1695,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1696,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1697,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1698,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1699,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1700,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1701,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1702,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1703,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1704,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1705,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1706,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1707,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1708,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1709,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1710,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1711,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1712,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1713,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1714,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1715,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1716,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1717,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1718,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1719,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1720,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1721,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1722,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1723,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1724,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1725,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1726,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1727,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1728,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1729,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1730,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1731,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1732,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1733,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1734,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1735,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1736,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1737,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1738,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1739,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1740,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1741,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1742,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1743,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1744,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1745,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1746,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1747,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1748,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1749,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1750,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1751,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1752,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1753,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1754,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1755,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1756,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1757,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1758,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1759,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1760,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1761,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1762,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1763,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1764,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1765,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1766,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1767,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1768,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1769,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1805,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1806,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1807,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1808,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1809,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1810,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1811,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1812,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1813,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1814,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1815,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1816,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1817,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1818,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1819,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1820,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1821,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1822,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1823,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1824,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1825,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1826,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1827,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1828,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1829,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1830,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1831,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1832,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1833,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1834,A
+7,cuts_24_cow_03,cuts_3_wolf_03,hind leg,1835,A
