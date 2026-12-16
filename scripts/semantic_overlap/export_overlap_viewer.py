@@ -36,7 +36,7 @@ def geometry(shape):
 
 
 @torch.inference_mode()
-def export():
+def validation_pairs():
     for line in (ROOT / "e6-lambda005/validation-cache.sha256").read_text().splitlines():
         digest, name = line.split()
         if name.startswith(("train/dino/", "train/diffusion/")):
@@ -49,41 +49,55 @@ def export():
         pairs = {tuple(p["meshes"]): custom_collate_fn([dataset[i]])
                  for i, p in enumerate(read(MANIFEST)["pairs"])}
     assert len(pairs) == 9
+    return pairs
+
+
+@torch.inference_mode()
+def verified_predictions(pairs, arm, seed):
+    folder = historical(seed, arm)
+    run = read(folder / "run.json")
+    assert (run["arm"], run["seed"], run["updates"]) == (arm, seed, STEP)
+    check_file(MANIFEST, run["validation_manifest_sha256"])
+    path = Path("results/semantic_overlap") / folder.relative_to(ROOT) / f"step-{STEP}.pth"
+    digest = read(folder / "checkpoint-hashes.json")[path.name]
+    assert digest == run["checkpoints"][path.name]
+    check_file(path, digest)
+    state = torch.load(path, weights_only=True, map_location="cpu")
+    assert state["iter"] == STEP
+    net = SemanticOverlapNet().eval()
+    net.load_state_dict(state["networks"]["semantic_overlap_net"], strict=True)
+    archived = {(r["pair"], r["source"]): r for r in read(folder / f"validation-{STEP}.json")}
+    assert len(archived) == 18
+    predictions = {}
+    for key, batch in pairs.items():
+        first, second = batch["first"], batch["second"]
+        _, _, lx, ly = net(first, second)
+        for shape, logits in ((first, lx), (second, ly)):
+            target = shape["partiality_mask"].reshape_as(logits)
+            source = shape["name"][0]
+            ref = archived.pop(("|".join(key), source))
+            probs = logits.sigmoid().ravel().numpy()
+            decision = (logits > 0).ravel().numpy()
+            assert np.isfinite(probs).all()
+            np.testing.assert_array_equal(probs > 0.5, decision)
+            iou = calculate_overlap_iou(probs, target.ravel().numpy(), threshold=0.5)
+            if iou != ref["iou"] or decision.mean() != ref["predicted_positive_fraction"]:
+                raise ValueError(f"{arm} {key} {source}: IoU {iou} vs archived {ref['iou']}")
+            bce = torch.nn.functional.binary_cross_entropy_with_logits(logits, target).item()
+            np.testing.assert_allclose(bce, ref["bce"], rtol=2e-5, atol=1e-5)
+            predictions[key, source] = (probs, ref["iou"])
+    assert not archived
+    print(f"{arm} seed {seed}: verified all 18 directions · SHA-256 {digest}", flush=True)
+    return predictions, digest
+
+
+def export():
+    pairs = validation_pairs()
     records = {key: {s["name"][0]: geometry(s) for s in batch.values()} for key, batch in pairs.items()}
     for arm in ("E2", "E5"):
-        folder = historical(SEED, arm)
-        run = read(folder / "run.json")
-        assert (run["arm"], run["seed"], run["updates"]) == (arm, SEED, STEP)
-        check_file(MANIFEST, run["validation_manifest_sha256"])
-        path = Path("results/semantic_overlap") / folder.relative_to(ROOT) / f"step-{STEP}.pth"
-        digest = read(folder / "checkpoint-hashes.json")[path.name]
-        assert digest == run["checkpoints"][path.name]
-        check_file(path, digest)
-        state = torch.load(path, weights_only=True, map_location="cpu")
-        assert state["iter"] == STEP
-        net = SemanticOverlapNet().eval()
-        net.load_state_dict(state["networks"]["semantic_overlap_net"], strict=True)
-        archived = {(r["pair"], r["source"]): r for r in read(folder / f"validation-{STEP}.json")}
-        assert len(archived) == 18
-        for key, batch in pairs.items():
-            first, second = batch["first"], batch["second"]
-            _, _, lx, ly = net(first, second)
-            for shape, logits in ((first, lx), (second, ly)):
-                target = shape["partiality_mask"].reshape_as(logits)
-                record = records[key][shape["name"][0]]
-                ref = archived.pop(("|".join(key), record["name"]))
-                probs = logits.sigmoid().ravel().numpy()
-                decision = (logits > 0).ravel().numpy()
-                assert np.isfinite(probs).all()
-                np.testing.assert_array_equal(probs > 0.5, decision)
-                iou = calculate_overlap_iou(probs, target.ravel().numpy(), threshold=0.5)
-                if iou != ref["iou"] or decision.mean() != ref["predicted_positive_fraction"]:
-                    raise ValueError(f"{arm} {key} {record['name']}: IoU {iou} vs archived {ref['iou']}")
-                bce = torch.nn.functional.binary_cross_entropy_with_logits(logits, target).item()
-                np.testing.assert_allclose(bce, ref["bce"], rtol=2e-5, atol=1e-5)
-                record[arm] = dict(probability=pack(probs, "<f4"), iou=ref["iou"])
-        assert not archived
-        print(f"{arm} seed {SEED}: verified all 18 directions · SHA-256 {digest}")
+        predictions, _ = verified_predictions(pairs, arm, SEED)
+        for (key, source), (probs, iou) in predictions.items():
+            records[key][source][arm] = dict(probability=pack(probs, "<f4"), iou=iou)
     data = [[meshes[name] for name in key] for key, meshes in records.items()]
     template = Path(__file__).with_name("overlap_viewer.html").read_text()
     assert template.count("__PAIR_DATA__") == 1
