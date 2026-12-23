@@ -1,0 +1,4 @@
+rank,source_y,target_x,eligible,excluded,improved,worsened,tied,largest_connected_improved_patch,signed_sum
+1,cuts_4_hippo_04,cuts_16_horse_02,590,3,131,7,452,70,62.63575222948566
+2,cuts_2_hippo_03,cuts_6_horse_08,1687,0,300,24,1363,239,59.75841687899083
+3,cuts_3_hippo_04,cuts_6_horse_10,1376,0,232,6,1138,174,53.53151435870677
