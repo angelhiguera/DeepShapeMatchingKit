@@ -1,0 +1,3 @@
+variant,correspondences,mean_geodesic_error,auc
+point,120931,0.0475182457023272,0.942814042718575
+point_oracle_restricted,120931,0.04098901015419301,0.9490638463255906

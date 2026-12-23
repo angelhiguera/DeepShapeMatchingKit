@@ -116,3 +116,62 @@ Evaluation:
 
 The evaluation requires the trained 60000.pth
 checkpoint at the path specified in the override.
+
+## Geometry-only PCK for direct matching
+
+We compare the original `point` and `point_oracle_restricted` maps on the
+official test set. For each annotated Y vertex, both variants measure the
+target-mesh geodesic distance from its prediction to the same annotated X
+vertex. Only the NN candidate set changes. Every annotation contributes one
+observation to each pooled curve, including annotations whose target lies
+outside the reverse-direction X mask.
+
+Figure 5 in EchoMatch includes overlap-prediction mistakes as infinite
+geodesic errors. This checkpoint was trained with zero weight on overlap
+supervision. Here the denominator contains only annotated correspondences,
+and the overlap head contributes no penalties. The resulting AUC measures
+matching geometry and should be compared within this experiment.
+[EchoMatch, Figure 5 and §5.4](https://xieyizheng.com/media/papers/echomatch/echo_match_paper.pdf#page=6)
+
+At each threshold `t = k / 100`, for integers `k = 0, …, 99`, PCK is the
+fraction of individual errors less than or equal to `t`. EchoMatch integrates
+these fractions by the trapezoidal rule on the actual thresholds. Thus the
+last sample is 0.99 and a perfect curve has area 0.99. Both plots label the
+full-grid AUC multiplied by 100. The zoom uses the same samples through 0.10.
+
+Marvin job `29668441` used one A40 and the 60,000-update checkpoint with
+SHA-256 `e32ad53516aaa870652e47b60fff3b53f3bb13c76d616ca98009a0879ec6ae8d`.
+Both error arrays cover the same 120,931 annotations in all 100 directions.
+Checking the archived source and target indices against the official test maps
+confirmed that all 161 annotations outside the reverse overlap mask were retained.
+
+| Direct matcher | Mean geodesic error | Geometry-only AUC | PCK at 0.05 | PCK at 0.10 |
+| --- | ---: | ---: | ---: | ---: |
+| `point` | 0.047518 | 0.942814 | 77.45% | 93.38% |
+| `point_oracle_restricted` | 0.040989 | 0.949064 | 78.87% | 94.50% |
+
+Restricting candidates to the GT overlap of X reduced the pooled mean error
+by 13.74% using unrounded errors (the earlier 13.68% used four-decimal means).
+The gain in full-grid AUC was 0.006250. At a geodesic threshold of 0.05,
+the restriction brought another 1.42 percentage points of correspondences
+within tolerance.
+
+![Geometry-only PCK across the EchoMatch threshold grid](../../research-results/dino-wacc0-oracle-pck/pck.png)
+
+![The same curves at thresholds from 0 to 0.10](../../research-results/dino-wacc0-oracle-pck/pck_zoom.png)
+
+To reproduce from the repository root with the original checkpoint and test
+caches on Marvin, run:
+
+```sh
+MPLBACKEND=Agg python -m scripts.evaluate_oracle_pck
+```
+
+The [individual error archive](../../research-results/dino-wacc0-oracle-pck/geodesic_errors.npz)
+stores both error arrays in the same order. For row `i` of `directions`
+(source Y, target X), slice all arrays with `offsets[i]:offsets[i+1]`.
+`source_vertex` and `gt_target_vertex` give original mesh indices.
+`gt_target_in_mask` records reverse-mask membership for that annotation.
+The [curve CSV](../../research-results/dino-wacc0-oracle-pck/pck.csv) stores
+fractions, and the [summary](../../research-results/dino-wacc0-oracle-pck/summary.csv)
+stores unscaled AUC.
