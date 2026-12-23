@@ -66,8 +66,14 @@ class BaseModel:
 
         # load pretrained models
         load_path = self.opt['path'].get('resume_state')
+        controlled_oracle = not self.is_train and opt.get('val', {}).get('dual_softmax_oracle')
+        if controlled_oracle and (not load_path or not os.path.isfile(load_path)):
+            raise FileNotFoundError(f"Missing original oracle checkpoint: {load_path}")
         if load_path and os.path.isfile(load_path):
             state_dict = torch.load(load_path)
+            if controlled_oracle and (state_dict.get('iter') != 60000 or
+                                      'echo_match_net' not in state_dict.get('networks', {})):
+                raise ValueError("Expected the 60,000-update EchoMatch checkpoint")
             if self.opt['path'].get('resume', True):  # resume training
                 self.resume_model(state_dict, net_only=False)
             else:  # only resume model for validation

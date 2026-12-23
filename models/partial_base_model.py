@@ -6,6 +6,7 @@ from tqdm import tqdm
 
 import torch
 from utils import get_root_logger
+from utils.overlap_report import mask_counts, write_report
 from utils.logger import AvgTimer
 from utils.tensor_util import to_numpy
 import pickle
@@ -32,6 +33,8 @@ class PartialBaseModel(BaseModel):
         metrics_result = {}
         variant_metrics_result = {}
 
+        oracle = not self.is_train and self.opt['val'].get('dual_softmax_oracle')
+        directions = []
         timer = AvgTimer()
         pbar = tqdm(dataloader)
         for index, data in enumerate(pbar):
@@ -50,6 +53,16 @@ class PartialBaseModel(BaseModel):
             corr_x, corr_y = to_numpy(data_x['corr']), to_numpy(data_y['corr'])
             name_x, name_y = data_x['name'][0], data_y['name'][0]
             gt_overlap12, gt_overlap21 = to_numpy(data_x['partiality_mask']), to_numpy(data_y['partiality_mask'])
+
+            if oracle:
+                if 'dist' not in data_x:
+                    raise ValueError(f"{name_y} -> {name_x}: missing target geodesic distances")
+                counts = mask_counts(gt_overlap12, gt_overlap21, corr_x, corr_y)
+                row = dict(source_y=name_y, target_x=name_x, **counts)
+                if counts['gt_targets_excluded']:
+                    get_root_logger().warning(f"GT targets outside reverse mask: {row}")
+                if not counts['correspondences'] or counts['gt_queries_excluded']:
+                    raise ValueError(f"Invalid GT source coverage: {row}")
 
             # compute metrics
             geo_err = self.metrics['geo_error'](dist_x, corr_x, corr_y, p2p, return_mean=False)
@@ -82,8 +95,18 @@ class PartialBaseModel(BaseModel):
             if 'p2p_variants' in results.keys():
                 for variant_name, variant_p2p in results['p2p_variants'].items():
                     variant_p2p = to_numpy(variant_p2p)
+                    if oracle:
+                        predicted = variant_p2p[corr_y]
+                        if np.any((predicted < 0) | (predicted >= len(gt_overlap12))):
+                            raise ValueError(f"{name_y} -> {name_x}, {variant_name}: invalid GT query prediction")
                     variant_geo_err = self.metrics['geo_error'](dist_x, corr_x, corr_y, variant_p2p, return_mean=False)
                     variant_metrics_result.setdefault(variant_name, []).append(variant_geo_err)
+                    if oracle:
+                        row[variant_name] = float(np.mean(variant_geo_err, dtype=np.float64))
+            if oracle:
+                directions.append(row)
+        if oracle:
+            write_report(self.opt['path']['results_root'], directions)
         # entire dataset metrics
         all_geo_errors = np.concatenate(metrics_result['geo_errors'])
         avg_geo_error = all_geo_errors.mean()

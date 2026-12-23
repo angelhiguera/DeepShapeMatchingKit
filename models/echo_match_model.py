@@ -1,6 +1,7 @@
 import torch
 import torch.nn.functional as F
 from .partial_base_model import PartialBaseModel
+from utils.overlap_oracle import overlap_variants
 from utils.registry import MODEL_REGISTRY
 from utils.tensor_util import to_device
 from utils.fmap_util import nn_query, fmap2pointmap, get_gt_fmap_with_regularization
@@ -252,6 +253,11 @@ class Echo_Match_Model(PartialBaseModel):
             p2p_local = nn_query(dataA_oracle[valid_x], dataB)
 
             p2p_variants['fmap_oracle_pruned_restricted'] = valid_x[p2p_local]
+
+        if not self.is_train and self.opt['val'].get('dual_softmax_oracle'):
+            p2p_variants = overlap_variants(
+                similarity, feat_x_normed, feat_y_normed, p2p_point, data_x, data_y
+            )
 
         # finish record
         timer.record()
