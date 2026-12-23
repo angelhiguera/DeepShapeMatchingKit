@@ -254,7 +254,7 @@ class Echo_Match_Model(PartialBaseModel):
 
             p2p_variants['fmap_oracle_pruned_restricted'] = valid_x[p2p_local]
 
-        if not self.is_train and self.opt['val'].get('dual_softmax_oracle'):
+        if not self.opt['is_train'] and self.opt['val'].get('dual_softmax_oracle'):
             p2p_variants = overlap_variants(
                 similarity, feat_x_normed, feat_y_normed, p2p_point, data_x, data_y
             )

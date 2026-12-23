@@ -20,7 +20,7 @@ def mask_counts(mask_x, mask_y, corr_x, corr_y):
 
 def write_csv(path, rows):
     with open(path, 'w', newline='') as stream:
-        writer = csv.DictWriter(stream, fieldnames=rows[0].keys())
+        writer = csv.DictWriter(stream, fieldnames=rows[0].keys(), lineterminator='\n')
         writer.writeheader()
         writer.writerows(rows)
 

@@ -33,7 +33,7 @@ class PartialBaseModel(BaseModel):
         metrics_result = {}
         variant_metrics_result = {}
 
-        oracle = not self.is_train and self.opt['val'].get('dual_softmax_oracle')
+        oracle = not self.opt['is_train'] and self.opt['val'].get('dual_softmax_oracle')
         directions = []
         timer = AvgTimer()
         pbar = tqdm(dataloader)
