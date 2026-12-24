@@ -175,3 +175,138 @@ stores both error arrays in the same order. For row `i` of `directions`
 The [curve CSV](../../research-results/dino-wacc0-oracle-pck/pck.csv) stores
 fractions, and the [summary](../../research-results/dino-wacc0-oracle-pck/summary.csv)
 stores unscaled AUC.
+
+## Partial matching with privileged overlap
+
+This experiment asks three separate questions. Does refusing a match on an
+unmatched source vertex improve partial matching? Does restricting the target
+search improve the geometry of an accepted match? Once both extraction masks
+are fixed, does masking the descriptors supplied to the functional-map solver
+improve its estimate?
+
+Marvin job `29670093` used the SHA-256-verified 60,000-update checkpoint above
+on one A40. The feature extractor ran once per shape in each direction in
+evaluation mode. The official cached descriptors, spectral operators and
+target geodesic distances were used throughout. The evaluation bypasses the
+overlap prediction head. All conclusions below concern GT oracles on this
+checkpoint.
+
+### Scoring partial maps
+
+A map has one entry per vertex of Y. A nonnegative entry is an original vertex
+index on X, and −1 rejects the query. A true positive (TP) accepts a source
+with a GT correspondence, regardless of its target error. Geometry-only PCK
+counts how many of the 120,931 annotated queries have target geodesic error
+at most the threshold and divides by 120,931. All methods accepted every
+annotated query. Partial PCK uses the same numerator and divides by the
+number of sources in the union of predicted and GT overlap, TP + FP + FN.
+False positives and false negatives therefore contribute infinite error to
+partial PCK. True negatives contribute nothing. Mean geodesic error always
+refers to the actual errors on the annotated queries.
+
+Both curves pool observations from all 100 directions before applying the
+EchoMatch grid and trapezoidal integration described above. Each per-pair
+CSV row pools the two directions of one unordered pair. The primary metrics
+weight individual observations, so larger pairs can contribute more.
+
+### Experiment 1 · Source rejection and target restriction
+
+A accepts every Y and searches all X. B uses the same search and rejects
+non-overlapping Y. C accepts every Y and searches only overlapping X.
+D combines the X restriction with GT source rejection. The direct matcher
+uses the original L2-normalized descriptors. The spectral matcher fits one
+unmasked functional map and searches in its original spectral embeddings.
+Restricted NN indices are mapped back to the original X vertex numbering.
+
+| Variant | Direct mean error | Direct geometry AUC | Direct partial AUC | FMap mean error | FMap geometry AUC | FMap partial AUC |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| A | 0.047518 | 0.942814 | 0.449000 | 0.077090 | 0.913077 | 0.434838 |
+| B | 0.047518 | 0.942814 | 0.942814 | 0.077090 | 0.913077 | 0.913077 |
+| C | 0.040989 | 0.949064 | 0.451976 | 0.061507 | 0.928504 | 0.442185 |
+| D | 0.040989 | 0.949064 | 0.949064 | 0.061507 | 0.928504 | 0.928504 |
+
+| Source acceptance policy | TP | FP | FN | TN | Source IoU |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Accept all (A, C) | 120,931 | 133,001 | 0 | 0 | 0.476234 |
+| GT overlap (B, D and all E variants) | 120,931 | 0 | 0 | 133,001 | 1.000000 |
+
+**Source rejection.** A → B changes only the denominator. The pooled overlap
+proportion is `r = 120931 / 253932 = 0.4762337948742183`. Accepting all Y
+forces partial PCK to equal geometry-only PCK times this proportion. We
+verified this identity at all 100 thresholds and for the integrated AUC for
+both A and C, for each matcher. A/B and C/D had identical target indices on
+every GT query, identical individual errors, and identical geometry-only
+curves. With GT rejection, partial PCK equals geometry-only PCK.
+
+**Target restriction.** At fixed source acceptance (A → C or B → D), pooled
+geometry error fell by 13.74% for direct NN and 20.21% for spectral NN.
+With perfect acceptance, the partial AUC increases were 0.006250 and
+0.015427, respectively. All 161 annotations whose true X vertex was
+unavailable under target restriction contributed their actual errors.
+
+**Combined intervention.** A → D raised partial AUC by 0.500064 for direct
+NN and 0.493666 for spectral NN. The much larger A → B contribution comes
+from correctly rejecting 133,001 unmatched queries. The smaller B → D
+contribution comes from changed target predictions on the same accepted queries.
+
+![Direct NN partial PCK](../../research-results/dino-wacc0-partial-matching/direct_extraction.png)
+[Direct NN, thresholds 0–0.10](../../research-results/dino-wacc0-partial-matching/direct_extraction_zoom.png)
+
+![Functional-map NN partial PCK](../../research-results/dino-wacc0-partial-matching/fmap_extraction.png)
+[Functional-map NN, thresholds 0–0.10](../../research-results/dino-wacc0-partial-matching/fmap_extraction_zoom.png)
+
+### Experiment 2 · Masking descriptors before functional-map estimation
+
+Every row uses D's target candidates and accepted queries. E1 zeros the raw
+learned descriptor rows outside overlap on X, E2 on Y, and E3 on both
+meshes. Masking precedes the original mass-weighted spectral projection.
+Each fit uses the full meshes, eigenfunctions, eigenvalues, solver and
+regularization from the original experiment. Since acceptance is perfect,
+the geometry and partial curves coincide at every threshold.
+
+| Solver input | Mean geodesic error | Geometry and partial AUC | Relative error reduction vs D |
+| --- | ---: | ---: | ---: |
+| D · Original descriptors | 0.061507 | 0.928504 | 0.000% |
+| E1 · Mask X | 0.061577 | 0.928440 | −0.114% |
+| E2 · Mask Y | 0.062092 | 0.927916 | −0.951% |
+| E3 · Mask X and Y | 0.062142 | 0.927863 | −1.032% |
+
+D had the lowest pooled error. E2 reproduced the historical Y-pruned,
+target-restricted value of 0.0621 at its reported precision. In this
+controlled comparison, zeroing descriptor rows in the fit added no pooled
+accuracy benefit beyond using overlap during pointwise extraction.
+
+![Descriptor-masking comparison](../../research-results/dino-wacc0-partial-matching/fmap_estimation.png)
+[Descriptor masking, thresholds 0–0.10](../../research-results/dino-wacc0-partial-matching/fmap_estimation_zoom.png)
+
+Marvin reporting job `29670124` checked the invariants and historical
+means. No candidate set was empty. Both direct error arrays reproduced
+the previous archive exactly. We independently compared the saved map
+acceptances against the official forward maps and checked restricted
+destinations against the reverse maps in all 100 directions. Recounting
+threshold hits from the error archive reproduced all 2,200 curve values
+and all 22 AUCs. Pooling the 50 unordered-pair rows recovered the global
+acceptance counts and geometry means for each variant.
+
+### Reproducing and reading the outputs
+
+From the repository root with the original test caches and checkpoint, run:
+
+```sh
+MPLBACKEND=Agg python -m scripts.evaluate_partial_matching
+MPLBACKEND=Agg python -m scripts.report_partial_matching
+```
+
+The [map archive](../../research-results/dino-wacc0-partial-matching/maps.npz)
+stores all source vertices. The [error archive](../../research-results/dino-wacc0-partial-matching/errors.npz)
+stores the annotated queries. Both have a `directions` array of (Y, X) names.
+For direction `i`, use the slice `offsets[i]:offsets[i+1]` from the archive
+being read. Keys such as `direct_A` and `fmap_E2` identify the variant.
+The error archive includes the original source and GT target vertex indices
+and the reverse-mask membership of each GT target. Functional-map D is shared
+between experiments. The reporting command regenerates the tables and plots
+from these archives without inference.
+
+[Summary and acceptance counts](../../research-results/dino-wacc0-partial-matching/summary.csv) ·
+[Per-pair metrics](../../research-results/dino-wacc0-partial-matching/per_pair.csv) ·
+[Both PCK curves at every threshold](../../research-results/dino-wacc0-partial-matching/curves.csv)

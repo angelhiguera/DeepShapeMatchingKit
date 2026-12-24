@@ -22,8 +22,7 @@ VARIANTS = ('point', 'point_oracle_restricted')
 CHECKPOINT_SHA256 = 'e32ad53516aaa870652e47b60fff3b53f3bb13c76d616ca98009a0879ec6ae8d'
 
 
-@torch.no_grad()
-def evaluate():
+def build_oracle_evaluation():
     opt = parse('options/echo_match/test/echo_match_psmal_dino.yaml', Path.cwd(),
                 is_train=False, override_path='options/echo_match/overrides/wacc0_oracle.yaml')
     checkpoint = Path(opt['path']['resume_state'])
@@ -36,6 +35,12 @@ def evaluate():
     loader = build_dataloader(build_dataset(dataset_opt), dataset_opt, phase='test')
     model = build_model(opt)
     model.eval()
+    return model, loader
+
+
+@torch.no_grad()
+def evaluate():
+    model, loader = build_oracle_evaluation()
     timer = AvgTimer()
     directions = []
     offsets = [0]
