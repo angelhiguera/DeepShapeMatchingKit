@@ -35,18 +35,21 @@ def write_csv(name, rows):
 
 
 def measure(errors, prediction, gt_source):
+    """Score one full Y map using dense NN errors in GT-source order, before rejection."""
+    if prediction.shape != gt_source.shape or np.any(prediction < -1):
+        raise ValueError("Invalid source-indexed partial map")
     predicted = prediction != -1
     tp = np.count_nonzero(predicted & gt_source)
     fp = np.count_nonzero(predicted & ~gt_source)
     fn = np.count_nonzero(~predicted & gt_source)
     tn = np.count_nonzero(~predicted & ~gt_source)
-    # This controlled experiment requires every GT observation to have a prediction.
-    if fn or len(errors) != tp or not np.isfinite(errors).all():
+    if len(errors) != tp + fn or not np.isfinite(errors).all():
         raise ValueError("Missing or non-finite error on a GT correspondence")
     union = tp + fp + fn
     thresholds, geom, geom_auc = pck_p2p_values(errors)
+    accepted_errors = errors[predicted[gt_source]]
     failures = np.full(fp + fn, np.inf, dtype=errors.dtype)
-    _, partial, partial_auc = pck_p2p_values(np.concatenate([errors, failures]))
+    _, partial, partial_auc = pck_p2p_values(np.concatenate([accepted_errors, failures]))
     row = dict(
         source_vertices=len(prediction),
         gt_queries=len(errors),

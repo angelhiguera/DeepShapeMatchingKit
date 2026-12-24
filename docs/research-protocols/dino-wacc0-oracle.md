@@ -310,3 +310,79 @@ from these archives without inference.
 [Summary and acceptance counts](../../research-results/dino-wacc0-partial-matching/summary.csv) ·
 [Per-pair metrics](../../research-results/dino-wacc0-partial-matching/per_pair.csv) ·
 [Both PCK curves at every threshold](../../research-results/dino-wacc0-partial-matching/curves.csv)
+
+## Verification against the published EchoMatch baseline
+
+**Our Partial PCK matched the authors’ evaluator at every Figure 5 threshold
+on the published PartialSMAL DINO checkpoint.** Marvin job `29686886` ran
+the unmodified `test.py` from the authors’ initial EchoMatch release,
+`ecad048af3c6d76201d81e8c998aa621e6a11422`, on one A40. Its test config
+loads `checkpoints/echo_match/echo_match_psmal_dino.pth`, SHA-256
+`acbe75fd2091980fb9628f4458b118287af5639e11f05023c1af42a69849fe59`.
+We used the official test data and cached DINO features, the released overlap
+predictor, and its original direct descriptor NN point maps from Y to X.
+[Authors’ evaluation revision](https://github.com/vikiehm/echo-match/tree/ecad048af3c6d76201d81e8c998aa621e6a11422)
+
+| Published checkpoint, 100 directions | Result |
+| --- | ---: |
+| Mean target geodesic error on all 120,931 annotated queries | 0.049341177 |
+| Mean mask IoU on X / Y (directional IoUs averaged separately) | 0.847479 / 0.847479 |
+| Geometry-only AUC on thresholds 0.00–0.99 | 0.940832127 |
+| Native geometry-only AUC on the release’s 40-point 0–0.25 grid, normalized by grid width | 0.829980924 |
+| Original overlap-aware AUC on thresholds 0.00–0.99 | 0.8127911383979263 |
+| Our infinite-error AUC / explicit union AUC | 0.8127911383979263 / 0.8127911383979263 |
+| Absolute AUC difference / maximum absolute PCK difference from original | 0 / 0 |
+
+**False-negative verification.** The metric replay consumed the original
+run’s saved NN maps, overlap scores and dense geodesic errors in dataset
+order. We marked sources with scores at most 0.5 as −1. Geometry-only scoring
+uses the dense NN errors on all GT queries, including subsequently rejected
+queries. Partial scoring keeps those errors only for accepted GT sources and
+adds one infinity for each FP and FN. No geodesic lookup uses a rejection
+sentinel. Across 253,932 source vertices we counted 109,248 TP, 6,766 FP,
+11,683 FN and 126,235 TN. The pooled source acceptance IoU was 0.855525.
+
+We independently divided the number of true-positive errors at or below
+each threshold by the pooled union size of 127,697. This gave the same 100
+values as the infinite-error array and the original saved `pck_all.npy`.
+All three AUCs integrate those fractions by the trapezoidal rule from 0.00
+through 0.99. The release filters correct accepts with `score > 0.5` but
+counts mismatches with `score >= 0.5`. We found zero exact ties on X and
+zero on both GT-positive and GT-negative vertices of Y. That difference in
+comparators had no effect here. Exact 0.5 scores on another dataset can
+make the release disagree with strict-threshold union counting.
+
+**Paper comparison.** Figure 5 prints 81.27 for PartialSMAL. The unmodified
+release produced 81.27911384 (AUC × 100), an absolute difference of
+0.00911384 on that scale. It rounds to 81.28 at two decimals. A separate
+run of DeepShapeMatchingKit upstream revision
+`15d14bbc957bd06e355e78c9b2b4bd955d0c2eeb` (job `29686834`) produced
+byte-identical NN maps, X/Y scores, geodesic errors and overlap-aware PCK.
+The metric replay and the score-threshold convention account for none of
+the paper-label gap. Truncation would yield 81.27, but the paper does not
+establish how its legend was formatted or supply the original per-vertex
+predictions to identify the cause. The zero curve difference reported above
+is measured against the release’s numerical output.
+[Paper, Figure 5 and §5.4](https://xieyizheng.com/media/papers/echomatch/echo_match_paper_reduced.pdf#page=6)
+
+![Direct NN partial PCK for the published predictor and three w_acc=0 extraction policies](../../research-results/echomatch-metric-verification/comparison.png)
+
+The plotted AUC × 100 values are 81.28 for the published predictor, 44.90
+for w_acc=0 A (accept all), 94.28 for B (GT Y), and 94.91 for D (GT Y and
+X). The published curve uses learned overlap and different model weights.
+Only the A/B/D curves share the oracle checkpoint.
+
+To reproduce, run `python test.py --opt options/echo_match/test/echo_match_psmal_dino.yaml`
+at the authors’ revision with the official test caches. From this experiment
+branch, run the following against that run’s result directory and the same
+test maps. This step reads the saved predictions and existing A/B/D curves.
+
+```sh
+MPLBACKEND=Agg python -m scripts.verify_echomatch_metric \
+  /path/to/echo-match/results/echo_match/echo_match_psmal_dino50_ \
+  --maps ../data/PARTIALSMAL/test/maps
+```
+
+[Verification summary](../../research-results/echomatch-metric-verification/summary.csv) ·
+[Geometry, overlap-aware and oracle curves on the Figure 5 grid](../../research-results/echomatch-metric-verification/curves.csv) ·
+[Release-native geometry-only curve](../../research-results/echomatch-metric-verification/upstream_native_geometry.csv)
