@@ -1,0 +1,11 @@
+manual_seed: 1234
+prune_strategy: f2_only
+
+train:
+  total_epochs: 198
+  losses:
+    echo_match_loss:
+      w_acc: 0
+
+val:
+  val_freq: 100000

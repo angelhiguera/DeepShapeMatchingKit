@@ -27,21 +27,18 @@ def calculate_overlap_iou(pred_overlap, gt_overlap, threshold=0.5):
     iou = np.sum(intersection) / np.sum(union)
     
     return iou
+def pck_p2p_values(geo_err):
+    """EchoMatch Figure 5 grid and unnormalized trapezoidal area."""
+    errors = np.ravel(geo_err)
+    thresholds = np.arange(100) / 100
+    pcks = np.array([np.mean(errors <= threshold) for threshold in thresholds])
+    return thresholds, pcks, np.trapz(pcks, thresholds)
+
+
 @METRIC_REGISTRY.register()
 def plot_pck_p2p(geo_err, threshold=0.20, steps=40):
-    # threshold is always hardcoded to 1, and steps is now meaningless but kept for compatibility
-    geo_err = np.ravel(geo_err)
-    def calculate_pck_values(threshold_steps, error_distances):
-        pck_values = np.zeros((len(threshold_steps), 1))
-        for idx, step in enumerate(threshold_steps):
-            threshold = step / 100  # Convert step to absolute threshold
-            is_correct = error_distances <= threshold
-            pck_values[idx] = np.mean(is_correct)
-        return pck_values, np.array(threshold_steps) / 100
-    threshold_steps = range(0, 100)  # Original hardcoded range preserved
-    pcks, thresholds = calculate_pck_values(threshold_steps, geo_err)
-    auc = np.trapz(pcks.flatten()[:100], thresholds[:100])
-    pcks = pcks.flatten()[:100]
+    # The published grid is fixed. Keep the arguments for existing callers.
+    _, pcks, auc = pck_p2p_values(geo_err)
     fig = plot_pcks([pcks], ["err"], threshold=1.0, steps=100)
     return auc, fig, pcks
 

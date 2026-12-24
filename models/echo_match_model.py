@@ -198,15 +198,60 @@ class Echo_Match_Model(PartialBaseModel):
         p2p_point = nn_query(feat_x_normed, feat_y_normed)
 
         p2p_variants = {'fmap': p2p_fmap, 'point': p2p_point}
+
         if not self.opt['is_train'] and self.opt.get('val', {}).get('oracle_overlap', False):
-            # The oracle masks Y's descriptors before spectral projection.
+
+            # Original oracle: GT feature pruning of Y
             mask_y = data_y.get('partiality_mask')
+
             if mask_y is None or mask_y.shape != feat_y.shape[:2]:
-                raise ValueError("The overlap oracle requires a GT mask of shape [1, num_vertices_y].")
+                raise ValueError("Invalid GT overlap mask for Y")
+
             feat_y_oracle = feat_y * mask_y.unsqueeze(-1)
+
             Cxy_oracle = self.networks['echo_match_net'].fmreg_net(
-                feat_x, feat_y_oracle, evals_x, evals_y, evecs_trans_x, evecs_trans_y)
-            p2p_variants['fmap_oracle'] = fmap2pointmap(Cxy_oracle.squeeze(), evecs_x, evecs_y)
+                feat_x, feat_y_oracle,
+                evals_x, evals_y,
+                evecs_trans_x, evecs_trans_y
+            ).squeeze()
+
+            p2p_variants['fmap_oracle'] = fmap2pointmap(
+                Cxy_oracle, evecs_x, evecs_y
+            )
+
+            # GT candidate restriction in X
+            mask_x = data_x.get('partiality_mask')
+
+            if mask_x is None or mask_x.shape != feat_x.shape[:2]:
+                raise ValueError("Invalid GT overlap mask for X")
+
+            valid_x = torch.where(mask_x.reshape(-1).bool())[0]
+
+            if valid_x.numel() == 0:
+                raise ValueError("Empty GT overlap in X")
+
+            # 1. Restricted pointwise matching
+            p2p_local = nn_query(
+                feat_x_normed[:, valid_x, :],
+                feat_y_normed
+            )
+
+            p2p_variants['point_oracle_restricted'] = valid_x[p2p_local]
+
+            # 2. Restricted functional map matching
+            dataA = evecs_x @ Cxy.t()
+            dataB = evecs_y
+
+            p2p_local = nn_query(dataA[valid_x], dataB)
+
+            p2p_variants['fmap_oracle_restricted'] = valid_x[p2p_local]
+
+            # 3. GT pruning + candidate restriction
+            dataA_oracle = evecs_x @ Cxy_oracle.t()
+
+            p2p_local = nn_query(dataA_oracle[valid_x], dataB)
+
+            p2p_variants['fmap_oracle_pruned_restricted'] = valid_x[p2p_local]
 
         # finish record
         timer.record()
