@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Correspondencias entre superficies · PartialSMAL</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#163146;background:#f3f5f6;font:15px/1.5 system-ui,sans-serif}
+main{width:min(1170px,96%);margin:23px auto 60px}h1{font-size:clamp(23px,3vw,34px);line-height:1.15;letter-spacing:-.03em;margin:4px 0 7px}
+h2{font-size:18px;margin:0 0 6px}p{margin:6px 0;color:#4a6170;font-size:14px}#tag{color:#176550;font-weight:700;letter-spacing:.09em;font-size:12px}
+section,details{border:1px solid #d5dfe3;background:white;border-radius:14px;margin-top:16px;overflow:hidden}
+.pad{padding:16px 19px}.grid{display:grid;grid-template-columns:1.65fr 1.1fr 1.18fr 1.42fr;gap:14px}
+label,small{font-size:12px;color:#496272;font-weight:600;min-width:0}select,button{font:14px system-ui;color:#162f42;background:white;border:1px solid #c9d4db;border-radius:7px;min-height:36px;padding:7px 10px;cursor:pointer}
+select{display:block;width:100%;margin-top:4px}button:hover{background:#e8f4f3}button[aria-pressed=true]{background:#126250;border-color:#126250;color:white}
+button:focus-visible,select:focus-visible,canvas:focus-visible{outline:3px solid #418ed7;outline-offset:-3px}
+.flex,.pills,.key,.stats{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.flex{justify-content:space-between;gap:8px 16px}.pills button{min-width:44px}
+#note{margin:7px 0 14px;min-height:20px;font-size:13px}.tol{display:flex;align-items:center;gap:8px}.tol select{margin:0;width:auto}
+.stage{background:#edf2f4;position:relative;border-block:1px solid #dce5e9}
+#names{position:absolute;inset:10px 0 auto;pointer-events:none;display:grid;grid-template-columns:1fr 1fr;text-align:center;font-weight:600;font-size:14px}
+canvas{display:block;width:100%;height:clamp(270px,36vw,410px);touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+.key{font-size:13px;gap:5px 16px;color:#385364}.key span{white-space:nowrap}i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
+.stats{background:#f8fbfb;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;border-bottom:1px solid #dee5e8;padding:11px 19px}
+.stats strong{display:block;font-variant-numeric:tabular-nums;font-size:20px}.stats span{font-size:13px;color:#465c6a}
+#rank{display:flex;flex-wrap:wrap;gap:5px;margin:12px 0 14px}
+#rank button{height:28px;min-height:28px;min-width:28px;padding:2px 6px;color:white;font-size:12px;border:0;border-radius:5px;font-weight:650}#rank button[aria-pressed=true]{outline:2px solid #18384b;outline-offset:2px}
+#point{font-weight:650}#pointinfo{font-size:13px;font-variant-numeric:tabular-nums}.actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0 0}
+#reset{margin-left:auto;font-size:13px}.actions input{vertical-align:middle;accent-color:#147461}.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums;margin:6px 0}th,td{text-align:right;border-bottom:1px solid #e6ebed;padding:7px}
+th{font-size:12px;color:#476271}td:first-child,th:first-child{text-align:left}td button{font-size:13px;min-height:28px;padding:4px 7px}tr.here{background:#eaf7f4}td.active{font-weight:700;color:#126250}
+#pairs td:nth-child(2){font-weight:650}.hint{font-size:13px}.notice{border-left:3px solid #369684;padding-left:10px;margin-top:11px}
+summary{font-size:15px;font-weight:650;cursor:pointer}h3{font-size:14px;margin:13px 0 4px}#globalStats{max-width:100%}
+@media(max-width:750px){.grid{grid-template-columns:1fr 1fr;gap:8px}.grid label:last-child{grid-column:span 2}.pad{padding:12px}
+.grid label:first-child,.grid label:nth-child(3){grid-column:span 2}.grid label:nth-child(2){grid-column:span 2}.stats{grid-template-columns:1fr 1fr;padding:10px 12px}.stats strong{font-size:17px}
+#names{font-size:12px}.actions{gap:7px}td,th{padding:6px 5px}main{margin-top:12px}.pills button{min-width:40px}}
+</style>
+</head>
+<body>
+<main>
+<div id="tag"></div><h1>Correspondencias entre superficies</h1>
+<p>Compara las mejores propuestas de cada método. Los colores muestran el resultado de la evaluación con la referencia real. Cambia de mapa para elegir los destinos y de orden para elegir qué parejas conservar.</p>
+<section>
+<div class="pad">
+<div class="grid">
+<label>Par de superficies<select id="pair"></select></label>
+<label>Sentido<select id="dir"><option value="0">Primera → segunda</option><option value="1">Segunda → primera</option><option value="2">Conjunto común ↔</option></select></label>
+<label>Mapa de correspondencias<select id="map"><option value="cosine">DINO · coseno</option><option value="cycle">Recíproco</option><option value="filtered">Filtro anatómico</option><option value="profile" id="profopt">Perfil geodésico</option></select></label>
+<label>Orden de las propuestas<select id="method"></select></label>
+</div>
+<p id="note"></p>
+<div class="flex">
+<div class="pills" id="budget"><small>Top</small></div>
+<label class="tol">Error máximo<select id="tol"><option value="0">Exacta</option><option value="1" selected>0,05</option><option value="2">0,10</option></select></label>
+</div>
+</div>
+<div class="stats" id="stats"></div>
+<div class="stage"><div id="names"></div><canvas id="scene" tabindex="0" aria-label="Mallas. Arrastra para girar y usa las flechas para cambiar de propuesta."></canvas></div>
+<div class="pad">
+<div class="key"><span><i style="background:#08775e"></i>Acierto</span><span><i style="background:#b85510"></i>Destino lejano</span><span><i style="background:#934268"></i>Sin pareja real</span><span><i style="border:2px solid #2454b6"></i>Referencia y camino geodésico</span></div>
+<div class="actions">
+<label><input id="lines" type="checkbox"> Unir todas las parejas</label>
+<label><input id="hood" type="checkbox" checked> Vecindarios en turquesa</label>
+<label><input id="truth" type="checkbox" checked> Referencia</label>
+<label><input id="paths" type="checkbox" checked> Caminos semánticos</label>
+<button id="focus">Acercar al punto</button><button id="reset">Restablecer vista</button>
+</div>
+<p class="hint">Pulsa un punto o su número. Arrastra para girar cada malla. Usa la rueda para acercar y Mayús + arrastre para desplazar. Los puntos se ven también al otro lado de la superficie.</p>
+<div id="rank" aria-label="Propuestas en orden"></div>
+<div class="flex"><div id="point"></div><div class="pills"><button id="prev" aria-label="Anterior">←</button><button id="next" aria-label="Siguiente">→</button></div></div>
+<p id="pointinfo"></p><p id="diag" class="notice"></p>
+<div id="signatures"></div>
+</div></section>
+<section class="pad">
+<div class="flex"><h2 id="tabletitle">Comparar métodos</h2><label class="tol">Mostrar<select id="stat"><option value="correct">Aciertos</option><option value="separated">Aciertos separados</option><option value="inside">Con pareja real</option><option value="targets">Destinos distintos</option></select></label></div>
+<label><input type="checkbox" id="sharedOnly"> Comparar solo pares con regiones comunes</label><p id="globalStats"></p><div class="scroll"><table id="summary"></table></div>
+<p class="hint" id="how"></p>
+</section>
+<section class="pad">
+<h2>Qué aporta el perfil semántico</h2>
+<p id="compareNote"></p>
+<div class="scroll"><table id="compare"></table></div>
+<p class="hint">En el mapa de perfil puro se busca desde cero el vértice con el perfil más parecido. En los otros mapas se conservan los candidatos y se cambia el orden. El guion indica que la combinación no se aplica.</p>
+<h3>¿Se parece más al origen su pareja real que otro vértice de la misma región?</h3>
+<p id="hypNote"></p><div class="scroll"><table id="hyp"></table></div>
+<p class="hint">La primera medida compara la similitud de la pareja real con la de cada otro vértice de su región. Un empate vale medio acierto. La segunda mide con qué frecuencia la pareja real entra en el 10 % más similar de esa región. Cada consulta pesa lo mismo y el crédito de los empates se reparte. La región real solo se utiliza en este diagnóstico.</p>
+</section>
+<section class="pad">
+<h2 id="subheading"></h2><p id="pairhint"></p>
+<div class="scroll"><table id="pairs"></table></div>
+<p class="hint">El máximo es un diagnóstico con la referencia real. Indica cuántos aciertos se podrían elegir, sin repetir vértices, entre todas las propuestas del mapa activo antes de ordenarlas y aplicar filtros. Puede superar el tamaño del top.</p>
+</section>
+<details class="pad"><summary>Cómo se hizo el experimento</summary>
+<h3>Mapas y puntuaciones</h3><p>DINO elige el coseno máximo. El mapa recíproco elige la máxima contribución de ida y vuelta. El filtro conserva los candidatos sin etiqueta y los que tienen como máximo un salto anatómico. Para ordenar se usan las puntuaciones de origen guardadas en el visor anterior. En los dos últimos mapas son masas sumadas sobre destinos. El conjunto común usa la mayor de las dos puntuaciones si ambas direcciones proponen la misma pareja.</p>
+<h3>Perfiles de caminos</h3><p>Tomamos hasta 96 puntos de llegada repartidos por muestreo del punto más alejado. Añadimos un representante si falta alguna región compartida. Desde cada vértice seguimos un camino mínimo por aristas hacia cada punto. Para cada región observada en ambas mallas medimos la primera llegada y la longitud acumulada dentro de ella. Cada extremo etiquetado de una arista aporta la mitad de su longitud. Solo se resumen los caminos que alcanzan esa región. Una región sin anotación queda fuera de la comparación.</p>
+<p>Usamos los percentiles 10, 25, 50, 75 y 90 de cada medida. La diferencia entre perfiles es la media de las diferencias absolutas entre sus componentes. El control radial toma esos mismos percentiles de las distancias a todos los vértices de cada región. El control mínimo toma solo la distancia más corta.</p>
+<p>En la variante combinada, el producto de votos se multiplica por exp(−Δ / s). Δ es la diferencia entre perfiles y s es su mediana entre todas las combinaciones de vértices del par. La escala se calcula sin usar las referencias. Los caminos muestrean distintos destinos sobre la superficie y pueden compartir tramos. No son rayos equiangulares.</p>
+<h3>Propuestas DINO</h3><p>Partimos del vecino de mayor coseno de cada vértice, guardado en el informe original, para los dos sentidos del par. En una dirección puede haber muchos orígenes que elijan el mismo destino. El modo sin repeticiones conserva primero el de mayor puntuación de origen por destino.</p>
+<h3>Votos geodésicos</h3><p>Para un candidato i → j contamos cuántos de los 50 vecinos más cercanos a i sobre su superficie eligen según el mapa activo un destino dentro del radio del vecino 50 de j. Repetimos el cálculo al revés. Se ordena por el producto de los dos recuentos y, en caso de empate, por la puntuación del mapa. Un punto puede recibir varios votos.</p>
+<h3>Conjunto común</h3><p>Reunimos las propuestas de los dos sentidos, eliminamos pares duplicados y recorremos la lista en orden. Aceptamos una pareja si ninguno de los dos vértices ha sido elegido. Evaluamos esa misma pareja en ambas direcciones. Es un acierto si las dos pasan el umbral.</p>
+<h3>Ciclo y acuerdo global</h3><p>El ciclo mide cuánto se aleja del origen la vuelta por el mapa inverso. El acuerdo compara las distancias a otras parejas de ida y vuelta exacta. Se estima la escala mediante la mediana de los logaritmos de sus cocientes de distancias. Se cuenta como acuerdo un cociente corregido entre 0,8 y 1,25. Las dos variantes usan la lista sin destinos repetidos.</p>
+<h3>Separación espacial</h3><p>La variante con separación prioriza puntos separados al menos 0,05 de los anteriores en las dos superficies. Si faltan puntos, repite el recorrido a 0,025 y luego sin radio mínimo. La columna de aciertos separados cuenta los aciertos en orden, conservando solo los que distan al menos 0,05 de todos los ya conservados en ambas mallas. Es un recuento conservador, no un máximo.</p>
+<h3>Referencia y tolerancia</h3><p>Medimos caminos mínimos sobre las aristas con sus longitudes 3D y dividimos por la raíz del área de la malla sobre la que se mide. El umbral 0,05 equivale al 5 % de esa raíz. La posición del vecino se compara con el destino real. Si el origen carece de pareja real, cuenta como fallo. Cambiar la tolerancia afecta a la evaluación, nunca al orden. Las etiquetas anatómicas intervienen en el filtro y en los perfiles. Las correspondencias reales se reservan para la evaluación.</p>
+</details>
+</main>
+<script type="application/json" id="payload">__TOPK__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const {pairs,ks,tolerances,neighbors,split,diagnostics}=JSON.parse($('payload').textContent);
+const maps={
+ cosine:['DINO','Coseno','Destino con mayor coseno DINO.'],
+ cycle:['Recíproco','Masa recíproca','Destino de máxima contribución recíproca. Se ordena por la masa total de ida y vuelta del origen.'],
+ filtered:['Filtro anatómico','Masa conservada','Máxima contribución que supera el filtro. Se ordena por la masa total conservada del origen.'],
+ profile:['Perfil geodésico','Diferencia de perfil','Destino de menor diferencia entre perfiles, sin usar DINO para elegirlo.']
+};
+const regions=['Cabeza','Cuello','Torso','Grupa','Pata delantera','Pata trasera','Cola'];
+const palette=['#2d6cbb','#986ec9','#198c72','#bd8b19','#d95722','#aa3467','#718522'];
+const names={
+ native:['Puntuación del mapa','Puede repetir destinos.'],
+ local:['Votos geodésicos','Orden por el producto de votos de ida y vuelta. Puede repetir destinos.'],
+ unique:['Sin repetir','Se conserva la mejor propuesta del mapa por destino.'],
+ unique_local:['Votos · sin repetir','Se conserva la mejor propuesta por destino y se reordena por votos geodésicos en ambos sentidos.'],
+ spread:['Votos · con separación','Se recorre la lista de votos sin repeticiones, priorizando parejas alejadas de las ya elegidas en las dos superficies.'],
+ cycle:['Ciclo geodésico','Sin repetir destinos. Primero las propuestas que vuelven más cerca del origen.'],
+ agreement:['Acuerdo global','Sin repetir destinos. Primero las propuestas que conservan las distancias a otras parejas recíprocas.'],
+ semantic:['Perfil · sin repetir','Se ordena la lista sin repeticiones por similitud entre perfiles.'],
+ semantic_local:['Votos + perfil · sin repetir','La similitud entre perfiles pondera los votos geodésicos sobre la lista sin repeticiones.'],
+ penalty:['Con penalización','Se resta la masa lejana de la masa conservada. El destino sigue siendo el del filtro.'],
+ retained:['A · Conservada / total','Se ordenan los orígenes con información anatómica por la fracción conservada.'],
+ compatible:['B · Compatible / clasificada','Se ordenan los orígenes con información anatómica por la fracción compatible entre la masa clasificada.'],
+ joint_native:['Puntuación del mapa','Los dos sentidos proponen candidatos. Se eligen por puntuación, sin repetir vértices.'],
+ joint_local:['Votos geodésicos','Ambos sentidos proponen candidatos. Se eligen por votos geodésicos, sin repetir vértices.'],
+ joint_semantic:['Perfil geodésico','Se ordena la unión de propuestas por similitud entre perfiles, sin repetir vértices.'],
+ joint_semantic_local:['Votos + perfil','Se ponderan los votos por la similitud entre perfiles y se eligen parejas sin repetir vértices.'],
+ joint_spread:['Votos con separación','Se priorizan parejas del conjunto común por votos que además estén separadas en ambas superficies.']
+};
+const labels=['Acierto','Destino lejano','Sin pareja real'], colors=['#08775e','#b85510','#934268'];
+const num=(n,d=3)=>n==null?'—':n.toFixed(d).replace('.',',');
+const pretty=s=>{const [_,cut,animal,id]=s.split('_');return animal+' '+id+' · corte '+cut};
+function decode(s,T){return new T(Uint8Array.from(atob(s),x=>x.charCodeAt(0)).buffer)}
+function mesh(m){
+ const xyz=decode(m.xyz,Float32Array), pts=Array.from({length:xyz.length/3},(_,i)=>Array.from(xyz.subarray(i*3,i*3+3)));
+ const mid=[0,1,2].map(j=>{const col=pts.map(p=>p[j]);return (Math.max(...col)+Math.min(...col))/2});
+ const xyz0=pts.map(p=>p.map((x,j)=>x-mid[j])),r=Math.max(...xyz0.map(p=>Math.hypot(...p)));
+ return {name:pretty(m.name),base:xyz0.map(p=>p.map(x=>x/r)),faces:decode(m.faces,Uint16Array),
+   gt:decode(m.gt,Int32Array),hood:decode(m.hood,Uint16Array),label:decode(m.label,Int8Array),
+   profile:m.profile?decode(m.profile,Float32Array):null,paths:m.paths?decode(m.paths,Uint16Array):null};
+}
+let mapKey='cosine',n=0,dir=0,k=10,h=1,method='unique_local',pos=0,shapes=[],shown=[];
+const orient=(a,b,d=dir)=>d===1?[b,a]:[a,b];
+const refs=p=>orient(p.error_ab,p.error_ba);
+const ids=p=>orient(p.u,p.v);
+function grade(p,d=dir){
+ const e=d===0?[p.error_ab]:d===1?[p.error_ba]:[p.error_ab,p.error_ba];
+ return e.includes(null)?2:e.every(x=>x<=tolerances[h])?0:1;
+}
+function stats(source,d,m,budget,key=mapKey){
+ const pair=source.maps[key];
+ const rows=pair.orders[d][m].slice(0,budget).map(i=>pair.items[i]);
+ const grades=rows.map(p=>grade(p,d));
+ return {count:rows.length,correct:grades.filter(g=>g===0).length,inside:grades.filter(g=>g!==2).length,
+  targets:new Set(rows.map(p=>d===1?p.u:p.v)).size,
+  separated:pair.separations[d][m][ks.indexOf(budget)*tolerances.length+h]};
+}
+function change(m,b){if(m.includes('semantic'))$('sharedOnly').checked=true;method=m;k=b;pos=0;$('sharedOnly').disabled=!pairs[n].shared.length||method.includes('semantic')||mapKey==='profile';$('method').value=m;update()}
+function totals(){
+ const common=dir===2,all=common?[2]:[0,1],scope=common?'pares':'direcciones',stat=$('stat').value;
+ const options=Object.keys(pairs[n].maps[mapKey].orders[dir]);
+ const only=$('sharedOnly').checked||method.includes('semantic')||mapKey==='profile';
+ const active=pairs.filter(p=>p.maps[mapKey]&&(!only||p.shared.length));
+ $('tabletitle').textContent=maps[mapKey][0]+' · comparar órdenes';
+ $('globalStats').textContent='Totales de '+(active.length*all.length)+' '+scope+'. '+(common?'Una pareja debe acertar en los dos sentidos.':'Cada sentido tiene su propio top.')+' Pulsa un método para verlo.';
+ let table='<thead><tr><th>Método</th>'+ks.map(b=>'<th>Top '+b+'</th>').join('')+'</tr></thead><tbody>';
+ for(const m of options){
+  if(m.includes('semantic')&&!only)continue;
+  table+='<tr class="'+(m===method?'here':'')+'"><td><button data-method="'+m+'">'+names[m][0]+'</button></td>';
+  for(const b of ks){
+   let total=0,size=0;
+   for(const pair of active)for(const d of all){if(!pair.maps[mapKey].orders[d][m])continue;const v=stats(pair,d,m,b);total+=v[stat];size+=v.count}
+   table+='<td class="'+(k===b?'active':'')+'">'+total+' / '+size+' · '+num(100*total/size,1)+' %</td>';
+  }
+  table+='</tr>';
+ }
+ $('summary').innerHTML=table+'</tbody>';
+ for(const el of $('summary').querySelectorAll('button'))el.onclick=()=>change(el.dataset.method,k);
+ $('how').textContent={correct:'Aciertos divididos por propuestas seleccionadas. Todos los fallos cuentan, también los orígenes sin pareja real.',
+  separated:'De los aciertos, se conservan en orden los separados al menos 0,05 en ambas mallas. El denominador sigue siendo todo el top.',
+  inside:common?'Ambos extremos deben tener pareja real, aunque el emparejamiento sea incorrecto.':'El origen tiene pareja real, aunque el destino propuesto sea incorrecto.',
+  targets:'Cuántos destinos distintos se usan en cada top. Repetir un destino puede concentrar muchas propuestas en un solo punto.'}[stat];
+ $('subheading').textContent='Aciertos por '+(common?'par':'dirección')+' · top '+k;
+ $('pairhint').textContent=names[method][0]+'. Pulsa una fila para inspeccionar sus mallas.';
+ table='<thead><tr><th>Superficies</th><th>Aciertos</th><th>Separados</th><th>Con pareja real</th><th>Máximo sin repetir</th></tr></thead><tbody>';
+ pairs.forEach((p,i)=>{if(!active.includes(p))return;for(const d of all){
+  if(!p.maps[mapKey].orders[d][method])continue;
+  const [a,b]=orient(...p.meshes,d),s=stats(p,d,method,k);
+  table+='<tr class="'+(n===i&&d===dir?'here':'')+'"><td><button data-pair="'+i+'" data-dir="'+d+'">'+pretty(a.name)+(d===2?' ↔ ':' → ')+pretty(b.name)+'</button></td><td>'+s.correct+' / '+s.count+'</td><td>'+s.separated+'</td><td>'+s.inside+'</td><td>'+p.maps[mapKey].ceilings[d][h].distinct+'</td></tr>';
+ }});
+ $('pairs').innerHTML=table+'</tbody>';
+ comparison(all,common);
+ for(const el of $('pairs').querySelectorAll('button'))el.onclick=()=>{$('pair').value=el.dataset.pair;$('dir').value=el.dataset.dir;loadPair();$('names').scrollIntoView({block:'center'})};
+}
+function comparison(all,common){
+ const eligible=pairs.filter(p=>p.shared.length);
+ const tests=common?['joint_native','joint_local','joint_semantic_local']:['unique','unique_local','semantic_local'];
+ $('compareNote').textContent='Top '+k+' con tolerancia '+num(tolerances[h],2)+' en los mismos '+eligible.length+' pares con regiones comunes. '+(common?'Una selección compartida por par.':'Ambos sentidos, sin repetir destinos.');
+ let table='<thead><tr><th>Mapa</th><th>Puntuación del mapa</th><th>Votos</th><th>Votos + perfil</th></tr></thead><tbody>';
+ for(const key of Object.keys(maps)){
+  table+='<tr><td>'+maps[key][0]+'</td>';
+  for(const test of tests){
+   let hits=0,count=0;
+   for(const p of eligible)for(const d of all)if(p.maps[key].orders[d][test]){
+    const s=stats(p,d,test,k,key);hits+=s.correct;count+=s.count;
+   }
+   table+='<td>'+(count?hits+' / '+count+' · '+num(100*hits/count,1)+' %':'—')+'</td>';
+  }
+  table+='</tr>';
+ }
+ $('compare').innerHTML=table+'</tbody>';
+ const total=diagnostics.reduce((s,r)=>s+r.queries,0);
+ $('hypNote').textContent='Validación interna sobre '+total+' consultas con la misma etiqueta en los dos extremos reales. Se compara cada origen con todos los vértices de esa región en la otra malla.';
+ table='<thead><tr><th>Descriptor</th><th>Gana a otro vértice</th><th>Recall al 10 %</th></tr></thead><tbody>';
+ for(const [key,name] of [['minimum','Distancia mínima'],['radial','Distribución de distancias'],['profile','Perfil de caminos']]){
+  table+='<tr><td>'+name+'</td>';
+  for(const metric of ['win','r10'])table+='<td>'+(total?num(100*diagnostics.reduce((s,r)=>s+r.queries*r[key+'_'+metric],0)/total,2)+' %':'—')+'</td>';
+  table+='</tr>';
+ }
+ $('hyp').innerHTML=table+'</tbody>';
+}
+function signatures(p){
+ const pair=pairs[n],shared=pair.shared;
+ if(!shared.length){$('signatures').innerHTML='<p>Las dos mallas no tienen regiones etiquetadas en común. El perfil queda sin definir.</p>';return}
+ let t='<h3>Perfiles de los dos vértices seleccionados</h3><p>Distancia media entre perfiles '+num(p.profile,4)+' · mediana de todas las combinaciones del par '+num(pair.scale,4)+'. Cuanto menor es la distancia, más se parecen los perfiles.</p>';
+ t+='<div class="scroll"><table><thead><tr><th>Región común</th><th>Llegada izq.</th><th>Llegada der.</th><th>Recorrido izq.</th><th>Recorrido der.</th></tr></thead><tbody>';
+ shared.forEach((c,z)=>{
+  t+='<tr><td><i style="background:'+palette[c]+'"></i>'+regions[c]+'</td>';
+  for(const offset of [0,5])shapes.forEach((m,side)=>{
+    const start=(ids(p)[side]*shared.length+z)*10+offset;
+    t+='<td>'+num(m.profile[start+2])+' <small>['+num(m.profile[start])+' – '+num(m.profile[start+4])+']</small></td>';
+  });
+  t+='</tr>';
+ });
+ const legend=regions.map((r,c)=>'<span><i style="background:'+palette[c]+'"></i>'+r+'</span>').join('');
+ $('signatures').innerHTML=t+'</tbody></table></div><p class="hint">Mediana y percentiles 10–90 de la distancia de primera llegada y de la longitud recorrida dentro de cada región. Se consideran solo los caminos que la alcanzan. Activa «Caminos semánticos» para ver 12 ejemplos por malla.</p>'+($('paths').checked?'<div class="key">'+legend+'<span><i style="background:#53656f"></i>Sin etiqueta</span></div>':'');
+}
+function inspect(index){
+ pos=(index+shown.length)%shown.length;
+ const p=shown[pos],[i,j]=ids(p),[a,b]=shapes,[out,back]=refs(p),[vo,vb]=orient(p.votes_ab,p.votes_ba);
+ const status=grade(p);
+ for(const button of $('rank').children)button.setAttribute('aria-pressed',String(+button.dataset.pos===pos));
+ $('point').innerHTML='N.º '+(pos+1)+' · #'+i+(dir===2?' ↔ ':' → ')+'#'+j+' · <span style="color:'+colors[status]+'">'+labels[status]+'</span>';
+ function ref(v,e){return v<0?'sin pareja real':'#'+v+' · error '+(e===null?'sin camino':num(e,4))}
+ const votes='Votos de ida '+vo+'/'+neighbors+' · de vuelta '+vb+'/'+neighbors;
+ const extra=Array.isArray(p[method])?' · '+names[method][0]+' '+num(p[method][dir],6):method==='cycle'?' · Ciclo '+num(orient(p.cycle_x,p.cycle_y)[0],4):method==='agreement'?' · Acuerdo '+num(100*p.agreement,1)+' %':'';
+ const joint=dir===2?' · Propuesta '+(p.forward&&p.reverse?'mutua':p.forward?'de izquierda a derecha':'de derecha a izquierda'):'';
+ const native=dir===2?Math.max(p.sx,p.sy):orient(p.sx,p.sy)[0];
+ signatures(p);
+ $('pointinfo').innerHTML=maps[mapKey][1]+' '+num(mapKey==='profile'?-native:native,mapKey==='cycle'||mapKey==='filtered'?7:4)+' · '+votes+extra+joint+'<br>Referencia en la derecha '+ref(a.gt[i],out)+(dir===2?' · Referencia en la izquierda '+ref(b.gt[j],back):'');
+ drawLater();
+}
+function update(){
+ const pair=pairs[n].maps[mapKey],s=stats(pairs[n],dir,method,k);
+ shown=pair.orders[dir][method].slice(0,k).map(i=>pair.items[i]);
+ $('note').textContent=maps[mapKey][2]+' '+names[method][1]+(dir===2?' Debe acertar en ambos sentidos.':'');
+ for(const el of $('budget').querySelectorAll('button'))el.setAttribute('aria-pressed',String(+el.dataset.k===k));
+ $('stats').innerHTML=[['Aciertos',s.correct+' / '+s.count],['Aciertos separados',s.separated],['Destinos distintos',s.targets],[dir===2?'Ambos con pareja real':'Orígenes con pareja real',s.inside]].map(([t,v])=>'<span>'+t+'<strong>'+v+'</strong></span>').join('');
+ $('rank').innerHTML=shown.map((p,i)=>'<button data-pos="'+i+'" style="background:'+colors[grade(p)]+'" title="N.º '+(i+1)+' · '+labels[grade(p)]+'">'+(i+1)+'</button>').join('');
+ for(const el of $('rank').children)el.onclick=()=>inspect(+el.dataset.pos);
+ const cap=pair.ceilings[dir][h];
+ $('diag').textContent='En el conjunto completo del mapa, '+cap.hits+' cumplen la tolerancia. Se pueden elegir como máximo '+cap.distinct+' sin repetir ningún vértice. De los '+s.correct+' aciertos seleccionados, '+s.separated+' quedan separados al menos 0,05 en las dos mallas al recorrerlos en orden.';
+ totals();inspect(pos);
+}
+function loadPair(){
+ n=+$('pair').value;dir=+$('dir').value;pos=0;
+ const pair=pairs[n],missing=!pair.shared.length;
+ $('profopt').disabled=missing;$('paths').disabled=missing;
+ if(missing){$('paths').checked=false;$('sharedOnly').checked=false;if($('map').value==='profile')$('map').value='cosine'}
+ mapKey=$('map').value;
+ const opts=Object.keys(pair.maps[mapKey].orders[dir]);
+ if(!opts.includes(method)){
+  const useSpacing=method.includes('spread'),useVotes=method.includes('local');
+  const counterpart=dir===2?'joint_'+method.replace('unique_local','local'):method==='joint_local'?'unique_local':method.replace('joint_','');
+  method=opts.includes(counterpart)?counterpart:dir===2?(useSpacing?'joint_spread':useVotes?'joint_local':'joint_native'):(useSpacing?'spread':useVotes?'unique_local':'unique');
+ }
+ if(method.includes('semantic')||mapKey==='profile')$('sharedOnly').checked=true;
+ $('sharedOnly').disabled=missing||method.includes('semantic')||mapKey==='profile';
+ $('method').replaceChildren(...opts.map(m=>new Option(names[m][0],m)));
+ $('method').value=method;
+ shapes=orient(...pair.meshes.map(mesh));
+ $('names').innerHTML=shapes.map(m=>'<span>'+m.name+'</span>').join('');
+ reset();update();
+}
+const cv=$('scene'),ctx=cv.getContext('2d');
+let dpr=1,cams=[],pending=false,drag=null;
+function reset(){cams=[0,1].map(()=>({yaw:-.65,pitch:.10,zoom:1,dx:0,dy:0}));drawLater()}
+function size(){dpr=Math.min(2,window.devicePixelRatio||1);cv.width=2*Math.round(cv.clientWidth*dpr/2);cv.height=Math.round(cv.clientHeight*dpr);drawLater()}
+function drawLater(){if(!pending){pending=true;requestAnimationFrame(draw)}}
+function render(m,cam,side,center,frame,depth){
+ const w=cv.width,h=cv.height,half=w/2,ox=side*half;
+ const scale=Math.min(half,h-30*dpr)*.465*cam.zoom;
+ const a=Math.cos(cam.yaw),b=Math.sin(cam.yaw),c=Math.cos(cam.pitch),d=Math.sin(cam.pitch);
+ m.xy=m.base.map(([x,y,z])=>[ox+half*.5+cam.dx+(a*x+b*z)*scale,
+   h*.53+cam.dy+(c*y-d*(b*x-a*z))*scale,(d*y+c*(b*x-a*z))*scale]);
+ if(cam.focus){
+  const sx=ox+half*.5+cam.dx-m.xy[center][0],sy=h*.53+cam.dy-m.xy[center][1];
+  for(const p of m.xy){p[0]+=sx;p[1]+=sy}
+ }
+ const local=new Uint8Array(m.xy.length);
+ if($('hood').checked){
+  local[center]=1;
+  for(const id of m.hood.subarray(center*neighbors,(center+1)*neighbors))local[id]=1;
+ }
+ const paints=[[168,188,198],[54,185,173]];
+ for(let f=0;f<m.faces.length;f+=3){
+  const i=m.faces[f],j=m.faces[f+1],k=m.faces[f+2];
+  const [x,y,z]=m.xy[i],[x1,y1,z1]=m.xy[j],[x2,y2,z2]=m.xy[k];
+  const ux=x1-x,uy=y1-y,uz=z1-z,vx=x2-x,vy=y2-y,vz=z2-z;
+  const nx=uy*vz-uz*vy,ny=uz*vx-ux*vz,det=ux*vy-uy*vx;
+  if(Math.abs(det)<.00001)continue;
+  const light=.63+.43*Math.abs((-.31*nx-.43*ny+.84*det)/Math.hypot(nx,ny,det));
+  const x0=Math.max(ox,Math.ceil(Math.min(x,x1,x2))), xmax=Math.min(ox+half-1,Math.floor(Math.max(x,x1,x2)));
+  const y0=Math.max(0,Math.ceil(Math.min(y,y1,y2))),ymax=Math.min(h-1,Math.floor(Math.max(y,y1,y2)));
+  for(let py=y0;py<=ymax;py++)for(let px=x0;px<=xmax;px++){
+   const s=((px-x)*vy-(py-y)*vx)/det,t=((py-y)*ux-(px-x)*uy)/det,r=1-s-t;
+   if(r<-.00001||s<-.00001||t<-.00001)continue;
+   const at=py*w+px,zp=z+uz*s+vz*t;
+   if(zp<=depth[at])continue;
+   depth[at]=zp;
+   const color=paints[local[r>=s&&r>=t?i:s>=t?j:k]];
+   for(let l=0;l<3;l++)frame.data[4*at+l]=light*color[l];
+   frame.data[4*at+3]=255;
+  }
+ }
+}
+function dot(p,color,r,ring=false){
+ ctx.beginPath();ctx.arc(p[0],p[1],r*dpr,0,Math.PI*2);
+ if(!ring){ctx.fillStyle=color;ctx.fill()}
+ ctx.lineWidth=(ring?2.4:1.3)*dpr;ctx.strokeStyle=ring?color:'white';ctx.stroke();
+}
+function line(points,color,width){
+ if(points.length<2)return;
+ ctx.beginPath();ctx.moveTo(points[0][0],points[0][1]);
+ for(const p of points.slice(1))ctx.lineTo(p[0],p[1]);
+ ctx.strokeStyle=color;ctx.lineWidth=width*dpr;ctx.stroke();
+}
+function draw(){
+ pending=false;
+ if(!cv.width||!cv.height||!shown.length)return;
+ const frame=ctx.createImageData(cv.width,cv.height),depth=new Float32Array(cv.width*cv.height).fill(-Infinity);
+ const selected=shown[pos],points=ids(selected);
+ shapes.forEach((m,s)=>render(m,cams[s],s,points[s],frame,depth));
+ ctx.putImageData(frame,0,0);
+ ctx.fillStyle='#243a491f';ctx.fillRect(cv.width/2,0,1,cv.height);
+ if($('paths').checked)shapes.forEach((m,s)=>{
+  if(!m.paths)return;
+  ctx.save();ctx.beginPath();ctx.rect(s*cv.width/2,0,cv.width/2,cv.height);ctx.clip();
+  ctx.globalAlpha=.78;
+  for(let r=0;r<m.paths.length/m.gt.length;r++){
+   let x=points[s];
+   for(let j=0;j<m.gt.length;j++){
+    const y=m.paths[r*m.gt.length+x];if(x===y)break;
+    line([m.xy[x],m.xy[y]],palette[m.label[x]]||'#53656f',1.8);
+    x=y;
+   }
+  }
+  ctx.restore();
+ });
+ const ends=p=>ids(p).map((id,s)=>shapes[s].xy[id]);
+ const visible=(p,s)=>p[0]>=s*cv.width/2&&p[0]<(s+1)*cv.width/2&&p[1]>=0&&p[1]<cv.height;
+ if($('lines').checked){
+  ctx.globalAlpha=Math.min(.55,10/shown.length);
+  for(const p of shown)if(ends(p).every(visible))line(ends(p),colors[grade(p)],1.2);
+  ctx.globalAlpha=1;
+ }
+ for(const p of shown)ends(p).forEach((e,s)=>{if(visible(e,s))dot(e,colors[grade(p)],shown.length>20?2.7:4)});
+ const color=colors[grade(selected)];
+ if(ends(selected).every(visible)){line(ends(selected),'#ffffffef',4.5);line(ends(selected),color,2.4)}
+ ends(selected).forEach((e,s)=>{if(visible(e,s))dot(e,color,6.6)});
+ if($('truth').checked){
+  const paths=orient(selected.path_x,selected.path_y);
+  for(const side of (dir===2?[0,1]:[1])){
+   const truth=shapes[1-side].gt[points[1-side]];
+   if(truth<0)continue;
+   const m=shapes[side],path=paths[side].map(i=>m.xy[i]);
+   ctx.save();ctx.beginPath();ctx.rect(side*cv.width/2,0,cv.width/2,cv.height);ctx.clip();
+   line(path,'#ffffffef',4);line(path,'#2454b6',2);
+   dot(m.xy[truth],'white',9.8,true);dot(m.xy[truth],'#2454b6',8.4,true);
+   ctx.restore();
+  }
+ }
+}
+function xy(e){const r=cv.getBoundingClientRect();return [(e.clientX-r.left)*cv.width/r.width,(e.clientY-r.top)*cv.height/r.height]}
+cv.onpointerdown=e=>{
+ const [x,y]=xy(e);drag={x,y,side:Number(x>=cv.width/2),distance:0};cv.setPointerCapture(e.pointerId);
+};
+cv.onpointermove=e=>{
+ if(!drag)return;
+ const [x,y]=xy(e),dx=x-drag.x,dy=y-drag.y,c=cams[drag.side];
+ if(e.shiftKey){c.dx+=dx;c.dy+=dy}else{c.yaw+=dx*.009/dpr;c.pitch+=dy*.009/dpr}
+ drag.x=x;drag.y=y;drag.distance+=Math.hypot(dx,dy);drawLater();
+};
+cv.onpointerup=e=>{
+ if(drag&&drag.distance<5*dpr){
+  const [x,y]=xy(e),s=drag.side;let best=14*dpr,id=pos;
+  shown.forEach((p,i)=>{const [u,v]=shapes[s].xy[ids(p)[s]],d=Math.hypot(x-u,y-v);if(d<best){best=d;id=i}});
+  inspect(id);
+ }
+ drag=null;
+};
+cv.onpointercancel=()=>{drag=null};
+cv.addEventListener('wheel',e=>{
+ e.preventDefault();const c=cams[Number(xy(e)[0]>=cv.width/2)];
+ c.zoom=Math.max(.35,Math.min(7,c.zoom*Math.exp(-.002*e.deltaY)));drawLater();
+},{passive:false});
+cv.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();inspect(pos+(e.key==='ArrowRight'?1:-1))}};
+$('pair').onchange=$('dir').onchange=$('map').onchange=loadPair;
+$('paths').onchange=()=>{signatures(shown[pos]);drawLater()};
+$('sharedOnly').onchange=totals;
+$('method').onchange=()=>change($('method').value,k);
+$('tol').onchange=()=>{h=+$('tol').value;update()};
+$('stat').onchange=totals;
+$('prev').onclick=()=>inspect(pos-1);$('next').onclick=()=>inspect(pos+1);$('reset').onclick=reset;
+$('focus').onclick=()=>{for(const c of cams)Object.assign(c,{focus:true,zoom:5,dx:0,dy:0});drawLater()};
+for(const el of ['hood','truth','lines'])$(el).onchange=drawLater;
+$('tag').textContent='PartialSMAL  /  '+(split==='test'?'Test':'Validación')+'  /  '+pairs.length+' pares';
+pairs.forEach((p,i)=>$('pair').add(new Option(p.meshes.map(m=>pretty(m.name)).join('  ·  '),i)));
+$('budget').innerHTML='<small>Top</small>'+ks.map(b=>'<button data-k="'+b+'">'+b+'</button>').join('');
+for(const el of $('budget').querySelectorAll('button'))el.onclick=()=>change(method,+el.dataset.k);
+$('pair').value=String(Math.max(0,pairs.findIndex(p=>p.meshes[0].name==='cuts_12_fox_03')));
+size();loadPair();new ResizeObserver(size).observe(cv);
+</script>
+</body></html>

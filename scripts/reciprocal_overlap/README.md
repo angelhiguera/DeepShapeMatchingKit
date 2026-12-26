@@ -75,3 +75,37 @@ A separate alignment check reproduces the archived cosine hits in `official-test
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Validation | 44,698 | 13,594 | 5,663 | 31 | 4,190 / 8,480 |
 | Test | 253,932 | 120,931 | 58,426 | 595 | 48,758 / 79,880 |
+
+## Top-K correspondences and anatomical paths
+
+Use an existing offline report from `run.py` with NumPy and SciPy installed. From the project root, give the path to your actual report, including the quotes for paths with spaces.
+
+```sh
+python3 scripts/reciprocal_overlap/topk.py "/path/to/index.html" --open
+python3 scripts/reciprocal_overlap/test_topk.py
+```
+
+The optional `--out` argument selects a fresh output directory. By default the script creates `topk` next to the input. It reads the embedded JSON and never executes the input HTML. It needs one predicted destination per source and map, connected triangles and more than 50 vertices per mesh. It reconstructs shortest paths along mesh edges and normalizes distances by the square root of the area of each partial mesh. It checks the original mean errors when available. Arrays come from the offline report at float32 precision. The script does not have the full DINO similarity matrix.
+
+### Interpreting a top K
+
+A directed selection starts with the existing top-1 prediction per vertex. A joint selection takes the union of both directed lists and greedily keeps pairs without repeated endpoints. The same joint list is evaluated in both directions. Sets of 10, 20, 50 and 100 are prefixes of a single ranking. The rankings never use reference maps.
+
+- `cosine` uses cosine NN. `cycle` uses the destination with the largest reciprocal contribution. `filtered` uses the largest contribution retained by the anatomical filter. Their native source scores are maximum cosine, total reciprocal mass and retained mass. A joint candidate proposed both ways uses the larger score. The last two native scores aggregate contributions over targets.
+- `native` and `local` allow repeated destinations. `unique` keeps the best native proposal for each destination. `unique_local` reranks exactly that pool using neighborhood votes. For each proposal, count how many of the 50 geodesically nearest source neighbors map within the radius of the 50th neighbor of the proposed target. Multiply by the reverse count. Source centers never vote. Target centers count as inside. Ties use the native score and vertex indices.
+- `cycle` as a ranking minimizes the geodesic round-trip error. `agreement` measures distance consistency with other mutual matches, excluding shared endpoints. It estimates a single scale from the median log distance ratio between mutual matches and counts agreement within a factor of 1.25. Both start with unique destinations.
+- `spread` prioritizes proposals at least 0.05 apart on both meshes, then relaxes to 0.025 and finally zero if needed to fill K. The joint version starts from one-to-one local matches.
+- `penalty`, `retained` and `compatible` reorder the filtered map. The last two only rank vertices with defined shares. These use the earlier penalty, A and B respectively.
+
+### Semantic profile experiment
+
+For each shared annotated region, follow shortest edge paths from the query to 96 farthest-point samples on its own surface. Add a representative if no sample covers a shared region. For paths reaching the region, record first arrival distance and total length spent in it. Each labeled endpoint accounts for half of its edge. An unknown endpoint does not contribute to any region. We retain the 10th, 25th, 50th, 75th and 90th percentiles of both statistics. Paths can share segments and the directions are not uniformly spaced tangent rays. How far an annotation or a cut extends can affect the profile.
+
+The distance between profiles is the mean absolute difference across all shared components. `profile` as a map chooses the minimum-distance target over the entire other mesh, using negative distance as its score. `semantic` and `semantic_local` as rankings use the original map's unique proposals, sorting by lower profile distance or by the product of local votes multiplied by `exp(-distance / scale)`. The scale is the median distance over all cross-mesh vertex combinations. The corresponding `joint_` rankings operate on the union of both directions. If no region is annotated in both meshes, the profile and profile rankings are unavailable. Compare them on matched pairs using `has_profile`.
+
+### Outputs
+
+- `index.html` compares maps, rankings and tolerances. The semantic overlay draws 12 sampled paths per mesh. The blue reference path has no role in selection.
+- `metrics.csv` counts correct proposals per pair, direction, method, K and tolerance. Divide `correct` by `selected` for precision. A missing ground-truth partner is a miss. Joint hits require both errors to pass. `separated_correct` greedily counts hits at least 0.05 apart in both meshes in ranking order. `pool_hits` and `max_distinct_hits` are oracle diagnostics before ranking or source filtering. The latter uses maximum bipartite matching.
+- `matches.csv` stores the first 100 predictions with zero-based IDs, votes, errors and reference vertices. Filter by rank for smaller budgets. Blank errors mean missing partners. Joint rows follow the first-to-second orientation.
+- `profiles.csv` is a separate retrieval check on labeled GT pairs in the same region. Compare a true destination with every other vertex in that target region. `_win` gives half credit for ties. `_r10` measures recall in the top ceil(10%) of that region and splits ties fractionally. Average these rows weighted by `queries`. Controls are minimum distance to each common region and five quantiles of distance to all its annotated vertices. This check uses target labels and GT to define evaluation groups only.
