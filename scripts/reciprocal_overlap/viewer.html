@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Correspondencias · PartialSMAL</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f6;color:#172e3b;font:15px/1.5 system-ui,sans-serif}
+main{width:min(1160px,96%);margin:24px auto 48px}h1{font-size:clamp(23px,3vw,34px);line-height:1.2;letter-spacing:-.03em;margin:3px 0 7px}
+h2{font-size:18px;margin:0 0 9px}p{margin:6px 0}.kicker{color:#246758;letter-spacing:.11em;font-weight:650;font-size:12px}
+.sub,small{color:#526a76}.panel{background:white;border:1px solid #d5dfe3;border-radius:14px;margin-top:18px;overflow:hidden}
+.toolbar,.nav,.key{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.toolbar,.nav{padding:14px 18px}
+label{display:grid;gap:4px;font-size:12px;font-weight:600;color:#455966;min-width:0;flex:auto}
+button,select{font:14px system-ui;color:#122d3d;background:white;border:1px solid #c9d4db;border-radius:7px;min-height:38px;max-width:100%;padding:7px 10px}
+button{cursor:pointer}button:hover{background:#e8f4f3}button:disabled{opacity:.45}select{width:100%}
+button:focus-visible,select:focus-visible,canvas:focus-visible{outline:3px solid #418ed7;outline-offset:-3px}
+.stage{background:#edf2f4;position:relative;border-block:1px solid #dce5e9}
+canvas{display:block;width:100%;height:clamp(285px,39vw,460px);touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+.names,.details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.names{position:absolute;inset:12px 0 auto;pointer-events:none;text-align:center;font-size:14px;font-weight:600}
+.details{padding:14px 18px;font-variant-numeric:tabular-nums}.details div{min-width:0;overflow-wrap:anywhere}
+.key{padding:0 18px 12px;font-size:13px;gap:6px 15px}.key span{display:inline-flex;align-items:center;gap:5px}
+i{border-radius:50%;width:10px;height:10px;display:inline-block}#stats{padding:18px}
+.nav label{flex:1 1 190px}.nav button{align-self:flex-end}#counter{align-self:flex-end;padding:7px 0;min-width:68px;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}
+th,td{text-align:right;border-bottom:1px solid #e6ebed;padding:9px 5px}th{font-size:12px;color:#475f6b;font-weight:600}th:first-child,td:first-child{text-align:left}
+#stats p{font-size:13px;margin-top:12px}.note{font-size:13px;margin:10px 0}
+@media(max-width:620px){main{margin-top:12px}.toolbar,.nav,.details,#stats{padding:11px;gap:9px}
+.names{font-size:12px}.details{grid-template-columns:1fr;font-size:14px}.toolbar label{flex:1 1 44%}label:first-child{flex-basis:100%}
+table{font-size:12px}th,td{padding:7px 2px}.nav button{min-width:42px}.key{padding-inline:11px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="kicker" id="split"></div><h1>Correspondencias entre superficies</h1>
+<p class="sub" id="intro">Selecciona un vértice de la izquierda para comparar su candidato con la referencia en la derecha.</p></header>
+<section class="panel">
+<div class="toolbar">
+<label>Origen → destino<select id="direction"></select></label>
+<label>Correspondencia<select id="method"><option value="cycle">Recíproca</option><option value="filtered">Filtro anatómico</option><option value="cosine">DINO · coseno</option></select></label>
+<label>Color de las mallas<select id="mode">
+<option value="label">Región anatómica</option><option value="gt">Overlap real</option>
+<option value="cycle">Reciprocidad</option><option value="filtered">Masa conservada</option>
+<option value="penalty">Con penalización</option><option value="far">Masa lejana</option></select></label>
+</div>
+<div class="key" id="palette"></div>
+<div class="stage"><div class="names"><span id="left"></span><span id="right"></span></div>
+<canvas id="scene" tabindex="0" aria-label="Mallas de origen y destino. Flechas izquierda y derecha para recorrer los puntos."></canvas></div>
+<div class="nav">
+<label>Recorrer vértices<select id="group">
+<option value="changed">Cambia el candidato al filtrar</option><option value="outside">Sin correspondencia real</option>
+<option value="lost">Correspondencia real descartada</option><option value="all">Todos los vértices</option></select></label>
+<button id="prev" aria-label="Anterior">←</button><span id="counter"></span><button id="next" aria-label="Siguiente">→</button>
+<button id="reset">Restablecer vista</button>
+</div>
+<div class="details" id="details" aria-live="polite"></div>
+</section>
+<p class="sub note" id="hint">Arrastra para girar cada malla, usa la rueda para acercar y Mayús + arrastre para desplazar. Los marcadores se ven incluso detrás de la superficie.</p>
+<section class="panel" id="stats"></section>
+</main>
+<script type="application/json" id="payload">__EXPERIMENT__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const {summary,pairs,distances,records}=JSON.parse($('payload').textContent);
+const cv=$('scene'),ctx=cv.getContext('2d');
+const labels=['Cabeza','Cuello','Torso','Grupa','Pata delantera','Pata trasera','Cola'];
+const colors=['#487ab1','#aa87cb','#35a994','#d19a42','#db7451','#b35983','#7b9030'];
+const gray='#becbd3',mint='#06996f',navy='#18384b',orange='#d85210';
+const fmt=x=>x==null?'—':x.toLocaleString('es-ES',{maximumFractionDigits:4,minimumFractionDigits:3});
+const mass=x=>x!==0&&Math.abs(x)<.001?x.toExponential(2).replace('.',','):fmt(x);
+const pretty=s=>s.replace('cuts_','').split('_').slice(1).join(' ')+' · corte '+s.split('_')[1];
+function decode(s,T){const bytes=Uint8Array.from(atob(s),x=>x.charCodeAt(0));return new T(bytes.buffer)}
+function mesh(data){
+  const m={name:data.name};
+  for(const [k,v] of Object.entries(data))if(k!=='name')
+    m[k]=decode(v,k==='faces'?Uint16Array:k==='label'?Int8Array:k==='gt'||k.startsWith('pred_')?Int32Array:Float32Array);
+  const pts=Array.from({length:m.gt.length},(_,i)=>Array.from(m.xyz.subarray(i*3,i*3+3)));
+  const center=[0,1,2].map(j=>{const a=pts.map(p=>p[j]);return (Math.max(...a)+Math.min(...a))/2});
+  const shifted=pts.map(p=>p.map((v,j)=>v-center[j]));
+  const radius=Math.max(...shifted.map(p=>Math.hypot(...p)));
+  m.base=shifted.map(p=>p.map(v=>v/radius));
+  return m;
+}
+function rgb(hex){return [1,3,5].map(i=>parseInt(hex.slice(i,i+2),16))}
+function setColor(){
+  const mode=$('mode').value;
+  let legend=[];
+  if(mode==='label')legend=[...colors.map((c,i)=>[c,labels[i]]),[gray,'Sin etiqueta']];
+  else if(mode==='gt')legend=[[mint,'En overlap'],[gray,'Fuera']];
+  else legend=[['#dfe6ea','Percentil bajo'],['#117469','Percentil alto en cada malla']];
+  $('palette').innerHTML=legend.map(([c,t])=>'<span><i style="background:'+c+'"></i>'+t+'</span>').join('');
+  for(const m of shapes){
+    if(mode==='label')m.paint=Array.from(m.label,l=>rgb(colors[l]||gray));
+    else if(mode==='gt')m.paint=Array.from(m.gt,j=>rgb(j===-1?gray:mint));
+    else{
+      const a=m[mode],sorted=[...a].sort((a,b)=>a-b),rank=new Map();
+      for(let i=0;i<a.length;){let j=i+1;while(j<a.length&&sorted[j]===sorted[i])j++;
+        rank.set(sorted[i],(i+j-1)/(2*(a.length-1)));i=j}
+      const lo=rgb('#dfe6ea'),hi=rgb('#117469');
+      m.paint=Array.from(a,v=>lo.map((x,j)=>x+(hi[j]-x)*rank.get(v)));
+    }
+  }
+  schedule();
+}
+// Orthographic projection and a depth buffer for reliable vertex picking and occlusion.
+function render(m,cam,side,frame,zbuf){
+  const w=cv.width,h=cv.height,half=w/2,ox=side*half;
+  const scale=Math.min(half,h-30*dpr)*.465*cam.zoom;
+  const a=Math.cos(cam.yaw),b=Math.sin(cam.yaw),c=Math.cos(cam.pitch),d=Math.sin(cam.pitch);
+  m.xy=m.base.map(([x,y,z])=>[ox+half*.5+cam.dx+(a*x+b*z)*scale,
+    h*.53+cam.dy+(c*y-d*(b*x-a*z))*scale,(d*y+c*(b*x-a*z))*scale]);
+  for(let f=0;f<m.faces.length;f+=3){
+    const i=m.faces[f],j=m.faces[f+1],k=m.faces[f+2];
+    const [x,y,z]=m.xy[i],[x1,y1,z1]=m.xy[j],[x2,y2,z2]=m.xy[k];
+    const ux=x1-x,uy=y1-y,uz=z1-z,vx=x2-x,vy=y2-y,vz=z2-z;
+    const nx=uy*vz-uz*vy,ny=uz*vx-ux*vz,det=ux*vy-uy*vx;
+    if(Math.abs(det)<.00001)continue;
+    const light=.62+.42*Math.abs((-.31*nx-.43*ny+.84*det)/Math.hypot(nx,ny,det));
+    const x0=Math.max(ox,Math.ceil(Math.min(x,x1,x2))), xmax=Math.min(ox+half-1,Math.floor(Math.max(x,x1,x2)));
+    const y0=Math.max(0,Math.ceil(Math.min(y,y1,y2))),ymax=Math.min(h-1,Math.floor(Math.max(y,y1,y2)));
+    for(let py=y0;py<=ymax;py++)for(let px=x0;px<=xmax;px++){
+      const s=((px-x)*vy-(py-y)*vx)/det,t=((py-y)*ux-(px-x)*uy)/det,r=1-s-t;
+      if(r<-.00001||s<-.00001||t<-.00001)continue;
+      const at=py*w+px,depth=z+uz*s+vz*t;
+      if(depth<=zbuf[at])continue;
+      zbuf[at]=depth;
+      const id=r>=s&&r>=t?i:s>=t?j:k;
+      pick[at]=id;
+      for(let l=0;l<3;l++)frame.data[4*at+l]=light*m.paint[id][l];
+      frame.data[4*at+3]=255;
+    }
+  }
+}
+function dot(p,color,r){
+  ctx.beginPath();ctx.arc(p[0],p[1],r*dpr,0,Math.PI*2);ctx.fillStyle=color;ctx.fill();
+  ctx.lineWidth=2*dpr;ctx.strokeStyle='white';ctx.stroke();
+}
+function link(p,q,color,dashed){
+  if(!q)return;
+  ctx.beginPath();ctx.moveTo(p[0],p[1]);ctx.lineTo(q[0],q[1]);
+  ctx.setLineDash(dashed?[5*dpr,4*dpr]:[]);
+  ctx.lineWidth=3.6*dpr;ctx.strokeStyle='#ffffffcf';ctx.stroke();
+  ctx.lineWidth=1.8*dpr;ctx.strokeStyle=color;ctx.stroke();ctx.setLineDash([]);
+  dot(q,color,dashed?5:8);
+}
+function draw(){
+  pending=false;
+  const w=cv.width,h=cv.height;
+  if(!w||!h||!shapes.length)return;
+  const image=ctx.createImageData(w,h),z=new Float32Array(w*h).fill(-Infinity);
+  pick=new Int32Array(w*h).fill(-1);
+  shapes.forEach((m,s)=>render(m,cams[s],s,image,z));
+  ctx.putImageData(image,0,0);
+  ctx.fillStyle='#243a491f';ctx.fillRect(w/2,0,1,h);
+  if(index<0)return;
+  const [a,b]=shapes,p=a.xy[index],pred=a['pred_'+$('method').value][index],gt=a.gt[index];
+  link(p,b.xy[pred],orange,false);link(p,b.xy[gt],mint,true);dot(p,navy,6);
+}
+let pending=false,dpr=1,pick,shapes=[],cams=[],list=[],index=-1;
+function schedule(){if(!pending){pending=true;requestAnimationFrame(draw)}}
+function home(){cams=[0,1].map(()=>({yaw:-.65,pitch:.10,zoom:1,dx:0,dy:0}));schedule()}
+function size(){dpr=Math.min(2,window.devicePixelRatio||1);cv.width=2*Math.round(cv.clientWidth*dpr/2);cv.height=Math.round(cv.clientHeight*dpr);schedule()}
+const tag=(c,t)=>'<i style="background:'+c+'"></i> '+t;
+const vertex=(m,i)=>i<0?'Sin candidato':'#'+i+' · '+(labels[m.label[i]]||'Sin etiqueta');
+function detail(){
+  const [a,b]=shapes,i=index;
+  $('prev').disabled=$('next').disabled=!list.length;
+  $('counter').textContent=list.length?(list.indexOf(i)+1)+' / '+list.length:'0 / 0';
+  if(i<0){$('details').textContent='No hay casos en este grupo para esta dirección.';schedule();return}
+  const j=a['pred_'+$('method').value][i],k=a.gt[i];
+  const hops=j<0?null:distances[a.label[i]]?.[b.label[j]];
+  $('details').innerHTML='<div>'+tag(navy,'Origen '+vertex(a,i))+'<br><small>Ida y vuelta '+mass(a.cycle[i])+' · con filtro '+mass(a.filtered[i])+'<br>Compatible '+mass(a.near[i])+' · lejana '+mass(a.far[i])+' · sin etiqueta '+mass(a.unknown[i])+'</small></div>'+
+    '<div>'+tag(orange,'Propuesta '+vertex(b,j))+(hops==null?'':' · '+hops+(hops===1?' salto':' saltos'))+'<br>'+tag(mint,k<0?'Sin pareja real':'GT '+vertex(b,k))+'</div>';
+  schedule();
+}
+function group(choose){
+  const a=shapes[0],b=shapes[1],mode=$('group').value;
+  list=Array.from(a.gt.keys()).filter(i=>{
+    const j=a.gt[i];
+    if(mode==='lost')return j>=0 && distances[a.label[i]]?.[b.label[j]]>1;
+    if(mode==='outside')return j===-1;
+    if(mode==='changed')return a.pred_cycle[i]!==a.pred_filtered[i];
+    return true;
+  });
+  const score=mode==='changed'?a.far:a.cycle;
+  list.sort((i,j)=>score[j]-score[i]);
+  index=list.includes(choose)?choose:(list[0]??-1);detail();
+}
+function move(step){if(list.length){index=list[(list.indexOf(index)+step+list.length)%list.length];detail()}}
+function result(rec){
+  const rows=[['cosine','DINO · coseno'],['cycle','Ida y vuelta'],['filtered','Filtro ≤ 1 salto'],['penalty','Filtro − masa lejana']];
+  $('stats').innerHTML='<h2>Overlap y localización</h2><table><thead><tr><th>Método</th><th>AUROC · global</th><th>AUROC · dirección</th><th>R@10 % · dirección</th></tr></thead><tbody>'+
+    rows.map(([k,t])=>'<tr><td>'+t+'</td><td>'+fmt(summary.metrics['auc_'+k])+'</td><td>'+fmt(rec['auc_'+k])+'</td><td>'+fmt(rec['r10_'+k])+'</td></tr>').join('')+
+    '</tbody></table><p class="sub">El AUROC usa todos los vértices. La media global da el mismo peso a cada par. Recall@10 % usa los vértices con destino real. La penalización solo cambia la puntuación de overlap.</p>';
+}
+function selectPair(){
+  const n=+$('direction').value;
+  shapes=pairs[Math.floor(n/2)].map(mesh);if(n%2)shapes.reverse();
+  $('left').textContent=pretty(shapes[0].name);$('right').textContent=pretty(shapes[1].name);
+  home();setColor();group();
+  if(!list.length){$('group').value='all';group()}
+  result(records[n]);
+}
+let drag=null;
+function pos(e){const rect=cv.getBoundingClientRect();return [(e.clientX-rect.left)*cv.width/rect.width,(e.clientY-rect.top)*cv.height/rect.height]}
+cv.onpointerdown=e=>{
+  const [x,y]=pos(e);drag={x,y,side:Number(x>=cv.width/2),distance:0};
+  cv.setPointerCapture(e.pointerId);
+};
+cv.onpointermove=e=>{
+  if(!drag)return;
+  const [x,y]=pos(e),dx=x-drag.x,dy=y-drag.y,c=cams[drag.side];
+  if(e.shiftKey){c.dx+=dx;c.dy+=dy}else{c.yaw+=dx*.009/dpr;c.pitch+=dy*.009/dpr}
+  drag.x=x;drag.y=y;drag.distance+=Math.hypot(dx,dy);schedule();
+};
+cv.onpointerup=e=>{
+  const [x,y]=pos(e);
+  if(drag&&drag.side===0&&drag.distance<5*dpr&&x>=0&&x<cv.width/2&&y>=0&&y<cv.height&&pick){
+    const i=pick[Math.floor(y)*cv.width+Math.floor(x)];
+    if(i>=0){$('group').value='all';group(i)}
+  }
+  drag=null;
+};
+cv.onpointercancel=()=>{drag=null};
+cv.addEventListener('wheel',e=>{
+  e.preventDefault();const c=cams[Number(pos(e)[0]>=cv.width/2)];
+  c.zoom=Math.max(.35,Math.min(6,c.zoom*Math.exp(-.002*e.deltaY)));schedule();
+},{passive:false});
+cv.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();move(e.key==='ArrowRight'?1:-1)}};
+$('split').textContent='PartialSMAL  /  '+(summary.split==='test'?'Test oficial':'Validación')+'  /  '+pairs.length+' pares';
+records.forEach((r,i)=>$('direction').add(new Option(pretty(r.source)+' → '+pretty(r.target),i)));
+$('direction').onchange=selectPair;$('method').onchange=detail;$('mode').onchange=setColor;
+$('group').onchange=()=>group();$('next').onclick=()=>move(1);$('prev').onclick=()=>move(-1);$('reset').onclick=home;
+$('direction').value=String(Math.max(0,records.findIndex(r=>r.source==='cuts_3_wolf_03'&&r.target==='cuts_24_cow_03')));
+size();selectPair();new ResizeObserver(size).observe(cv);
+</script>
+</body></html>
