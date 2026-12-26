@@ -14,6 +14,8 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 TAU = 0.1
 SCORES = ("cosine", "cycle", "filtered", "penalty")
+RATIO_SCORES = ("retained_share", "compatible_share")
+MIN_PER_CLASS = 20
 
 
 def unit(x):
@@ -43,6 +45,65 @@ def auc(y, s):
         return None
     return float((np.searchsorted(v, s[y], 'left') +
                   np.searchsorted(v, s[y], 'right')).mean() / (2 * len(v)))
+
+
+def mass_shares(values, labels):
+    """Keep unknown mass in the first denominator. Missing evidence is not 100% agreement."""
+    near, far, total = (np.asarray(values[k], dtype=np.float64) for k in ('near', 'far', 'cycle'))
+    known = near + far
+    valid = (labels >= 0) & (known > 0) & (total > 0)
+    missing = np.full(total.shape, np.nan)
+    return {
+        'retained_share': 1 - np.divide(far, total, out=missing.copy(), where=valid),
+        'compatible_share': np.divide(near, known, out=missing, where=valid),
+    }
+
+
+def anatomy_rows(record, labels, gt, values, categories):
+    """Compare every score on exactly the same sources, also within each source label."""
+    usable = np.isfinite(values['compatible_share']) & np.isfinite(values['retained_share'])
+    present = gt >= 0
+    for c in [None, *np.unique(labels[labels >= 0]).tolist()]:
+        group = np.ones(len(gt), dtype=bool) if c is None else labels == c
+        take = group & usable
+        truth = present[take]
+        pos = int(truth.sum())
+        neg = int(len(truth) - pos)
+        row = {k: record[k] for k in ('pair', 'source', 'target')}
+        row.update(category_id=c, category='all' if c is None else categories[c],
+                   vertices=int(group.sum()), usable=len(truth), positives=pos, negatives=neg,
+                   excluded=int(group.sum()) - len(truth),
+                   within_region=c is not None and min(pos, neg) >= MIN_PER_CLASS)
+        for key in SCORES + RATIO_SCORES:
+            scores = values[key][take]
+            row['auc_' + key] = auc(truth, scores)
+            if key in RATIO_SCORES:
+                row['constant_' + key] = bool(len(scores) and np.all(scores == scores[0]))
+        yield row
+
+
+def anatomy_summary(rows):
+    """Report the group average and a check giving each pair equal weight."""
+    overall = [r for r in rows if r['category_id'] is None]
+    regions = [r for r in rows if r['within_region']]
+
+    def average(group):
+        return {k: float(np.mean([r[k] for r in group])) if group else None
+                for k in ('auc_' + key for key in SCORES + RATIO_SCORES)}
+
+    def aggregate(group):
+        valid = [r for r in group if r['auc_cycle'] is not None]
+        by_pair = {}
+        for r in valid:
+            by_pair.setdefault(r['pair'], {}).setdefault(r['source'], []).append(r)
+        pair_means = [average([average(d) for d in directions.values()])
+                      for directions in by_pair.values()]
+        return dict(vertices=sum(r['usable'] for r in group), pairs=len(by_pair),
+                    directions=sum(len(p) for p in by_pair.values()), groups=len(valid),
+                    per_pair=average(pair_means), per_group=average(valid))
+
+    return dict(min_per_class=MIN_PER_CLASS, annotated=aggregate(overall),
+                within=aggregate(regions))
 
 
 def rank_at_gt(scores, gt):
@@ -181,6 +242,7 @@ def run(args):
     if dest.exists():
         raise FileExistsError(f'Choose a new output directory: {dest}')
     records, pairs, views, traces, origins = [], [], [], {}, {}
+    anatomy = []
     audit_n = audit_hits = 0
     for number, (a, b, hash_ab, hash_ba) in enumerate(spec['pairs'], 1):
         print(f'{number}/{len(spec["pairs"])}   {a}   {b}', flush=True)
@@ -207,6 +269,8 @@ def run(args):
                 audit_n += len(q)
                 audit_hits += int((out['rank_cosine'][q] <= (len(labels[v]) + 9) // 10).sum())
             records.append(dict(pair=number, source=u, target=v, **meta))
+            out.update(mass_shares(out, labels[u]))
+            anatomy.extend(anatomy_rows(records[-1], labels[u], gt, out, info['categories']))
             xyz, faces, _, origins[u] = data[u]
             edges.append(view(u, xyz, faces, labels[u], gt, out))
             traces[f'{u}__{v}'] = np.rec.fromarrays([gt, labels[u], *out.values()],
@@ -224,14 +288,17 @@ def run(args):
                if k.startswith(('auc_', 'r10_', 'geo_')) and all(k in p for p in pairs)}
     summary = dict(split=args.split, pairs=len(pairs), directions=len(records), tau=TAU,
                    vertices=check[0], mapped=check[1], both_labeled=check[2], blocked_gt=check[3],
-                   parity_queries=audit_n, parity_hits=audit_hits, metrics=metrics)
+                   parity_queries=audit_n, parity_hits=audit_hits, metrics=metrics,
+                   anatomy=anatomy_summary(anatomy))
     dest.mkdir(parents=True, exist_ok=False)
     save_csv(dest / 'directions.csv', records)
     save_csv(dest / 'pairs.csv', pairs)
+    save_csv(dest / 'anatomy.csv', anatomy)
     np.savez_compressed(dest / 'vertices.npz', **traces)
     (dest / 'summary.json').write_text(json.dumps({**summary, 'inputs':origins}, indent=2, allow_nan=False))
     page = (HERE / 'viewer.html').read_text()
-    payload = dict(summary=summary, pairs=views, distances=info['distances'], records=records)
+    payload = dict(summary=summary, pairs=views, distances=info['distances'], records=records,
+                   anatomy=anatomy)
     html = dest / 'index.html'
     html.write_text(page.replace('__EXPERIMENT__', json.dumps(payload, separators=(',', ':'), allow_nan=False)))
     print(json.dumps(summary, indent=2), html.resolve(), sep='\n')

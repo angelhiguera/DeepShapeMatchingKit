@@ -3,7 +3,8 @@ import json
 import unittest
 from pathlib import Path
 import numpy as np
-from run import TAU, auc, measure, rank_at_gt, reciprocity
+from run import (TAU, MIN_PER_CLASS, SCORES, RATIO_SCORES, anatomy_rows,
+                 anatomy_summary, auc, mass_shares, measure, rank_at_gt, reciprocity)
 
 
 class TestReciprocity(unittest.TestCase):
@@ -40,6 +41,45 @@ class TestReciprocity(unittest.TestCase):
         m,v=measure(np.ones((2,2)),np.full((2,2),.25),np.full((2,2),2),np.array([1,-1]))
         self.assertEqual(v['pred_filtered'].tolist(),[-1,-1])
         self.assertEqual(m['r10_filtered'],0)
+
+    def test_mass_shares(self):
+        labels = np.array([0, 0, 1, -1, 0, -1])
+        values = dict(near=np.array([2, 1, 0, 0, 0, 1]),
+                      far=np.array([1, 0, 1, 0, 0, 0]),
+                      cycle=np.array([4, 2, 1, 1, 1, 1]))
+        for scale in [1, 1e-5]:
+            shares = mass_shares({k: scale * v for k, v in values.items()}, labels)
+            np.testing.assert_allclose(shares['retained_share'],
+                                       [.75, 1, 0, np.nan, np.nan, np.nan])
+            np.testing.assert_allclose(shares['compatible_share'],
+                                       [2/3, 1, 0, np.nan, np.nan, np.nan])
+
+    def test_region_population(self):
+        n = MIN_PER_CLASS
+        gt = np.tile(np.repeat([0, -1], n), 2)
+        labels = np.repeat([0, 1], 2*n)
+        labels[-1] = -1
+        record = dict(pair=1, source='a', target='b')
+        scores = {key: (gt >= 0).astype(float) for key in SCORES}
+        scores.update(mass_shares(dict(near=np.ones(len(gt)), far=np.zeros(len(gt)),
+                                       cycle=np.ones(len(gt))), labels))
+        rows = list(anatomy_rows(record, labels, gt, scores, ['head', 'neck']))
+        self.assertEqual([r['usable'] for r in rows], [4*n-1, 2*n, 2*n-1])
+        self.assertEqual([r['within_region'] for r in rows], [False, True, False])
+        self.assertEqual(rows[1]['auc_cycle'], 1)
+        self.assertTrue(rows[1]['constant_compatible_share'])
+        self.assertEqual(rows[1]['auc_compatible_share'], .5)
+
+    def test_pair_weighting(self):
+        def row(pair, source, value):
+            scores = {'auc_' + key: value for key in SCORES + RATIO_SCORES}
+            return dict(pair=pair, source=source, category_id=0, usable=45,
+                        within_region=True, **scores)
+        rows = [row(1, 'a', 1), row(1, 'a', 1), row(1, 'b', 0), row(2, 'c', 0)]
+        result = anatomy_summary(rows)
+        self.assertIsNone(result['annotated']['per_pair']['auc_cycle'])
+        self.assertEqual(result['within']['per_group']['auc_cycle'], .5)
+        self.assertEqual(result['within']['per_pair']['auc_cycle'], .25)
 
     def test_cohorts(self):
         with np.load(Path(__file__).with_name('cohort.npz'),allow_pickle=False) as pack:
