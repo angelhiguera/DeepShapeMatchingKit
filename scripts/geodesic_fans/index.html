@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abanicos geodésicos · PartialSMAL</title>
+<style>
+:root{color-scheme:light;--ink:#152c40;--muted:#516779;--blue:#254cc2;--line:#d6e0e8;--paper:#fff;--bg:#f4f7f9;--teal:#086965}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--bg);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+main{width:min(1360px,96%);margin:0 auto;padding:24px 12px 38px}
+p,h1,h2,h3{margin:0}h1{font-size:clamp(25px,3vw,34px);line-height:1.16;letter-spacing:-.04em}
+h2{font-size:18px;letter-spacing:-.025em}h3{font-size:15px}
+small,.hint{color:var(--muted);font-size:13px}
+button,input,select,.button{font:inherit;margin:0;color:inherit}
+input,select,button,.button{background:white;border:1px solid #cbd6e0;border-radius:8px;min-height:36px;padding:6px 10px;max-width:100%}
+button,select,.button,summary,input[type=range],input[type=checkbox]{cursor:pointer}
+button,.button{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-size:14px;font-weight:550;white-space:nowrap;line-height:1.25}
+button:hover,.button:hover,select:hover{border-color:#8194aa;background:#f6f9fc}
+button:active{transform:translateY(1px)}
+button:disabled{opacity:.42;pointer-events:none}
+:focus-visible{outline:3px solid #7996fb;outline-offset:3px}
+button svg,.button svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+button.primary{background:var(--blue);color:white;border-color:var(--blue)}
+button.primary:hover{background:#193dab}
+input[type=range]{accent-color:var(--blue);min-height:23px;margin:2px 0 0;padding:0;width:100%;display:block}
+input[type=checkbox]{accent-color:var(--blue);min-height:0;width:16px;height:16px}
+.row,.split,.brand,.readout,.legend,.controls,.names,.switches{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.split{justify-content:space-between}
+.brand{gap:14px;flex-wrap:nowrap}
+.mark{width:52px;height:52px;flex-shrink:0}
+.kicker{font-size:11px;letter-spacing:.13em;color:var(--teal);font-weight:730;text-transform:uppercase;margin-bottom:3px}
+#meshName{color:var(--muted);letter-spacing:.065em}
+header{margin-bottom:20px}
+#notice{background:#fff1e2;padding:12px;border-radius:8px;margin-bottom:12px;color:#903610}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 2px 4px #172f4604;overflow:hidden}
+#start{padding:32px;max-width:720px;margin:10vh auto}
+#start p{margin:12px 0;color:var(--muted)}
+.top{display:grid;grid-template-columns:1.3fr .8fr 1.15fr 1fr 1fr;gap:22px;align-items:center;margin-bottom:14px;padding:15px 20px}
+.top label{display:block;color:var(--muted);font-weight:550;font-size:13px}
+.top label output{color:var(--blue);font-size:14px}
+.top select,.top input[type=number]{display:block;width:100%;margin-top:5px;font-weight:550;font-size:14px;color:var(--ink)}
+.top input[type=range]{margin:9px 0 3px}
+.top .split{gap:2px}
+.visuals{display:grid;grid-template-columns:1.52fr 1fr;min-width:0}
+.left,.right{min-width:0;display:flex;flex-direction:column}
+.left{border-right:1px solid var(--line)}
+.head{padding:12px 18px;min-height:62px;gap:6px}
+.head button{padding:5px 9px;min-width:34px;min-height:32px}
+#surface{position:relative;background:radial-gradient(ellipse at 48% 52%,#fff 0%,#f0f5f8 84%);flex:1}
+#surface,#polarWrap{height:clamp(310px,27vw,400px);min-height:305px}
+#polarWrap{position:relative;flex:1}
+canvas{display:block;touch-action:none;width:100%;height:100%;outline-offset:-3px;user-select:none;-webkit-user-select:none}
+#surface canvas,#polarWrap canvas{position:absolute;inset:0}
+#scene{cursor:grab}#scene:active{cursor:grabbing}
+#polar,#plot{cursor:crosshair}
+#tip{position:absolute;left:12px;top:10px;pointer-events:none;background:#112940e8;color:white;border-radius:7px;line-height:1.25;font-size:13px;padding:6px 10px}
+#sceneNote{position:absolute;pointer-events:none;bottom:8px;left:12px;right:12px;font-size:12px;color:#1d364c;text-align:center}
+#sceneNote span{background:#fffffff2;border:1px solid var(--line);border-radius:8px;padding:3px 7px;display:inline-block}
+.switches{font-size:13px;gap:6px 15px;min-height:51px;padding:8px 18px}
+.switches label{display:inline-flex;align-items:center;gap:6px}
+#rayRead{padding:6px 18px 10px;min-height:51px}
+#rayRead .split{font-weight:600;font-size:14px}
+#angle{color:var(--blue)}
+.badge{font-size:13px;font-weight:600;border-radius:6px;background:#edf3f7;padding:4px 8px;display:inline-flex;align-items:center;gap:6px}
+.legend{gap:5px 18px;padding:12px 18px;font-size:13px;border-top:1px solid var(--line)}
+.item{display:inline-flex;align-items:center;gap:6px}
+.swatch{display:inline-block;width:11px;height:11px;flex:none;border-radius:3px}
+.missing{background:repeating-linear-gradient(130deg,#f9eded 0 3px,#b4525a 3px 4px);border:1px solid #cc868a}
+nav{display:flex;gap:6px;align-items:center}
+#profile{margin-top:14px;padding:16px 20px 14px}
+#profileHeader{margin-bottom:10px}
+#selection{margin-top:2px}
+.readout{gap:8px 18px;font-size:14px}
+.readout b{font-size:16px;font-weight:650}
+.line{display:inline-block;width:17px;border-radius:6px;height:3px;flex:none}
+#chart{height:207px}
+.sampleLine{display:grid;grid-template-columns:auto minmax(100px,1fr) auto;align-items:center;gap:14px;font-size:14px}
+.sampleLine input[type=range]{margin:0}
+#desc{margin-top:10px}
+#distances{margin-top:9px;font-size:13px;font-weight:550}
+details{margin-top:12px;background:white;border-radius:12px;border:1px solid var(--line);padding:12px 18px}
+summary{font-size:14px;font-weight:600}
+.details{display:grid;grid-template-columns:1fr 1fr;gap:14px 28px;padding-top:12px;font-size:14px;color:#365268}
+.details strong{color:var(--ink)}
+#coords{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8;font-size:13px}
+#rayState{font-weight:600}
+#rayState.alert{color:#ac303b}
+#info{margin-top:5px}
+@supports not selector(:focus-visible){
+ .brand .mark,.switches label,.legend .item,.readout .item{margin-right:12px}
+ .item i,.switches input,button svg,nav button,.row button,.row h2,.row .badge{margin-right:6px}
+ .item b{margin-left:6px}
+}
+@media(max-width:940px){
+ .top{gap:12px;padding:12px}
+ .visuals{grid-template-columns:1.28fr 1fr}
+ .head{padding:10px 12px}
+ .switches,.legend{padding:10px 12px;gap:7px 12px}
+ #surface,#polarWrap{min-height:290px}
+ .readout{gap:6px 12px}
+ .readout b{font-size:14px}
+}
+@media(max-width:760px){
+ main{width:100%;padding:14px 10px 28px}
+ header{gap:12px;margin-bottom:12px}
+ .mark{width:38px;height:38px}
+ .brand{gap:9px}
+ .top{grid-template-columns:1.6fr 1fr 1fr;gap:8px 12px}
+ .top label:first-child{grid-column:span 2}
+ .top select,.top input[type=number]{font-size:16px}
+ .visuals,.details{grid-template-columns:1fr}
+ .left{border-right:0;border-bottom:1px solid var(--line)}
+ #surface{height:min(75vw,380px)}#polarWrap{height:310px}
+ #profile{padding:12px}
+ .readout{font-size:12px;gap:8px}
+ .sampleLine{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px}
+ .sampleLine input{order:3;flex:0 0 100%}
+ #chart{height:195px}
+ .top label{font-size:12px}
+ .head{min-height:48px}
+ button,.button{min-height:38px}
+ .switches{min-height:44px}
+}
+@media(max-width:400px){.readout{display:grid;grid-template-columns:1fr 1fr}.kicker{font-size:10px}.mark{display:none}.top{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<main>
+<header class="split">
+ <div class="brand">
+  <svg class="mark" viewBox="0 0 52 52" aria-hidden="true">
+   <rect width="52" height="52" rx="14" fill="#152c40"/>
+   <g stroke="#8bdacd" fill="none" stroke-width="1.25">
+    <circle cx="26" cy="26" r="17"/><circle cx="26" cy="26" r="11"/>
+    <path d="M26 9v34M9 26h34M14 14l24 24M14 38l24-24M10 19l32 14M10 33l32-14M19 10l14 32M19 42l14-32"/>
+   </g>
+   <path d="M26 26L38 14" stroke="white" stroke-width="3"/><g fill="white"><circle cx="26" cy="26" r="3.5"/><circle cx="38" cy="14" r="3"/></g>
+  </svg>
+  <div><p class="kicker">PartialSMAL &nbsp; / &nbsp; <span id="meshName">Exploración local</span></p><h1>Abanicos geodésicos</h1></div>
+ </div>
+ <div id="actions" class="row" hidden>
+  <button id="reset"><svg viewBox="0 0 20 20"><path d="M3 9a7 7 0 1 1 2 6M3 4v5h5"/></svg>Reiniciar</button>
+  <button id="csv" class="primary"><svg viewBox="0 0 20 20"><path d="M10 2v10m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>Exportar CSV</button>
+ </div>
+</header>
+<p id="notice" role="alert" hidden></p>
+<section class="card" id="start">
+ <h2>Abre una malla anotada</h2>
+ <p>Selecciona tu informe HTML de correspondencias o de top K de PartialSMAL. Se usará el lobo 03, corte 4, si está disponible. También puedes abrir una malla JSON con sus etiquetas.</p>
+ <p>El navegador lee el archivo en este dispositivo. Solo se usan las posiciones, los triángulos y las etiquetas anatómicas.</p>
+ <input id="source" type="file" accept=".html,.json" aria-label="Informe o malla local">
+</section>
+<div id="lab" hidden>
+ <section class="card top" aria-label="Parámetros del abanico">
+  <label>Ejemplo<select id="preset">
+    <option value="free">Selección libre</option>
+    <option value="cross">Pata hacia torso</option>
+    <option value="up">Subir por la pata</option>
+    <option value="round">Rodear la pata</option>
+    <option value="edge">Llegar al borde</option>
+    <option value="rump">Desde la grupa</option>
+  </select></label>
+  <label>Vértice de origen<input type="number" id="vertex" min="0" step="1" inputmode="numeric"></label>
+  <label title="Longitud máxima como porcentaje de la diagonal de la caja envolvente"><span class="split">Longitud <output id="rv"></output></span><input id="radius" type="range" min="1" max="35" step="0.5" value="20"></label>
+  <label><span class="split">Caminos <output id="nv"></output></span><input id="spokes" type="range" min="8" max="48" step="2" value="32"></label>
+  <label><span class="split">Muestras <output id="mv"></output></span><input id="count" type="range" min="4" max="64" step="1" value="16"></label>
+ </section>
+ <div class="card">
+  <div class="visuals">
+   <section class="left">
+    <div class="split head">
+     <div><div class="row"><h2>Superficie</h2><span id="origin" class="badge"></span></div>
+       <p id="meshSize" class="hint"></p></div>
+     <nav aria-label="Cámara">
+      <button id="minus" aria-label="Alejar" title="Alejar">−</button>
+      <button id="plus" aria-label="Acercar" title="Acercar">+</button>
+      <button id="focus" title="Centrar la cámara sobre el vértice">Centrar</button>
+      <button id="fit" title="Mostrar la malla completa">Vista inicial</button>
+     </nav>
+    </div>
+    <div id="surface">
+     <canvas id="scene" aria-label="Malla 3D. Selecciona un vértice con un clic o introduce su índice en el control superior."></canvas>
+     <span id="tip" hidden></span><div id="sceneNote" hidden><span>Origen fuera de vista u oculto. Pulsa Centrar.</span></div>
+    </div>
+    <div class="switches">
+     <label><input id="others" type="checkbox" checked>Ver abanico</label>
+     <label><input id="dots" type="checkbox" checked>Muestras</label>
+     <label><input id="edges" type="checkbox" checked>Borde</label>
+     <label><input id="xray" type="checkbox">Ver a través</label>
+     <label><input id="gray" type="checkbox">Sin color</label>
+    </div>
+   </section>
+   <section class="right">
+    <div class="head split">
+     <div><h2>Mapa polar</h2><div class="hint" id="summary"></div></div>
+     <nav aria-label="Dirección"><button id="prev" aria-label="Camino anterior">←</button><button id="opposite">Opuesto</button><button id="next" aria-label="Camino siguiente">→</button></nav>
+    </div>
+    <div id="polarWrap"><canvas id="polar" aria-label="Cada sector representa un camino. El radio indica la distancia desde el origen."></canvas></div>
+    <div id="rayRead">
+     <label><span class="split"><span id="rayNumber"></span><output id="angle"></output></span>
+       <input id="direction" type="range" min="1" max="32" value="3" aria-label="Número de camino">
+     </label>
+    </div>
+   </section>
+  </div>
+  <div id="legend" class="legend"></div>
+ </div>
+ <section class="card" id="profile">
+  <div class="split" id="profileHeader">
+   <div><h2>Perfil del camino <span id="pathId"></span></h2><p id="selection" class="hint"></p></div>
+   <div class="readout" id="values"></div>
+  </div>
+  <div id="chart"><canvas id="plot" aria-label="Proyecciones del desplazamiento sobre la base inicial del camino y etiqueta por muestra"></canvas></div>
+  <div class="sampleLine">
+   <label for="sample" id="sampleText"></label>
+   <input type="range" id="sample" min="1" max="16" value="11" aria-label="Muestra a inspeccionar">
+   <div class="row"><span id="sampleLabel" class="badge"></span><span id="rayState"></span></div>
+  </div>
+  <p id="distances"></p>
+  <p class="hint" id="desc">El eje horizontal mide el recorrido sobre la superficie. El vertical muestra las tres proyecciones del desplazamiento. Ambos usan el porcentaje de la diagonal de la caja envolvente. La franja indica la región de cada muestra.</p>
+ </section>
+ <p id="info" class="hint">Haz clic en la malla para elegir el origen. Arrastra para girar, usa la rueda para acercar o pulsa Centrar. Toca el mapa polar o el perfil para recorrer las muestras.</p>
+ <details>
+  <summary>Coordenadas y base local de la muestra</summary>
+  <div class="details">
+   <pre id="coords"></pre>
+   <div><p><strong>La base se fija al salir del origen.</strong> Cada curva muestra una proyección del desplazamiento desde el vértice hasta la muestra. La normal es la del vértice inicial, ponderada por el área de las caras.</p>
+    <p>La tangente <b>t</b> apunta en la dirección de salida, <b>b = t × n</b> mide el desplazamiento lateral y <b>n</b> mide la separación firmada del plano tangente. Aquí las posiciones y las proyecciones están en unidades originales.</p></div>
+  </div>
+ </details>
+ <details><summary>Cómo leer el abanico y los cortes</summary>
+  <div class="details">
+   <p><strong>Mapa polar.</strong> El centro es el origen. El primer camino marca 0° y la numeración avanza en sentido antihorario. Es una referencia local, independiente de la cámara. Cada celda representa una muestra del camino central de su sector.</p>
+   <p><strong>Datos ausentes.</strong> El gris indica una muestra válida sin etiqueta. El rayado rojo marca las muestras que quedarían más allá de un borde abierto. El rayado violeta señala una interrupción numérica o una dirección ambigua. El perfil termina en la última muestra disponible.</p>
+   <p><strong>Escala.</strong> El radio se expresa respecto a la diagonal de la caja que contiene la malla parcial. Los ejemplos largos permiten explorar la anatomía. Para estudiar detalles locales prueba entre el 1 % y el 4 %.</p>
+   <p><strong>Superficie.</strong> La línea roja identifica bordes abiertos. Los puntos blancos marcan muestras del camino azul y el círculo amarillo indica la muestra elegida. Con Ver a través, los tramos ocultos se dibujan discontinuos. El CSV contiene todos los caminos del abanico.</p>
+  </div>
+ </details>
+</div>
+</main>
+<script type="application/json" id="meshData">null</script>
+<script src="geometry.js"></script>
+<script src="viewer.js"></script>
+</body>
+</html>
