@@ -14,7 +14,38 @@ python3 scripts/geodesic_fans/bundle.py \
   "$HOME/Downloads/PartialSMAL_visor_geodesico_lobo.html"
 ```
 
-Pass `--mesh NAME` to embed a different mesh. No packages, network connection or server are required. The bundle copies only `name`, `xyz`, `faces` and `label`. It omits DINO, pair information, ground-truth matches and overlap. Keep the report, dataset, bundled viewer and exported CSVs outside the public repository.
+Pass `--mesh NAME` to embed a different mesh. No packages, network connection or server are required for viewing or bundling. The bundle copies only `name`, `xyz`, `faces`, `label` and optional `label_sided`. It omits DINO, pair information, ground-truth matches and overlap. Keep the report, dataset, bundled viewer and exported CSVs outside the public repository.
+
+## Four legs on wolf 03, cut 4
+
+Open the annotated JSON in the viewer or use the standalone four-leg HTML. The original JSON still works and shows only the original layer. A new field, `label_sided`, stores a region name for each vertex, in vertex order. The original `label` bytes are unchanged.
+
+- **Original** has 1,505 labelled vertices. Both forelegs share a label.
+- **Patas agrupadas** adds the two hind legs and keeps the two generic limb categories.
+- **Cuatro patas** distinguishes left and right from the animal's perspective. The last two modes both label 2,380 of 2,650 vertices, so they isolate the effect of distinguishing sides.
+
+| Region | CSV ID | PartField segment | Vertices |
+| --- | ---: | ---: | ---: |
+| left foreleg | 7 | 422 | 392 |
+| right foreleg | 8 | 4496 | 335 |
+| left hind leg | 9 | 3699 | 415 |
+| right hind leg | 10 | 968 | 460 |
+
+This is a manual interpretation of the existing segments on **one cut**. The side assignment uses the dorsal direction and the line from rear to front feet. Segment 743, with 270 vertices near the tail and rump, remains unlabelled. Treat this as an experimental annotation. No ground-truth correspondence or overlap information was used.
+
+To recreate the layer locally, use NumPy and the per-vertex archive from `anatomical-expansion-v1/vertices/cuts_4_wolf_03.npz`. The script checks the original mesh and vertex order. For example, with local files in Downloads, run
+
+```sh
+python3 scripts/geodesic_fans/annotate_wolf.py \
+  "$HOME/Downloads/PartialSMAL_lobo_03_corte_4.json" \
+  "$HOME/Downloads/cuts_4_wolf_03.npz" \
+  "$HOME/Downloads/PartialSMAL_lobo_03_corte_4_patas.json"
+python3 scripts/geodesic_fans/bundle.py \
+  "$HOME/Downloads/PartialSMAL_lobo_03_corte_4_patas.json" \
+  "$HOME/Downloads/PartialSMAL_visor_cuatro_patas.html"
+```
+
+In the four-leg bundle the CSV appends `layer`, `origin_region` and `region`. An unlabelled sample has region `unlabelled`. A missing sample has an empty region. The old bundle's CSV schema is unchanged.
 
 ## First inspection
 
@@ -24,11 +55,18 @@ The examples use the validation wolf 03, cut 4. Direction and sample numbers sta
 
 | Example | Vertex | Direction | What to look for |
 | --- | ---: | ---: | --- |
+| B · Entre delanteras | 297 | 10 | Left foreleg, torso, right foreleg. |
+| B · Misma pata | 297 | 16 | Left foreleg, torso, left foreleg. |
+| A · Borde del torso | 1552 | 18 | A brief return to the left foreleg between two torso visits. |
+| Entre traseras | 1568 | 27 | Left hind leg, hindquarters, right hind leg. |
+| Trasera, grupa y cola | 21 | 13 | Left hind leg, hindquarters, tail. |
 | Pata hacia torso | 888 | 3 | The label switches from foreleg to torso at sample 10. |
 | Subir por la pata | 888 | 6 | All samples are labelled foreleg. The end point is nearly a full path length from the origin. |
 | Rodear la pata | 888 | 30 | Same labels and arc length, yet the end point nearly returns to the origin. |
 | Llegar al borde | 141 | 21 | Only eight samples exist. Select sample 9 to inspect missing data. |
 | Desde la grupa | 128 | 29 | The path enters the tail at sample 12. |
+
+Click any labelled interval to see its first sample. **Comparar caminos por región** counts each direction once per visited region other than the origin region. It ignores unlabelled samples and counts final labels only at the requested radius. All ties at the earliest sampled position are retained. For example, at vertex 297, directions 12 and 13 both reach torso at sample 5. Sampling resolution affects these observations. No canonical rotation is selected.
 
 ## Computation and conventions
 
@@ -47,7 +85,7 @@ Use consistently oriented, nondegenerate triangular meshes with a single connect
 
 ## Tests
 
-Use Node.js 18 or later. The first command checks a plane, a 90° fold, rigid motion, boundaries and invalid inputs. The second additionally checks every vertex in a local bundle and the five wolf examples when applicable.
+Use Node.js 18 or later. The first command checks a plane, a 90° fold, rigid motion, boundaries, visits and invalid inputs. The second additionally checks every vertex in a local bundle and the wolf examples when applicable. Pass the four-leg HTML to check the regional counts and tied paths.
 
 ```sh
 node scripts/geodesic_fans/test.cjs

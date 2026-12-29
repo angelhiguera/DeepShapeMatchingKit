@@ -26,6 +26,12 @@ def read_mesh(source, name):
                          for key in ("xyz", "faces", "label"))
     if not label or len(xyz) != 12 * len(label) or not faces or len(faces) % 6:
         raise ValueError("Expected float32 vertices, uint16 faces and int8 labels.")
+    if "label_sided" in selected:
+        sided = selected["label_sided"]
+        if not isinstance(sided, list) or len(sided) != len(label) or not all(
+                isinstance(s, str) for s in sided):
+            raise ValueError("Expected one side-aware region name per vertex.")
+        mesh["label_sided"] = sided
     return mesh
 
 
@@ -41,7 +47,7 @@ def bundle(mesh):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("source", type=Path, help="Local correspondences/top-K HTML report")
+    parser.add_argument("source", type=Path, help="Local HTML report or single mesh JSON")
     parser.add_argument("output", type=Path, help="New HTML file outside the repository")
     parser.add_argument("--mesh", default=WOLF)
     args = parser.parse_args()

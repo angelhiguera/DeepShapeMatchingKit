@@ -1,7 +1,7 @@
 'use strict';
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
-const {prepare, fan, fromBase64} = require('./geometry.js');
+const {prepare, fan, fromBase64, runs, arrivals, regionName} = require('./geometry.js');
 
 const close = (x,y) => assert.ok(Math.abs(x-y)<1e-8, x+' != '+y);
 function checkVector(a,b) { a.forEach((v,k)=>close(v,b[k])); }
@@ -53,13 +53,26 @@ assert.throws(()=>fan(plane,25,16,4,1));
 assert.throws(()=>fan(plane,0,16,4,-1));
 assert.throws(()=>prepare(v,[...faces,faces[0]],labels));
 assert.throws(()=>prepare(v,faces,[]));
-console.log('OK: plane, isometric fold, rigid motion, boundaries and input checks.');
+const samples=labels=>labels.map(label=>({label}));
+assert.deepEqual(runs(samples([7,2,2,7,-1])),[
+  {label:7,start:0,end:0},{label:2,start:1,end:2},
+  {label:7,start:3,end:3},{label:-1,start:4,end:4}
+]);
+assert.deepEqual(arrivals([
+  {status:'boundary',samples:samples([7,2])},
+  {status:'limit',samples:samples([7,2,-1,2])},
+  {status:'limit',samples:samples([7,7,2,7])},
+  {status:'boundary',samples:[]}
+],7),[{label:2,visited:3,ends:1,first:1,paths:[0,1]}]);
+console.log('OK: geometry, boundaries, visits, ties and input checks.');
 
 // Optional full scan. This uses only the one mesh embedded by bundle.py.
 if(process.argv[2]) {
   const html=fs.readFileSync(process.argv[2],'utf8');
   const raw=JSON.parse(html.match(/id="meshData">([^<]+)<\/script>/)[1]);
-  assert.deepEqual(Object.keys(raw).sort(),['faces','label','name','xyz']);
+  const keys=['faces','label','name','xyz'];
+  if (raw.label_sided) keys.push('label_sided');
+  assert.deepEqual(Object.keys(raw).sort(),keys.sort());
   const mesh=fromBase64(raw);
   const radius=mesh.diagonal*.2;
   const stats={limit:0,boundary:0,singular:0};
@@ -89,6 +102,37 @@ if(process.argv[2]) {
     assert.equal(paths(141)[20].samples.length,8);
     assert.equal(paths(128)[28].samples[12].label,6);
     assert.deepEqual(stats,{limit:76917,boundary:7883,singular:0});
+    if(mesh.layers.sided) {
+      assert.throws(()=>fromBase64({...raw,label_sided:[]}));
+      const bad=raw.label_sided.slice();
+      bad[297]='torso';
+      assert.throws(()=>fromBase64({...raw,label_sided:bad}));
+      const {original,grouped,sided}=mesh.layers;
+      const count=(arr,id)=>arr.filter(v=>v===id).length;
+      assert.deepEqual([7,8,9,10,-1].map(id=>count(sided,id)),[392,335,415,460,270]);
+      assert.deepEqual([count(original,-1),count(grouped,5),count(grouped,4)],[1145,875,727]);
+      assert.deepEqual(Array.from(sided,regionName),raw.label_sided);
+      const before=paths(297);
+      mesh.labels=sided;
+      const after=paths(297);
+      for (const [k,r] of after.entries()) {
+        assert.deepEqual(r.path,before[k].path);
+        assert.deepEqual(r.samples.map(s=>s.omega),before[k].samples.map(s=>s.omega));
+      }
+      assert.deepEqual(arrivals(after,7).find(row=>row.label===2),
+        {label:2,visited:11,ends:9,first:4,paths:[11,12]});
+      const sequence=(id,k)=>runs(paths(id)[k-1].samples).map(r=>r.label);
+      assert.deepEqual(sequence(297,10),[7,2,8]);
+      assert.deepEqual(sequence(297,16),[7,2,7]);
+      assert.deepEqual(sequence(1552,18),[7,2,7,2]);
+      assert.deepEqual(sequence(1568,27),[9,3,10]);
+      assert.deepEqual(sequence(21,13),[9,3,6]);
+      mesh.labels=grouped;
+      assert.deepEqual(sequence(1568,27),[5,3,5]);
+      mesh.labels=original;
+      assert.deepEqual(sequence(1568,27),[-1,3,-1]);
+      console.log('OK: four legs, all presets, unmodified paths, original labels and tied first visits.');
+    }
   }
   console.log(raw.name, mesh.v.length, 'vertices', stats);
 }

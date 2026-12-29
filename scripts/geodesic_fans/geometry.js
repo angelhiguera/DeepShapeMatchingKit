@@ -2,6 +2,10 @@
 'use strict';
 const Geodesics = (() => {
   const TAU = 2 * Math.PI;
+  const regions = ['head','neck','torso','hindquarters','foreleg','hind leg','tail',
+    'left foreleg','right foreleg','left hind leg','right hind leg'];
+  const regionName = id => id===-1 ? 'unlabelled' : regions[id];
+  const grouped = id => id===7 || id===8 ? 4 : id===9 || id===10 ? 5 : id;
   const sub = (a,b) => [a[0]-b[0], a[1]-b[1], a[2]-b[2]];
   const mul = (a,k) => [a[0]*k, a[1]*k, a[2]*k];
   const add = (a,b) => [a[0]+b[0], a[1]+b[1], a[2]+b[2]];
@@ -81,7 +85,22 @@ const Geodesics = (() => {
       if (a.length%3) throw Error('Se esperaban ternas.');
       return Array.from({length:a.length/3},(_,k)=>[a[3*k],a[3*k+1],a[3*k+2]]);
     };
-    return prepare(triples(decode('xyz',Float32Array)),triples(decode('faces',Uint16Array)),decode('label',Int8Array));
+    const mesh=prepare(triples(decode('xyz',Float32Array)),triples(decode('faces',Uint16Array)),decode('label',Int8Array));
+    mesh.layers={original:mesh.labels};
+    if (data.label_sided!==undefined) {
+      const names=data.label_sided;
+      if (!Array.isArray(names) || names.length!==mesh.v.length)
+        throw Error('Se esperaba una etiqueta lateral por vértice.');
+      const sided=Int8Array.from(names,(name,i)=>{
+        const id=regions.indexOf(name), original=mesh.labels[i];
+        if (regionName(id)!==name || (grouped(id)!==original && !(original===-1 && id>=7)))
+          throw Error('Etiqueta lateral incompatible en #'+i);
+        return id;
+      });
+      mesh.layers.grouped=sided.map(grouped);
+      mesh.layers.sided=sided;
+    }
+    return mesh;
   }
 
   // A directed ray is the positive x-axis in the unfolded triangles. Each
@@ -165,6 +184,35 @@ const Geodesics = (() => {
     // Avoid tracing exactly along a mesh edge and keep the original ray order.
     return Array.from({length:spokes},(_,k)=>trace(mesh,origin,TAU*(k+0.375)/spokes,count,radius));
   }
-  return {prepare,fromBase64,fan};
+  // Keep the order of samples and repeated visits to the same region.
+  function runs(samples) {
+    const groups=[];
+    samples.forEach(({label},i)=>{
+      const last=groups[groups.length-1];
+      if (last && last.label===label) last.end=i;
+      else groups.push({label,start:i,end:i});
+    });
+    return groups;
+  }
+  // Count each direction once per visited region. A trace stopped by a cut
+  // can show a visit, but cannot tell us the label at the requested radius.
+  function arrivals(rays,originLabel) {
+    const records=new Map();
+    rays.forEach((r,k)=>{
+      const seen=new Set();
+      r.samples.forEach(({label},j)=>{
+        if (label<0 || label===originLabel || seen.has(label)) return;
+        seen.add(label);
+        if (!records.has(label)) records.set(label,{label,visited:0,ends:0,first:j,paths:[]});
+        const row=records.get(label);
+        row.visited++;
+        if (r.status==='limit' && r.samples[r.samples.length-1].label===label) row.ends++;
+        if (j<row.first) {row.first=j;row.paths=[];}
+        if (j===row.first) row.paths.push(k);
+      });
+    });
+    return [...records.values()].sort((a,b)=>a.first-b.first || a.label-b.label);
+  }
+  return {prepare,fromBase64,fan,regionName,runs,arrivals};
 })();
 if (typeof module!=='undefined') module.exports=Geodesics;

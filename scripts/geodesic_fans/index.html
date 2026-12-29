@@ -41,6 +41,35 @@ header{margin-bottom:20px}
 .top label{display:block;color:var(--muted);font-weight:550;font-size:13px}
 .top label output{color:var(--blue);font-size:14px}
 .top select,.top input[type=number]{display:block;width:100%;margin-top:5px;font-weight:550;font-size:14px;color:var(--ink)}
+.top label{min-width:0}
+#layers{padding:10px 18px;background:#f8fafc;border-bottom:1px solid var(--line);gap:10px}
+#layers .row{gap:4px}
+#layers button{font-size:13px;font-weight:600;padding:5px 10px;min-height:32px}
+#layers [aria-pressed=true]{color:white;border-color:#153d57;background:#153d57}
+#coverage{margin-left:auto}
+#runs{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:6px 0 12px}
+#runs button{font-size:13px;min-height:31px;padding:4px 8px;white-space:normal}
+#runs b{font-weight:550;color:var(--muted);margin-left:3px}
+#runs [aria-current=true]{border-color:#3860bf;background:#eef3ff}
+#runs .arrow{color:#688096}
+#visits{border-top:1px solid var(--line);border-radius:0;margin:0;padding:11px 18px}
+#visits summary{font-size:13px;color:var(--blue)}
+#visits p{margin:8px 0}
+#visits table{width:100%;border-collapse:collapse;font-size:13px;text-align:left}
+#visits td,#visits th{border-top:1px solid #e4e9ef;padding:7px 4px}
+#visits th{font-weight:550;color:var(--muted)}
+#visits button{min-height:28px;padding:3px 8px;color:var(--blue);font-size:13px;margin:2px}
+#visits [aria-current=true]{background:var(--blue);color:white}
+@media(max-width:640px){
+ #layers,#visits{padding:9px}
+ #layers button{font-size:12px;padding:5px 7px}
+ #coverage{margin-left:0}
+ #visits tr{display:flex;flex-wrap:wrap;gap:3px 10px;padding:6px 0;border-top:1px solid var(--line)}
+ #visits td{border:0;padding:2px 3px}
+ #visits td:first-child,#visits td:last-child{width:100%}
+ #visits td:not(:first-child)::before{content:attr(data-caption) " ";color:var(--muted)}
+ #visits thead{display:none}
+}
 .top input[type=range]{margin:9px 0 3px}
 .top .split{gap:2px}
 .visuals{display:grid;grid-template-columns:1.52fr 1fr;min-width:0}
@@ -148,7 +177,7 @@ summary{font-size:14px;font-weight:600}
 <p id="notice" role="alert" hidden></p>
 <section class="card" id="start">
  <h2>Abre una malla anotada</h2>
- <p>Selecciona tu informe HTML de correspondencias o de top K de PartialSMAL. Se usará el lobo 03, corte 4, si está disponible. También puedes abrir una malla JSON con sus etiquetas.</p>
+ <p>Para distinguir las cuatro patas, abre el JSON del lobo 03, corte 4, con las etiquetas laterales. El JSON anterior y los informes de correspondencias o de top K conservan sus anotaciones originales.</p>
  <p>El navegador lee el archivo en este dispositivo. Solo se usan las posiciones, los triángulos y las etiquetas anatómicas.</p>
  <input id="source" type="file" accept=".html,.json" aria-label="Informe o malla local">
 </section>
@@ -156,6 +185,13 @@ summary{font-size:14px;font-weight:600}
  <section class="card top" aria-label="Parámetros del abanico">
   <label>Ejemplo<select id="preset">
     <option value="free">Selección libre</option>
+    <optgroup id="legExamples" label="Patas del lobo" disabled hidden>
+     <option value="betweenFront">B · Entre delanteras</option>
+     <option value="sameFront">B · Misma pata</option>
+     <option value="alongBorder">A · Borde del torso</option>
+     <option value="betweenHind">Entre traseras</option>
+     <option value="hindTail">Trasera, grupa y cola</option>
+    </optgroup>
     <option value="cross">Pata hacia torso</option>
     <option value="up">Subir por la pata</option>
     <option value="round">Rodear la pata</option>
@@ -168,6 +204,14 @@ summary{font-size:14px;font-weight:600}
   <label><span class="split">Muestras <output id="mv"></output></span><input id="count" type="range" min="4" max="64" step="1" value="16"></label>
  </section>
  <div class="card">
+  <div class="split" id="layers" hidden>
+   <div class="row" role="group" aria-label="Anotación anatómica">
+    <button data-layer="original" title="Usar las anotaciones originales">Original</button>
+    <button data-layer="grouped" title="Incluir las patas traseras y agrupar por tipo">Patas agrupadas</button>
+    <button data-layer="sided" title="Distinguir la izquierda y la derecha del lobo">Cuatro patas</button>
+   </div>
+   <span id="coverage" class="hint"></span>
+  </div>
   <div class="visuals">
    <section class="left">
     <div class="split head">
@@ -206,12 +250,21 @@ summary{font-size:14px;font-weight:600}
    </section>
   </div>
   <div id="legend" class="legend"></div>
+  <details id="visits">
+   <summary>Comparar caminos por región</summary>
+   <p class="hint">Cada camino cuenta una vez por región visitada. Se excluyen la región de origen y las muestras sin etiqueta. La columna «Al final» exige llegar a la longitud pedida. Pulsa un número para ver la primera muestra de esa región.</p>
+   <table>
+    <thead><tr><th>Región</th><th>Pasan por ella</th><th>Al final</th><th>Primera muestra</th><th>Caminos que llegan primero</th></tr></thead>
+    <tbody id="arrivals"></tbody>
+   </table>
+  </details>
  </div>
  <section class="card" id="profile">
   <div class="split" id="profileHeader">
    <div><h2>Perfil del camino <span id="pathId"></span></h2><p id="selection" class="hint"></p></div>
    <div class="readout" id="values"></div>
   </div>
+  <div id="runs" aria-label="Regiones en el orden de las muestras"></div>
   <div id="chart"><canvas id="plot" aria-label="Proyecciones del desplazamiento sobre la base inicial del camino y etiqueta por muestra"></canvas></div>
   <div class="sampleLine">
    <label for="sample" id="sampleText"></label>
@@ -222,6 +275,14 @@ summary{font-size:14px;font-weight:600}
   <p class="hint" id="desc">El eje horizontal mide el recorrido sobre la superficie. El vertical muestra las tres proyecciones del desplazamiento. Ambos usan el porcentaje de la diagonal de la caja envolvente. La franja indica la región de cada muestra.</p>
  </section>
  <p id="info" class="hint">Haz clic en la malla para elegir el origen. Arrastra para girar, usa la rueda para acercar o pulsa Centrar. Toca el mapa polar o el perfil para recorrer las muestras.</p>
+ <details id="legHelp" hidden><summary>Cómo se han identificado las cuatro patas</summary>
+  <div class="details">
+   <p><strong>Original</strong> conserva las anotaciones del lobo. <strong>Patas agrupadas</strong> añade las dos traseras. <strong>Cuatro patas</strong> distingue también los lados desde la perspectiva del animal, aunque gires la cámara.</p>
+   <p>Se revisaron los segmentos de PartField de este corte. Las dos patas delanteras ya tenían etiqueta de pata. Se añadieron las traseras y se mantuvo sin etiqueta una zona ambigua junto a la cola. Esta clasificación es experimental.</p>
+   <p>Las flechas siguen las muestras del camino en orden. Pulsa una región para ver la primera muestra de ese tramo. Los números corresponden a muestras discretas. Un cambio corto de color puede deberse al límite entre etiquetas.</p>
+   <p>Al cambiar de anotación se mantienen el origen, los caminos, las muestras y la cámara. El CSV usa la anotación seleccionada e incluye el nombre de la región en inglés.</p>
+  </div>
+ </details>
  <details>
   <summary>Coordenadas y base local de la muestra</summary>
   <div class="details">

@@ -3,8 +3,10 @@
 (() => {
   const $ = id=>document.getElementById(id);
   const TAU=2*Math.PI, clamp=(x,low,high)=>Math.max(low,Math.min(x,high));
-  const names=['Cabeza','Cuello','Torso','Grupa','Pata delantera','Pata trasera','Cola'];
-  const colors=['#487ab1','#a989cb','#219f8b','#e2a936','#e17449','#b65882','#80993c'];
+  const names=['Cabeza','Cuello','Torso','Grupa','Pata delantera','Pata trasera','Cola',
+    'Delantera izquierda','Delantera derecha','Trasera izquierda','Trasera derecha'];
+  const colors=['#487ab1','#a989cb','#219f8b','#e2a936','#e17449','#b65882','#80993c',
+    '#e17449','#5385ce','#ce477b','#8655ac'];
   const ink='#142d44', blue='#193db7', muted='#52677c', yellow='#ffdf55', red='#bb2c42';
   const lines=['#224bc4','#8946ad','#067f72'];
   const labels=['Tangente','Lateral','Normal'];
@@ -14,9 +16,14 @@
   const pad=x=>String(x).padStart(2,'0');
   const item=(text,c,cls='swatch')=>'<span class="item"><i class="'+cls+'" style="background-color:'+c+'"></i>'+text+'</span>';
   const badge=l=>item(name(l),color(l));
-  const presets={cross:[888,3,11], up:[888,6,16], round:[888,30,16], edge:[141,21,8], rump:[128,29,13]};
+  // Origin, one-based path, selected sample, optional viewing angles in degrees.
+  const presets={
+    cross:[888,3,11], up:[888,6,16], round:[888,30,16], edge:[141,21,8], rump:[128,29,13,63,29],
+    betweenFront:[297,10,16,-10,84], sameFront:[297,16,16,-15,-5], alongBorder:[1552,18,14,-15,-5],
+    betweenHind:[1568,27,16,145,-35], hindTail:[21,13,16,160,-12]
+  };
   const cam={};
-  let mesh, meshName, wolf, rays, base, mapXY, graphXY, pending=0, dirty=true;
+  let mesh, meshName, wolf, rays, base, mapXY, graphXY, pending=0, dirty=true, layer;
   const state={id:0,ray:0,point:0,n:32,m:16,pct:20};
   const ray=()=>rays[state.ray];
   const sample=()=>ray().samples[state.point];
@@ -106,11 +113,29 @@
       const x=Math.round(p[0]),y=Math.round(p[1]);
       return x>=0 && x<W && y>=0 && y<H && depth[y*W+x]-p[2]<2.2*W/w;
     }
+    // At a silhouette a rounded pixel can belong to a different leg. Check
+    // the precise projected point before hiding the two selected markers.
+    function markerVisible(p) {
+      if (visible(p)) return true;
+      const [x,y,z]=p;
+      if (x<0 || x>=W || y<0 || y>=H) return false;
+      for (const [i,j,k] of mesh.faces) {
+        const a=pixels[i],b=pixels[j],d=pixels[k];
+        if (x<Math.min(a[0],b[0],d[0]) || x>Math.max(a[0],b[0],d[0]) ||
+            y<Math.min(a[1],b[1],d[1]) || y>Math.max(a[1],b[1],d[1])) continue;
+        const ux=b[0]-a[0],uy=b[1]-a[1],vx=d[0]-a[0],vy=d[1]-a[1];
+        const det=ux*vy-uy*vx;
+        if (Math.abs(det)<1e-8) continue;
+        const s=((x-a[0])*vy-(y-a[1])*vx)/det,t=((y-a[1])*ux-(x-a[0])*uy)/det;
+        if (s>=0 && t>=0 && s+t<=1 && (1-s-t)*a[2]+s*b[2]+t*d[2]>z+1e-5) return false;
+      }
+      return true;
+    }
     function hit(x,y) {
       const i=Math.round(x*W/w),j=Math.round(y*H/h);
       return i<0||i>=W||j<0||j>=H ? -1 : pick[j*W+i];
     }
-    return {layer,css,visible,hit,project,pixels};
+    return {layer,css,visible,markerVisible,hit,project,pixels};
   }
 
   function drawScene() {
@@ -164,12 +189,12 @@
       const q=nodes[nodes.length-1];
       if (visible(q)||xray) dot(c,...css(q),5,red,'white',2);
     }
-    const p=pixels[state.id], isVisible=visible(p);
+    const p=pixels[state.id], isVisible=base.markerVisible(p);
     if(isVisible||xray) dot(c,...css(p),6.4,ink,'white',2.4);
     let sampleHidden=false;
     if(sample()) {
       const q=project(sample().pos);
-      sampleHidden=!visible(q);
+      sampleHidden=!base.markerVisible(q);
       if(!sampleHidden||xray) {
         dot(c,...css(q),7.4,blue,'white',1.5);
         dot(c,...css(q),5.4,yellow);
@@ -266,6 +291,44 @@
     if(data[point]) data[point].forEach((value,k)=>dot(c,x,Y(value),4,lines[k],'white',1.2));
   }
 
+  function showArrivals() {
+    const rows=Geodesics.arrivals(rays,mesh.labels[state.id]);
+    $('arrivals').innerHTML=rows.map(({label,visited,ends,first,paths})=>{
+      const links=paths.map(k=>'<button data-k="'+k+'" data-j="'+first+'" aria-label="Camino '+(k+1)+
+        ', muestra '+(first+1)+'">'+(k+1)+'</button>').join('');
+      return '<tr><td>'+badge(label)+'</td><td data-caption="Pasan">'+visited+'/'+state.n+
+        '</td><td data-caption="Al final">'+ends+'/'+state.n+'</td><td data-caption="Primera muestra">'+
+        (first+1)+' · '+percent((first+1)*mesh.diagonal*state.pct/(100*state.m))+
+        '</td><td data-caption="Caminos">'+links+'</td></tr>';
+    }).join('') || '<tr><td colspan="5">Sin muestras de otras regiones anotadas.</td></tr>';
+  }
+  $('arrivals').onclick=e=>{
+    const btn=e.target.closest('button[data-k]');
+    if (!btn) return;
+    state.point=Number(btn.dataset.j);
+    changeDirection(Number(btn.dataset.k));
+  };
+  let shownRay;
+  function showRuns(r) {
+    const box=$('runs');
+    if (shownRay!==r) {
+      shownRay=r;
+      box.innerHTML=Geodesics.runs(r.samples).map(({start,end,label})=>{
+        const a=start+1,b=end+1, range=a===b ? a : a+'–'+b;
+        return '<button data-start="'+start+'" data-end="'+end+'" title="Ir a la muestra '+a+'">'+
+          badge(label)+'<b>'+range+'</b></button>';
+      }).join('<span class="arrow" aria-hidden="true">→</span>');
+      box.hidden=!r.samples.length;
+    }
+    for (const btn of $('arrivals').querySelectorAll('button'))
+      btn.setAttribute('aria-current',String(state.ray===+btn.dataset.k));
+    for (const btn of box.querySelectorAll('button'))
+      btn.setAttribute('aria-current',String(state.point>=+btn.dataset.start && state.point<=+btn.dataset.end));
+  }
+  $('runs').onclick=e=>{
+    const btn=e.target.closest('button[data-start]');
+    if (btn) {state.point=Number(btn.dataset.start);inspect();}
+  };
   function updateReadout() {
     const {id,n,m,point,ray:idx,pct}=state, r=ray(),s=sample();
     $('origin').innerHTML='#'+id+' · '+badge(mesh.labels[id]);
@@ -282,6 +345,7 @@
     $('angle').textContent=num(360*idx/n)+'°';
     $('pathId').textContent=pad(idx+1);
     $('selection').textContent=r.samples.length+' de '+m+' muestras sobre la malla';
+    showRuns(r);
     $('rayState').textContent=r.status==='limit'?'Completo':(r.status==='singular'?'Interrupción':'Borde')+' a '+percent(r.end);
     $('rayState').className=r.status==='limit'?'':'alert';
     $('sampleLabel').innerHTML=s?badge(s.label):unavailable(r);
@@ -299,18 +363,23 @@
     $('direction').setAttribute('aria-valuetext',$('rayNumber').textContent+', '+$('angle').textContent);
   }
 
+  function draw() {
+    pending=0;
+    if (!mesh || !$('scene').clientWidth) return;
+    drawScene();drawPolar();drawChart();
+  }
   function render(newBase=false) {
     dirty=dirty||newBase;
-    if (pending) return;
-    pending=requestAnimationFrame(()=>{
-      pending=0;
-      if (!mesh || !$('scene').clientWidth) return;
-      drawScene();drawPolar();drawChart();
-    });
+    if (!pending) pending=requestAnimationFrame(draw);
+  }
+  function flush() {
+    if (pending) cancelAnimationFrame(pending);
+    draw();
   }
   function inspect() {updateReadout();render();}
   function trace() {
     rays=Geodesics.fan(mesh,state.id,state.n,state.m,mesh.diagonal*state.pct/100);
+    showArrivals();
     inspect();
   }
   function frame() {
@@ -321,9 +390,11 @@
     render(true);
   }
   function fit() {
-    const rump=wolf && state.id===128;
-    Object.assign(cam,{yaw:rump ? 1.1 : 0.48,tilt:rump ? 0.5 : 0.1,zoom:1,center:null});
-    render(true);
+    const view=wolf && presets[$('preset').value];
+    const [yaw,tilt]=view && view.length===5 ? view.slice(3).map(a=>a*TAU/360) : [0.48,0.1];
+    Object.assign(cam,{yaw,tilt,zoom:1,center:null});
+    dirty=true;
+    flush();
   }
   function choose(id,focus=false) {
     if (!Number.isInteger(id)||id<0||id>=mesh.v.length) {
@@ -345,13 +416,32 @@
   function reset() {
     for(const k of ['others','dots','edges']) $(k).checked=true;
     $('gray').checked=false;$('xray').checked=false;
-    if(wolf) preset('cross');
+    setLayer(mesh.layers.sided ? 'sided' : 'original');
+    if(wolf) preset(mesh.layers.sided ? 'betweenFront' : 'cross');
     else {
       Object.assign(state,{id:0,ray:0,point:7,n:16,m:12,pct:4});
       trace();fit();
     }
   }
 
+  function setLayer(key) {
+    layer=key;
+    mesh.labels=mesh.layers[layer];
+    dirty=true;
+    for (const btn of $('layers').querySelectorAll('button'))
+      btn.setAttribute('aria-pressed',String(btn.dataset.layer===layer));
+    const known=mesh.labels.reduce((sum,id)=>sum+(id>=0),0);
+    $('coverage').textContent=known+' de '+mesh.labels.length+' vértices anotados'+
+      (key==='sided'?' · Lados del animal':'');
+    const all=[...new Set(mesh.labels)].sort((a,b)=>a-b);
+    $('legend').innerHTML=all.filter(l=>l>=0).map(badge).join('')+(all.includes(-1)?badge(-1):'')+
+      '<span class="item"><i class="swatch missing"></i>Tras el borde</span>';
+  }
+  for (const btn of $('layers').querySelectorAll('button')) btn.onclick=()=>{
+    setLayer(btn.dataset.layer);
+    trace();
+    flush();
+  };
   function setup(data) {
     const next=Geodesics.fromBase64(data);
     mesh=next;meshName=data.name;
@@ -359,9 +449,9 @@
     $('meshName').textContent=wolf?'Validación · Lobo 03 · Corte 4':meshName;
     $('meshSize').textContent=mesh.v.length.toLocaleString('es-ES')+' vértices · '+mesh.faces.length.toLocaleString('es-ES')+' triángulos';
     $('preset').disabled=!wolf;
-    const all=[...new Set(mesh.labels)].sort((a,b)=>a-b);
-    $('legend').innerHTML=all.filter(l=>l>=0).map(badge).join('')+(all.includes(-1)?badge(-1):'')+
-      '<span class="item"><i class="swatch missing"></i>Tras el borde</span>';
+    $('legExamples').hidden=$('legExamples').disabled=!wolf;
+    $('layers').hidden=!mesh.layers.sided;
+    $('legHelp').hidden=!wolf || !mesh.layers.sided;
     $('start').hidden=true;$('lab').hidden=false;$('actions').hidden=false;
     $('notice').hidden=true;
     reset();
@@ -459,22 +549,27 @@
   }
 
   function csv() {
-    const rows=['origin,origin_label,path,angle_deg,spokes,samples,radius_pct,diagonal,stop,arc_end,sample,arc_requested,valid,x,y,z,label,t,b,n'];
+    const header='origin,origin_label,path,angle_deg,spokes,samples,radius_pct,diagonal,stop,arc_end,sample,arc_requested,valid,x,y,z,label,t,b,n';
+    const extended=!!mesh.layers.sided;
+    const rows=[header+(extended?',layer,origin_region,region':'')];
     rays.forEach((r,k)=>{
       for(let j=0;j<state.m;j++) {
         const s=r.samples[j];
         const row=[state.id,mesh.labels[state.id],k+1,360*k/state.n,state.n,state.m,state.pct,
           mesh.diagonal,r.status,r.end,j+1,mesh.diagonal*state.pct*(j+1)/(100*state.m),s?1:0];
-        rows.push(row.concat(s?[...s.pos,s.label,...s.omega]:Array(7).fill('')).join(','));
+        row.push(...(s?[...s.pos,s.label,...s.omega]:Array(7).fill('')));
+        if (extended) row.push(layer,Geodesics.regionName(mesh.labels[state.id]),s?Geodesics.regionName(s.label):'');
+        rows.push(row.join(','));
       }
     });
     const a=document.createElement('a');
-    a.download=meshName.replace(/[^a-zA-Z0-9_-]/g,'_')+'_v'+state.id+'_fan.csv';
+    a.download=meshName.replace(/[^a-zA-Z0-9_-]/g,'_')+'_v'+state.id+(extended?'_'+layer:'')+'_fan.csv';
     a.href=URL.createObjectURL(new Blob([rows.join('\r\n')+'\r\n'],{type:'text/csv;charset=utf-8'}));
     document.body.appendChild(a);a.click();a.remove();
     setTimeout(()=>URL.revokeObjectURL(a.href),1000);
   }
   $('csv').onclick=csv;
+  window.addEventListener('beforeprint',flush);
   window.addEventListener('resize',()=>render(true));
   if (typeof ResizeObserver!=='undefined') new ResizeObserver(()=>render(true)).observe($('surface'));
   try {
