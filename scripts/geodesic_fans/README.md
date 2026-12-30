@@ -1,10 +1,12 @@
-# Inspect one geodesic fan on PartialSMAL
+# Compare anatomical geodesic fans on PartialSMAL
 
-This offline experiment asks what a directional profile can tell us about a vertex on **one partial mesh**. It shows anatomical regions and local displacements along the same paths. It does not compute matches, train a model or predict overlap.
+Click a source vertex to colour a second mesh by the similarity of its anatomical fans. Select any target vertex or one of the five leading candidates to inspect the two aligned fans. The geometry chart and CSV refer to the source alone.
 
 ## Run locally
 
-Open `index.html` in a modern browser with `geometry.js` and `viewer.js` beside it. Choose an existing `PartialSMAL_topK_geodesicas.html` or `Correspondencias · PartialSMAL.html` from the [previous experiment](https://github.com/angelhiguera/DeepShapeMatchingKit/tree/experiment/dino-reciprocal-overlap/scripts/reciprocal_overlap). The viewer reads the JSON in the report locally, without executing the report. It selects `cuts_4_wolf_03` if present, otherwise the first mesh. You can also load a single mesh JSON.
+Open `index.html` in a recent browser with the JavaScript files in this directory beside it. The standalone comparison HTML also works on its own. To reuse its two meshes in `index.html`, choose the comparison HTML in the opening file picker. Everything runs locally.
+
+The viewer can open a single mesh JSON or a report such as `PartialSMAL_topK_geodesicas.html` from the [previous experiment](https://github.com/angelhiguera/DeepShapeMatchingKit/tree/experiment/dino-reciprocal-overlap/scripts/reciprocal_overlap). It reads embedded JSON without executing the report. It prefers `cuts_4_wolf_03` as source and `cuts_13_dog_07` as target if present. **Cargar destino** accepts a separate JSON, report or standalone viewer. **Una malla** returns to inspecting just the source. When only the source has side-aware labels, comparison uses grouped or original labels. The four-leg mode requires both layers.
 
 For a self-contained HTML file with that example already loaded, run this from the repository root with Python 3.9 or later. Set the input path to your copy of the report. Choose a new path for the output.
 
@@ -15,6 +17,28 @@ python3 scripts/geodesic_fans/bundle.py \
 ```
 
 Pass `--mesh NAME` to embed a different mesh. No packages, network connection or server are required for viewing or bundling. The bundle copies only `name`, `xyz`, `faces`, `label` and optional `label_sided`. It omits DINO, pair information, ground-truth matches and overlap. Keep the report, dataset, bundled viewer and exported CSVs outside the public repository.
+
+## Comparing two cuts
+
+The wolf and dog example combines two validation cuts with shared limb annotations for visual exploration. It is not an official validation pair. On this dog cut, each original leg category forms two connected components. `annotate_dog.py` separates them using the same body orientation convention as on the wolf. The 385 unknown dog vertices remain unknown. Both annotation scripts require NumPy and check the input hash.
+
+After preparing the wolf JSON as described below, run the following commands. For a different target use `--target-mesh NAME` and an appropriate JSON or report. The optional `--precompute` flag uses Node 18+ to embed the default target samples. Without it, the browser traces the same samples on demand.
+
+```sh
+python3 scripts/geodesic_fans/annotate_dog.py \
+  "$HOME/Downloads/PartialSMAL_topK_geodesicas.html" \
+  "$HOME/Downloads/PartialSMAL_perro_07_corte_13_patas.json"
+python3 scripts/geodesic_fans/bundle.py \
+  "$HOME/Downloads/PartialSMAL_lobo_03_corte_4_patas.json" \
+  "$HOME/Downloads/PartialSMAL_similitud_anatomica.html" \
+  --target "$HOME/Downloads/PartialSMAL_perro_07_corte_13_patas.json" --precompute
+```
+
+For each target vertex, compare source direction k to target direction (k + shift) modulo n at equal radial indices. Try all n shifts of the whole fan without reversing or reordering individual paths. A sample is comparable if it exists and has a known label on both meshes. Discard shifts with fewer than the chosen fraction of all n × m cells comparable (default 50%). The score is the largest fraction of identical labels among comparable samples. Ties favour greater support, then the smaller shift or vertex index. The aligned target plot uses the winning shift. The heatmap uses a fixed 0–100% scale with grey for insufficient support. Individual fan plots still show anatomy.
+
+The source and target centre labels are displayed for reference. Only sampled label sequences enter the score. Different cuts can have different physical scales, repeated homogeneous regions and different missing observations. High similarity can occur outside true overlap. The score is an exploratory descriptor comparison, without ground truth or calibrated probabilities.
+
+For a quick check, choose **B · Pata y torso** with **Cuatro patas**. At the default settings wolf vertex 297 selects dog vertex 1788 with 303 matches among 311 comparable cells out of 512. The 14th source path aligns with target path 4. Lowering the minimum to 25% gives 27 candidates tied at 100%.
 
 ## Four legs on wolf 03, cut 4
 
@@ -55,6 +79,7 @@ The examples use the validation wolf 03, cut 4. Direction and sample numbers sta
 
 | Example | Vertex | Direction | What to look for |
 | --- | ---: | ---: | --- |
+| B · Pata y torso | 297 | 14 | The sample label changes from left foreleg to torso after sample 5. |
 | B · Entre delanteras | 297 | 10 | Left foreleg, torso, right foreleg. |
 | B · Misma pata | 297 | 16 | Left foreleg, torso, left foreleg. |
 | A · Borde del torso | 1552 | 18 | A brief return to the left foreleg between two torso visits. |
@@ -66,7 +91,7 @@ The examples use the validation wolf 03, cut 4. Direction and sample numbers sta
 | Llegar al borde | 141 | 21 | Only eight samples exist. Select sample 9 to inspect missing data. |
 | Desde la grupa | 128 | 29 | The path enters the tail at sample 12. |
 
-Click any labelled interval to see its first sample. **Comparar caminos por región** counts each direction once per visited region other than the origin region. It ignores unlabelled samples and counts final labels only at the requested radius. All ties at the earliest sampled position are retained. For example, at vertex 297, directions 12 and 13 both reach torso at sample 5. Sampling resolution affects these observations. No canonical rotation is selected.
+Click any labelled interval to see its first sample. **Comparar caminos por región** counts each direction once per visited region other than the origin region. It ignores unlabelled samples and counts final labels only at the requested radius. All ties at the earliest sampled position are retained. For example, at vertex 297, directions 12 and 13 both reach torso at sample 5. Sampling resolution affects these observations. The source plot retains the mesh’s local reference direction.
 
 ## Computation and conventions
 
@@ -85,9 +110,11 @@ Use consistently oriented, nondegenerate triangular meshes with a single connect
 
 ## Tests
 
-Use Node.js 18 or later. The first command checks a plane, a 90° fold, rigid motion, boundaries, visits and invalid inputs. The second additionally checks every vertex in a local bundle and the wolf examples when applicable. Pass the four-leg HTML to check the regional counts and tied paths.
+Use Node.js 18 or later. The geometry tests cover a plane, a fold, rigid motion and cuts. The matching tests check rotation, masks, support and ties. With an HTML argument they also rebuild and check the target sample bank and the wolf–dog example. Use the four-leg viewer to check the original wolf examples.
 
 ```sh
 node scripts/geodesic_fans/test.cjs
+node scripts/geodesic_fans/matching.test.cjs
+node scripts/geodesic_fans/matching.test.cjs "$HOME/Downloads/PartialSMAL_similitud_anatomica.html"
 node scripts/geodesic_fans/test.cjs "$HOME/Downloads/PartialSMAL_visor_geodesico_lobo.html"
 ```

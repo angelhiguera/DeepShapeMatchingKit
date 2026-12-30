@@ -1,9 +1,10 @@
-"""Build a one-mesh offline viewer from a local PartialSMAL report. No dependencies."""
+"""Build an offline PartialSMAL viewer for one mesh or a comparison."""
 import argparse
 import base64
 import json
 from pathlib import Path
 import re
+import subprocess
 
 HERE = Path(__file__).resolve().parent
 WOLF = "cuts_4_wolf_03"
@@ -35,11 +36,20 @@ def read_mesh(source, name):
     return mesh
 
 
-def bundle(mesh):
+def bundle(mesh, target=None, precompute=False):
     html = (HERE / "index.html").read_text(encoding="utf-8")
-    payload = json.dumps(mesh, separators=(",", ":"), ensure_ascii=True).replace("<", r"\u003c")
-    html = html.replace('id="meshData">null', 'id="meshData">' + payload)
-    for filename in ("geometry.js", "viewer.js"):
+    cache = None
+    if precompute:
+        if not target:
+            raise ValueError("--precompute requires a target.")
+        result = subprocess.run(["node", str(HERE / "precompute.cjs")],
+                                text=True, input=json.dumps(target), stdout=subprocess.PIPE,
+                                check=True)
+        cache = json.loads(result.stdout)
+    for name, data in [("meshData", mesh), ("targetData", target), ("fanCache", cache)]:
+        payload = json.dumps(data, separators=(",", ":"), ensure_ascii=True).replace("<", r"\u003c")
+        html = html.replace(f'id="{name}">null', f'id="{name}">' + payload)
+    for filename in ("matching.js", "geometry.js", "comparison.js", "viewer.js"):
         script = (HERE / filename).read_text(encoding="utf-8")
         html = html.replace(f'<script src="{filename}"></script>', f"<script>\n{script}\n</script>")
     return html
@@ -50,8 +60,13 @@ if __name__ == "__main__":
     parser.add_argument("source", type=Path, help="Local HTML report or single mesh JSON")
     parser.add_argument("output", type=Path, help="New HTML file outside the repository")
     parser.add_argument("--mesh", default=WOLF)
+    parser.add_argument("--target", type=Path, help="Local target report or single mesh JSON")
+    parser.add_argument("--target-mesh", default="cuts_13_dog_07")
+    parser.add_argument("--precompute", action="store_true", help="Cache default target fans with Node 18+")
     args = parser.parse_args()
     mesh = read_mesh(args.source, args.mesh)
+    target = read_mesh(args.target, args.target_mesh) if args.target else None
+    html = bundle(mesh, target, args.precompute)
     with args.output.open("x", encoding="utf-8") as handle:
-        handle.write(bundle(mesh))
+        handle.write(html)
     print(f"Saved {mesh['name']} to {args.output}")

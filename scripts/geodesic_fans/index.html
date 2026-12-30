@@ -153,6 +153,101 @@ summary{font-size:14px;font-weight:600}
  .switches{min-height:44px}
 }
 @media(max-width:400px){.readout{display:grid;grid-template-columns:1fr 1fr}.kicker{font-size:10px}.mark{display:none}.top{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Side-by-side comparison. The anatomical scale and the score scale are independent. */
+#lab:not(.paired) .pairedOnly{display:none!important}
+#lab.paired .visuals{grid-template-columns:repeat(2,minmax(0,1fr))}
+.paired .right{border-right:1px solid var(--line)}
+.paired .head{padding:10px 16px;min-height:71px}
+.paired .switches{padding:8px 16px;gap:6px 12px}
+#chooseTarget{background:#153d57;border-color:#153d57;color:white}
+#chooseTarget:hover{background:#205173}
+#targetPanel,#refPanel{display:flex;flex-direction:column;min-width:0}
+#otherSurface,#otherPolar{position:relative;flex:1;min-height:305px}
+#otherSurface{background:radial-gradient(ellipse at 48% 52%,#fff 0%,#f0f5f8 84%)}
+#otherSurface canvas,#otherPolar canvas{position:absolute;inset:0}
+#otherScene{cursor:grab}#otherScene:active{cursor:grabbing}
+#otherMap{cursor:crosshair}
+#otherTip{position:absolute;left:12px;top:10px;pointer-events:none;background:#112940ed;color:white;border-radius:7px;line-height:1.25;font-size:13px;padding:6px 10px}
+#hiddenTarget,#waiting,#noPair{position:absolute;pointer-events:none;left:50%;transform:translateX(-50%);width:max-content;max-width:92%;background:#fffffff5;border:1px solid var(--line);border-radius:8px;color:#294659;padding:5px 10px;font-size:13px;text-align:center}
+#hiddenTarget{bottom:8px;font-size:12px}
+#waiting,#noPair{top:43%;white-space:normal}
+#progress{width:100%;display:block;height:8px;accent-color:var(--teal);margin:7px auto 2px}
+#score{font-weight:700;font-size:17px;color:var(--teal)}
+#targetPanel #candidate{flex-shrink:0}
+#otherSurface,#surface,.strip,.paired .card,.paired .left,.paired .right,.paired .top{min-width:0}
+#destTitle{overflow-wrap:anywhere}
+#results button b{margin-left:3px}
+#refRead .row{column-gap:5px}
+@supports not selector(:focus-visible){
+ #refPath,#paint,#candidate,#emptyKey,#ranking label{margin-right:7px}
+ #scale{margin-right:8px}#scale span{margin:0 5px}
+ #leaders button{margin-bottom:4px}
+}
+#targetPanel select,.paired select.compact{font-size:13px;min-height:30px;padding:3px 4px;max-width:100%}
+.scale{display:flex;align-items:center;gap:6px;color:var(--muted);flex:1;min-width:140px;font-size:12px}
+.bar{border-radius:6px;height:10px;min-width:56px;flex:1;background:linear-gradient(to right,#29245d,#235cae,#19afa9,#f5dc57,#f25b26,#b60d35)}
+#ranking{grid-column:1/-1;border-block:1px solid var(--line);background:#f7fafc;padding:13px 17px}
+#ranking label{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:13px;font-weight:550}
+#evidence{font-size:14px}
+#results{margin-top:8px}
+#results button{gap:3px;padding:5px 10px;min-height:32px;font-size:13px}
+#results button b{font-weight:500;opacity:.85}
+#results button[aria-pressed=true]{color:white;background:#163e55;border-color:#163e55}
+#searchInfo{font-size:13px;color:var(--muted)}
+#refRead{min-height:58px;padding:6px 18px 10px}
+#refRead .row{font-size:14px}
+#targetID{padding:4px 5px;width:78px;font-size:13px;min-height:30px}
+#targetDetail{color:var(--muted);font-size:13px;margin-top:3px}
+#statusTag{display:inline-block;font-size:13px;color:var(--teal);font-weight:650}
+#sourceTitle,#destTitle{margin-right:3px}
+#layers{flex-wrap:wrap}
+#compareHint{margin-bottom:12px;font-size:14px;color:var(--muted)}
+#fileSelect{margin-bottom:12px}
+#targetList{max-width:100%}
+#actions .button{position:relative;overflow:hidden}
+#targetFile{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+#chooseTarget:focus-within{outline:3px solid #7996fb;outline-offset:3px}
+#pairReading{grid-column:1/-1;padding:13px 18px 8px;border-top:1px solid var(--line)}
+#pairReading .lineup{display:grid;grid-template-columns:100px minmax(0,1fr);align-items:center;gap:6px;margin:6px 0}
+#pairReading .lineup b{font-size:13px}
+.strip{display:flex;gap:1px;padding:2px 0}
+.strip i{display:block;flex:1;height:15px;cursor:crosshair}
+.strip i.active{outline:2px solid #182c44;outline-offset:1px;z-index:1}
+#samplePair{font-size:13px;margin-bottom:4px}
+#ranking .hint,#pairReading .hint{font-size:13px}
+#measureHelp{margin:8px 0 0;padding:0;background:transparent;border:none}
+#measureHelp summary{font-size:13px;color:var(--blue)}
+#measureHelp p{margin:6px 0 0;max-width:98ch}
+@media(min-width:761px){
+ .paired .head nav{gap:4px}
+ .paired .head button{font-size:13px;padding:5px 7px;min-width:28px}
+ .paired #surface,.paired #otherSurface{height:clamp(300px,26vw,385px);flex-basis:auto}
+ .paired #polarWrap,.paired #otherPolar{height:clamp(300px,24vw,355px);flex-basis:auto}
+}
+@media(max-width:1100px){
+ .paired .head{padding:9px 12px;gap:4px}
+ .paired .left .head,#targetPanel .head{min-height:100px}
+ .paired .switches{min-height:68px;padding:6px 12px}
+ #coverage{margin-left:0}
+}
+@media(max-width:760px){
+ #lab.paired .visuals{grid-template-columns:minmax(0,1fr)}
+ .paired .right{border-right:none;border-bottom:1px solid var(--line)}
+ .paired #surface,.paired #otherSurface{min-height:205px;height:clamp(210px,58vw,345px);flex-basis:auto}
+ .paired #polarWrap,.paired #otherPolar{height:285px;min-height:260px;flex-basis:auto}
+ .paired .head,.paired .left .head,#targetPanel .head{min-height:0;padding:9px 11px}
+ .paired .switches{min-height:0;padding:7px 11px;gap:7px 10px}
+ .paired .head button{font-size:13px;min-height:32px}
+ #ranking,#pairReading{padding:9px 11px}
+ #results{gap:6px}
+ #results button{font-size:12px;padding:6px}
+ #actions{gap:5px}
+ #actions button,#actions .button{font-size:13px;padding:5px 7px}
+ #pairReading .lineup{grid-template-columns:79px minmax(0,1fr)}
+ .strip{gap:0}
+ #pairReading .lineup b{font-size:12px}
+}
 </style>
 </head>
 <body>
@@ -170,22 +265,29 @@ summary{font-size:14px;font-weight:600}
   <div><p class="kicker">PartialSMAL &nbsp; / &nbsp; <span id="meshName">Exploración local</span></p><h1>Abanicos geodésicos</h1></div>
  </div>
  <div id="actions" class="row" hidden>
+  <button id="mode" hidden>Una malla</button>
+  <label class="button" id="chooseTarget">Cargar destino<input id="targetFile" type="file" accept=".html,.json" aria-label="Cargar malla de destino"></label>
   <button id="reset"><svg viewBox="0 0 20 20"><path d="M3 9a7 7 0 1 1 2 6M3 4v5h5"/></svg>Reiniciar</button>
-  <button id="csv" class="primary"><svg viewBox="0 0 20 20"><path d="M10 2v10m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>Exportar CSV</button>
+  <button id="csv" class="primary"><svg viewBox="0 0 20 20"><path d="M10 2v10m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>CSV de origen</button>
  </div>
 </header>
 <p id="notice" role="alert" hidden></p>
 <section class="card" id="start">
- <h2>Abre una malla anotada</h2>
- <p>Para distinguir las cuatro patas, abre el JSON del lobo 03, corte 4, con las etiquetas laterales. El JSON anterior y los informes de correspondencias o de top K conservan sus anotaciones originales.</p>
+ <h2>Abre una malla o una comparación</h2>
+ <p>Abre el HTML de comparación para recuperar ambas mallas. También puedes abrir un informe de PartialSMAL o una malla JSON y añadir otra con «Cargar destino».</p>
  <p>El navegador lee el archivo en este dispositivo. Solo se usan las posiciones, los triángulos y las etiquetas anatómicas.</p>
  <input id="source" type="file" accept=".html,.json" aria-label="Informe o malla local">
 </section>
 <div id="lab" hidden>
+ <div class="split pairedOnly" id="compareHint">
+  <p>Elige un vértice en el origen. El color del destino indica la similitud de los abanicos. Pulsa cualquier candidato para inspeccionarlo.</p>
+  <label id="fileSelect" hidden>Destino <select id="targetList"></select></label>
+ </div>
  <section class="card top" aria-label="Parámetros del abanico">
   <label>Ejemplo<select id="preset">
     <option value="free">Selección libre</option>
     <optgroup id="legExamples" label="Patas del lobo" disabled hidden>
+     <option value="frontTorso">B · Pata y torso</option>
      <option value="betweenFront">B · Entre delanteras</option>
      <option value="sameFront">B · Misma pata</option>
      <option value="alongBorder">A · Borde del torso</option>
@@ -208,16 +310,16 @@ summary{font-size:14px;font-weight:600}
    <div class="row" role="group" aria-label="Anotación anatómica">
     <button data-layer="original" title="Usar las anotaciones originales">Original</button>
     <button data-layer="grouped" title="Incluir las patas traseras y agrupar por tipo">Patas agrupadas</button>
-    <button data-layer="sided" title="Distinguir la izquierda y la derecha del lobo">Cuatro patas</button>
+    <button data-layer="sided" title="Distinguir la izquierda y la derecha del animal">Cuatro patas</button>
    </div>
-   <span id="coverage" class="hint"></span>
+   <span id="coverage" class="hint" title="Etiquetas del origen"></span>
   </div>
   <div class="visuals">
    <section class="left">
     <div class="split head">
-     <div><div class="row"><h2>Superficie</h2><span id="origin" class="badge"></span></div>
+     <div><div class="row"><h2 id="sourceTitle">Superficie</h2><span id="origin" class="badge"></span></div>
        <p id="meshSize" class="hint"></p></div>
-     <nav aria-label="Cámara">
+     <nav aria-label="Cámara de origen">
       <button id="minus" aria-label="Alejar" title="Alejar">−</button>
       <button id="plus" aria-label="Acercar" title="Acercar">+</button>
       <button id="focus" title="Centrar la cámara sobre el vértice">Centrar</button>
@@ -236,9 +338,50 @@ summary{font-size:14px;font-weight:600}
      <label><input id="gray" type="checkbox">Sin color</label>
     </div>
    </section>
+   <section id="targetPanel" class="pairedOnly">
+    <div class="split head">
+     <div><div class="row"><h2 id="destTitle">Destino</h2><span id="candidate" class="badge"></span><span id="score"></span></div>
+      <p class="hint" id="targetDetail"></p></div>
+     <nav aria-label="Cámara de destino">
+      <button id="otherMinus" aria-label="Alejar destino">−</button>
+      <button id="otherPlus" aria-label="Acercar destino">+</button>
+      <button id="otherFocus" title="Centrar la cámara sobre el candidato">Centrar</button>
+      <button id="otherFit">Vista inicial</button>
+     </nav>
+    </div>
+    <div id="otherSurface">
+     <canvas id="otherScene" aria-label="Malla de destino. Pulsa para comparar un vértice o arrastra para girar."></canvas>
+     <span id="otherTip" hidden></span><span id="hiddenTarget" hidden>Candidato oculto. Pulsa Centrar.</span>
+     <div id="waiting" hidden><span id="task"></span><progress id="progress" max="1"></progress></div>
+    </div>
+    <div class="switches">
+     <select id="paint" aria-label="Color de la malla de destino"><option value="score">Similitud</option><option value="label">Anatomía</option></select>
+     <div class="scale" id="scale"><span>0 %</span><i class="bar"></i><span>100 %</span></div>
+     <span class="item" id="emptyKey"><i class="swatch" style="background:#bbc5cf"></i>Sin puntuación</span>
+     <label><input id="showRay" type="checkbox">Camino</label>
+    </div>
+   </section>
+   <div id="ranking" class="pairedOnly">
+    <div class="split">
+     <div id="evidence" aria-live="polite"></div>
+     <div class="row">
+      <label title="Porcentaje mínimo de la cuadrícula que debe tener etiqueta en ambas mallas">Mínimo comparable <select class="compact" id="minimum"><option value="10">10 %</option><option value="25">25 %</option><option value="50" selected>50 %</option><option value="75">75 %</option><option value="90">90 %</option></select></label>
+      <label>Destino # <input id="targetID" type="number" step="1" min="0" inputmode="numeric"></label>
+     </div>
+    </div>
+    <div class="split" id="results">
+     <div class="row" id="leaders" aria-label="Mejores candidatos"></div><span id="searchInfo"></span>
+    </div>
+    <details id="measureHelp"><summary>Cómo se calcula la similitud anatómica</summary>
+     <p class="hint">Por cada vértice de destino se prueban todos los giros del abanico completo, conservando el orden de los caminos y sus muestras. Cada giro compara las etiquetas que se conocen en ambas mallas a la misma distancia relativa. La similitud es el mayor porcentaje de coincidencias entre los giros que alcanzan el mínimo de muestras comparables.</p>
+     <p class="hint">El mínimo se calcula sobre la cuadrícula completa. El gris del mapa de similitud indica que ningún giro lo alcanza. En los abanicos, el gris indica una muestra sin etiqueta. En caso de empate se prefiere la comparación con más muestras y después el índice menor.</p>
+     <p class="hint">Solo cuentan las etiquetas de las muestras. Un valor alto puede aparecer en varios lugares, sobre todo dentro de una única región. El valor mide parecido anatómico. Una coincidencia del 100 % no garantiza que el vértice pertenezca al overlap. No se usan DINO, las proyecciones geométricas ni correspondencias de referencia.</p>
+     <p class="hint" id="exampleNote" hidden>El lobo 03, corte 4, y el perro 07, corte 13, proceden de validación. Se han elegido por las regiones que comparten y no forman una pareja oficial. En este perro se separaron las dos componentes de cada tipo de pata y se asignaron los lados según la orientación del animal.</p>
+    </details>
+   </div>
    <section class="right">
     <div class="head split">
-     <div><h2>Mapa polar</h2><div class="hint" id="summary"></div></div>
+     <div><h2 id="mapTitle">Mapa polar</h2><div class="hint" id="summary"></div></div>
      <nav aria-label="Dirección"><button id="prev" aria-label="Camino anterior">←</button><button id="opposite">Opuesto</button><button id="next" aria-label="Camino siguiente">→</button></nav>
     </div>
     <div id="polarWrap"><canvas id="polar" aria-label="Cada sector representa un camino. El radio indica la distancia desde el origen."></canvas></div>
@@ -247,6 +390,23 @@ summary{font-size:14px;font-weight:600}
        <input id="direction" type="range" min="1" max="32" value="3" aria-label="Número de camino">
      </label>
     </div>
+   </section>
+   <section id="refPanel" class="pairedOnly">
+    <div class="head split">
+     <div><h2>Abanico de destino alineado</h2><div class="hint" id="rotation"></div></div>
+     <span id="statusTag"></span>
+    </div>
+    <div id="otherPolar">
+     <canvas id="otherMap" aria-label="Abanico de destino girado para alinearlo con el de origen. Pulsa una muestra para compararla."></canvas>
+     <div id="noPair" hidden></div>
+    </div>
+    <div id="refRead"><div class="row"><b id="refPath"></b><span id="refSample"></span></div><div id="refStatus" class="hint"></div></div>
+   </section>
+   <section id="pairReading" class="pairedOnly">
+    <div class="split"><h3>Caminos alineados</h3><span id="samplePair"></span></div>
+    <div class="lineup"><b id="labelA">Origen</b><div id="stripA" class="strip"></div></div>
+    <div class="lineup"><b id="labelB">Destino</b><div id="stripB" class="strip"></div></div>
+    <p class="hint">Cada columna es una muestra a la misma distancia relativa en ambos caminos. Pulsa una columna o un sector de los abanicos para compararlos.</p>
    </section>
   </div>
   <div id="legend" class="legend"></div>
@@ -261,7 +421,7 @@ summary{font-size:14px;font-weight:600}
  </div>
  <section class="card" id="profile">
   <div class="split" id="profileHeader">
-   <div><h2>Perfil del camino <span id="pathId"></span></h2><p id="selection" class="hint"></p></div>
+   <div><h2>Perfil del camino de origen <span id="pathId"></span></h2><p id="selection" class="hint"></p></div>
    <div class="readout" id="values"></div>
   </div>
   <div id="runs" aria-label="Regiones en el orden de las muestras"></div>
@@ -302,7 +462,11 @@ summary{font-size:14px;font-weight:600}
 </div>
 </main>
 <script type="application/json" id="meshData">null</script>
+<script type="application/json" id="targetData">null</script>
+<script type="application/json" id="fanCache">null</script>
+<script src="matching.js"></script>
 <script src="geometry.js"></script>
+<script src="comparison.js"></script>
 <script src="viewer.js"></script>
 </body>
 </html>

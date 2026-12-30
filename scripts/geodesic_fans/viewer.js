@@ -19,7 +19,7 @@
   // Origin, one-based path, selected sample, optional viewing angles in degrees.
   const presets={
     cross:[888,3,11], up:[888,6,16], round:[888,30,16], edge:[141,21,8], rump:[128,29,13,63,29],
-    betweenFront:[297,10,16,-10,84], sameFront:[297,16,16,-15,-5], alongBorder:[1552,18,14,-15,-5],
+    frontTorso:[297,14,16,-22,5], betweenFront:[297,10,16,-10,84], sameFront:[297,16,16,-15,-5], alongBorder:[1552,18,14,-15,-5],
     betweenHind:[1568,27,16,145,-35], hindTail:[21,13,16,160,-12]
   };
   const cam={};
@@ -63,7 +63,7 @@
 
   // The software z-buffer also gives a vertex ID per visible pixel. The
   // categorical surface and the fan sampler use the same barycentric rule.
-  function raster(w,h,W,H) {
+  function raster(w,h,W,H,mesh,cam,paintVertex) {
     const layer=document.createElement('canvas');layer.width=W;layer.height=H;
     const ctx=layer.getContext('2d'),img=ctx.createImageData(W,H);
     const depth=new Float32Array(W*H).fill(-Infinity), pick=new Int32Array(W*H).fill(-1);
@@ -79,7 +79,7 @@
     const pixels=verts.map(toScreen);
     const gray=$('gray').checked;
     const paint=mesh.v.map((_,i)=>{
-      const s=gray?'#c3d0db':color(mesh.labels[i]);
+      const s=paintVertex?paintVertex(i):gray?'#c3d0db':color(mesh.labels[i]);
       return [1,3,5].map(k=>parseInt(s.substring(k,k+2),16));
     });
     const lit=mesh.normals.map(n=>{
@@ -138,39 +138,42 @@
     return {layer,css,visible,markerVisible,hit,project,pixels};
   }
 
+  function paintLine(c,base,nodes,style,width,showHidden=false) {
+    const {css,visible}=base;
+    let hidden=false, start=null;
+    function flush() {if (start) c.stroke(); start=null;}
+    c.strokeStyle=style;c.lineWidth=width;
+    for(let j=1;j<nodes.length;j++) {
+      const a=nodes[j-1],b=nodes[j];
+      const steps=Math.max(1,Math.ceil(Math.hypot(a[0]-b[0],a[1]-b[1])/2));
+      let p=a;
+      for (let i=1;i<=steps;i++) {
+        const u=i/steps,q=[a[0]*(1-u)+b[0]*u,a[1]*(1-u)+b[1]*u,a[2]*(1-u)+b[2]*u];
+        const back=!visible(q);
+        if(back!==hidden) {flush();hidden=back;}
+        if(!back || showHidden) {
+          if(!start) {
+            c.beginPath();c.setLineDash(back?[4,4]:[]);c.globalAlpha=back ? 0.54 : 1;
+            c.moveTo(...css(p));start=p;
+          }
+          c.lineTo(...css(q));
+        }
+        p=q;
+      }
+    }
+    flush(); c.setLineDash([]);c.globalAlpha=1;
+  }
+
   function drawScene() {
     const {c,w,h,W,H}=ctxAt($('scene'));
     if (dirty || !base || W!==base.layer.width || H!==base.layer.height) {
-      base=raster(w,h,W,H); dirty=false;
+      base=raster(w,h,W,H,mesh,cam); dirty=false;
     }
     c.drawImage(base.layer,0,0,w,h);
     const {project,visible,css,pixels}=base;
     c.lineJoin=c.lineCap='round';
     const xray=$('xray').checked;
-    function path(nodes,style,width,showHidden=false) {
-      let hidden=false, start=null;
-      function flush() {if (start) c.stroke(); start=null;}
-      c.strokeStyle=style;c.lineWidth=width;
-      for(let j=1;j<nodes.length;j++) {
-        const a=nodes[j-1],b=nodes[j];
-        const steps=Math.max(1,Math.ceil(Math.hypot(a[0]-b[0],a[1]-b[1])/2));
-        let p=a;
-        for (let i=1;i<=steps;i++) {
-          const u=i/steps,q=[a[0]*(1-u)+b[0]*u,a[1]*(1-u)+b[1]*u,a[2]*(1-u)+b[2]*u];
-          const back=!visible(q);
-          if(back!==hidden) {flush();hidden=back;}
-          if(!back || showHidden) {
-            if(!start) {
-              c.beginPath();c.setLineDash(back?[4,4]:[]);c.globalAlpha=back ? 0.54 : 1;
-              c.moveTo(...css(p));start=p;
-            }
-            c.lineTo(...css(q));
-          }
-          p=q;
-        }
-      }
-      flush(); c.setLineDash([]);c.globalAlpha=1;
-    }
+    const path=(...args)=>paintLine(c,base,...args);
     if ($('edges').checked)
       for(const [a,b] of mesh.boundary) path([pixels[a],pixels[b]],red,2.4,xray);
     if ($('others').checked) rays.forEach((r,k)=>{
@@ -207,12 +210,12 @@
   }
 
   // Spoke zero points up. Each painted cell represents one discrete sample.
-  function drawPolar() {
-    const {c,w,h}=ctxAt($('polar'));
+  function paintPolar(canvas,rays) {
+    const {c,w,h}=ctxAt(canvas);
     const {n,m,point,ray:idx}=state;
     const cx=w/2,cy=h/2,R=Math.min(w/2-48,h/2-26),step=TAU/n;
     const hatch=pattern(c),singular=pattern(c,true);
-    mapXY=(x,y)=>{
+    const pick=(x,y)=>{
       const d=Math.hypot(x-cx,y-cy);
       if (d>R+12 || d<3) return null;
       const a=Math.atan2(cx-x,cy-y);
@@ -239,8 +242,9 @@
     const tip=pos(idx,R+4), here=pos(idx,R*(point+.5)/m);
     segment(c,[0,0],tip,'white',5);segment(c,[0,0],tip,blue,2.6);
     dot(c,0,0,5,ink,'white',1.6);
-    dot(c,...here,6.6,sample()?yellow:'white',blue,2.2);
+    dot(c,...here,6.6,rays[idx].samples[point]?yellow:'white',blue,2.2);
     c.restore();
+    return pick;
   }
 
   function drawChart() {
@@ -366,7 +370,8 @@
   function draw() {
     pending=0;
     if (!mesh || !$('scene').clientWidth) return;
-    drawScene();drawPolar();drawChart();
+    drawScene();mapXY=paintPolar($('polar'),rays);drawChart();
+    comparison.draw();
   }
   function render(newBase=false) {
     dirty=dirty||newBase;
@@ -376,18 +381,21 @@
     if (pending) cancelAnimationFrame(pending);
     draw();
   }
-  function inspect() {updateReadout();render();}
+  function inspect() {updateReadout();comparison.inspect();render();}
   function trace() {
     rays=Geodesics.fan(mesh,state.id,state.n,state.m,mesh.diagonal*state.pct/100);
     showArrivals();
+    comparison.update(wolf,layer,rays);
     inspect();
   }
-  function frame() {
-    const normal=mesh.normals[state.id];
+  function center(cam,mesh,id) {
+    const normal=mesh.normals[id];
     cam.yaw=Math.atan2(normal[0],-normal[2]);
     cam.tilt=Math.asin(clamp(normal[1],-1,1));
-    cam.center=mesh.v[state.id];cam.zoom=clamp(35/state.pct,1.4,6);
-    render(true);
+    cam.center=mesh.v[id];cam.zoom=clamp(35/state.pct,1.4,6);
+  }
+  function frame() {
+    center(cam,mesh,state.id);render(true);
   }
   function fit() {
     const view=wolf && presets[$('preset').value];
@@ -416,8 +424,9 @@
   function reset() {
     for(const k of ['others','dots','edges']) $(k).checked=true;
     $('gray').checked=false;$('xray').checked=false;
+    comparison.reset();
     setLayer(mesh.layers.sided ? 'sided' : 'original');
-    if(wolf) preset(mesh.layers.sided ? 'betweenFront' : 'cross');
+    if(wolf) preset(comparison.active() ? 'frontTorso' : mesh.layers.sided ? 'betweenFront' : 'cross');
     else {
       Object.assign(state,{id:0,ray:0,point:7,n:16,m:12,pct:4});
       trace();fit();
@@ -425,15 +434,19 @@
   }
 
   function setLayer(key) {
+    const sided=$('layers').querySelector('[data-layer="sided"]');
+    sided.disabled=comparison.active() && !comparison.hasSides();
+    sided.title=sided.disabled?'Faltan etiquetas laterales en el destino.':'Distinguir la izquierda y la derecha del animal';
+    if(key==='sided' && sided.disabled) key='grouped';
     layer=key;
     mesh.labels=mesh.layers[layer];
     dirty=true;
     for (const btn of $('layers').querySelectorAll('button'))
       btn.setAttribute('aria-pressed',String(btn.dataset.layer===layer));
     const known=mesh.labels.reduce((sum,id)=>sum+(id>=0),0);
-    $('coverage').textContent=known+' de '+mesh.labels.length+' vértices anotados'+
+    $('coverage').textContent=known+' de '+mesh.labels.length+' vértices anotados'+(comparison.active()?' en el origen':'')+
       (key==='sided'?' · Lados del animal':'');
-    const all=[...new Set(mesh.labels)].sort((a,b)=>a-b);
+    const all=[...new Set([...mesh.labels,...comparison.labels(key)])].sort((a,b)=>a-b);
     $('legend').innerHTML=all.filter(l=>l>=0).map(badge).join('')+(all.includes(-1)?badge(-1):'')+
       '<span class="item"><i class="swatch missing"></i>Tras el borde</span>';
   }
@@ -442,37 +455,72 @@
     trace();
     flush();
   };
-  function setup(data) {
+  const comparison=createComparison({$,state,render,flush,center,ctxAt,raster,paintLine,paintPolar,dot,
+    linkSurface,name,color,badge,num,ink,blue,yellow,clamp,unavailable,
+    refresh() {setLayer(layer);trace();flush();}});
+  function setup(data,other=null,cache=null) {
     const next=Geodesics.fromBase64(data);
     mesh=next;meshName=data.name;
     wolf=meshName==='cuts_4_wolf_03' && mesh.v.length===2650;
     $('meshName').textContent=wolf?'Validación · Lobo 03 · Corte 4':meshName;
-    $('meshSize').textContent=mesh.v.length.toLocaleString('es-ES')+' vértices · '+mesh.faces.length.toLocaleString('es-ES')+' triángulos';
+    $('sourceTitle').textContent=wolf?'Lobo 03':'Origen';
+    $('meshSize').textContent=(wolf?'Corte 4 · ':'')+mesh.v.length.toLocaleString('es-ES')+' vértices · '+mesh.faces.length.toLocaleString('es-ES')+' triángulos';
     $('preset').disabled=!wolf;
     $('legExamples').hidden=$('legExamples').disabled=!wolf;
     $('layers').hidden=!mesh.layers.sided;
     $('legHelp').hidden=!wolf || !mesh.layers.sided;
     $('start').hidden=true;$('lab').hidden=false;$('actions').hidden=false;
     $('notice').hidden=true;
+    comparison.load(other,cache);
     reset();
   }
   function reportError(e) {
     $('notice').textContent='No se ha podido abrir la malla. '+e.message;
     $('notice').hidden=false;
   }
-  $('source').onchange=async e=>{
+  const dog='cuts_13_dog_07', wolfCut='cuts_4_wolf_03';
+  let targets=[];
+  function choices(list,active) {
+    targets=list;
+    $('fileSelect').hidden=list.length<2;
+    $('targetList').textContent='';
+    list.forEach((m,k)=>$('targetList').add(new Option(m.name,k,false,m===active)));
+  }
+  $('targetList').onchange=e=>{
     try {
-      const file=e.target.files[0];if (!file) return;
-      const content=await file.text();
-      const raw=content.match(/<script\b[^>]*\bid=["']payload["'][^>]*>([\s\S]*?)<\/script>/i);
-      const data=JSON.parse(raw?raw[1]:content);
-      const meshes=data.pairs?data.pairs.flatMap(p=>p.meshes||p):[data];
-      const chosen=meshes.find(m=>m.name==='cuts_4_wolf_03')||meshes[0];
-      if (!chosen?.xyz || !chosen?.faces || !chosen?.label || !chosen?.name)
-        throw Error('Se esperaba un informe de PartialSMAL o una malla JSON.');
-      setup(chosen);
+      comparison.load(targets[+e.target.value]);setLayer(layer);trace();flush();
+      $('notice').hidden=true;
     } catch (e) {reportError(e);}
   };
+  async function loadLocal(input,destination) {
+    try {
+      const file=input.files[0];if(!file) return;
+      const content=await file.text();
+      // Only parse JSON data. Never inject markup or run scripts from the input.
+      const raw=content.match(/<script\b[^>]*\bid=["'](?:payload|meshData)["'][^>]*>([\s\S]*?)<\/script>/i);
+      const other=content.match(/<script\b[^>]*\bid=["']targetData["'][^>]*>([\s\S]*?)<\/script>/i);
+      const data=JSON.parse(raw?raw[1]:content);
+      const meshes=data.pairs?data.pairs.flatMap(p=>p.meshes||p):[data];
+      const embedded=other && JSON.parse(other[1]);
+      if(embedded) meshes.push(embedded);
+      const unique=[...new Map(meshes.map(m=>[m.name,m])).values()];
+      const chosen=embedded?meshes[0]:unique.find(m=>m.name===wolfCut)||unique[0];
+      if (!chosen?.xyz || !chosen?.faces || !chosen?.label || !chosen?.name)
+        throw Error('Se esperaba un informe de PartialSMAL o una malla JSON.');
+      const list=unique.filter(m=>m.name!==(destination?meshName:chosen.name));
+      if(destination && !list.length) list.push(chosen);
+      const target=list.find(m=>m.name===dog)||list[0];
+      if(destination) {
+        comparison.load(target);
+        setLayer(layer);trace();flush();
+      } else setup(chosen,target);
+      choices(list,target);
+      $('notice').hidden=true;
+    } catch (e) {reportError(e);}
+    finally {input.value='';}
+  }
+  $('source').onchange=e=>loadLocal(e.target,false);
+  $('targetFile').onchange=e=>loadLocal(e.target,true);
   $('reset').onclick=reset;
   $('preset').onchange=e=>preset(e.target.value);
   $('vertex').onchange=e=>choose(e.target.valueAsNumber,true);
@@ -495,51 +543,53 @@
   $('sample').oninput=e=>{state.point=Number(e.target.value)-1;inspect();};
   $('fit').onclick=fit;$('focus').onclick=frame;
   for(const key of ['others','dots','edges','gray','xray']) $(key).onchange=()=>render(key==='gray');
-  function zoom(k) {cam.zoom=clamp(cam.zoom*k,.52,9);render(true);}
-  $('plus').onclick=()=>zoom(1.2);$('minus').onclick=()=>zoom(1/1.2);
-  const scene=$('scene');
-  scene.addEventListener('wheel',e=>{
-    if(!mesh) return;
-    e.preventDefault();zoom(Math.exp(clamp(-e.deltaY*.0015,-.4,.4)));
-  },{passive:false});
-
   function local(el,e) {const r=el.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top];}
-  let drag=null;
-  scene.onpointerdown=e=>{
-    if(!base || !e.isPrimary || e.button!==0) return;
-    scene.setPointerCapture(e.pointerId);
-    $('tip').hidden=true;
-    drag={x:e.clientX,y:e.clientY,yaw:cam.yaw,tilt:cam.tilt,moved:false};
-  };
-  scene.onpointermove=e=>{
-    if(!base || !e.isPrimary) return;
-    if(!drag) {
-      const id=base.hit(...local(scene,e));
-      $('tip').hidden=id<0;
-      if(id>=0) $('tip').textContent='#'+id+' · '+name(mesh.labels[id]);
-      return;
-    }
-    const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
-    if(Math.hypot(dx,dy)>4) drag.moved=true;
-    if(!drag.moved) return;
-    cam.yaw=drag.yaw-dx*.009;cam.tilt=clamp(drag.tilt-dy*.009,-Math.PI/2,Math.PI/2);
-    render(true);
-  };
-  scene.onpointerup=e=>{
-    if(!drag || !e.isPrimary) return;
-    if(!drag.moved) {
-      const id=base.hit(...local(scene,e));
-      if(id>=0) choose(id);
-    }
-    drag=null;
-  };
-  scene.onpointercancel=()=>{drag=null;};scene.onpointerleave=()=>{$('tip').hidden=true;};
-  for(const key of ['polar','plot']) {
+  function linkSurface(canvas,tip,cam,screen,describe,select,redraw,minus,plus) {
+    function zoom(k) {cam.zoom=clamp(cam.zoom*k,.52,9);redraw();}
+    plus.onclick=()=>zoom(1.2);minus.onclick=()=>zoom(1/1.2);
+    canvas.addEventListener('wheel',e=>{
+      if(!screen()) return;
+      e.preventDefault();zoom(Math.exp(clamp(-e.deltaY*.0015,-.4,.4)));
+    },{passive:false});
+    let drag=null;
+    canvas.onpointerdown=e=>{
+      if(!screen() || !e.isPrimary || e.button!==0) return;
+      canvas.setPointerCapture(e.pointerId);
+      tip.hidden=true;
+      drag={x:e.clientX,y:e.clientY,yaw:cam.yaw,tilt:cam.tilt,moved:false};
+    };
+    canvas.onpointermove=e=>{
+      if(!screen() || !e.isPrimary) return;
+      if(!drag) {
+        const id=screen().hit(...local(canvas,e));
+        tip.hidden=id<0;
+        if(id>=0) tip.textContent=describe(id);
+        return;
+      }
+      const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+      if(Math.hypot(dx,dy)>4) drag.moved=true;
+      if(!drag.moved) return;
+      cam.yaw=drag.yaw-dx*.009;cam.tilt=clamp(drag.tilt-dy*.009,-Math.PI/2,Math.PI/2);
+      redraw();
+    };
+    canvas.onpointerup=e=>{
+      if(!drag || !e.isPrimary) return;
+      if(!drag.moved && screen()) {
+        const id=screen().hit(...local(canvas,e));
+        if(id>=0) select(id);
+      }
+      drag=null;
+    };
+    canvas.onpointercancel=()=>{drag=null;};canvas.onpointerleave=()=>{tip.hidden=true;};
+  }
+  linkSurface($('scene'),$('tip'),cam,()=>base,id=>'#'+id+' · '+name(mesh.labels[id]),
+    id=>choose(id),()=>render(true),$('minus'),$('plus'));
+  for(const key of ['polar','plot','otherMap']) {
     const el=$(key);
     function select(e) {
       const [x,y]=local(el,e);
-      if(key==='polar') {
-        const ij=mapXY(x,y);if(!ij)return;
+      if(key!=='plot') {
+        const ij=key==='polar'?mapXY(x,y):comparison.pick(x,y);if(!ij)return;
         state.ray=ij[0];state.point=ij[1];$('preset').value='free';
       } else state.point=graphXY(x,y);
       inspect();
@@ -548,6 +598,9 @@
     el.onpointermove=e=>{if(el.hasPointerCapture(e.pointerId)) select(e);};
   }
 
+  for(const key of ['stripA','stripB']) $(key).onclick=e=>{
+    if(e.target.dataset.index!==undefined) { state.point=+e.target.dataset.index;inspect(); }
+  };
   function csv() {
     const header='origin,origin_label,path,angle_deg,spokes,samples,radius_pct,diagonal,stop,arc_end,sample,arc_requested,valid,x,y,z,label,t,b,n';
     const extended=!!mesh.layers.sided;
@@ -574,6 +627,6 @@
   if (typeof ResizeObserver!=='undefined') new ResizeObserver(()=>render(true)).observe($('surface'));
   try {
     const initial=JSON.parse($('meshData').textContent);
-    if (initial) setup(initial);
+    if (initial) setup(initial,JSON.parse($('targetData').textContent),JSON.parse($('fanCache').textContent));
   } catch (e) {reportError(e);}
 })();

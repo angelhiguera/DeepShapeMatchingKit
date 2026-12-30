@@ -14,7 +14,7 @@ from bundle import WOLF, read_mesh
 # Guard against accidental reuse on a remesh, another cut or other annotations.
 MESH_SHA256 = "c4c8695578f204aeddf70894e2f1b49a15e82529bd00d505eaed5521bc60b2a3"
 PAIRS = {"foreleg": (422, 4496), "hind leg": (3699, 968)}
-ORIGINAL = {-1: "unlabelled", 2: "torso", 3: "hindquarters", 4: "foreleg", 6: "tail"}
+ORIGINAL = {-1: "unlabelled", 2: "torso", 3: "hindquarters", 4: "foreleg", 5: "hind leg", 6: "tail"}
 
 
 def annotate(mesh, archive):
@@ -35,25 +35,29 @@ def annotate(mesh, archive):
         if ids.sum() != count or np.any(original[ids] != expected):
             raise ValueError(f"Unexpected segment {part} in the PartField archive.")
 
+    # Segment 743 runs beside the tail and rump. Keep its original unknown label.
+    return with_sides(mesh, vertices, original, parts, PAIRS)
+
+
+def with_sides(mesh, vertices, original, parts, pairs):
     # Each foot is represented by the lowest quarter of its segment. In this
     # mesh +Y points down. Infer anatomical left relative to the animal itself.
     feet = {}
-    for pair in PAIRS.values():
+    for pair in pairs.values():
         for part in pair:
             pts = vertices[parts == part]
             feet[part] = pts[pts[:, 1] >= np.quantile(pts[:, 1], .75)].mean(axis=0)
-    front, rear = (np.mean([feet[p] for p in PAIRS[k]], axis=0)
+    front, rear = (np.mean([feet[p] for p in pairs[k]], axis=0)
                    for k in ("foreleg", "hind leg"))
     left = np.cross([0, -1, 0], front - rear)
     sided = [ORIGINAL[i] for i in original]
-    for kind, (a, b) in PAIRS.items():
+    for kind, (a, b) in pairs.items():
         side = np.dot(feet[a] - feet[b], left)
         if not np.isfinite(side) or abs(side) < 1e-8:
             raise ValueError(f"Ambiguous side for {kind}.")
         for p, prefix in zip((a, b) if side > 0 else (b, a), ("left", "right")):
             for i in np.flatnonzero(parts == p):
                 sided[i] = f"{prefix} {kind}"
-    # Segment 743 runs beside the tail and rump. Keep its original unknown label.
     return {**mesh, "label_sided": sided}
 
 
